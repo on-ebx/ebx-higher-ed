@@ -1,5 +1,4 @@
 {
- "exportedAt": "2026-12-06T10:09:26.310Z",
  "model": "urn:ebx:publication:UMassPeople360",
  "rows": [
   {
@@ -765,9 +764,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 83,
@@ -1104,9 +1101,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 84,
@@ -1352,9 +1347,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 85,
@@ -1508,9 +1501,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 86,
@@ -1657,9 +1648,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 87,
@@ -1813,9 +1802,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 88,
@@ -1987,9 +1974,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 89,
@@ -2089,9 +2074,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 90,
@@ -2193,9 +2176,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 91,
@@ -2315,9 +2296,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 92,
@@ -2464,9 +2443,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 93,
@@ -2843,9 +2820,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 94,
@@ -2961,9 +2936,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 95,
@@ -3071,9 +3044,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 96,
@@ -3149,9 +3120,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 97,
@@ -3294,9 +3263,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 98,
@@ -3423,9 +3390,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 99,
@@ -3508,9 +3473,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   },
   {
    "id": 100,
@@ -3638,9 +3601,7 @@
     ]
    },
    "version": null,
-   "previousForm": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "previousForm": null
   }
  ]
 }

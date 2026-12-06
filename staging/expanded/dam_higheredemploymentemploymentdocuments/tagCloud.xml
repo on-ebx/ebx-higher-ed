@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <classification>
+            
+    <tagCloud>
+                  
+      <uuid>[ON] Default tag cloud</uuid>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Default tag cloud</label>
+                              
+          <description>Default tag cloud</description>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>Nuage de tags par défaut</label>
+                              
+          <description>Nuage de tags par défaut</description>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>Tag cloud predefinito</label>
+                              
+          <description>Tag cloud predefinito</description>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <builtIn>true</builtIn>
+              
+    </tagCloud>
+        
+  </classification>
+  
+</root>

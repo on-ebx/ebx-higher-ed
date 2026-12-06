@@ -1,2 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<root/>
+<root>
+      
+  <classification>
+            
+    <tagCloudByDAC>
+                  
+      <FKTagCloud>[ON] Default tag cloud</FKTagCloud>
+                  
+      <FKDigitalAssetComponent>HigherEdConsentSignedForm</FKDigitalAssetComponent>
+              
+    </tagCloudByDAC>
+        
+  </classification>
+  
+</root>

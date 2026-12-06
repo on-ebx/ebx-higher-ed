@@ -1,5 +1,4 @@
 {
- "exportedAt": "2026-12-06T10:09:26.310Z",
  "model": "urn:ebx:publication:UMassPeople360",
  "rows": [
   {
@@ -289,9 +288,7 @@
      }
     ]
    },
-   "version": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "version": null
   },
   {
    "id": 33,
@@ -738,9 +735,7 @@
      }
     ]
    },
-   "version": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "version": null
   },
   {
    "id": 34,
@@ -1105,9 +1100,7 @@
      }
     ]
    },
-   "version": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "version": null
   },
   {
    "id": 35,
@@ -1450,9 +1443,7 @@
      }
     ]
    },
-   "version": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "version": null
   },
   {
    "id": 36,
@@ -1871,9 +1862,7 @@
      }
     ]
    },
-   "version": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "version": null
   },
   {
    "id": 37,
@@ -2103,9 +2092,7 @@
      }
     ]
    },
-   "version": null,
-   "updatedBy": null,
-   "updatedOn": null
+   "version": null
   }
  ]
 }
