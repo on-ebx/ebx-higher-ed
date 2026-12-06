@@ -1,0 +1,13 @@
+{
+  "dataset": {
+    "context": {
+      "Dataspace": "BHigherEdMastering"
+    },
+    "id": "HigherEdPeople360",
+    "typeName": "Dataset"
+  },
+  "dataspace": {
+    "id": "BHigherEdMastering",
+    "typeName": "Dataspace"
+  }
+}

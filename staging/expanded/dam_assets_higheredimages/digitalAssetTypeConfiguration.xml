@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <referenceData>
+            
+    <digitalAssetType>
+                  
+      <businessCode>Image</businessCode>
+                  
+      <code>image</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Image file type</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>Image file type</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>Image file type</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <builtIn>true</builtIn>
+              
+    </digitalAssetType>
+        
+  </referenceData>
+  
+</root>

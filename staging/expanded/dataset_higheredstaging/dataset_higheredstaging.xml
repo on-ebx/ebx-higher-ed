@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<head>
+      
+  <creator>Uadmin</creator>
+      
+  <uuid>FC557A10-EF6D-11F1-8B49-00D8990089E3</uuid>
+      
+  <reference>HigherEdStaging</reference>
+      
+  <owner>Badministrator</owner>
+      
+  <schema>
+            
+    <module>ebx-root-1.0</module>
+            
+    <publicationName>HigherEdStaging</publicationName>
+        
+  </schema>
+      
+  <documentation>
+            
+    <localizedDocumentations>
+                  
+      <locale>en_US</locale>
+                  
+      <label>Higher Ed People 360 - Staging</label>
+                  
+      <description>Standardized, cleansed and quality-scored person candidates, with the cleansing rules and value mappings applied.</description>
+              
+    </localizedDocumentations>
+            
+    <localizedDocumentations>
+                  
+      <locale>fr_FR</locale>
+              
+    </localizedDocumentations>
+            
+    <localizedDocumentations>
+                  
+      <locale>it_IT</locale>
+              
+    </localizedDocumentations>
+        
+  </documentation>
+      
+  <activated>true</activated>
+      
+  <lastUser>Uadmin</lastUser>
+  
+</head>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <ReasonCode>
+            
+    <code>M01</code>
+            
+    <name>Possible duplicate within the campus</name>
+            
+    <category>Match</category>
+            
+    <defaultTier>Campus</defaultTier>
+            
+    <slaHours>24</slaHours>
+            
+    <explanation>The incoming record looks like a person this campus already sent (name and date of birth are close) but the source keys differ.</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>M02</code>
+            
+    <name>Possible duplicate across campuses</name>
+            
+    <category>Match</category>
+            
+    <defaultTier>Enterprise</defaultTier>
+            
+    <slaHours>48</slaHours>
+            
+    <explanation>The person seems to already exist at another campus. An enterprise steward decides because both campuses are affected.</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>M03</code>
+            
+    <name>Name change against an existing identity</name>
+            
+    <category>Match</category>
+            
+    <defaultTier>Campus</defaultTier>
+            
+    <slaHours>48</slaHours>
+            
+    <explanation>Same date of birth, email or phone as an existing person, but a different last name (marriage, legal change).</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>M04</code>
+            
+    <name>Same email, different person</name>
+            
+    <category>Match</category>
+            
+    <defaultTier>Enterprise</defaultTier>
+            
+    <slaHours>24</slaHours>
+            
+    <explanation>An email address already belongs to another identity (shared family email, recycled alias).</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>P01</code>
+            
+    <name>Downstream system rejected the identity</name>
+            
+    <category>Publication</category>
+            
+    <defaultTier>Enterprise</defaultTier>
+            
+    <slaHours>8</slaHours>
+            
+    <explanation>The identity could not be provisioned downstream (IAM error, duplicate NetID).</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>P02</code>
+            
+    <name>FERPA-restricted record sent to directory</name>
+            
+    <category>Policy</category>
+            
+    <defaultTier>Campus</defaultTier>
+            
+    <slaHours>24</slaHours>
+            
+    <explanation>Directory information blocked by the student must not reach the public directory.</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>Q01</code>
+            
+    <name>Missing date of birth</name>
+            
+    <category>Data quality</category>
+            
+    <defaultTier>Campus</defaultTier>
+            
+    <slaHours>72</slaHours>
+            
+    <explanation>The source sent no date of birth, so the record cannot be matched safely.</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>Q02</code>
+            
+    <name>Invalid or non-university email</name>
+            
+    <category>Data quality</category>
+            
+    <defaultTier>Campus</defaultTier>
+            
+    <slaHours>72</slaHours>
+            
+    <explanation>The email does not follow the expected format.</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>V01</code>
+            
+    <name>Conflicting date of birth between sources</name>
+            
+    <category>Validation</category>
+            
+    <defaultTier>Enterprise</defaultTier>
+            
+    <slaHours>48</slaHours>
+            
+    <explanation>Two trusted sources disagree on the date of birth of the same person.</explanation>
+        
+  </ReasonCode>
+      
+  <ReasonCode>
+            
+    <code>V02</code>
+            
+    <name>Affiliation conflicts with lifecycle</name>
+            
+    <category>Policy</category>
+            
+    <defaultTier>Enterprise</defaultTier>
+            
+    <slaHours>24</slaHours>
+            
+    <explanation>For example an active affiliation for a person recorded as deceased.</explanation>
+        
+  </ReasonCode>
+  
+</root>

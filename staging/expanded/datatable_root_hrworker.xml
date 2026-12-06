@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <HrWorker>
+            
+    <rowId>10377001-0</rowId>
+            
+    <emplId>10377001</emplId>
+            
+    <jobId>0</jobId>
+            
+    <firstName>Thomas</firstName>
+            
+    <lastName>Whitaker</lastName>
+            
+    <birthDate>1949-08-19</birthDate>
+            
+    <email>twhitake@umass.edu</email>
+            
+    <phone>4135550119</phone>
+            
+    <addressLine1>14 Spring St</addressLine1>
+            
+    <city>Amherst</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01002</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>A20310</deptId>
+            
+    <jobTitle>Professor Emeritus of Chemistry</jobTitle>
+            
+    <employeeClass>Tenured faculty</employeeClass>
+            
+    <facultyRank>Professor Emeritus</facultyRank>
+            
+    <fte>0.0</fte>
+            
+    <unionCode>Non-unit</unionCode>
+            
+    <hireDate>1979-09-01</hireDate>
+            
+    <terminationDate>2019-06-30</terminationDate>
+            
+    <jobStatus>Retired</jobStatus>
+            
+    <campusCode>AMH</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+      
+  <HrWorker>
+            
+    <rowId>10433870-0</rowId>
+            
+    <emplId>10433870</emplId>
+            
+    <jobId>0</jobId>
+            
+    <firstName>Jordan</firstName>
+            
+    <lastName>Taylor</lastName>
+            
+    <birthDate>1979-07-07</birthDate>
+            
+    <email>jtaylor@umassd.edu</email>
+            
+    <phone>5085550190</phone>
+            
+    <addressLine1>285 Old Westport Rd</addressLine1>
+            
+    <city>North Dartmouth</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02747</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>D20000</deptId>
+            
+    <jobTitle>Facilities Manager</jobTitle>
+            
+    <employeeClass>Staff</employeeClass>
+            
+    <facultyRank>Not applicable</facultyRank>
+            
+    <fte>1.0</fte>
+            
+    <unionCode>AFSCME</unionCode>
+            
+    <hireDate>2011-04-18</hireDate>
+            
+    <jobStatus>Active</jobStatus>
+            
+    <campusCode>DAR</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+      
+  <HrWorker>
+            
+    <rowId>10456721-0</rowId>
+            
+    <emplId>10456721</emplId>
+            
+    <jobId>0</jobId>
+            
+    <firstName>Maya</firstName>
+            
+    <lastName>Okafor</lastName>
+            
+    <birthDate>1997-04-12</birthDate>
+            
+    <email>maya.okafor@umb.edu</email>
+            
+    <personalEmail>maya.okafor@gmail.com</personalEmail>
+            
+    <phone>6175556305</phone>
+            
+    <addressLine1>980 Pleasant Street</addressLine1>
+            
+    <city>Boston</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02125</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>B20000</deptId>
+            
+    <jobTitle>Assistant Professor of Computer Science</jobTitle>
+            
+    <employeeClass>Tenure-track faculty</employeeClass>
+            
+    <facultyRank>Assistant Professor</facultyRank>
+            
+    <fte>1.0</fte>
+            
+    <unionCode>MSP</unionCode>
+            
+    <hireDate>2025-09-01</hireDate>
+            
+    <jobStatus>Active</jobStatus>
+            
+    <campusCode>BOS</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+      
+  <HrWorker>
+            
+    <rowId>10511234-0</rowId>
+            
+    <emplId>10511234</emplId>
+            
+    <jobId>0</jobId>
+            
+    <firstName>Priya</firstName>
+            
+    <lastName>Natarajan</lastName>
+            
+    <birthDate>1988-02-27</birthDate>
+            
+    <email>pnataraj@umass.edu</email>
+            
+    <phone>4135550110</phone>
+            
+    <addressLine1>9 Lincoln Ave</addressLine1>
+            
+    <city>Amherst</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01002</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>A90500</deptId>
+            
+    <jobTitle>Senior Systems Analyst</jobTitle>
+            
+    <employeeClass>Staff</employeeClass>
+            
+    <facultyRank>Not applicable</facultyRank>
+            
+    <fte>1.0</fte>
+            
+    <unionCode>PSU</unionCode>
+            
+    <hireDate>2016-07-11</hireDate>
+            
+    <jobStatus>Active</jobStatus>
+            
+    <campusCode>AMH</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+      
+  <HrWorker>
+            
+    <rowId>10599120-0</rowId>
+            
+    <emplId>10599120</emplId>
+            
+    <jobId>0</jobId>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <birthDate>1988-03-21</birthDate>
+            
+    <email>gkim@umassp.edu</email>
+            
+    <phone>6175550142</phone>
+            
+    <addressLine1>1 Beacon St</addressLine1>
+            
+    <city>Boston</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02108</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>S10000</deptId>
+            
+    <jobTitle>Director of Institutional Research</jobTitle>
+            
+    <employeeClass>Staff</employeeClass>
+            
+    <facultyRank>Not applicable</facultyRank>
+            
+    <fte>1.0</fte>
+            
+    <unionCode>Non-unit</unionCode>
+            
+    <hireDate>2018-03-05</hireDate>
+            
+    <jobStatus>Active</jobStatus>
+            
+    <campusCode>UMP</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+      
+  <HrWorker>
+            
+    <rowId>10599121-1</rowId>
+            
+    <emplId>10599121</emplId>
+            
+    <jobId>1</jobId>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <birthDate>1988-03-21</birthDate>
+            
+    <email>gkim@umassp.edu</email>
+            
+    <phone>6175550142</phone>
+            
+    <addressLine1>1 Beacon St</addressLine1>
+            
+    <city>Boston</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02108</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>B40000</deptId>
+            
+    <jobTitle>Lecturer in Data Analytics</jobTitle>
+            
+    <employeeClass>Lecturer</employeeClass>
+            
+    <facultyRank>Lecturer</facultyRank>
+            
+    <fte>0.25</fte>
+            
+    <unionCode>MSP</unionCode>
+            
+    <hireDate>2026-09-01</hireDate>
+            
+    <jobStatus>Active</jobStatus>
+            
+    <campusCode>BOS</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+      
+  <HrWorker>
+            
+    <rowId>10622001-0</rowId>
+            
+    <emplId>10622001</emplId>
+            
+    <jobId>0</jobId>
+            
+    <firstName>Laura</firstName>
+            
+    <lastName>Bennett</lastName>
+            
+    <birthDate>1984-05-09</birthDate>
+            
+    <email>lbennett@umassd.edu</email>
+            
+    <personalEmail>laura.bennett84@gmail.com</personalEmail>
+            
+    <phone>5085550171</phone>
+            
+    <addressLine1>12 Faunce Corner Rd</addressLine1>
+            
+    <city>North Dartmouth</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02747</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>D20000</deptId>
+            
+    <jobTitle>Associate Professor of Accounting</jobTitle>
+            
+    <employeeClass>Tenure-track faculty</employeeClass>
+            
+    <facultyRank>Associate Professor</facultyRank>
+            
+    <fte>1.0</fte>
+            
+    <unionCode>MSP</unionCode>
+            
+    <hireDate>2026-12-01</hireDate>
+            
+    <jobStatus>Active</jobStatus>
+            
+    <campusCode>DAR</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+      
+  <HrWorker>
+            
+    <rowId>10622002-0</rowId>
+            
+    <emplId>10622002</emplId>
+            
+    <jobId>0</jobId>
+            
+    <firstName>Rahul</firstName>
+            
+    <lastName>Iyer</lastName>
+            
+    <birthDate>1991-11-23</birthDate>
+            
+    <email>riyer@umassmed.edu</email>
+            
+    <personalEmail>rahul.iyer91@gmail.com</personalEmail>
+            
+    <phone>5085550128</phone>
+            
+    <addressLine1>60 Plantation St</addressLine1>
+            
+    <city>Worcester</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01604</postalCode>
+            
+    <country>US</country>
+            
+    <deptId>C10900</deptId>
+            
+    <jobTitle>Postdoctoral Researcher, RNA Therapeutics</jobTitle>
+            
+    <employeeClass>Postdoctoral researcher</employeeClass>
+            
+    <facultyRank>Not applicable</facultyRank>
+            
+    <fte>1.0</fte>
+            
+    <unionCode>Non-unit</unionCode>
+            
+    <hireDate>2026-11-15</hireDate>
+            
+    <jobStatus>Active</jobStatus>
+            
+    <campusCode>CHAN</campusCode>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0723</batchId>
+                  
+      <connector>Snowflake HR extract</connector>
+                  
+      <loadedAt>2026-12-03T18:10:36.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </HrWorker>
+  
+</root>

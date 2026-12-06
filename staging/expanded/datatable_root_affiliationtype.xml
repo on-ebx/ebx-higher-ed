@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <AffiliationType>
+            
+    <code>ADJUNCT</code>
+            
+    <name>Adjunct faculty</name>
+            
+    <category>Employee</category>
+            
+    <precedence>15</precedence>
+            
+    <description>Part-time, per-course instructor.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>ADMITTED</code>
+            
+    <name>Admitted student</name>
+            
+    <category>Prospect</category>
+            
+    <precedence>80</precedence>
+            
+    <description>Admitted, not yet matriculated.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>AFFILIATE</code>
+            
+    <name>Affiliate / sponsored guest</name>
+            
+    <category>Affiliate</category>
+            
+    <precedence>85</precedence>
+            
+    <description>Visiting scholar, contractor or guest.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>ALUM</code>
+            
+    <name>Alumnus / alumna</name>
+            
+    <category>Alumni</category>
+            
+    <precedence>60</precedence>
+            
+    <description>Holds a UMass degree.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>APPLICANT</code>
+            
+    <name>Applicant</name>
+            
+    <category>Prospect</category>
+            
+    <precedence>90</precedence>
+            
+    <description>Has applied, not yet admitted.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>EMERITUS</code>
+            
+    <name>Emeritus faculty</name>
+            
+    <category>Affiliate</category>
+            
+    <precedence>50</precedence>
+            
+    <description>Retired faculty with emeritus status.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>FACULTY</code>
+            
+    <name>Faculty</name>
+            
+    <category>Employee</category>
+            
+    <precedence>10</precedence>
+            
+    <description>Tenured, tenure-track, clinical or lecturer appointment.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>GRAD</code>
+            
+    <name>Graduate student</name>
+            
+    <category>Student</category>
+            
+    <precedence>25</precedence>
+            
+    <description>Enrolled master or doctoral student.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>POSTDOC</code>
+            
+    <name>Postdoctoral researcher</name>
+            
+    <category>Employee</category>
+            
+    <precedence>18</precedence>
+            
+    <description>Postdoctoral appointment.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>PROF_STUDENT</code>
+            
+    <name>Professional student (MD, JD, DPT)</name>
+            
+    <category>Student</category>
+            
+    <precedence>25</precedence>
+            
+    <description>Enrolled in a professional degree.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>RETIREE</code>
+            
+    <name>Retiree</name>
+            
+    <category>Affiliate</category>
+            
+    <precedence>70</precedence>
+            
+    <description>Retired staff.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>STAFF</code>
+            
+    <name>Staff</name>
+            
+    <category>Employee</category>
+            
+    <precedence>20</precedence>
+            
+    <description>Professional or classified staff.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>STUDENT_EMP</code>
+            
+    <name>Student employee</name>
+            
+    <category>Employee</category>
+            
+    <precedence>40</precedence>
+            
+    <description>Student holding a paid campus job.</description>
+        
+  </AffiliationType>
+      
+  <AffiliationType>
+            
+    <code>UGRAD</code>
+            
+    <name>Undergraduate student</name>
+            
+    <category>Student</category>
+            
+    <precedence>30</precedence>
+            
+    <description>Enrolled undergraduate.</description>
+        
+  </AffiliationType>
+  
+</root>

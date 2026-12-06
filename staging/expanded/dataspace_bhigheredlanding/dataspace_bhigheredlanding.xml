@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repository>
+      
+  <homes>
+            
+    <homeKey>BHigherEdLanding</homeKey>
+            
+    <documentation>
+                  
+      <localizedDocumentations>
+                        
+        <locale>en_US</locale>
+                        
+        <label>Higher Ed People 360 - Landing</label>
+                        
+        <description>Raw records as received from campus student systems (Kafka), admissions (Salesforce), HR (Snowflake) and advancement (Databricks).</description>
+                    
+      </localizedDocumentations>
+                  
+      <localizedDocumentations>
+                        
+        <locale>fr_FR</locale>
+                        
+        <label>Higher Ed People 360 - Landing</label>
+                        
+        <description>Raw records as received from campus student systems (Kafka), admissions (Salesforce), HR (Snowflake) and advancement (Databricks).</description>
+                    
+      </localizedDocumentations>
+                  
+      <localizedDocumentations>
+                        
+        <locale>it_IT</locale>
+                        
+        <label>Higher Ed People 360 - Landing</label>
+                        
+        <description>Raw records as received from campus student systems (Kafka), admissions (Salesforce), HR (Snowflake) and advancement (Databricks).</description>
+                    
+      </localizedDocumentations>
+              
+    </documentation>
+            
+    <childMergePolicy>N</childMergePolicy>
+            
+    <owner>Uadmin</owner>
+            
+    <changeOwner>E</changeOwner>
+            
+    <changePermissions>E</changePermissions>
+        
+  </homes>
+  
+</repository>

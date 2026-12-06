@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Higher Ed People 360 · Campus identity operations</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: operations desk for campus identity stewards, calm and exact, every number traceable.
+   IDEA: a parcel tracker for people records: every source record has a route, a current stop and an owner.
+   PICTURE: the five campuses feeding one enterprise identity hub, with the week's flow drawn as arcs.
+   COLOUR and TYPE: EBX house navy/violet with a mint rule, white paper, ink; teal = resolved, amber = waiting, red = blocked. Public Sans.
+   LAYOUT: campus picker and hub map first, queue next; tabs for cases, Person 360 and record tracking. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#141112);--card:light-dark(#fff,#1e1a1b);--ink:light-dark(#1d1718,#f1eceb);--mute:light-dark(#6a6062,#a89ea0);--line:light-dark(#e7e1df,#352d2f);--mar:#16154f;--mar2:light-dark(#efe7ff,#2a2452);--ok:light-dark(#137a63,#41c4a2);--wait:light-dark(#a86400,#f0a73a);--bad:light-dark(#b3261e,#ff7b72);--blue:light-dark(#3931EC,#9d98ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}h2{font-size:22px}h3{font-size:16px}
+button,input,select{font:inherit;color:inherit}
+.band{padding:clamp(18px,3vw,36px) max(4vw,16px)}.wrap{max-width:1280px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.mute{color:var(--mute)}.small{font-size:13px}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;white-space:nowrap;background:var(--mar2);color:var(--ink)}
+.ok{color:var(--ok)}.wait{color:var(--wait)}.bad{color:var(--bad)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.scroll{overflow-x:auto}a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>if(window.top!==window)document.documentElement.classList.add('embed');new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+
+<style>
+.top{background:linear-gradient(120deg,#0b0a3a,#16154f 60%,#2b1a6b);color:#fff;border-bottom:3px solid #5CF8B2}
+.linkbtn{background:none;border:0;color:#5CF8B2;font-weight:700;cursor:pointer;padding:0}
+html.embed .top{padding-top:16px}html.embed .tabs{display:none}html.embed .top .wrap{align-items:start}html.embed .top h1{font-size:28px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
+.top h1{font-size:clamp(26px,3.4vw,40px);font-weight:800}
+.top p{margin:8px 0 0;opacity:.9;max-width:78ch;font-size:15px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:600;min-height:44px;display:flex;align-items:center}
+.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+.camps{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;align-items:center}.camps .lbl{font-size:13px;opacity:.85;margin-right:4px}
+.camps button{border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:600}
+.camps button[aria-pressed=true]{background:#fff;color:var(--mar)}
+.sample{font-size:13px;opacity:.85;margin-top:12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+</style>
+<header class="top band" style="padding-bottom:0">
+ <div class="wrap">
+  <div>
+   <h1 id="headline">Campus identity operations</h1>
+   <p id="sub">Loading…</p>
+  </div>
+  <nav class="tabs" aria-label="Views">
+   <a href="#operations" data-v="operations">Operations</a>
+   <a href="#cases" data-v="cases">Case queue</a>
+   <a href="#person" data-v="person">Person 360</a>
+   <a href="#track" data-v="track">Track a record</a>
+   <a href="#pipeline" data-v="pipeline">Data pipeline</a>
+  </nav>
+ </div>
+ <div class="wrap camps" id="camps" role="group" aria-label="Campus"></div>
+ <div class="wrap sample" role="status" aria-live="polite">Loading from EBX…</div>
+ <div style="height:14px"></div>
+</header>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi b{display:block;font-size:clamp(28px,3.2vw,38px);line-height:1.05;font-weight:800}
+.kpi span{font-size:14px;font-weight:600;color:var(--ink)}.kpi small{display:block;font-size:12.5px;color:var(--mute);margin-top:4px;line-height:1.35}
+.attn{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);border-left:5px solid var(--wait);background:var(--card);border-radius:12px;padding:12px 16px;margin-bottom:14px;font-size:15px}.attn.calm{border-left-color:var(--ok)}
+#lmap{height:440px;border-radius:12px;border:1px solid var(--line);z-index:0}.leaflet-container{font:inherit}
+.cpin{display:grid;place-items:center}.cpin svg{overflow:visible;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin:10px 0 0;align-items:center}.legend span{display:inline-flex;gap:6px;align-items:center}
+.ctab td,.ctab th{padding:7px 8px}.ctab tr[data-c]{cursor:pointer}.ctab tr[aria-selected=true] td{background:var(--mar2);font-weight:600}
+details.help{margin-top:12px;font-size:13.5px}details.help summary{cursor:pointer;color:var(--blue);font-weight:600}details.help dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:8px 0 0}details.help dt{font-weight:700}details.help dd{margin:0;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;margin-top:16px}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.funnel{display:grid;gap:7px;margin-top:10px}
+.frow{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:14px}
+.bar{height:18px;border-radius:5px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--mar)}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 8px;border-bottom:1px solid var(--line)}
+td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--mar2)}
+.feed{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.feed li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;font-size:14px}
+</style>
+<main id="v-operations" class="band" hidden><div class="wrap">
+ <div class="attn" id="attn" role="status"></div>
+ <div class="kpis" id="kpis"></div>
+ <div class="grid2">
+  <div class="card"><h2 id="maph">Where this week's records came from</h2><p class="mute small">Each circle sits on the real campus. The number is how many person records that campus sent in the last 7 days; the green part of the ring is the share EBX matched or created on its own, without a steward. Click a campus to filter the whole page. Scroll, pinch or use + and − to zoom.</p>
+   <div id="lmap" role="region" aria-label="Map of campuses"></div>
+   <div class="legend"><span><svg width="22" height="22"><circle cx="11" cy="11" r="8" fill="none" stroke="var(--line)" stroke-width="4"/><circle cx="11" cy="11" r="8" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="25 60" transform="rotate(-90 11 11)"/></svg>resolved automatically</span><span><span class="dot" style="background:var(--wait)"></span>open cases waiting</span><button class="linkbtn" id="mapreset" style="color:var(--blue)">Show all campuses</button></div>
+   <div class="scroll" style="margin-top:10px"><table class="ctab" id="ctab"><thead><tr><th>Campus</th><th>Records this week</th><th>Resolved automatically</th><th>Open cases</th></tr></thead><tbody></tbody></table></div></div>
+  <div class="card"><h2>Where those records are now</h2><p class="mute small">Each record counted once, at the last step it reached. Amber is still in progress, green is finished, red failed. Click a bar to list the records.</p><div class="funnel" id="funnel"></div>
+   <details class="help"><summary>What do the steps mean?</summary><dl>
+    <dt>Received</dt><dd>Arrived from a campus system; not checked yet.</dd>
+    <dt>Validated</dt><dd>Passed the required-field and format checks.</dd>
+    <dt>Standardized</dt><dd>Names, email, phone and address cleaned to one format.</dd>
+    <dt>Exception raised</dt><dd>EBX could not decide whether it is a known person; a case was opened.</dd>
+    <dt>Assigned / Escalated</dt><dd>A steward owns the case, or it went to the enterprise team.</dd>
+    <dt>Resolved / Mastered</dt><dd>Decision made; the golden record is updated.</dd>
+    <dt>Published</dt><dd>Sent to downstream systems (IAM, LMS, Advancement…).</dd>
+    <dt>Delivered</dt><dd>The downstream system confirmed receipt.</dd>
+    <dt>Failed</dt><dd>A downstream system rejected the update; the integration team needs to look.</dd></dl></details>
+   <h3 style="margin-top:22px">Latest activity</h3><p class="mute small" style="margin:2px 0 0">The most recent steps taken on any record, by EBX or a steward.</p><ul class="feed" id="feed" style="margin-top:10px"></ul></div>
+ </div>
+ <div class="card" id="drillc" style="margin-top:16px" hidden><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><h2 id="drillh"></h2><button class="btn ghost" id="drillx">Close</button></div><div class="scroll"><table class="stack" id="drill"><thead><tr><th>Record</th><th>Person</th><th>System</th><th>Campus</th><th>Received</th><th>Stage</th><th>Outcome</th></tr></thead><tbody></tbody></table></div></div>
+ <div class="card" style="margin-top:16px"><h2 id="qh">Open cases</h2><p class="mute small">Records waiting for a steward's decision, soonest deadline first. Select one to open it in the Case workbench.</p>
+  <div class="scroll"><table class="stack" id="queue"><thead><tr><th>Case</th><th>Person</th><th>Why</th><th>Campus</th><th>Tier</th><th>Status</th><th>Due</th></tr></thead><tbody></tbody></table></div></div>
+</div></main>
+
+<style>
+.wb{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:16px}
+@media(max-width:900px){.wb{grid-template-columns:minmax(0,1fr)}}
+.clist{display:grid;gap:8px;max-height:78vh;overflow:auto}
+.citem{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px;cursor:pointer;display:grid;gap:4px}
+.citem[aria-current=true]{border-color:var(--mar);box-shadow:inset 4px 0 0 var(--mar)}
+.five{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:14px 0}
+.five div{border:1px solid var(--line);border-radius:12px;padding:12px}.five b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
+.cmp td:first-child{color:var(--mute);width:9em}.same{background:light-dark(#e7f5f0,#173a31)}.diff{background:light-dark(#fff1dc,#43300f)}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line);display:grid;gap:12px}
+.tl li{position:relative;font-size:14px}.tl li::before{content:"";position:absolute;left:-25px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--c,var(--mute));border:2px solid var(--card)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:10px;background:var(--mar);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:progress}
+.kpi.click{cursor:pointer;text-align:left;font:inherit;color:inherit}.kpi.click:hover{border-color:var(--mar)}
+.act{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:16px;display:grid;gap:10px;background:var(--mar2)}
+.act .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.act select,.act textarea,.act input{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 10px;min-height:40px}
+.act textarea{width:100%;min-height:64px}
+.toast{position:fixed;right:18px;bottom:18px;max-width:420px;background:var(--mar);color:#fff;border-radius:12px;padding:12px 16px;box-shadow:0 8px 30px rgba(0,0,0,.25);z-index:9}
+.toast.bad{background:var(--bad)}
+.drawer{position:fixed;inset:0;z-index:20;display:flex;justify-content:flex-end;background:rgba(10,9,40,.35)}
+.drawer[hidden]{display:none}
+.drawer .panel{width:min(1180px,94vw);height:100%;background:var(--card);display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.25)}
+.drawer header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--mar);color:#fff}
+.drawer header b{font-size:15px}.drawer header .mute{color:#cfcde8;font-size:12.5px;display:block}
+.drawer header a,.drawer header button{color:#fff;background:transparent;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:6px 12px;font-weight:600;cursor:pointer;text-decoration:none;font-size:13.5px}
+.drawer iframe{flex:1;border:0;width:100%;background:#fff}
+
+</style>
+<main id="v-cases" class="band" hidden><div class="wrap wb">
+ <div><div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap"><select id="cfilter" aria-label="Status filter" style="min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 10px"><option value="open">Open cases</option><option value="all">All cases</option><option value="late">Past their SLA</option><option value="mine">Assigned to me</option><option value="done">Resolved</option></select><a class="btn" href="/ebx-ui/ui/custom/HigherEdPeople360/action/1863" target="_top">Open my work items</a></div><div class="clist" id="clist"></div></div>
+ <div class="card" id="cdetail"></div>
+</div></main>
+
+<style>
+.ph{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+.avatar{width:58px;height:58px;border-radius:16px;background:var(--mar);color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.search{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:16px}
+.plist{display:grid;gap:6px;max-height:70vh;overflow:auto;margin-top:10px}
+.pbtn{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 12px;cursor:pointer}
+.pbtn[aria-current=true]{border-color:var(--mar);box-shadow:inset 4px 0 0 var(--mar)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px 18px;margin-top:14px;font-size:14px}.facts b{display:block;font-size:12.5px;color:var(--mute);font-weight:600}
+</style>
+<main id="v-person" class="band" hidden><div class="wrap wb">
+ <div><input class="search" id="psearch" placeholder="Search by name, GUID, NetID or source ID" aria-label="Search people"><div class="plist" id="plist"></div></div>
+ <div style="display:grid;gap:16px">
+  <div class="card" id="phead"></div>
+  <div class="card"><h2>Roles over time</h2><p class="mute small">Each bar is one role (student, employee, alumnus…) from its start date to its end; the colour is the campus, faded bars have ended. Hover a bar for details.</p><div class="fig" id="gantt" style="min-height:200px"></div></div>
+  <div class="grid2" style="margin-top:0">
+   <div class="card"><h2>Which systems know this person</h2><p class="mute small">The centre is the enterprise ID. Each spoke is a record a campus system sent; the dot shows what EBX did with it.</p><div class="legend" style="margin:0 0 4px"><span><span class="dot" style="background:var(--ok)"></span>matched to this person</span><span><span class="dot" style="background:var(--mar)"></span>created this person</span><span><span class="dot" style="background:var(--wait)"></span>possible match, waiting on a case (dashed)</span></div><div class="fig" id="graph" style="min-height:330px"></div></div>
+   <div class="card"><h2>Life events</h2><p class="mute small">Admissions, enrolments, hires, graduations and other changes, newest first, with the system that reported each one.</p><ul class="tl" id="life" style="margin-top:12px"></ul></div>
+  </div>
+  <div class="card"><h2>Campuses on this record</h2><p class="mute small">Every campus where this person has or had a role. Click a pin for the roles there.</p><div id="pmap" style="height:300px;border-radius:12px;border:1px solid var(--line);z-index:0"></div></div>
+  <div class="grid2" style="margin-top:0">
+   <div class="card"><h2>Identifiers</h2><p class="mute small">Every ID any system holds for this person. A shared identifier is the strongest match signal.</p><div class="scroll"><table class="stack" id="pids"><thead><tr><th>Type</th><th>Value</th><th>Issued by</th><th>Status</th></tr></thead><tbody></tbody></table></div></div>
+   <div class="card"><h2>Contact points and addresses</h2><div class="scroll"><table class="stack" id="pcps"><thead><tr><th>Channel</th><th>Value</th><th>Use</th><th>Source</th></tr></thead><tbody></tbody></table></div><div class="scroll" style="margin-top:10px"><table class="stack" id="paddr"><thead><tr><th>Address</th><th>Type</th><th>Source</th></tr></thead><tbody></tbody></table></div></div>
+  </div>
+  <div class="card"><h2>Who wins each field (survivorship)</h2><p class="mute small">When duplicates merge, EBX builds the golden record field by field. Policy HigherEdPersonSurvivorship; a steward's override always counts as a source.</p>
+   <div class="scroll"><table class="stack"><thead><tr><th>Fields</th><th>Rule</th><th>Source order</th></tr></thead><tbody>
+   <tr><td>Legal name, date of birth, NetID, most other fields</td><td>Most trusted source, then longest value</td><td>HR Direct → SPIRE → BDL Student → Chan Student → Advancement → Admissions CRM → Recruiting</td></tr>
+   <tr><td>Residency, citizenship</td><td>Most trusted source</td><td>Campus student systems first</td></tr>
+   <tr><td>Class year, alumni status, donor tier, last gift</td><td>Most trusted source</td><td>Advancement first</td></tr>
+   <tr><td>Personal email, mobile phone, preferred name, pronouns</td><td>Most recent update</td><td>Any source</td></tr>
+   <tr><td>FERPA block, confidential, deceased</td><td>Most restrictive wins</td><td>If any source says yes, the golden record says yes</td></tr>
+   <tr><td>Surviving record</td><td>Was golden → most trusted source → most complete → first acquired</td><td>The enterprise GUID never changes for an existing golden record</td></tr>
+   </tbody></table></div></div>
+  <div class="card"><h2>Published to</h2><div class="scroll"><table class="stack" id="ppubs"><thead><tr><th>When</th><th>System</th><th>Change</th><th>Status</th></tr></thead><tbody></tbody></table></div></div>
+ </div>
+</div></main>
+
+<style>
+.step{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:18px 0}
+.step div{border-top:6px solid var(--line);padding-top:8px;font-size:13px}.step div.done{border-color:var(--ok)}.step div.now{border-color:var(--wait)}.step div.fail{border-color:var(--bad)}
+.step b{display:block;font-size:13.5px}
+@media(max-width:700px){.step{grid-template-columns:minmax(0,1fr)}.step div{border-top:0;border-left:6px solid var(--line);padding:4px 0 4px 10px}}
+</style>
+<main id="v-track" class="band" hidden><div class="wrap">
+ <div class="card"><h2>Find a record</h2><p class="mute">Type a name, a campus ID or a source key (for example BDL_STUDENT|02455310-R). Suggestions appear as you type.</p>
+  <input class="search" id="tq" list="tlist" value="BDL_STUDENT|02455310-R" aria-label="Source record"><datalist id="tlist"></datalist>
+  <div id="tout"></div></div>
+</div></main>
+
+<style>
+.zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.zone h3{display:flex;justify-content:space-between;gap:8px}.zone ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;font-size:14px}
+.zone li{display:flex;justify-content:space-between;gap:8px}
+.flow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;margin:6px 0 14px}.flow b{background:var(--mar2);border-radius:8px;padding:3px 8px}
+</style>
+<main id="v-pipeline" class="band" hidden><div class="wrap" style="display:grid;gap:16px">
+ <div class="card"><h2>Records in each zone right now</h2><p class="mute small">Three separate areas in EBX, so raw data never touches the golden records: <b>Landing</b> keeps exactly what each system sent, <b>Staging</b> holds the cleansed and standardized version, <b>Mastering</b> holds one golden record per person. Records move between them over Kafka.</p>
+  <div class="flow"><b>Campus systems</b>→<b>Landing</b><span class="mute">cleanse</span>→<b>Staging</b><span class="mute">promote</span>→<b>Mastering</b><span class="mute">match and merge</span>→<b>Golden record out</b>→<b>IAM, LMS, Advancement…</b></div>
+  <details class="help" style="margin-bottom:12px"><summary>Which Kafka topics carry them?</summary><dl><dt>highered.sis.person</dt><dd>Campus SIS events into landing</dd><dt>highered.landing.person</dt><dd>Cleansed landing records into staging</dd><dt>highered.staging.promote</dt><dd>Staged people into mastering (person, IDs, contacts, addresses)</dd><dt>highered.person.golden</dt><dd>Golden records out to downstream systems</dd></dl></details>
+  <div class="zones" id="zones"></div></div>
+ <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><h2>Run a step by hand</h2><p class="mute small">Each row is one step of the pipeline. "Publish" sends every record of its table to Kafka; "consume" picks up whatever is waiting on the topic. Normally these run on a schedule; use Run to move data now.</p></div><button class="btn" id="runall">Run the whole pipeline</button></div>
+  <div class="scroll"><table class="stack" id="maps"><thead><tr><th>Hop</th><th>Connector</th><th>Table</th><th>Last result</th><th></th></tr></thead><tbody></tbody></table></div></div>
+</div></main>
+
+<div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawt"><div class="panel"><header><div><b id="drawt">Record in EBX</b><span class="mute">Edit and press Save at the bottom. The page refreshes its figures when you close this panel.</span></div><div style="display:flex;gap:8px"><a id="drawfull" target="_top" href="#">Open full screen</a><button id="drawx">Close</button></div></header><iframe id="drawf" title="EBX record"></iframe></div></div>
+<script>
+{
+const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const Q=new URLSearchParams(location.search);
+const DSP=Q.get('ds')||'HigherEdMastering',DSET=Q.get('dataset')||'HigherEdPeople360',LAND='HigherEdLanding',STAGE='HigherEdStaging';
+const UI=(location.protocol.startsWith('http')&&/localhost|ebx/i.test(location.host)?'':'http://localhost:8100');
+const EBX=UI+'/ebx-ui/ui-node/data/B'+DSP+'/'+DSET+'/root/';
+const ebx=(t,k,v)=>EBX+t+'?predicate='+encodeURIComponent(`./${k}='${v}'`);
+const PERSP=UI+'/ebx-ui/ui/custom/HigherEdPeople360/action/';
+const persRec=(item,k,v)=>PERSP+item+'?workspaceDisplay='+encodeURIComponent('record:./'+k+"='"+v+"'");
+let NOW=new Date(),WEEK=new Date(NOW-7*864e5);
+const fmt=s=>s?new Date(s).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'';
+const fdate=s=>s?new Date(String(s).slice(0,10)+'T12:00:00').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}):'';
+let S,campus='ALL',sel={case:null,person:null},MODE='loading',ERR='',LOADED=null;
+const OPEN=c=>c.status!=='Resolved'&&c.status!=='Closed';
+const STAGES=['Received','Validated','Matched','Exception raised','Resolved','Mastered','Published','Acknowledged'];
+const SYS={SPIRE:'#881c1c',BDL_STUDENT:'#1f5f99',CHAN_STUDENT:'#6a1f63',HR_DIRECT:'#137a63',SALESFORCE:'#00a1e0',ADVANCE:'#a86400',PAGEUP:'#6a6062'};
+
+const LIVE=location.protocol!=='file:'&&!/claude|anthropic|artifact/.test(location.host);
+const H={Accept:'application/json','X-Requested-With':'XMLHttpRequest'};
+async function rest(t,ds=DSP,dset=DSET){const out=[];let u=`/ebx-dataservices/rest/data/v1/B${ds}/${dset}/root/${t}?pageSize=5000&includeMeta=false&includeDetails=false&includeLabel=no&includeSelector=false`;
+ while(u){const r=await fetch(u,{credentials:'same-origin',headers:H});if(!r.ok)throw new Error(`${t} in ${ds}: HTTP ${r.status}`);const j=await r.json();
+  for(const row of j.rows||[])out.push(flat(row.content));u=j.pagination?.nextPage||null}return out}
+function flat(c,o={},p=''){for(const[k,v]of Object.entries(c||{})){if(!v||typeof v!=='object'||!('content'in v))continue;const x=v.content;
+ if(x&&typeof x==='object'&&!Array.isArray(x))flat(x,o,p+k+'.');else o[p+k]=x==null?'':Array.isArray(x)?x:typeof x==='string'?x.replace(/\.000$/,''):x}return o}
+const str=v=>v===''||v==null?'':String(v);
+/* ---- writes (EBX data services) ---- */
+const wrap=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,{content:v===''?null:v}]));
+async function put(t,pk,vals){const r=await fetch(`/ebx-dataservices/rest/data/v1/B${DSP}/${DSET}/root/${t}/${encodeURIComponent(pk)}`,{method:'PUT',credentials:'same-origin',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({content:wrap(vals)})});if(!r.ok)throw new Error(`${t} ${pk}: ${r.status} ${(await r.text()).slice(0,200)}`)}
+async function post(t,vals){const r=await fetch(`/ebx-dataservices/rest/data/v1/B${DSP}/${DSET}/root/${t}`,{method:'POST',credentials:'same-origin',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({content:wrap(vals)})});if(!r.ok)throw new Error(`${t}: ${r.status} ${(await r.text()).slice(0,200)}`)}
+function me(){try{const a=top.document.querySelector('[aria-label^="Open user card of"]');if(a)return a.getAttribute('aria-label').replace('Open user card of ','')}catch(e){}return 'admin'}
+const iso=()=>new Date().toISOString().slice(0,19);
+async function logEvent(e){const n=Math.max(100000,...S.events.map(x=>+String(x.id).replace(/\D/g,'')||0))+1;
+ await post('ProcessingEvent',{eventId:'EV-'+n,occurredAt:iso(),actorType:'Steward',actor:me(),outcome:'Success',...e})}
+function toast(msg,bad){const t=document.createElement('div');t.className='toast'+(bad?' bad':'');t.setAttribute('role','status');t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),bad?9000:4500)}
+async function act(btn,fn,ok){btn&&(btn.disabled=true);try{await fn();toast(ok);await boot(true)}catch(e){console.error(e);toast('Not saved: '+e.message,true)}finally{btn&&(btn.disabled=false)}}
+
+async function loadLive(){
+ const T=['Campus','SourceSystem','DownstreamSystem','AffiliationType','ReasonCode','OrgUnit','AcademicProgram','Person','Affiliation','LifecycleEvent','SourceRecord','ReconciliationCase','ProcessingEvent','Publication','PersonIdentifier','PersonAddress','PersonContactPoint'];
+ const R=Object.fromEntries(await Promise.all(T.map(async t=>[t,await rest(t)])));
+ let WFL=[];try{WFL=(await fetch('/ebx-dataservices/rest/workflow/v1/publications/UMass360ResolveCase/workflows?pageSize=1000',{credentials:'same-origin',headers:H}).then(r=>r.ok?r.json():{rows:[]})).rows||[]}catch(e){console.warn(e)}
+ const Z={};await Promise.all([['SisPersonEvent',LAND,LAND],['AdmissionsLead',LAND,LAND],['HrWorker',LAND,LAND],['AdvancementConstituent',LAND,LAND],['StagedPerson',STAGE,STAGE]].map(async([t,d,s])=>{try{Z[t]=await rest(t,d,s)}catch(e){Z[t]=[];console.warn(e)}}));
+ const cases=R.ReconciliationCase.map(c=>({id:c.caseId,src:c.sourceRecord,cand:c.candidatePerson,type:c.caseType,reason:c.reasonCode,prio:c.priority,campus:c.owningCampus,tier:c.tier,status:c.status,who:c.assignedTo,opened:c.openedAt,due:c.dueAt,resolvedAt:c.resolvedAt,score:str(c.matchScore),evidence:c.evidence,resolution:c.resolution,resolvedPerson:c.resolvedPerson,note:c.resolutionNote}));
+ const caseBySrc={};for(const c of cases)caseBySrc[c.src]??=c.id;
+ const wf={};for(const w of WFL){const id=(w.dataContext?.entries||[]).find(e=>e.name==='caseId')?.value;if(id&&(!wf[id]||!w.isCompleted))wf[id]={key:w.key,done:w.isCompleted,err:w.isInError,created:w.creationDate,items:w.workItems?.details}}
+ return{asOf:iso(),zones:Z,wf,
+  campus:R.Campus.map(c=>({code:c.code,name:c.name,short:c.shortName,city:c.city,type:c.campusType,sis:c.studentSystem,lat:c.latitude,lon:c.longitude,color:c.colorHex||'#7F17FF'})),
+  sourceSystems:R.SourceSystem.map(x=>({code:x.code,name:x.name,type:x.systemType,campus:x.campus,trust:x.trustScore})),
+  downstream:R.DownstreamSystem.map(x=>({code:x.code,name:x.name,type:x.systemType})),
+  affiliationTypes:R.AffiliationType.map(x=>({code:x.code,name:x.name,cat:x.category,prec:x.precedence})),
+  reasons:R.ReasonCode.map(x=>({code:x.code,name:x.name,cat:x.category,tier:x.defaultTier,sla:x.slaHours,explanation:x.explanation})),
+  orgUnits:R.OrgUnit.map(x=>({id:x.orgUnitId,name:x.name,type:x.unitType,campus:x.campus,parent:x.parentUnit})),
+  programs:R.AcademicProgram.map(x=>({code:x.programCode,name:x.name,campus:x.campus,level:x.degreeLevel})),
+  persons:R.Person.filter(x=>x.enterpriseGuid&&String(x.Linked_Field_State??'1')!=='2').map(x=>({mdm:x.Linked_Field_State,guid:x.enterpriseGuid,first:x.legalFirstName,middle:x.legalMiddleName,last:x.legalLastName,pref:x.preferredFirstName,pronouns:x.pronouns,dob:x.dateOfBirth,uemail:x.universityEmail,pemail:x.personalEmail,phone:x.mobilePhone,city:x['homeAddress.city'],zip:x['homeAddress.postalCode'],residency:x.residency,campus:x.primaryCampus,paff:x.primaryAffiliation,stage:x.lifecycleStage,status:x.personStatus,netid:x.netId,iam:x.iamStatus,ferpa:x.ferpaDirectoryBlock===true,deceased:x.deceased===true,dDate:x.deceasedDate,classYear:str(x['advancement.classYear']),alum:x['advancement.alumniStatus'],donor:x['advancement.donorTier'],origin:x['stewardship.originSource'],golden:x['stewardship.goldenSince'],srcCount:x['stewardship.sourceRecordCount'],openCases:x['stewardship.openCaseCount'],dq:x['stewardship.dataQualityScore'],match:x['stewardship.matchStatus'],note:x['stewardship.stewardNote'],docs:(Array.isArray(x.identityDocuments)?x.identityDocuments.length:0)+(x.photo?1:0)})),
+  affiliations:R.Affiliation.map(x=>({id:x.affiliationId,guid:x.person,type:x.affiliationType,campus:x.campus,org:x.orgUnit,prog:x.program,title:x.title,status:x.status,start:x.startDate,end:x.endDate,primary:x.isPrimary===true,src:x.sourceSystem,endReason:x.endReason})),
+  lifecycle:R.LifecycleEvent.map(x=>({guid:x.person,date:x.eventDate,type:x.eventType,campus:x.campus,aff:x.affiliation,src:x.sourceSystem,desc:x.description})),
+  sourceRecords:R.SourceRecord.map(x=>({id:x.sourceRecordId,sys:x.sourceSystem,campus:x.campus,local:x.localId,received:x.receivedAt,first:x.firstName,last:x.lastName,dob:x.dateOfBirth,email:x.email,zip:x.postalCode,hint:x.affiliationHint,stage:x.stage,outcome:x.outcome,score:str(x.matchScore),rule:x.matchedRule,guid:x.person,next:x.nextAction,lastEvent:x.lastEventAt,waiting:x.waitingOn,case:caseBySrc[x.sourceRecordId]||''})),
+  cases,
+  events:R.ProcessingEvent.map(x=>({id:x.eventId,src:x.sourceRecord,guid:x.person,case:x.reconciliationCase,stage:x.stage,at:x.occurredAt,actorType:x.actorType,actor:x.actor,outcome:x.outcome,campus:x.campus,detail:x.detail})).sort((a,b)=>String(a.at).localeCompare(String(b.at))),
+  publications:R.Publication.map(x=>({id:x.publicationId,guid:x.person,down:x.downstreamSystem,change:x.changeType,status:x.status,sent:x.sentAt,event:x.triggeringEvent,error:x.errorMessage,ack:x.acknowledgedAt})),
+  ids:R.PersonIdentifier.map(x=>({id:x.identifierId,guid:x.person,type:x.identifierType,value:x.identifierValue,sys:x.issuingSystem,campus:x.issuingCampus,status:x.status,primary:x.isPrimary===true})),
+  addrs:R.PersonAddress.map(x=>({id:x.addressId,guid:x.person,type:x.addressType,line1:x.line1,line2:x.line2,city:x.city,state:x.stateProvince,zip:x.postalCode,country:x.country,sys:x.sourceSystem,primary:x.isPrimary===true})),
+  cps:R.PersonContactPoint.map(x=>({id:x.contactPointId,guid:x.person,ch:x.channel,use:x.usage,value:x.contactValue,sys:x.sourceSystem,primary:x.isPrimary===true,opted:x.optedOut===true}))}}
+function stamp(){const el=$('.sample');if(!el)return;
+ el.innerHTML=MODE==='live'?`<span class="dot" style="background:#5CF8B2"></span> <span title="Dataset ${esc(DSET)} in dataspace ${esc(DSP)}">Live data from EBX</span> · updated ${esc(LOADED.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}))} · updates every minute · <button class="linkbtn" id="reload">Update now</button>`
+  :MODE==='snapshot'?`<span class="dot" style="background:#f0a73a"></span> Showing a saved snapshot because EBX could not be reached (${esc(ERR)}). <button class="linkbtn" id="reload">Try again</button>`:'Loading from EBX…';
+ const b=$('#reload');if(b)b.onclick=()=>boot(true)}
+let booted=false,busy=false;
+setTimeout(()=>{$('#drawx').onclick=closeDrawer;$('#drawer').onclick=e=>{if(e.target.id==='drawer')closeDrawer()}},0);
+async function boot(again){if(busy)return;busy=true;try{let d;
+ if(LIVE){try{d=await loadLive();MODE='live';ERR=''}catch(e){console.warn(e);ERR=e.message;MODE='snapshot';d=await fetch('snapshot.json').then(r=>r.json());d.zones={}}}
+ else{MODE='snapshot';ERR='opened outside EBX';d=await fetch('snapshot.json').then(r=>r.json());d.zones={}}
+ S=d;S.wf??={};S.ids??=[];S.addrs??=[];S.cps??=[];LOADED=new Date();if(MODE==='live'){NOW=new Date();WEEK=new Date(NOW-7*864e5)}else{NOW=new Date(S.asOf||'2026-12-03T16:00:00');WEEK=new Date(NOW-7*864e5)}
+ if(!booted){booted=true;init()}else{reindex();render()}stamp()}
+ catch(e){$('#sub').textContent='Could not load the data: '+e.message}finally{busy=false}}
+boot();
+setInterval(()=>{if(document.visibilityState==='visible'&&MODE==='live'&&$('#drawer').hidden&&!document.querySelector('.act :focus')&&!document.querySelector('button[disabled]'))boot(true)},60000);
+
+
+function reindex(){
+ S.cmap=Object.fromEntries(S.campus.map(c=>[c.code,c]));S.pmap=Object.fromEntries(S.persons.map(p=>[p.guid,p]));
+ S.srmap=Object.fromEntries(S.sourceRecords.map(r=>[r.id,r]));S.rmap=Object.fromEntries(S.reasons.map(r=>[r.code,r]));S.smap=Object.fromEntries(S.sourceSystems.map(s=>[s.code,s]));
+ S.evBySrc={};for(const e of S.events)(S.evBySrc[e.src]??=[]).push(e);
+}
+
+/* "Open in EBX" for a single record: show EBX's own record form (ui-node) in a side panel instead of leaving the perspective. */
+let DRAWER_DIRTY=false;
+function openDrawer(url,title){const d=$('#drawer');$('#drawt').textContent=title||'Record in EBX';$('#drawf').src=url;
+ $('#drawfull').href=url.replace('/ebx-ui/ui-node/data/','/ebx-ui/ui/advanced/data/');d.hidden=false;DRAWER_DIRTY=true;$('#drawx').focus()}
+function closeDrawer(){const d=$('#drawer');if(d.hidden)return;d.hidden=true;$('#drawf').src='about:blank';if(DRAWER_DIRTY){DRAWER_DIRTY=false;boot(true)}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="/ebx-ui/ui-node/data/"]');if(!a||a.dataset.nodrawer||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+ const t=a.textContent.trim();const ctx=a.closest('[id]');const u=decodeURIComponent(a.href),tb=(/root\/(\w+)/.exec(u)||[])[1]||'',k=(/='([^']+)'/.exec(u)||[])[1]||'';openDrawer(a.href,a.dataset.title||(({ReconciliationCase:'Case',Person:'Person',SourceRecord:'Incoming record'}[tb]||tb)+' '+k+' in EBX'))},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
+
+/* ---- governed review: every case runs the EBX workflow UMass360ResolveCase; the inbox is where people act ---- */
+const WFAPI='/ebx-dataservices/rest/workflow/v1';
+const STEPS=[['Decide','Campus steward decides in the inbox'],['Quality check','EBX validates the change'],['Approve','Enterprise steward compares and approves'],['Published','Change reaches the golden record and IAM']];
+async function launchWF(c){const sr=S.srmap[c.src]||{};const who=((sr.first||'')+' '+(sr.last||'')).trim();const cp=S.cmap[c.campus]?.short||c.campus;const rs=S.rmap[c.reason]?.name||c.type;
+ const body={documentation:[{locale:'en-US',label:`Case ${c.id} · ${who}`,description:`${cp} · ${rs}`}],dataContext:{entries:[{name:'caseId',value:c.id},{name:'caseSummary',value:`${who} · ${cp} · ${rs}`}]}};
+ const r=await fetch(WFAPI+'/publications/UMass360ResolveCase/workflows',{method:'POST',credentials:'same-origin',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error('HTTP '+r.status)}
+async function fillWorkflow(c){const box=$('#wfstate');if(!box)return;const w=S.wf?.[c.id];
+ if(!w||w.done){box.innerHTML=`<p style="margin:6px 0">No review workflow is running for this case yet.</p><button class="btn" id="wfgo">Start the review workflow</button>`;
+  $('#wfgo').onclick=e=>act(e.target,()=>launchWF(c),`Review workflow started for ${c.id}. It is now in the stewards' inbox.`);return}
+ let items=[];try{const u=String(w.items||'').replace(/^https?:\/\/[^/]+/,'');if(u)items=(await fetch(u,{credentials:'same-origin',headers:H}).then(r=>r.json())).rows||[]}catch(e){}
+ if(sel.case!==c.id)return;
+ const live=items.filter(i=>!['completed','deleted'].includes(String(i.state).toLowerCase()));const cur=live[live.length-1]||items[items.length-1];const lab=String(cur?.label||'');
+ const at=/Approve/i.test(lab)?2:0;const st=String(cur?.state||'').toLowerCase();
+ const holder=st==='offered'?'waiting for a steward to take it':cur?.user?`taken by ${cur.user}`:'in progress';
+ if($('#who'))$('#who').textContent=/Approve/i.test(lab)?'Enterprise steward (approval)':holder[0].toUpperCase()+holder.slice(1);
+ box.innerHTML=`<div class="step" style="grid-template-columns:repeat(4,minmax(0,1fr));margin:10px 0">${STEPS.map(([t,d],i)=>`<div class="${i<at?'done':i===at?'now':''}"><b>${t}</b><span class="mute">${d}</span></div>`).join('')}</div>
+  <p style="margin:4px 0;color:var(--ink)"><b>Now:</b> ${esc(lab.replace('[People 360] ','')||'Starting')} · ${esc(holder)}${cur?.startDate?' · since '+esc(fmt(/[Z+]/.test(cur.startDate.slice(19))?cur.startDate:cur.startDate+'Z')):''}${/Correct/i.test(lab)?' · <span class="wait">sent back by the approver</span>':''}</p>
+  <div class="row"><a class="btn" href="${esc(PERSP+'1863')}" target="_top">Open my work items</a><span class="small mute">In the inbox the task is listed under “Case ${esc(c.id)}”. Take it to open this case with Submit decision.</span></div>`}
+const VIEW_ID={operations:1867,cases:1868,person:1869,track:1870,pipeline:1872};const EMBED=window.top!==window;
+function go(v){const cur=(location.hash||'#operations').slice(1);if(EMBED&&v!==cur&&VIEW_ID[v]){try{sessionStorage.setItem('p360nav',JSON.stringify({sel,tq:$('#tq').value,cf:$('#cfilter').value,campus}))}catch(e){}top.location.href=PERSP+VIEW_ID[v];return}location.hash='#'+v}
+function restoreNav(){try{const n=JSON.parse(sessionStorage.getItem('p360nav')||'null');sessionStorage.removeItem('p360nav');if(!n)return;Object.assign(sel,n.sel||{});if(n.tq)$('#tq').value=n.tq;if(n.cf)$('#cfilter').value=n.cf;if(n.campus)campus=n.campus}catch(e){}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented)return;const v=a.getAttribute('href').slice(1);if(!VIEW_ID[v])return;e.preventDefault();if(a.dataset.f!==undefined)$('#cfilter').value=a.dataset.f==='late'?'late':'open';go(v)});
+function setCampus(c){campus=c;for(const x of $('#camps').querySelectorAll('button'))x.setAttribute('aria-pressed',x.dataset.c===c);render()}
+function init(){reindex();restoreNav();
+ $('#camps').innerHTML='<span class="lbl">Show:</span>'+[['ALL','All campuses'],...S.campus.map(c=>[c.code,c.name.replace('UMass ','')])].map(([k,n])=>`<button data-c="${esc(k)}" aria-pressed="${k===campus}">${esc(n)}</button>`).join('');
+ $('#camps').onclick=e=>{const b=e.target.closest('button');if(!b)return;campus=b.dataset.c;setCampus(b.dataset.c)};
+ $('#tlist').innerHTML=S.sourceRecords.map(r=>`<option value="${esc(r.id)}">${esc(r.first+' '+r.last)}</option>`).join('');
+ $('#cfilter').onchange=()=>renderCases();$('#psearch').oninput=()=>renderPeople();$('#tq').oninput=()=>renderTrack();
+ addEventListener('hashchange',route);route();
+}
+
+/* The EBX service that hosts this page labels its breadcrumb "My Spotfire dashboard". Same origin, so rename it to the view the steward is on. */
+const VIEW_NAMES={operations:'Operations',cases:'Case queue',person:'Person 360',track:'Track a record',pipeline:'Data pipeline'};
+const VIEWS={
+ operations:['Campus identity operations','Every campus system sends EBX its person records. EBX matches each one to a single enterprise identity, and opens a case for a steward when it cannot decide. Here you see what arrived this week, where it is now, and what is waiting for a person.'],
+ cases:['Case queue','A case is a record EBX could not place on its own. Each one runs through the EBX review workflow: a campus steward decides in their inbox (My work items), EBX checks data quality, an enterprise steward approves. This view shows the whole queue across campuses, with the evidence, the deadline and the step each case has reached.'],
+ person:['Person 360','One person as the whole university sees them: every role at every campus, every ID other systems hold, contact details, and which system supplied each field. Search by name, enterprise ID, NetID or a source ID.'],
+ track:['Track a record','Follow one record a campus sent, like a parcel: when it arrived, how it was cleaned up, how EBX matched it, who has to act, and where the result was sent.'],
+ pipeline:['Data pipeline','How person records travel from campus systems into EBX and back out. See how many records sit in each zone and run any step by hand.']};
+function retitle(){try{const v=(location.hash||'#operations').slice(1);const t='Higher Ed People 360 · '+(VIEW_NAMES[v]||'Operations');
+ for(const el of top.document.querySelectorAll('._ebx_lastBreadcrumbItem'))if(el.textContent!==t&&(/Spotfire/.test(el.textContent)||el.dataset.p360))el.textContent=t,el.dataset.p360='1',el.title=t;
+ if(!window._p360obs){const b=top.document.querySelector('._ebx_breadcrumb');if(b){window._p360obs=new MutationObserver(()=>{const e=b.querySelector('._ebx_lastBreadcrumbItem');if(e&&/Spotfire/.test(e.textContent))retitle()});window._p360obs.observe(b,{childList:true,subtree:true,characterData:true})}}}catch(e){}}
+function route(){retitle();const v=(location.hash||'#operations').slice(1);const views=['operations','cases','person','track','pipeline'];const cur=views.includes(v)?v:'operations';$('#headline').textContent=VIEWS[cur][0];$('#sub').textContent=VIEWS[cur][1];
+ for(const x of views)$('#v-'+x).hidden=x!==cur;for(const a of document.querySelectorAll('.tabs a'))a.toggleAttribute('aria-current',a.dataset.v===cur),a.dataset.v===cur&&a.setAttribute('aria-current','page');render()}
+const inC=x=>campus==='ALL'||x===campus;
+function render(){if(!S)return;const v=(location.hash||'#operations').slice(1);
+ if(v==='cases')renderCases();else if(v==='person')renderPeople();else if(v==='track')renderTrack();else if(v==='pipeline')renderPipeline();else renderOps()}
+
+function latestStage(r){const ev=S.evBySrc[r.id]||[];return ev.length?ev[ev.length-1]:null}
+function renderOps(){
+ const recs=S.sourceRecords.filter(r=>inC(r.campus)&&new Date(r.received)>=WEEK);
+ const auto=recs.filter(r=>r.outcome==='Auto-matched'||r.outcome==='New identity').length;
+ const open=S.cases.filter(c=>OPEN(c)&&inC(c.campus));const fails=S.publications.filter(p=>p.status==='Failed'&&inC(S.pmap[p.guid]?.campus));
+ const over=open.filter(c=>c.due&&new Date(c.due)<NOW).length;const cname=campus==='ALL'?'all campuses':S.cmap[campus].name;
+ const attn=$('#attn');attn.className='attn'+(open.length?'':' calm');
+ attn.innerHTML=open.length?`<span><b>${open.length} record${open.length>1?'s are':' is'} waiting for a steward</b> at ${esc(cname)}${over?` · <span class="bad"><b>${over}</b> past the deadline</span>`:''}.</span><span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="${esc(PERSP+'1863')}" target="_top">Open my work items</a><a class="btn ghost" href="#cases">See the case queue</a></span>`:`<span><b>Nothing is waiting for a steward</b> at ${esc(cname)}. EBX resolved every record it received.</span>`;
+ const KP=[[recs.length,'records received','sent by campus systems in the last 7 days','',PERSP+'1848'],[recs.length?Math.round(100*auto/recs.length)+'%':'–','handled automatically','matched or created by EBX with no steward','',PERSP+'1848'],[open.length,'open cases','waiting for a steward to decide','','#cases'],[over,'past the deadline','older than the time allowed for their reason',over?'bad':'','#cases:late'],[fails.length,'failed deliveries','updates a downstream system rejected',fails.length?'bad':'',PERSP+'1832']];
+ $('#kpis').innerHTML=KP.map(([n,l,hl,c,h])=>`<a class="card kpi click" href="${esc(h.startsWith('#')?h.split(':')[0]:h)}" ${h.startsWith('#')?`data-f="${esc(h.split(':')[1]||'')}"`:'target="_top"'} style="text-decoration:none" title="Open the list"><b class="num ${c||''}">${esc(n)}</b><span>${esc(l)} →</span><small>${esc(hl)}</small></a>`).join('');
+ $('#kpis').onclick=e=>{const a=e.target.closest('a[data-f]');if(a){$('#cfilter').value=a.dataset.f==='late'?'late':'open'}};
+ const stage={};for(const r of recs){const e=latestStage(r);const k=e?(e.stage==='Failed'?'Failed':e.stage):'Received';stage[k]=(stage[k]||0)+1}
+ const order=['Received','Validated','Standardized','Exception raised','Assigned','Escalated','Resolved','Mastered','Published','Acknowledged','Failed'];const mx=Math.max(1,...Object.values(stage));
+ $('#funnel').innerHTML=order.filter(k=>stage[k]).map(k=>`<div class="frow click" role="button" tabindex="0" data-stage="${esc(k)}" style="cursor:pointer"><span>${k==='Acknowledged'?'Delivered':esc(k)}</span><div class="bar"><i style="width:${100*stage[k]/mx}%;background:${k==='Failed'?'var(--bad)':/Exception|Assigned|Escalated|Received|Validated|Standardized/.test(k)?'var(--wait)':'var(--ok)'}"></i></div><b class="num" style="text-align:right">${stage[k]}</b></div>`).join('')||'<p class="mute">No records this week.</p>';
+ $('#funnel').onclick=e=>{const r=e.target.closest('[data-stage]');if(!r)return;const k=r.dataset.stage;const list=recs.filter(x=>{const ev=latestStage(x);return (ev?(ev.stage==='Failed'?'Failed':ev.stage):'Received')===k});
+  $('#drillh').textContent=`${list.length} record${list.length===1?'':'s'} now at “${k}”`;$('#drillc').hidden=false;
+  $('#drill tbody').innerHTML=list.map(x=>`<tr class="click" data-src="${esc(x.id)}" tabindex="0"><td class="num"><b>${esc(x.id)}</b></td><td>${esc(x.first+' '+x.last)}</td><td>${esc(S.smap[x.sys]?.name||x.sys)}</td><td>${esc(S.cmap[x.campus]?.short||'')}</td><td class="num">${esc(fmt(x.received))}</td><td>${esc(k)}</td><td>${esc(x.outcome)}</td></tr>`).join('');$('#drillc').scrollIntoView({behavior:'smooth',block:'nearest'})};
+ $('#funnel').onkeydown=e=>{if(e.key==='Enter')$('#funnel').onclick(e)};
+ $('#drillx').onclick=()=>{$('#drillc').hidden=true};
+ $('#drill').onclick=e=>{const r=e.target.closest('tr[data-src]');if(r){$('#tq').value=r.dataset.src;go('track')}};
+ const ev=S.events.filter(e=>inC(e.campus)).sort((a,b)=>b.at.localeCompare(a.at)).slice(0,9);
+ $('#feed').innerHTML=ev.map(e=>`<li><span class="dot" style="margin-top:6px;background:${e.outcome==='Failure'?'var(--bad)':e.outcome==='Warning'?'var(--wait)':'var(--ok)'}"></span><span><b>${esc(e.stage)}</b> · ${esc(e.detail)}<br><span class="mute small">${esc(fmt(e.at))} · ${esc(e.actor)} · ${esc(S.cmap[e.campus]?.short||'')}</span></span></li>`).join('');
+ $('#qh').textContent=`Open cases${campus==='ALL'?'':' · '+S.cmap[campus].name}`;
+ $('#queue tbody').innerHTML=open.sort((a,b)=>a.due.localeCompare(b.due)).map(c=>{const sr=S.srmap[c.src];const late=new Date(c.due)<NOW;return `<tr class="click" data-case="${esc(c.id)}" tabindex="0"><td class="num"><b>${esc(c.id)}</b></td><td>${esc(sr?sr.first+' '+sr.last:'')}</td><td>${esc(S.rmap[c.reason]?.name||c.type)}</td><td>${esc(S.cmap[c.campus]?.short)}</td><td>${esc(c.tier)}</td><td><span class="pill">${esc(c.status)}</span></td><td class="num ${late?'bad':''}">${esc(fmt(c.due))}${late?' · late':''}</td></tr>`}).join('')||'<tr><td colspan="7" class="mute">No open cases.</td></tr>';
+ $('#queue').onclick=e=>{const r=e.target.closest('tr[data-case]');if(r){sel.case=r.dataset.case;go('cases')}};
+ $('#queue').onkeydown=e=>{if(e.key==='Enter')$('#queue').onclick(e)};
+ drawMap(recs);
+}
+/* ---- real campus map (Leaflet + OpenStreetMap/CARTO tiles; positions come from the Campus table) ---- */
+const DARK=matchMedia('(prefers-color-scheme: dark)').matches;
+function tiles(m){const g=DARK?'Dark':'Light',E='https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_'+g+'_Gray_';const o={maxZoom:16,attribution:'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'};L.tileLayer(E+'Base/MapServer/tile/{z}/{y}/{x}',o).addTo(m);L.tileLayer(E+'Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,pane:'overlayPane'}).addTo(m)}
+function ring(n,f,open,col,sel,size){const R=size/2-5,C=2*Math.PI*R,c=size/2;
+ return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${c}" cy="${c}" r="${R+4}" fill="${sel?'#16154f':'#fff'}"/><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="#e7e1df" stroke-width="6"/><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="#137a63" stroke-width="6" stroke-dasharray="${C*f} ${C}" transform="rotate(-90 ${c} ${c})"/><circle cx="${c}" cy="${c}" r="${R-5}" fill="${col}"/><text x="${c}" y="${c+4.5}" text-anchor="middle" font-size="${size>44?14:12}" font-weight="800" fill="#fff" font-family="Public Sans,system-ui">${n}</text>${open?`<circle cx="${size-6}" cy="6" r="8" fill="#a86400" stroke="#fff" stroke-width="2"/><text x="${size-6}" y="9.5" text-anchor="middle" font-size="10" font-weight="800" fill="#fff" font-family="system-ui">${open}</text>`:''}</svg>`}
+function campusStats(recs){const by={};for(const c of S.campus){const a=recs.filter(r=>r.campus===c.code);const ok=a.filter(r=>r.outcome==='Auto-matched'||r.outcome==='New identity').length;by[c.code]={n:a.length,ok,f:a.length?ok/a.length:0,open:S.cases.filter(x=>OPEN(x)&&x.campus===c.code).length}}return by}
+let LM=null,LMG=null,LMfit=null,LMauto=true,LMdo=null;
+function drawMap(recs){const el=$('#lmap');const recsAll=S.sourceRecords.filter(r=>new Date(r.received)>=WEEK);const st=campusStats(recsAll);
+ $('#ctab tbody').innerHTML=S.campus.map(c=>{const x=st[c.code];return `<tr data-c="${esc(c.code)}" tabindex="0" aria-selected="${campus===c.code}"><td><span class="dot" style="background:${esc(c.color)}"></span> ${esc(c.name.replace('UMass ',''))} <span class="mute small">· ${esc(c.city)}</span></td><td class="num">${x.n}</td><td class="num">${x.n?Math.round(100*x.f)+'%':'–'}</td><td class="num ${x.open?'wait':''}">${x.open}</td></tr>`}).join('');
+ $('#ctab').onclick=e=>{const r=e.target.closest('tr[data-c]');if(r){setCampus(campus===r.dataset.c?'ALL':r.dataset.c)}};$('#ctab').onkeydown=e=>{if(e.key==='Enter')$('#ctab').onclick(e)};
+ $('#mapreset').onclick=()=>{setCampus('ALL')};
+ if(!window.L){el.innerHTML='<p class="mute" style="padding:16px">The map needs internet access to load its background tiles; the table below has the same figures.</p>';return}
+ if(!LM){LM=L.map(el,{scrollWheelZoom:true,zoomSnap:.5});tiles(LM);LMG=L.layerGroup().addTo(LM);LM.on('dragstart',()=>LMauto=false);el.addEventListener('wheel',()=>LMauto=false,{passive:true});el.addEventListener('click',e=>{if(e.target.closest('.leaflet-control-zoom'))LMauto=false});new ResizeObserver(()=>{LM.invalidateSize();if(LMauto&&LMdo)LMdo()}).observe(el)}
+ LMG.clearLayers();const mx=Math.max(1,...Object.values(st).map(x=>x.n));const pts=[];
+ for(const c of S.campus){if(c.lat==null||c.lon==null||c.lat==='')continue;const x=st[c.code];const size=Math.round(34+22*x.n/mx);const sel=campus===c.code;const dim=campus!=='ALL'&&!sel;
+  const off=c.code==='LAW'?[size/2-34,size/2-22]:c.code==='UMP'?[size/2+26,size/2-10]:[size/2,size/2];
+  const m=L.marker([+c.lat,+c.lon],{icon:L.divIcon({className:'cpin',html:ring(x.n,x.f,x.open,c.color,sel,size),iconSize:[size,size],iconAnchor:off}),opacity:dim?.45:1,riseOnHover:true,keyboard:true,title:c.name});
+  m.bindTooltip(`<b>${esc(c.name)}</b><br>${x.n} records this week · ${x.n?Math.round(100*x.f)+'% automatic':'none received'}${x.open?` · ${x.open} open case${x.open>1?'s':''}`:''}`,{direction:'top',offset:[0,-size/2]});
+  m.bindPopup(`<b style="font-size:15px">${esc(c.name)}</b><br><span style="color:#6a6062">${esc(c.type)} · ${esc(c.city)}${c.sis?' · student system '+esc(c.sis):''}</span><table style="margin-top:8px;font-size:13px"><tr><td>Records this week</td><td style="padding-left:12px"><b>${x.n}</b></td></tr><tr><td>Handled automatically</td><td style="padding-left:12px"><b>${x.ok}</b></td></tr><tr><td>Open cases</td><td style="padding-left:12px"><b>${x.open}</b></td></tr></table><button data-cf="${esc(c.code)}" style="margin-top:8px;border:0;border-radius:8px;background:#16154f;color:#fff;padding:6px 10px;cursor:pointer">${sel?'Show all campuses':'Show only this campus'}</button>`,{autoPanPaddingTopLeft:[60,20],maxWidth:280});
+  m.on('popupopen',ev=>{const b=ev.popup.getElement().querySelector('[data-cf]');if(b)b.onclick=()=>{LM.closePopup();setCampus(sel?'ALL':c.code)}});
+  m.addTo(LMG);pts.push([+c.lat,+c.lon])}
+ LMdo=()=>{const sc=S.cmap[campus];if(sc&&sc.lat)LM.setView([+sc.lat,+sc.lon],11);else if(pts.length)LM.fitBounds(pts,{padding:[40,40],maxZoom:9})};const key=campus+'|'+pts.length;if(LMfit!==key){LMfit=key;LMauto=true;LM.invalidateSize();LMdo();setTimeout(()=>{LM.invalidateSize();if(LMauto)LMdo()},300)}}
+
+function renderCases(){const f=$('#cfilter').value;const ME=me();const list=S.cases.filter(c=>inC(c.campus)&&(f==='all'||(f==='open'?OPEN(c):f==='late'?OPEN(c)&&c.due&&new Date(c.due)<NOW:f==='mine'?OPEN(c)&&c.who===ME:!OPEN(c)))).sort((a,b)=>String(b.opened).localeCompare(String(a.opened)));
+ if(!sel.case||!list.find(c=>c.id===sel.case))sel.case=list[0]?.id;
+ $('#clist').innerHTML=list.map(c=>{const sr=S.srmap[c.src];return `<button class="citem" data-id="${esc(c.id)}" aria-current="${c.id===sel.case}"><b>${esc(sr?sr.first+' '+sr.last:c.id)}</b><span class="small mute">${esc(c.id)} · ${esc(S.cmap[c.campus]?.short)} · ${esc(S.rmap[c.reason]?.name||c.type)}</span><span><span class="pill">${esc(c.status)}</span> <span class="small mute">${esc(c.prio)} priority</span></span></button>`}).join('')||'<p class="mute">No cases for this filter.</p>';
+ $('#clist').onclick=e=>{const b=e.target.closest('.citem');if(b){sel.case=b.dataset.id;renderCases()}};
+ const c=S.cases.find(x=>x.id===sel.case);if(!c){$('#cdetail').innerHTML='<p class="mute">Select a case.</p>';return}
+ const sr=S.srmap[c.src]||{},p=S.pmap[c.cand]||S.pmap[c.resolvedPerson];const ev=(S.evBySrc[c.src]||[]);const last=ev[ev.length-1];
+ const who=OPEN(c)?(c.who?`${c.who} (${c.tier} tier)`:`Unassigned: ${S.cmap[c.campus]?.name} steward queue`):'Nobody: closed';
+ const pubs=p?S.publications.filter(x=>x.guid===p.guid&&x.sent>=c.opened):[];
+ const rows=[['First name',sr.first,p?.first],['Last name',sr.last,p?.last],['Date of birth',sr.dob,p?.dob],['Email',sr.email,p?.uemail+(p?.pemail?' · '+p.pemail:'')],['Postal code',sr.zip,p?.zip],['Campus',S.cmap[sr.campus]?.name,S.cmap[p?.campus]?.name]];
+ $('#cdetail').innerHTML=`<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><span class="mute small">${esc(c.id)} · ${esc(c.type)} · score ${esc(c.score||'n/a')}</span><h2 style="margin-top:4px">${esc(sr.first+' '+sr.last)} from ${esc(S.smap[sr.sys]?.name||sr.sys)}</h2></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="${esc(ebx('ReconciliationCase','caseId',c.id))}" target="_top">Open in EBX</a><a class="btn ghost" href="#track" data-track="${esc(c.src)}">Track record</a></div></div>
+ <div class="five">
+  <div><b>What happened?</b>${esc(sr.outcome)} on ${esc(fmt(sr.received))}, rule ${esc(sr.rule||'none')}.</div>
+  <div><b>Why?</b>${esc(S.rmap[c.reason]?.name||'')}. ${esc(S.rmap[c.reason]?.explanation||'')}</div>
+  <div><b>Where is it now?</b>${esc(last?last.stage+' · '+fmt(last.at):sr.stage)}${c.due&&OPEN(c)?` · due ${esc(fmt(c.due))}`:''}</div>
+  <div><b>Who needs to act?</b><span id="who">${esc(who)}</span></div>
+  <div><b>What was resolved and published?</b>${OPEN(c)?'Not resolved yet':esc((c.resolution||'')+(p?' → '+p.guid:''))}${pubs.length?' · '+esc(pubs.map(x=>x.down+' '+x.status).join(', ')):''}</div>
+ </div>
+ <h3>Evidence</h3><p>${esc(c.evidence)}</p>${c.note?`<p class="mute">Steward note: ${esc(c.note)}</p>`:''}
+ ${p?`<h3 style="margin-top:16px">Incoming record vs enterprise person <a href="#person" data-person="${esc(p.guid)}" class="small">${esc(p.guid)}</a></h3><div class="scroll"><table class="cmp"><thead><tr><th>Attribute</th><th>As sent</th><th>Golden record</th></tr></thead><tbody>${rows.map(([k,a,b])=>`<tr><td>${esc(k)}</td><td class="${(a||'')===(b||'')?'same':'diff'}">${esc(a||'–')}</td><td>${esc(b||'–')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="mute">No candidate person: the steward decides whether this is a new identity.</p>'}
+ <h3 style="margin-top:16px">Route of this record</h3><ul class="tl" style="margin-top:10px">${ev.map(e=>`<li style="--c:${e.outcome==='Failure'?'var(--bad)':e.outcome==='Warning'?'var(--wait)':'var(--ok)'}"><b>${esc(e.stage)}</b> · ${esc(e.detail)}<br><span class="mute small">${esc(fmt(e.at))} · ${esc(e.actorType)} ${esc(e.actor)}</span></li>`).join('')}</ul>
+ ${OPEN(c)?`<div class="act" id="wfbox" aria-label="Review workflow"><h3>Review workflow</h3><p class="small mute" style="margin:0">Decisions are made in EBX, not on this page: the campus steward works the case in a private copy of the data, EBX checks data quality, an enterprise steward approves, and only then does the change reach the golden record and IAM.</p><div id="wfstate" class="small mute">Looking up the workflow…</div></div>`
+ :`<p class="small mute" style="margin-top:14px">Resolved ${esc(fmt(c.resolvedAt))} by ${esc(c.who||'a steward')}${c.resolution?' · '+esc(c.resolution):''}.</p>`}`;
+ if(OPEN(c))fillWorkflow(c);
+ $('#cdetail').onclick=e=>{const a=e.target.closest('[data-person]');if(a)sel.person=a.dataset.person;const t=e.target.closest('[data-track]');if(t)$('#tq').value=t.dataset.track;
+ };
+}
+
+function renderPeople(){const q=$('#psearch').value.trim().toLowerCase();
+ const list=S.persons.filter(p=>inC(p.campus)||S.affiliations.some(a=>a.guid===p.guid&&inC(a.campus))).filter(p=>!q||[p.first,p.last,p.guid,p.netid,p.uemail].join(' ').toLowerCase().includes(q)||S.sourceRecords.some(r=>r.guid===p.guid&&r.id.toLowerCase().includes(q)));
+ if(!sel.person||!list.find(p=>p.guid===sel.person))sel.person=(list.find(p=>p.guid==='UM10000137')||list[0])?.guid;
+ $('#plist').innerHTML=list.map(p=>`<button class="pbtn" data-g="${esc(p.guid)}" aria-current="${p.guid===sel.person}"><b>${esc(p.first+' '+p.last)}</b> <span class="small mute">${esc(p.stage)} · ${esc(S.cmap[p.campus]?.short)}</span></button>`).join('')||'<p class="mute">Nobody matches.</p>';
+ $('#plist').onclick=e=>{const b=e.target.closest('.pbtn');if(b){sel.person=b.dataset.g;renderPeople()}};
+ const p=S.pmap[sel.person];if(!p)return;const aff=S.affiliations.filter(a=>a.guid===p.guid);const srs=S.sourceRecords.filter(r=>r.guid===p.guid);const cs=S.cases.filter(c=>c.cand===p.guid);
+ $('#phead').innerHTML=`<div class="ph"><div style="display:flex;gap:14px;align-items:center"><div class="avatar">${esc((p.first||'?')[0]+(p.last||'?')[0])}</div><div><h2>${esc(p.first+(p.pref?' ('+p.pref+')':'')+' '+p.last)}</h2><div class="mute small">${esc(p.guid)} · NetID ${esc(p.netid)}${p.pronouns?' · '+esc(p.pronouns):''}</div></div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="${esc(persRec(1875,'enterpriseGuid',p.guid))}" target="_top" data-nodrawer="1">Open in EBX</a><a class="btn ghost" href="${esc(persRec(1875,'enterpriseGuid',p.guid))}" target="_top" data-nodrawer="1" title="Opens the person in EBX; use Request a status change in the toolbar">Request a status change</a></div></div>
+ <div class="badges"><span class="pill">${esc(p.stage)}</span>${p.ferpa?'<span class="pill bad">FERPA directory block</span>':''}${p.deceased?'<span class="pill bad">Deceased '+esc(fdate(p.dDate))+'</span>':''}<span class="pill">IAM ${esc(p.iam)}</span><span class="pill ${p.match==='Clean'?'ok':'wait'}">${esc(p.match)}</span>${cs.filter(OPEN).length?`<span class="pill wait">${cs.filter(OPEN).length} open case</span>`:''}</div>
+ ${p.note?`<p style="margin:12px 0 0">${esc(p.note)}</p>`:''}
+ <div class="facts"><div><b>Primary campus</b>${esc(S.cmap[p.campus]?.name)}</div><div><b>Primary affiliation</b>${esc(S.affiliationTypes.find(t=>t.code===p.paff)?.name)}</div><div><b>Date of birth</b>${esc(fdate(p.dob))}</div><div><b>University email</b>${esc(p.uemail)}</div><div><b>Residency</b>${esc(p.residency)}</div><div><b>Golden since</b>${esc(fdate(p.golden))} · ${esc(S.smap[p.origin]?.name||p.origin)}</div><div><b>Source records</b>${srs.length}</div><div><b>Data quality</b>${esc(p.dq||'–')}${p.dq?'/100':''}</div><div><b>Documents (DAM)</b>${p.docs?esc(p.docs)+' attached':'None yet'}</div>${p.classYear?`<div><b>Class year · giving</b>${esc(p.classYear)} · ${esc(p.donor||'None')}</div>`:''}</div>`;
+ drawGantt(aff);drawGraph(p,srs,cs);drawPersonMap(p,aff);
+ const life=S.lifecycle.filter(l=>l.guid===p.guid).sort((a,b)=>b.date.localeCompare(a.date));
+ $('#life').innerHTML=life.map(l=>`<li style="--c:${S.cmap[l.campus]?.color}"><b>${esc(l.type)}</b> · ${esc(S.cmap[l.campus]?.short)}<br><span class="small mute">${esc(fdate(l.date))} · ${esc(l.desc)} · ${esc(S.smap[l.src]?.name||l.src)}</span></li>`).join('');
+ const ids=S.ids.filter(x=>x.guid===p.guid),cps=S.cps.filter(x=>x.guid===p.guid),ad=S.addrs.filter(x=>x.guid===p.guid);
+ $('#pids tbody').innerHTML=ids.map(x=>`<tr><td>${esc(x.type)}${x.primary?' <span class="pill">primary</span>':''}</td><td class="num">${esc(x.value)}</td><td>${esc(S.smap[x.sys]?.name||x.sys)}${x.campus?' · '+esc(S.cmap[x.campus]?.short||x.campus):''}</td><td>${esc(x.status)}</td></tr>`).join('')||'<tr><td colspan="4" class="mute">No identifiers yet.</td></tr>';
+ $('#pcps tbody').innerHTML=cps.filter(x=>x.value).map(x=>`<tr><td>${esc(x.ch)}</td><td>${esc(x.value)}${x.opted?' <span class="pill bad">opted out</span>':''}</td><td>${esc(x.use)}</td><td>${esc(S.smap[x.sys]?.name||x.sys)}</td></tr>`).join('')||'<tr><td colspan="4" class="mute">No contact points.</td></tr>';
+ $('#paddr tbody').innerHTML=ad.filter(x=>x.line1||x.city).map(x=>`<tr><td>${esc([x.line1,x.line2,x.city,x.state,x.zip,x.country].filter(Boolean).join(', '))}</td><td>${esc(x.type)}</td><td>${esc(S.smap[x.sys]?.name||x.sys)}</td></tr>`).join('')||'<tr><td colspan="3" class="mute">No addresses.</td></tr>';
+ $('#ppubs tbody').innerHTML=S.publications.filter(x=>x.guid===p.guid).sort((a,b)=>b.sent.localeCompare(a.sent)).slice(0,8).map(x=>`<tr><td class="num">${esc(fmt(x.sent))}</td><td>${esc(S.downstream.find(d=>d.code===x.down)?.name||x.down)}</td><td>${esc(x.change)}</td><td class="${x.status==='Failed'?'bad':x.status==='Acknowledged'?'ok':'wait'}">${esc(x.status)}${x.error?' · '+esc(x.error):''}</td></tr>`).join('');
+}
+let PM=null,PMG=null;
+function drawPersonMap(p,aff){const el=$('#pmap');if(!el)return;if(!window.L){el.innerHTML='<p class="mute" style="padding:12px">Map unavailable offline.</p>';return}
+ if(!PM){PM=L.map(el,{scrollWheelZoom:false});tiles(PM);PMG=L.layerGroup().addTo(PM);new ResizeObserver(()=>PM.invalidateSize()).observe(el)}
+ PMG.clearLayers();const by={};for(const a of aff)(by[a.campus]??=[]).push(a);if(p.campus&&!by[p.campus])by[p.campus]=[];const pts=[];
+ for(const[code,list]of Object.entries(by)){const c=S.cmap[code];if(!c||c.lat==null||c.lat==='')continue;const active=list.some(a=>a.status==='Active')||code===p.campus;
+  const m=L.circleMarker([+c.lat,+c.lon],{radius:code===p.campus?13:10,color:'#fff',weight:3,fillColor:c.color,fillOpacity:active?1:.5});
+  m.bindTooltip(esc(c.name.replace('UMass ',''))+(code===p.campus?' · primary campus':''),{permanent:true,direction:'right',offset:[12,0]});
+  m.bindPopup(`<b>${esc(c.name)}</b>${code===p.campus?' <span style="color:#137a63">(primary)</span>':''}<ul style="margin:6px 0 0;padding-left:16px">${list.map(a=>`<li>${esc(a.title||S.affiliationTypes.find(t=>t.code===a.type)?.name||a.type)} · ${esc(fdate(a.start))}${a.end?' to '+esc(fdate(a.end)):' to now'} · ${esc(a.status)}</li>`).join('')||'<li>Primary campus on the golden record</li>'}</ul>`);
+  m.addTo(PMG);pts.push([+c.lat,+c.lon])}
+ setTimeout(()=>{PM.invalidateSize();if(pts.length===1)PM.setView(pts[0],10);else if(pts.length)PM.fitBounds(pts,{padding:[60,60],maxZoom:10})},0)}
+let gRO,grRO;
+function drawGantt(aff){const s=$('#gantt');const rows=aff.slice().sort((a,b)=>a.start.localeCompare(b.start));s.style.minHeight=(40+rows.length*34)+'px';
+ const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const y0=Math.min(...rows.map(a=>+a.start.slice(0,4))),y1=2027;const L=W<520?8:150,R=W-12;const X=y=>L+(y-y0)/(y1-y0)*(R-L);const yr=d=>+d.slice(0,4)+(+d.slice(5,7)-1)/12;
+ let g='';const step=Math.max(1,Math.ceil((y1-y0)/(W<520?4:8)));for(let y=Math.ceil(y0);y<=y1;y+=step)g+=`<line x1="${X(y)}" x2="${X(y)}" y1="6" y2="${H-18}" stroke="var(--line)"/><text x="${X(y)}" y="${H-4}" font-size="11" text-anchor="middle" fill="var(--mute)">${y}</text>`;
+ rows.forEach((a,i)=>{const y=10+i*34,x1=X(yr(a.start)),x2=Math.max(x1+6,X(a.end?yr(a.end):2026.95));const c=S.cmap[a.campus]?.color||'#888';const t=S.affiliationTypes.find(t=>t.code===a.type)?.name||a.type;
+  if(W>=520)g+=`<text x="${L-8}" y="${y+16}" font-size="12" text-anchor="end" fill="var(--ink)">${esc(t.length>20?t.slice(0,19)+'…':t)}</text>`;
+  g+=`<rect x="${x1}" y="${y+2}" width="${x2-x1}" height="22" rx="6" fill="${c}" opacity="${a.status==='Active'?1:.55}"><title>${esc(a.title)} · ${esc(a.start)} to ${esc(a.end||'now')}</title></rect>`;
+  const lab=`${S.cmap[a.campus]?.short} · ${a.title}`;g+=`<text x="${x2-x1>140?x1+8:x2+6}" y="${y+17}" font-size="12" fill="${x2-x1>140?'#fff':'var(--ink)'}">${esc(lab.length>42?lab.slice(0,41)+'…':lab)}</text>`});
+ s.innerHTML=`<svg role="img" aria-label="Affiliation timeline">${g}</svg>`};gRO?.disconnect();gRO=new ResizeObserver(draw);gRO.observe(s);draw()}
+function drawGraph(p,srs,cs){const s=$('#graph');const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const cx=W/2,cy=H/2,R=Math.min(W,H)/2-60;let g='';
+ const nodes=[...srs.map(r=>({k:'sr',r})),...cs.filter(c=>!srs.find(r=>r.id===c.src)).map(c=>({k:'case',c,r:S.srmap[c.src]}))];
+ nodes.forEach((n,i)=>{const a=-Math.PI/2+i*2*Math.PI/Math.max(1,nodes.length);const x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);const r=n.r||{};const pend=n.k==='case';const col=SYS[r.sys]||'#888';
+  g+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="2" ${pend?'stroke-dasharray="5 5"':''}/>`;
+  g+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--card)" stroke="${col}" stroke-width="3"/><circle cx="${x}" cy="${y}" r="5" fill="${pend?'var(--wait)':r.outcome==='New identity'?'var(--mar)':'var(--ok)'}"/>`;
+  const lab=(r.sys||'').replace('_STUDENT','').replace('_',' ');const anchor=x<cx-10?'end':x>cx+10?'start':'middle';const dx=anchor==='end'?-18:anchor==='start'?18:0;
+  g+=`<text x="${x+dx}" y="${y+(anchor==='middle'?(y<cy?-20:28):-2)}" text-anchor="${anchor}" font-size="11.5" font-weight="700" fill="var(--ink)">${esc(lab)}</text><text x="${x+dx}" y="${y+(anchor==='middle'?(y<cy?-8:40):12)}" text-anchor="${anchor}" font-size="11" fill="var(--mute)">${esc(pend?'suspect · '+n.c.status:r.local)}</text>`});
+ g+=`<circle cx="${cx}" cy="${cy}" r="34" fill="var(--mar)"/><text x="${cx}" y="${cy+4}" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">${esc(p.guid)}</text>`;
+ s.innerHTML=`<svg role="img" aria-label="Identity graph">${g}</svg>`};grRO?.disconnect();grRO=new ResizeObserver(draw);grRO.observe(s);draw()}
+
+function zoneTrail(q){const Z=S.zones||{},st=Z.StagedPerson||[];if(!st.length)return null;
+ const m=st.find(x=>[x.stagingId,x.localId,x.landingRef].some(v=>String(v||'').toLowerCase()===q))||st.find(x=>(x.firstName+' '+x.lastName).toLowerCase().includes(q)||String(x.stagingId).toLowerCase().includes(q));if(!m)return null;
+ const lt=Z[m.landingTable]||[],pk={SisPersonEvent:'eventId',AdmissionsLead:'sfId',HrWorker:'rowId',AdvancementConstituent:'constituentId'}[m.landingTable];const land=lt.find(x=>String(x[pk])===String(m.landingRef));
+ const sr=S.srmap[m.stagingId];const p=S.pmap[sr?.guid]||S.persons.find(x=>x.guid&&sr&&x.guid===sr.guid);const pub=p&&S.publications.find(x=>x.guid===p.guid);return{m,land,sr,p,pub}}
+function renderTrack(){const q=$('#tq').value.trim().toLowerCase();if(!q){$('#tout').innerHTML='';return}
+ const Zt=zoneTrail(q);
+ const zoneHtml=Zt?`<h3 style="margin-top:16px">Through the pipeline</h3><div class="step" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="${Zt.land?'done':'now'}"><b>Landing</b><span class="mute">${Zt.land?esc(Zt.m.landingTable)+' · '+esc(fmt(Zt.land['load.loadedAt']))+' · '+esc(Zt.land['load.processingStatus']||'New'):'not found'}</span></div>
+  <div class="${Zt.m?'done':''}"><b>Staging</b><span class="mute">${esc(Zt.m.stagingId)} · ${esc(Zt.m['processing.stage']||'Staged')}${Zt.m['quality.dqStatus']?' · DQ '+esc(Zt.m['quality.dqStatus']):''}</span></div>
+  <div class="${Zt.sr?(Zt.sr.stage==='Mastered'||Zt.sr.stage==='Published'?'done':'now'):''}"><b>Mastering</b><span class="mute">${Zt.sr?esc(Zt.sr.stage)+' · '+esc(Zt.sr.outcome):'not promoted yet'}${Zt.p?' · '+esc(Zt.p.guid):''}</span></div>
+  <div class="${Zt.pub?'done':''}"><b>Golden record out</b><span class="mute">${Zt.pub?esc(Zt.pub.down)+' · '+esc(Zt.pub.status):'Kafka highered.person.golden on demand'}</span></div></div>
+  <div class="five"><div><b>Source values (landing)</b>${Zt.land?esc([Zt.land.firstName,Zt.land.lastName,Zt.land.birthDate,Zt.land.state,Zt.land.country].filter(Boolean).join(' · ')):'–'}</div><div><b>After cleansing (staging)</b>${esc([Zt.m.firstName,Zt.m.lastName,Zt.m.birthDate,Zt.m.stateProvince,Zt.m.country].filter(Boolean).join(' · '))}</div><div><b>Match keys</b>${esc([Zt.m['matchKeys.nameKey'],Zt.m['matchKeys.birthYear'],Zt.m['matchKeys.emailKey']].filter(Boolean).join(' · '))}</div></div>`:'';
+ const r=S.sourceRecords.find(x=>x.id.toLowerCase()===q)||S.sourceRecords.find(x=>String(x.local).toLowerCase()===q)||(Zt&&Zt.sr)||S.sourceRecords.find(x=>(x.first+' '+x.last).toLowerCase().includes(q)||x.id.toLowerCase().includes(q));
+ if(!r){$('#tout').innerHTML=zoneHtml||'<p class="mute">No record matches in landing, staging or mastering.</p>';return}
+ const ev=S.evBySrc[r.id]||[];const failed=ev.some(e=>e.stage==='Failed');const lastE=ev[ev.length-1];
+ const c=S.cases.find(x=>x.src===r.id);const p=S.pmap[r.guid];
+ const st=STAGES.map(k=>{const e=[...ev].reverse().find(x=>x.stage===k);let cls='';if(e)cls='done';if(k==='Exception raised'&&e)cls=c&&OPEN(c)?'now':'done';if(!e&&k==='Resolved'&&c&&OPEN(c))cls='now';if(failed&&k==='Acknowledged'&&!e)cls='fail';
+  return `<div class="${cls}"><b>${k==='Exception raised'?'Exception':k}</b><span class="mute">${e?esc(fmt(e.at)):k==='Exception raised'&&!c?'none':'–'}</span></div>`}).join('');
+ const who=c&&OPEN(c)?(c.who||`${S.cmap[c.campus]?.name} steward queue`):failed?'Integration team / IAM':r.waiting||(r.stage==='Matching'?'Match and merge':'Nobody: delivered');
+ $('#tout').innerHTML=`<div style="margin-top:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><h3>${esc(r.first+' '+r.last)} · ${esc(S.smap[r.sys]?.name||r.sys)} · ${esc(S.cmap[r.campus]?.name||'')}</h3><span class="mute small">${esc(r.id)} · received ${esc(fmt(r.received))} · outcome ${esc(r.outcome)}${p?' · GUID '+esc(p.guid):''}</span></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="${esc(ebx('SourceRecord','sourceRecordId',r.id))}" target="_top">Open in EBX</a>${c?`<a class="btn ghost" href="#cases" data-case="${esc(c.id)}">Work case ${esc(c.id)}</a>`:''}</div></div>
+ ${zoneHtml}
+ ${ev.length?`<h3 style="margin-top:16px">Identity resolution route</h3><div class="step">${st}</div>`:''}
+ <div class="five"><div><b>Where is it now?</b>${esc(lastE?lastE.stage+' · '+fmt(lastE.at):r.stage)}</div><div><b>Who needs to act?</b>${esc(who)}</div><div><b>Why?</b>${esc(c?(S.rmap[c.reason]?.name||c.type):r.rule||r.next||'')}</div></div>
+ <ul class="tl">${ev.slice().reverse().map(e=>`<li style="--c:${e.outcome==='Failure'?'var(--bad)':e.outcome==='Warning'?'var(--wait)':'var(--ok)'}"><b>${esc(e.stage)}</b> · ${esc(e.detail)}<br><span class="mute small">${esc(fmt(e.at))} · ${esc(e.actorType)} ${esc(e.actor)}</span></li>`).join('')}</ul>`;
+ $('#tout').onclick=e=>{const a=e.target.closest('[data-case]');if(a)sel.case=a.dataset.case}}
+
+/* ---- Data pipeline ---- */
+let MAPS=null;const LAST={};
+const CONN='/ebx-connectors/rest/v1';
+async function loadMaps(){const c=await fetch(CONN+'/config',{headers:H,credentials:'same-origin'}).then(r=>r.json());
+ MAPS=(c.mappings||[]).filter(m=>/^HigherEd/i.test(m.label||'')&&!/test|peek/i.test(m.label)).sort((a,b)=>+a.id-+b.id);return MAPS}
+async function sync(id,q,ms=45000){const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),ms);try{return await fetch(`${CONN}/sync/${id}?${q}`,{method:'POST',headers:H,credentials:'same-origin',signal:ctl.signal}).then(r=>r.json())}finally{clearTimeout(t)}}
+async function runMap(m,onStep){const out=String(m.direction||'').toUpperCase()==='OUTBOUND'||/publish|write/.test(m.operation);
+ if(!out){const j=await sync(m.id,'max=500');const r=j.results?.[0]||{};return `${j.status||r.status}: ${j.created||0} created, ${j.updated||0} updated, ${j.errors||0} errors`+(j.status==='NO_DATA'?' (nothing waiting on the topic)':'')}
+ const kf=(/\$\{\.\/([\w\/]+)\}/.exec(m.inputs?.key||'')||[])[1];if(!kf)throw new Error('no key field');
+ const rows=await rest(m.tablePath.replace('/root/',''),m.dataspace,m.dataset);let ok=0,bad=0;
+ for(const [i,r] of rows.entries()){const j=await sync(m.id,'key='+encodeURIComponent(r[kf.replace(/\//g,'.')]),20000).catch(()=>({}));j.ok?ok++:bad++;onStep&&onStep(`${i+1}/${rows.length}`)}
+ return `sent ${ok}${bad?`, ${bad} failed`:''}`}
+async function renderPipeline(){const Z=S.zones||{};const cnt=(a,f,v)=>a.filter(x=>(x[f]||'New')===v).length;
+ const land=[['Campus SIS events (Kafka)','SisPersonEvent'],['Admissions leads (Salesforce)','AdmissionsLead'],['HR workers (Snowflake)','HrWorker'],['Advancement (Databricks)','AdvancementConstituent']];
+ const st=Z.StagedPerson||[];
+ $('#zones').innerHTML=`<div class="card zone"><h3>Landing <a class="small" href="${UI}/ebx-ui/ui/advanced/data/B${LAND}/${LAND}" target="_top">open</a></h3><ul>${land.map(([n,t])=>`<li><span>${esc(n)}</span><b class="num">${(Z[t]||[]).length}</b></li>`).join('')}</ul></div>
+ <div class="card zone"><h3>Staging <a class="small" href="${UI}/ebx-ui/ui/advanced/data/B${STAGE}/${STAGE}/root/StagedPerson" target="_top">open</a></h3><ul><li><span>Standardized people</span><b class="num">${st.length}</b></li>${['SIS','SALESFORCE','HR_DIRECT','ADVANCE'].map(k=>`<li><span class="mute">${k==='SIS'?'Campus SIS':k}</span><b class="num">${st.filter(x=>String(x.stagingId).startsWith(k+'|')).length}</b></li>`).join('')}</ul></div>
+ <div class="card zone"><h3>Mastering <a class="small" href="${esc(PERSP+'1835')}" target="_top">open</a></h3><ul><li><span>Person records</span><b class="num">${S.persons.length}</b></li><li><span>Source records</span><b class="num">${S.sourceRecords.length}</b></li><li><span>Waiting for match and merge</span><b class="num wait">${S.sourceRecords.filter(x=>x.stage==='Matching').length}</b></li><li><span>Open cases</span><b class="num">${S.cases.filter(OPEN).length}</b></li></ul></div>`;
+ if(!MAPS){$('#maps tbody').innerHTML='<tr><td colspan="5" class="mute">Loading connector mappings…</td></tr>';try{await loadMaps()}catch(e){$('#maps tbody').innerHTML=`<tr><td colspan="5" class="bad">Connector accelerator not reachable: ${esc(e.message)}</td></tr>`;return}}
+ $('#maps tbody').innerHTML=MAPS.map(m=>`<tr data-id="${esc(m.id)}"><td><b>${esc(m.label.replace(/^HigherEd:\s*/,''))}</b><br><span class="small mute">#${esc(m.id)} · ${esc(m.operation)}</span></td><td>${esc(m.connector)}</td><td class="small">${esc(m.dataspace)} · ${esc(String(m.tablePath).replace('/root/',''))}</td><td class="small" data-r>${esc(LAST[m.id]||'–')}</td><td><button class="btn ghost" data-run="${esc(m.id)}">Run</button></td></tr>`).join('');
+ $('#maps').onclick=async e=>{const b=e.target.closest('[data-run]');if(!b)return;const m=MAPS.find(x=>String(x.id)===b.dataset.run);const cell=b.closest('tr').querySelector('[data-r]');b.disabled=true;cell.textContent='running…';
+  try{LAST[m.id]=await runMap(m,p=>cell.textContent='running '+p);cell.textContent=LAST[m.id]}catch(err){LAST[m.id]='failed: '+err.message;cell.textContent=LAST[m.id];cell.classList.add('bad')}finally{b.disabled=false}};
+ $('#runall').onclick=async e=>{const b=e.target;b.disabled=true;try{for(const m of MAPS){const tr=$(`#maps tr[data-id="${m.id}"]`),cell=tr?.querySelector('[data-r]');if(cell)cell.textContent='running…';
+   try{LAST[m.id]=await runMap(m,p=>cell&&(cell.textContent='running '+p))}catch(err){LAST[m.id]='failed: '+err.message}if(cell)cell.textContent=LAST[m.id]}toast('Pipeline run finished. Reloading the figures.');await boot(true)}finally{b.disabled=false}};
+}
+}
+</script>
+</body></html>

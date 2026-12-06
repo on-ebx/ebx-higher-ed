@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tablesIndex>
+      
+  <table filename="t_0003_v.xml" path="/root/BOM_Relationship"/>
+      
+  <table filename="t_0001_v.xml" path="/root/BusinessObjectModels"/>
+      
+  <table filename="t_0002_v.xml" path="/root/Relationships"/>
+      
+  <table filename="t_0004_v.xml" path="/root/Relationships_links"/>
+  
+</tablesIndex>

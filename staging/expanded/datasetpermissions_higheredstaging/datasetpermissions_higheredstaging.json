@@ -1,0 +1,13 @@
+{
+  "dataset": {
+    "context": {
+      "Dataspace": "BHigherEdStaging"
+    },
+    "id": "HigherEdStaging",
+    "typeName": "Dataset"
+  },
+  "dataspace": {
+    "id": "BHigherEdStaging",
+    "typeName": "Dataspace"
+  }
+}

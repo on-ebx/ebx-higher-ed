@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <driveGroup>
+            
+    <imageConfiguration>
+                  
+      <code>[ON] Default image configuration</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Default image configuration</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>Default image configuration</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <maxWidth>5000</maxWidth>
+                  
+      <maxHeight>5000</maxHeight>
+                  
+      <minWidth>1</minWidth>
+                  
+      <minHeight>1</minHeight>
+                  
+      <builtIn>true</builtIn>
+              
+    </imageConfiguration>
+        
+  </driveGroup>
+  
+</root>

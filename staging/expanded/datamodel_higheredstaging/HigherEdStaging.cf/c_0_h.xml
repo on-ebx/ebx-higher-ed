@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<head xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="14" x:creationTime="1a23e238bd7" x:creator="Uebx-systemUser" x:lastTime="1a23e238bb5" x:lastUser="Uebx-systemUser" x:uuid="6007BE70-EF6D-11F1-8B49-00D8990089E3" x:version="2.0">
+  <creator>Uebx-systemUser</creator>
+  <uuid>60028E51-EF6D-11F1-8B49-00D8990089E3</uuid>
+  <parentReference xsi:nil="true"/>
+  <persistenceInfo xsi:nil="true"/>
+  <owner>Uadmin</owner>
+  <schema>
+    <uri xsi:nil="true"/>
+    <module>ebx-dma</module>
+    <pathInModule>/WEB-INF/ebx/schemas/meta-model_1.0.xsd</pathInModule>
+    <className xsi:nil="true"/>
+    <fileName xsi:nil="true"/>
+    <publicationName xsi:nil="true"/>
+    <variant xsi:nil="true"/>
+    <datasetExtensionBuilder xsi:nil="true"/>
+  </schema>
+  <documentation xsi:nil="true"/>
+  <activated>true</activated>
+  <lastUser>Uebx-systemUser</lastUser>
+</head>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="18" x:creationTime="1a23deb3c88" x:creator="Uadmin" x:lastTime="1a243548d41" x:lastUser="Uadmin" x:uuid="C86DC080-EF64-11F1-8B49-00D8990089E3" x:version="2.0">
+  <definition>
+    <process>
+      <moduleName xsi:nil="true"/>
+      <dataContext>
+        <variable>
+          <name>workDataspace</name>
+          <defaultValue xsi:nil="true"/>
+          <inputParameter>true</inputParameter>
+          <outputParameter>true</outputParameter>
+        </variable>
+        <variable>
+          <name>initialDataspace</name>
+          <defaultValue>HigherEdMastering</defaultValue>
+          <inputParameter>true</inputParameter>
+          <outputParameter>false</outputParameter>
+        </variable>
+        <variable>
+          <name>dataset</name>
+          <defaultValue>HigherEdPeople360</defaultValue>
+          <inputParameter>true</inputParameter>
+          <outputParameter>false</outputParameter>
+        </variable>
+        <variable>
+          <name>recordXpath</name>
+          <defaultValue>/root/Person</defaultValue>
+          <inputParameter>true</inputParameter>
+          <outputParameter>false</outputParameter>
+        </variable>
+      </dataContext>
+      <viewsCustomization>
+        <workItems xsi:nil="true"/>
+      </viewsCustomization>
+      <notificationProcessCreation xsi:nil="true"/>
+      <notificationProcessTermination xsi:nil="true"/>
+      <notificationProcessInError xsi:nil="true"/>
+      <priority xsi:nil="true"/>
+      <quickLaunching>true</quickLaunching>
+      <modelOrientation>0</modelOrientation>
+      <synchronousLaunching>true</synchronousLaunching>
+      <workflowTrigger xsi:nil="true"/>
+      <permissionsOnInstances>
+        <administrate xsi:nil="true"/>
+        <disable xsi:nil="true"/>
+        <unpublish xsi:nil="true"/>
+        <terminateProcess>Badministrator</terminateProcess>
+        <restartToken>Badministrator</restartToken>
+        <resumeProcess>Badministrator</resumeProcess>
+        <create>Beveryone</create>
+        <allocate xsi:nil="true"/>
+        <allocateOnly xsi:nil="true"/>
+        <deallocate xsi:nil="true"/>
+        <reallocate xsi:nil="true"/>
+        <view>Beveryone</view>
+        <viewCompletedWorkflow>Beveryone</viewCompletedWorkflow>
+        <agentAccessForAdmin>Badministrator</agentAccessForAdmin>
+        <agentAccessForInbox>Badministrator</agentAccessForInbox>
+        <creatorIsViewer>true</creatorIsViewer>
+      </permissionsOnInstances>
+      <actionPermissions xsi:nil="true"/>
+    </process>
+  </definition>
+</root>

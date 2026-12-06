@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <DegreeLevel>
+            
+    <code>ASSOC</code>
+            
+    <name>Associate degree</name>
+            
+    <parentLevel>UG</parentLevel>
+            
+    <ipedsAwardLevel>3</ipedsAwardLevel>
+            
+    <sortOrder>12</sortOrder>
+            
+    <description>Two-year degree.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>BACH</code>
+            
+    <name>Bachelor's degree</name>
+            
+    <parentLevel>UG</parentLevel>
+            
+    <ipedsAwardLevel>5</ipedsAwardLevel>
+            
+    <sortOrder>13</sortOrder>
+            
+    <description>Four-year degree (BA, BS, BFA, BBA, BSN...).</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>CERT_PB</code>
+            
+    <name>Post-baccalaureate certificate</name>
+            
+    <parentLevel>GR</parentLevel>
+            
+    <ipedsAwardLevel>6</ipedsAwardLevel>
+            
+    <sortOrder>21</sortOrder>
+            
+    <description>Graduate certificate requiring a bachelor's degree.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>CERT_PM</code>
+            
+    <name>Post-master's certificate</name>
+            
+    <parentLevel>GR</parentLevel>
+            
+    <ipedsAwardLevel>8</ipedsAwardLevel>
+            
+    <sortOrder>23</sortOrder>
+            
+    <description>Certificate requiring a master's degree.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>CERT_UG</code>
+            
+    <name>Undergraduate certificate</name>
+            
+    <parentLevel>UG</parentLevel>
+            
+    <ipedsAwardLevel>2</ipedsAwardLevel>
+            
+    <sortOrder>11</sortOrder>
+            
+    <description>Postsecondary award of at least one but less than two academic years.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>DOC_OTH</code>
+            
+    <name>Doctorate (other)</name>
+            
+    <parentLevel>GR</parentLevel>
+            
+    <ipedsAwardLevel>19</ipedsAwardLevel>
+            
+    <sortOrder>25</sortOrder>
+            
+    <description>Doctor's degree that is neither research nor professional practice.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>DOC_PROF</code>
+            
+    <name>Doctorate (professional practice)</name>
+            
+    <parentLevel>PR</parentLevel>
+            
+    <ipedsAwardLevel>18</ipedsAwardLevel>
+            
+    <sortOrder>31</sortOrder>
+            
+    <description>MD, JD, PharmD, DNP, DPT, AuD...</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>DOC_RES</code>
+            
+    <name>Doctorate (research or scholarship)</name>
+            
+    <parentLevel>GR</parentLevel>
+            
+    <ipedsAwardLevel>17</ipedsAwardLevel>
+            
+    <sortOrder>24</sortOrder>
+            
+    <description>PhD, EdD and other research doctorates.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>GR</code>
+            
+    <name>Graduate</name>
+            
+    <sortOrder>20</sortOrder>
+            
+    <description>Post-baccalaureate certificates, master's and research doctorates.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>MAST</code>
+            
+    <name>Master's degree</name>
+            
+    <parentLevel>GR</parentLevel>
+            
+    <ipedsAwardLevel>7</ipedsAwardLevel>
+            
+    <sortOrder>22</sortOrder>
+            
+    <description>MA, MS, MBA, MPH, MEd, MSN...</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>PR</code>
+            
+    <name>Professional</name>
+            
+    <sortOrder>30</sortOrder>
+            
+    <description>Professional practice doctorates such as MD, JD, PharmD and DNP.</description>
+        
+  </DegreeLevel>
+      
+  <DegreeLevel>
+            
+    <code>UG</code>
+            
+    <name>Undergraduate</name>
+            
+    <sortOrder>10</sortOrder>
+            
+    <description>Certificates, associate and bachelor's degrees.</description>
+        
+  </DegreeLevel>
+  
+</root>

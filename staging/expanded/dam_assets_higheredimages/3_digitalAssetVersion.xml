@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <digitalAssetGroup>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>12E981AB-BB42-491F-B1C2-3A0D2965DC10</uuidVersion>
+                  
+      <logicalName>avatar-SRC-c97e749a74.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:39.919</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>43cb7af4af3b1faf21921ffadfe1075b</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F93515B9-EC92-4B64-965B-7CDFCC637BB7</FKDigitalAsset>
+                  
+      <fileSize>12257</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>1450928C-521E-4640-A240-2C60D941309F</uuidVersion>
+                  
+      <logicalName>avatar-SRC-5436efcad9.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:37.734</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>50919167c0595da3814b7426365ac0df</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>E7F68BB7-0FE8-4545-BCE1-61B334099FE4</FKDigitalAsset>
+                  
+      <fileSize>13161</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>1C923A6C-7650-434E-BE91-0D4B4A5D56BB</uuidVersion>
+                  
+      <logicalName>photo-SRC-e2a6895b6c.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T18:27:06.134</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>1bf77027171b1324b9ef5ba3b5f554ce</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>E4C67B39-170C-408F-B33E-025D70536833</FKDigitalAsset>
+                  
+      <fileSize>68048</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>3126543E-64F9-492D-AEFF-EDF485963347</uuidVersion>
+                  
+      <logicalName>person-SRC-380e93d5e4.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T19:42:55.994</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>c962f60643a35c05e88314a884df4513</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>ECFE0B64-74C2-49AE-AE7E-339E16725281</FKDigitalAsset>
+                  
+      <fileSize>42095</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>36663C47-8228-4AB8-A334-DB0FD3A3C6B4</uuidVersion>
+                  
+      <logicalName>avatar-UM10001913.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:46.943</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>e5d332bc07161625da79af7c71a7d08b</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>FB4589AB-6879-463D-981E-C316AB29725D</FKDigitalAsset>
+                  
+      <fileSize>13525</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>36926BD2-410D-468C-8005-BE553C579DC2</uuidVersion>
+                  
+      <logicalName>avatar-UM10001358.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:45.183</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>056210a241567305d62d0b9134e3d60e</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>EDA3D5FF-B3FD-460D-AD1D-4F78804C4B46</FKDigitalAsset>
+                  
+      <fileSize>12320</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>37A2A69D-A189-4DA6-A907-1E6655D94002</uuidVersion>
+                  
+      <logicalName>avatar-SRC-c176397306.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:39.481</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>aa9f1b98b42ba8707f775f64353bca9d</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>DAD7FF8C-E466-40C0-9206-E1177FF017FA</FKDigitalAsset>
+                  
+      <fileSize>19722</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>4B4926F7-DAA2-4391-B561-4B69BF556971</uuidVersion>
+                  
+      <logicalName>person-UM10001321.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T19:42:56.731</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>fda572a528f3f7658a79e34e978d9b6b</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F9980B08-7A28-43FD-A2E4-33594C11FD11</FKDigitalAsset>
+                  
+      <fileSize>56008</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>52BFE2C5-A061-4029-AF5E-B927FE82E2C1</uuidVersion>
+                  
+      <logicalName>photo-UM10000359.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T18:30:55.427</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>65157a0c5dcfeba663269e9c61cf765f</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>EE42DE55-6645-4664-9576-36316131959D</FKDigitalAsset>
+                  
+      <fileSize>76976</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>556248D6-B62A-4720-8BA1-6C04A1646BAD</uuidVersion>
+                  
+      <logicalName>avatar-SRC-380e93d5e4.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:37.068</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>ef2646991146c4a71f8429ff0519b267</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>DC140E79-146F-4F3D-B7BE-F7A71E00539B</FKDigitalAsset>
+                  
+      <fileSize>11993</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>5D040529-1D8A-4112-9D20-C32E60556ABB</uuidVersion>
+                  
+      <logicalName>campus-chan (1).jpg</logicalName>
+                  
+      <storageDate>2026-12-04T17:55:18.874</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>1c7a872cd33483dcaea074f16432820c</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>DF3D3C9E-0449-42AB-B265-10B5AE324046</FKDigitalAsset>
+                  
+      <fileSize>199092</fileSize>
+                  
+      <imageWidth>600</imageWidth>
+                  
+      <imageHeight>350</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>6735B078-13D5-4170-8A95-182F9411F007</uuidVersion>
+                  
+      <logicalName>person-UM10000951.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T19:42:56.600</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>456caf1e36dfe0cc1ef8bd6937ed54dc</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>DC8C55C2-EE10-4B88-91D5-6B4D74CF8DA7</FKDigitalAsset>
+                  
+      <fileSize>58080</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>68359A37-0B1B-40A4-8BB7-8FA6EE6395B3</uuidVersion>
+                  
+      <logicalName>photo-UM10000581.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T18:33:43.328</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>96d7cb6bdf1dd20a4dd53fc9125d9e4f</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>EF1CE148-EADB-466F-880E-8002FCB074F0</FKDigitalAsset>
+                  
+      <fileSize>92432</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>695754E1-D60A-4B07-BE33-5F42820CA3A3</uuidVersion>
+                  
+      <logicalName>avatar-UM10000914.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:43.805</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>c0a703806b0cf55cb4d171cdcb91e653</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>FAB0E24C-7EC8-40A0-B67D-8FBE0A765BAE</FKDigitalAsset>
+                  
+      <fileSize>11483</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>7CE2D961-796D-45E5-AC66-5D459AB2DD41</uuidVersion>
+                  
+      <logicalName>avatar-UM10000137.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:41.214</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>4acb96e268d9a3277c9ffe672f06e5a4</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F55249F3-B3E5-4DF0-9718-57BD4FF3F1C4</FKDigitalAsset>
+                  
+      <fileSize>15087</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>933203F5-7316-4586-9D09-D20EFE7A1CE4</uuidVersion>
+                  
+      <logicalName>photo-UM10000322.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T18:29:40.396</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>d059a7ed555ad6497107b707bba0b884</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>FF85E56C-9A17-4D07-A570-C41BA14727E4</FKDigitalAsset>
+                  
+      <fileSize>78852</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>94D359BA-B1A4-403E-B59D-40B4B94CC470</uuidVersion>
+                  
+      <logicalName>avatar-SRC-80fbb080bd.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:38.128</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>5305e16a0956612974de410bfa6f2a26</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F2C7FFB4-F2A7-4155-9F9F-D88555062DB0</FKDigitalAsset>
+                  
+      <fileSize>11075</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>952BBC17-71BC-44AC-B809-6D042D93A559</uuidVersion>
+                  
+      <logicalName>avatar-SRC-f6e934f49a.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:41.059</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>d5af873bbe03702bb2c5ba848a445ad4</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>EAA3E144-EE5F-424A-8D43-5DF8194CF8CA</FKDigitalAsset>
+                  
+      <fileSize>15784</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>A35DB3B1-AC6E-4305-BD2B-49D230A34A0B</uuidVersion>
+                  
+      <logicalName>avatar-UM10000211.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:41.411</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>9ad698a21f28b4c79bb9d2d7773bf20d</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>E1EF668B-EC32-4DF3-A7FB-9529EAC48C77</FKDigitalAsset>
+                  
+      <fileSize>11106</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>B9F3F8D8-C4E9-4F4C-B0D6-BF4876A0E4F8</uuidVersion>
+                  
+      <logicalName>avatar-UM10001432.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:45.387</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>4789ce3e39070a59ecfdc75adf46d7aa</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F09E125E-967C-4DC0-9FD2-F306D6842F16</FKDigitalAsset>
+                  
+      <fileSize>12306</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>BCCCE69F-B05D-49EF-BA61-DE2F73D02844</uuidVersion>
+                  
+      <logicalName>avatar-SRC-3c5cc97baf.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:37.268</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>810cdd6eb2142a65be69ca8965e90d24</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>EE36A277-E666-4054-8D77-E15E2DBA46D1</FKDigitalAsset>
+                  
+      <fileSize>14415</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>C4375A95-048E-4692-A561-8F43496867B1</uuidVersion>
+                  
+      <logicalName>person-SRC-262da2db0e.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T19:42:55.960</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>840e2964d521b900c6dccc1fee3429c5</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F07EAB5F-124E-4A0C-B11D-6C0FA36DF2B5</FKDigitalAsset>
+                  
+      <fileSize>61667</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>CD2E15C1-6389-41CE-852A-50C6E24A3F2C</uuidVersion>
+                  
+      <logicalName>person-UM10000544.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T19:42:56.384</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>b6530e457201ef87394a5abd1934db94</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>FD8BCF9E-D541-4024-98BB-77136EB26A01</FKDigitalAsset>
+                  
+      <fileSize>61791</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>E733BB25-B493-4740-9510-2933A2C9050E</uuidVersion>
+                  
+      <logicalName>campus-bos.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T17:55:26.144</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>981fe263c15dab97d71ef0f7849df79b</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F65E0FCE-217F-4AC3-9491-2D7ADCA50630</FKDigitalAsset>
+                  
+      <fileSize>84291</fileSize>
+                  
+      <imageWidth>640</imageWidth>
+                  
+      <imageHeight>427</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>EF0458CE-4348-4A32-B48B-598A5BA50330</uuidVersion>
+                  
+      <logicalName>campus-law.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T17:55:26.282</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>00c714a38fc3c7a46c7ee8f26a8a5748</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>DF378749-69D6-4815-8964-858FAB768185</FKDigitalAsset>
+                  
+      <fileSize>737656</fileSize>
+                  
+      <imageWidth>1920</imageWidth>
+                  
+      <imageHeight>1431</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>F04AC5BF-798A-4102-B696-15993F97F9B4</uuidVersion>
+                  
+      <logicalName>person-UM10001654.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T19:42:56.854</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>5590143d960d18acbcbf8f92de7338e4</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>EE1C587D-D3D7-447C-9B29-E018E5552CE5</FKDigitalAsset>
+                  
+      <fileSize>46839</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>F30CABDE-F65E-4B54-A116-CFA750F7B02B</uuidVersion>
+                  
+      <logicalName>avatar-UM10001654.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:46.044</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>40576763f7607b8b2f834ff2cdd9d11a</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>FECB8C07-85FF-47A5-BFDB-DC17A339EFA7</FKDigitalAsset>
+                  
+      <fileSize>14402</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>F508BA84-7F4B-4FCF-A5BB-675217FDA9CA</uuidVersion>
+                  
+      <logicalName>person-UM10000729.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T19:42:56.416</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>255ddd00c680bafb6a107037d057b192</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>FFF4FF0B-9A88-490D-B7A3-F4A8A66378F7</FKDigitalAsset>
+                  
+      <fileSize>45644</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>FC396EA8-B0C4-4BDC-A762-2DCC904752CA</uuidVersion>
+                  
+      <logicalName>campus-dar.jpg</logicalName>
+                  
+      <storageDate>2026-12-04T17:55:26.196</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>de18c4101f041fed8dc4dd2e2807c3a6</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>F8CB7444-C265-45BA-9471-1231BBB5E5C8</FKDigitalAsset>
+                  
+      <fileSize>245353</fileSize>
+                  
+      <imageWidth>1920</imageWidth>
+                  
+      <imageHeight>417</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>FED6DDA5-58AC-4650-ADD9-6790C6C897AB</uuidVersion>
+                  
+      <logicalName>avatar-SRC-ea9dfa8497.png</logicalName>
+                  
+      <storageDate>2026-12-04T17:56:40.581</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>53d78f3e586ceb3f7c08e31b64ac9bc1</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>E5622624-B20C-401D-AB00-1C8918831099</FKDigitalAsset>
+                  
+      <fileSize>12481</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+        
+  </digitalAssetGroup>
+  
+</root>

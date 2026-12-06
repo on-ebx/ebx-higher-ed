@@ -1,0 +1,1912 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000137-F</consentId>
+            
+    <person>UM10000137</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000137-M</consentId>
+            
+    <person>UM10000137</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000174-F</consentId>
+            
+    <person>UM10000174</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-05</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000174-M</consentId>
+            
+    <person>UM10000174</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-05</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000211-F</consentId>
+            
+    <person>UM10000211</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2012-06-18</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000211-M</consentId>
+            
+    <person>UM10000211</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2012-06-18</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000248-F</consentId>
+            
+    <person>UM10000248</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2021-07-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000248-M</consentId>
+            
+    <person>UM10000248</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2021-07-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000285-F</consentId>
+            
+    <person>UM10000285</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-08-07</effectiveDate>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000285-M</consentId>
+            
+    <person>UM10000285</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-08-07</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000322-F</consentId>
+            
+    <person>UM10000322</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2026-11-30</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000322-M</consentId>
+            
+    <person>UM10000322</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2026-11-30</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000359-F</consentId>
+            
+    <person>UM10000359</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-08-26</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000359-M</consentId>
+            
+    <person>UM10000359</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-08-26</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000396-F</consentId>
+            
+    <person>UM10000396</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2016-03-14</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000396-M</consentId>
+            
+    <person>UM10000396</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2016-03-14</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000433-F</consentId>
+            
+    <person>UM10000433</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1985-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000433-M</consentId>
+            
+    <person>UM10000433</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Revoked</status>
+            
+    <effectiveDate>1985-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000470-F</consentId>
+            
+    <person>UM10000470</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Revoked</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000470-M</consentId>
+            
+    <person>UM10000470</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000507-F</consentId>
+            
+    <person>UM10000507</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2021-09-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000507-M</consentId>
+            
+    <person>UM10000507</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2021-09-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000544-F</consentId>
+            
+    <person>UM10000544</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2019-01-07</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000544-M</consentId>
+            
+    <person>UM10000544</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2019-01-07</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000581-F</consentId>
+            
+    <person>UM10000581</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-02</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000581-M</consentId>
+            
+    <person>UM10000581</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000618-F</consentId>
+            
+    <person>UM10000618</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-03</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000618-M</consentId>
+            
+    <person>UM10000618</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-03</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000655-F</consentId>
+            
+    <person>UM10000655</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-04</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000655-M</consentId>
+            
+    <person>UM10000655</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000692-F</consentId>
+            
+    <person>UM10000692</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2014-04-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000692-M</consentId>
+            
+    <person>UM10000692</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2014-04-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000729-F</consentId>
+            
+    <person>UM10000729</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2017-05-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000729-M</consentId>
+            
+    <person>UM10000729</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2017-05-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000766-F</consentId>
+            
+    <person>UM10000766</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2010-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000766-M</consentId>
+            
+    <person>UM10000766</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2010-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000803-F</consentId>
+            
+    <person>UM10000803</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-04</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000803-M</consentId>
+            
+    <person>UM10000803</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000840-F</consentId>
+            
+    <person>UM10000840</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2007-08-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000840-M</consentId>
+            
+    <person>UM10000840</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2007-08-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000877-F</consentId>
+            
+    <person>UM10000877</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000877-M</consentId>
+            
+    <person>UM10000877</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000914-F</consentId>
+            
+    <person>UM10000914</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1993-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000914-M</consentId>
+            
+    <person>UM10000914</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1993-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000951-F</consentId>
+            
+    <person>UM10000951</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-04</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000951-M</consentId>
+            
+    <person>UM10000951</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000988-F</consentId>
+            
+    <person>UM10000988</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-05</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10000988-M</consentId>
+            
+    <person>UM10000988</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-05</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001025-F</consentId>
+            
+    <person>UM10001025</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-02</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001025-M</consentId>
+            
+    <person>UM10001025</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001062-F</consentId>
+            
+    <person>UM10001062</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2006-05-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001062-M</consentId>
+            
+    <person>UM10001062</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2006-05-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001099-F</consentId>
+            
+    <person>UM10001099</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2009-06-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001099-M</consentId>
+            
+    <person>UM10001099</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2009-06-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001136-F</consentId>
+            
+    <person>UM10001136</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1990-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001136-M</consentId>
+            
+    <person>UM10001136</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1990-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001173-F</consentId>
+            
+    <person>UM10001173</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-02</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001173-M</consentId>
+            
+    <person>UM10001173</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001210-F</consentId>
+            
+    <person>UM10001210</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2018-09-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001210-M</consentId>
+            
+    <person>UM10001210</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2018-09-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001247-F</consentId>
+            
+    <person>UM10001247</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-04</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001247-M</consentId>
+            
+    <person>UM10001247</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001284-F</consentId>
+            
+    <person>UM10001284</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2018-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001284-M</consentId>
+            
+    <person>UM10001284</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2018-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001321-F</consentId>
+            
+    <person>UM10001321</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001321-M</consentId>
+            
+    <person>UM10001321</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001358-F</consentId>
+            
+    <person>UM10001358</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-03</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001358-M</consentId>
+            
+    <person>UM10001358</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-03</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001395-F</consentId>
+            
+    <person>UM10001395</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Revoked</status>
+            
+    <effectiveDate>2024-09-04</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001395-M</consentId>
+            
+    <person>UM10001395</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001432-F</consentId>
+            
+    <person>UM10001432</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2017-06-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001432-M</consentId>
+            
+    <person>UM10001432</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2017-06-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001469-F</consentId>
+            
+    <person>UM10001469</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2020-07-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001469-M</consentId>
+            
+    <person>UM10001469</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2020-07-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001506-F</consentId>
+            
+    <person>UM10001506</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2015-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001506-M</consentId>
+            
+    <person>UM10001506</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2015-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001543-F</consentId>
+            
+    <person>UM10001543</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-04</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001543-M</consentId>
+            
+    <person>UM10001543</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001580-F</consentId>
+            
+    <person>UM10001580</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2010-01-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001580-M</consentId>
+            
+    <person>UM10001580</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2010-01-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001617-F</consentId>
+            
+    <person>UM10001617</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-02</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001617-M</consentId>
+            
+    <person>UM10001617</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001654-F</consentId>
+            
+    <person>UM10001654</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1998-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001654-M</consentId>
+            
+    <person>UM10001654</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1998-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001691-F</consentId>
+            
+    <person>UM10001691</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-04</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001691-M</consentId>
+            
+    <person>UM10001691</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001728-F</consentId>
+            
+    <person>UM10001728</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Revoked</status>
+            
+    <effectiveDate>2024-09-05</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001728-M</consentId>
+            
+    <person>UM10001728</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2024-09-05</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001765-F</consentId>
+            
+    <person>UM10001765</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001765-M</consentId>
+            
+    <person>UM10001765</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001802-F</consentId>
+            
+    <person>UM10001802</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2009-07-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001802-M</consentId>
+            
+    <person>UM10001802</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2009-07-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001839-F</consentId>
+            
+    <person>UM10001839</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2012-08-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001839-M</consentId>
+            
+    <person>UM10001839</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2012-08-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001876-F</consentId>
+            
+    <person>UM10001876</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1995-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001876-M</consentId>
+            
+    <person>UM10001876</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1995-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001913-F</consentId>
+            
+    <person>UM10001913</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-02</effectiveDate>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001913-M</consentId>
+            
+    <person>UM10001913</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2023-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001950-F</consentId>
+            
+    <person>UM10001950</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2021-02-01</effectiveDate>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001950-M</consentId>
+            
+    <person>UM10001950</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2021-02-01</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001987-F</consentId>
+            
+    <person>UM10001987</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-04</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10001987-M</consentId>
+            
+    <person>UM10001987</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2025-09-04</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10002024-F</consentId>
+            
+    <person>UM10002024</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1978-05-25</effectiveDate>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10002024-M</consentId>
+            
+    <person>UM10002024</person>
+            
+    <consentType>Alumni communications</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>1978-05-25</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10099991-F</consentId>
+            
+    <person>UM10099991</person>
+            
+    <consentType>FERPA directory release</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2026-09-02</effectiveDate>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+      
+  <Consent>
+            
+    <consentId>CN-UM10099991-M</consentId>
+            
+    <person>UM10099991</person>
+            
+    <consentType>Marketing email</consentType>
+            
+    <status>Granted</status>
+            
+    <effectiveDate>2026-09-02</effectiveDate>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <signedForm/>
+        
+  </Consent>
+  
+</root>

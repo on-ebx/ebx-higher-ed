@@ -1,0 +1,5896 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000137</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>ADV-0000137</localId>
+            
+    <receivedAt>2026-12-03T18:10:37.000</receivedAt>
+            
+    <firstName>Maya</firstName>
+            
+    <lastName>Okafor</lastName>
+            
+    <dateOfBirth>1997-04-12</dateOfBirth>
+            
+    <email>mokafor@umb.edu</email>
+            
+    <phone>+16175556305</phone>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>SRC-c176397306</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000248</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>ADV-0000248</localId>
+            
+    <receivedAt>2026-12-03T18:10:37.000</receivedAt>
+            
+    <firstName>Thomas</firstName>
+            
+    <lastName>Whitaker</lastName>
+            
+    <dateOfBirth>1949-08-19</dateOfBirth>
+            
+    <email>twhitake@umass.edu</email>
+            
+    <phone>+14135550119</phone>
+            
+    <postalCode>01002</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>SRC-f6e934f49a</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000285</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>ADV-0000285</localId>
+            
+    <receivedAt>2026-11-26T17:29:00.000</receivedAt>
+            
+    <firstName>Aisha</firstName>
+            
+    <lastName>Bello</lastName>
+            
+    <dateOfBirth>1999-06-30</dateOfBirth>
+            
+    <email>abello@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000285</person>
+            
+    <lastEventAt>2026-11-26T17:35:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000396</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>ADV-0000396</localId>
+            
+    <receivedAt>2026-12-03T18:10:37.000</receivedAt>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <dateOfBirth>1988-03-21</dateOfBirth>
+            
+    <phone>+16175550142</phone>
+            
+    <postalCode>02108</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-c73c678747</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000544</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>ADV-0000544</localId>
+            
+    <receivedAt>2026-11-27T04:48:00.000</receivedAt>
+            
+    <firstName>Hannah</firstName>
+            
+    <lastName>Lindqvist</lastName>
+            
+    <dateOfBirth>1990-10-10</dateOfBirth>
+            
+    <email>hlindqvi@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000544</person>
+            
+    <lastEventAt>2026-11-27T04:54:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000692</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>ADV-0000692</localId>
+            
+    <receivedAt>2026-11-27T14:30:00.000</receivedAt>
+            
+    <firstName>Ethan</firstName>
+            
+    <lastName>Kelleher</lastName>
+            
+    <dateOfBirth>1999-04-10</dateOfBirth>
+            
+    <email>ekellehe@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000692</person>
+            
+    <lastEventAt>2026-11-27T14:36:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000766</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>ADV-0000766</localId>
+            
+    <receivedAt>2026-11-27T19:21:00.000</receivedAt>
+            
+    <firstName>Lucas</firstName>
+            
+    <lastName>Vargas</lastName>
+            
+    <dateOfBirth>1988-06-15</dateOfBirth>
+            
+    <email>lvargas@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000766</person>
+            
+    <lastEventAt>2026-11-27T19:27:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0000914</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>ADV-0000914</localId>
+            
+    <receivedAt>2026-11-28T03:26:00.000</receivedAt>
+            
+    <firstName>Logan</firstName>
+            
+    <lastName>Okonkwo</lastName>
+            
+    <dateOfBirth>1971-10-15</dateOfBirth>
+            
+    <email>lokonkwo@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000914</person>
+            
+    <lastEventAt>2026-11-28T03:32:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001136</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>ADV-0001136</localId>
+            
+    <receivedAt>2026-11-28T14:45:00.000</receivedAt>
+            
+    <firstName>Wyatt</firstName>
+            
+    <lastName>Ferreira</lastName>
+            
+    <dateOfBirth>1968-04-15</dateOfBirth>
+            
+    <email>wferreir@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001136</person>
+            
+    <lastEventAt>2026-11-28T14:51:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001201</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>ADV-0001201</localId>
+            
+    <receivedAt>2026-12-03T18:10:37.000</receivedAt>
+            
+    <firstName>Robert</firstName>
+            
+    <lastName>Chen-Alvarez</lastName>
+            
+    <dateOfBirth>1975-03-02</dateOfBirth>
+            
+    <phone>+16175550102</phone>
+            
+    <postalCode>02116</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-2144047106</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001202</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>ADV-0001202</localId>
+            
+    <receivedAt>2026-12-03T18:10:37.000</receivedAt>
+            
+    <firstName>Susan</firstName>
+            
+    <lastName>Murphy</lastName>
+            
+    <dateOfBirth>1958-12-12</dateOfBirth>
+            
+    <phone>+19785550111</phone>
+            
+    <postalCode>01852</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-99a7a2f48b</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001203</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <localId>ADV-0001203</localId>
+            
+    <receivedAt>2026-12-03T18:10:37.000</receivedAt>
+            
+    <firstName>David</firstName>
+            
+    <lastName>Okonkwo</lastName>
+            
+    <dateOfBirth>1983-07-19</dateOfBirth>
+            
+    <phone>+15085550144</phone>
+            
+    <postalCode>02740</postalCode>
+            
+    <affiliationHint>AFFILIATE</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-380e93d5e4</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001284</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>ADV-0001284</localId>
+            
+    <receivedAt>2026-11-28T22:50:00.000</receivedAt>
+            
+    <firstName>Gabriel</firstName>
+            
+    <lastName>Pereira</lastName>
+            
+    <dateOfBirth>1996-08-15</dateOfBirth>
+            
+    <email>gpereira@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001284</person>
+            
+    <lastEventAt>2026-11-28T22:56:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001469</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>ADV-0001469</localId>
+            
+    <receivedAt>2026-11-29T08:32:00.000</receivedAt>
+            
+    <firstName>Fatima</firstName>
+            
+    <lastName>Haddad</lastName>
+            
+    <dateOfBirth>2002-01-19</dateOfBirth>
+            
+    <email>fhaddad@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001469</person>
+            
+    <lastEventAt>2026-11-29T08:38:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001506</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>ADV-0001506</localId>
+            
+    <receivedAt>2026-11-29T11:46:00.000</receivedAt>
+            
+    <firstName>Kwame</firstName>
+            
+    <lastName>Tran</lastName>
+            
+    <dateOfBirth>1993-02-15</dateOfBirth>
+            
+    <email>ktran@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001506</person>
+            
+    <lastEventAt>2026-11-29T11:52:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001580</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>ADV-0001580</localId>
+            
+    <receivedAt>2026-11-29T16:37:00.000</receivedAt>
+            
+    <firstName>Diego</firstName>
+            
+    <lastName>Hassan</lastName>
+            
+    <dateOfBirth>1996-04-01</dateOfBirth>
+            
+    <email>dhassan@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001580</person>
+            
+    <lastEventAt>2026-11-29T16:43:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001654</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>ADV-0001654</localId>
+            
+    <receivedAt>2026-11-29T21:28:00.000</receivedAt>
+            
+    <firstName>Tariq</firstName>
+            
+    <lastName>Silva</lastName>
+            
+    <dateOfBirth>1976-06-15</dateOfBirth>
+            
+    <email>tsilva@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001654</person>
+            
+    <lastEventAt>2026-11-29T21:34:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001802</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>ADV-0001802</localId>
+            
+    <receivedAt>2026-11-30T07:10:00.000</receivedAt>
+            
+    <firstName>Keiko</firstName>
+            
+    <lastName>Quinn</lastName>
+            
+    <dateOfBirth>1984-10-19</dateOfBirth>
+            
+    <email>kquinn@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001802</person>
+            
+    <lastEventAt>2026-11-30T07:16:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0001876</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>ADV-0001876</localId>
+            
+    <receivedAt>2026-11-30T10:24:00.000</receivedAt>
+            
+    <firstName>Lena</firstName>
+            
+    <lastName>Fitzgerald</lastName>
+            
+    <dateOfBirth>1973-12-15</dateOfBirth>
+            
+    <email>lfitzger@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001876</person>
+            
+    <lastEventAt>2026-11-30T10:30:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0002024</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>ADV-0002024</localId>
+            
+    <receivedAt>2026-11-30T18:29:00.000</receivedAt>
+            
+    <firstName>Nadia</firstName>
+            
+    <lastName>Medeiros</lastName>
+            
+    <dateOfBirth>1956-04-15</dateOfBirth>
+            
+    <email>nmedeiro@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10002024</person>
+            
+    <lastEventAt>2026-11-30T18:35:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0012907</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>ADV-0012907</localId>
+            
+    <receivedAt>2026-11-27T06:00:00.000</receivedAt>
+            
+    <firstName>Marcus</firstName>
+            
+    <lastName>Johnson</lastName>
+            
+    <dateOfBirth>1963-12-02</dateOfBirth>
+            
+    <email>mjohnson85@verizon.net</email>
+            
+    <postalCode>01852</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Potential match</outcome>
+            
+    <matchScore>97</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <lastEventAt>2026-11-27T06:00:00.000</lastEventAt>
+            
+    <nextAction>Campus steward decision</nextAction>
+            
+    <waitingOn>Lowell steward</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0031177</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>ADV-0031177</localId>
+            
+    <receivedAt>2026-11-26T22:20:00.000</receivedAt>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <dateOfBirth>1988-03-21</dateOfBirth>
+            
+    <email>gkim@umassp.edu</email>
+            
+    <postalCode>02169</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000396</person>
+            
+    <lastEventAt>2026-11-26T22:26:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>ADVANCE|ADV-0088123</sourceRecordId>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>ADV-0088123</localId>
+            
+    <receivedAt>2026-12-01T22:05:00.000</receivedAt>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <dateOfBirth>1988-12-03</dateOfBirth>
+            
+    <email>grace.kim@alumni.umb.edu</email>
+            
+    <postalCode>02169</postalCode>
+            
+    <affiliationHint>ALUM</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Potential match</outcome>
+            
+    <matchScore>79</matchScore>
+            
+    <matchedRule>R3 Name + DOB (fuzzy)</matchedRule>
+            
+    <lastEventAt>2026-12-01T22:05:00.000</lastEventAt>
+            
+    <nextAction>Enterprise steward decision</nextAction>
+            
+    <waitingOn>Enterprise stewards (UITS)</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|01033451</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>01033451</localId>
+            
+    <receivedAt>2006-09-05T09:00:00.000</receivedAt>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <dateOfBirth>1988-03-21</dateOfBirth>
+            
+    <email>gkim@umassp.edu</email>
+            
+    <postalCode>02169</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000396</person>
+            
+    <lastEventAt>2006-09-05T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|01620044</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>01620044</localId>
+            
+    <receivedAt>2017-09-05T09:00:00.000</receivedAt>
+            
+    <firstName>Aisha</firstName>
+            
+    <lastName>Bello</lastName>
+            
+    <dateOfBirth>1999-06-30</dateOfBirth>
+            
+    <email>abello@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000285</person>
+            
+    <lastEventAt>2017-09-05T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|01733219</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>01733219</localId>
+            
+    <receivedAt>2026-11-29T13:02:00.000</receivedAt>
+            
+    <firstName>Priya</firstName>
+            
+    <lastName>Natrajan</lastName>
+            
+    <dateOfBirth>1988-02-27</dateOfBirth>
+            
+    <email>pnatarajan@umb.edu</email>
+            
+    <postalCode>01002</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Mastered</stage>
+            
+    <outcome>Steward-matched</outcome>
+            
+    <matchScore>91</matchScore>
+            
+    <matchedRule>R3 Name + DOB (fuzzy)</matchedRule>
+            
+    <person>UM10000211</person>
+            
+    <lastEventAt>2026-11-29T13:02:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|01780045</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>01780045</localId>
+            
+    <receivedAt>2026-12-03T09:12:00.000</receivedAt>
+            
+    <firstName>Amina</firstName>
+            
+    <lastName>Haddad</lastName>
+            
+    <dateOfBirth>2003-04-02</dateOfBirth>
+            
+    <email>ahaddad@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <lastEventAt>2026-12-03T09:12:00.000</lastEventAt>
+            
+    <nextAction>Waiting for match &amp; merge</nextAction>
+            
+    <waitingOn>EBX match &amp; merge</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|01987654</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>01987654</localId>
+            
+    <receivedAt>2015-09-02T09:00:00.000</receivedAt>
+            
+    <firstName>Maya</firstName>
+            
+    <lastName>Okafor</lastName>
+            
+    <dateOfBirth>1997-04-12</dateOfBirth>
+            
+    <email>mokafor@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000137</person>
+            
+    <lastEventAt>2015-09-02T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|02455310</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>02455310</localId>
+            
+    <receivedAt>2022-09-06T09:00:00.000</receivedAt>
+            
+    <firstName>Daniel</firstName>
+            
+    <lastName>Reyes</lastName>
+            
+    <dateOfBirth>2004-11-03</dateOfBirth>
+            
+    <email>dreyes@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000174</person>
+            
+    <lastEventAt>2022-09-06T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|02455310-R</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>02455310-R</localId>
+            
+    <receivedAt>2026-12-02T08:14:00.000</receivedAt>
+            
+    <firstName>Daniel</firstName>
+            
+    <lastName>Reyes</lastName>
+            
+    <dateOfBirth>2004-11-03</dateOfBirth>
+            
+    <email>dreyes2@umassd.edu</email>
+            
+    <postalCode>02747</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Potential match</outcome>
+            
+    <matchScore>88</matchScore>
+            
+    <matchedRule>R3 Name + DOB (fuzzy)</matchedRule>
+            
+    <lastEventAt>2026-12-02T08:14:00.000</lastEventAt>
+            
+    <nextAction>Enterprise steward decision</nextAction>
+            
+    <waitingOn>Enterprise stewards (UITS)</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|02510077</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>02510077</localId>
+            
+    <receivedAt>2026-12-03T06:40:00.000</receivedAt>
+            
+    <firstName>Tiago</firstName>
+            
+    <lastName>Medeiros</lastName>
+            
+    <dateOfBirth>2005-07-19</dateOfBirth>
+            
+    <email>tmedeiros@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Potential match</outcome>
+            
+    <matchScore>81</matchScore>
+            
+    <matchedRule>R3 Name + DOB (fuzzy)</matchedRule>
+            
+    <lastEventAt>2026-12-03T06:40:00.000</lastEventAt>
+            
+    <nextAction>Campus steward decision</nextAction>
+            
+    <waitingOn>DAR steward</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|02911876</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>02911876</localId>
+            
+    <receivedAt>2026-12-02T11:45:00.000</receivedAt>
+            
+    <firstName>Elena</firstName>
+            
+    <lastName>Petrova</lastName>
+            
+    <dateOfBirth>2000-05-17</dateOfBirth>
+            
+    <email>epetrova@student.uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000470</person>
+            
+    <lastEventAt>2026-12-02T11:45:00.000</lastEventAt>
+            
+    <nextAction>Fix directory feed</nextAction>
+            
+    <waitingOn>Lowell steward</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|02933012</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>02933012</localId>
+            
+    <receivedAt>2026-12-03T09:20:00.000</receivedAt>
+            
+    <firstName>Ryan</firstName>
+            
+    <lastName>Gallagher</lastName>
+            
+    <dateOfBirth>2006-10-30</dateOfBirth>
+            
+    <email>rgallagher@student.uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Received</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <lastEventAt>2026-12-03T09:20:00.000</lastEventAt>
+            
+    <nextAction>Waiting for match &amp; merge</nextAction>
+            
+    <waitingOn>EBX match &amp; merge</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|02988101</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>LAW</campus>
+            
+    <localId>02988101</localId>
+            
+    <receivedAt>2026-11-26T20:43:00.000</receivedAt>
+            
+    <firstName>Liam</firstName>
+            
+    <lastName>Chen</lastName>
+            
+    <dateOfBirth>1998-09-09</dateOfBirth>
+            
+    <email>lchen@umassd.edu</email>
+            
+    <postalCode>02740</postalCode>
+            
+    <affiliationHint>PROF_STUDENT</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000359</person>
+            
+    <lastEventAt>2026-11-26T20:49:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40015838</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40015838</localId>
+            
+    <receivedAt>2026-11-27T09:39:00.000</receivedAt>
+            
+    <firstName>Noah</firstName>
+            
+    <lastName>Walsh</lastName>
+            
+    <dateOfBirth>2002-02-04</dateOfBirth>
+            
+    <email>nwalsh@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000618</person>
+            
+    <lastEventAt>2026-11-27T09:45:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40023757</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40023757</localId>
+            
+    <receivedAt>2026-11-27T12:53:00.000</receivedAt>
+            
+    <firstName>Emma</firstName>
+            
+    <lastName>Gallagher</lastName>
+            
+    <dateOfBirth>2003-03-07</dateOfBirth>
+            
+    <email>egallagh@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000655</person>
+            
+    <lastEventAt>2026-11-27T12:59:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40039595</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40039595</localId>
+            
+    <receivedAt>2026-11-27T20:58:00.000</receivedAt>
+            
+    <firstName>Mia</firstName>
+            
+    <lastName>Murphy</lastName>
+            
+    <dateOfBirth>2001-07-19</dateOfBirth>
+            
+    <email>mmurphy@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000803</person>
+            
+    <lastEventAt>2026-11-27T21:04:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40055433</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40055433</localId>
+            
+    <receivedAt>1989-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Logan</firstName>
+            
+    <lastName>Okonkwo</lastName>
+            
+    <dateOfBirth>1971-10-15</dateOfBirth>
+            
+    <email>lokonkwo@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000914</person>
+            
+    <lastEventAt>1989-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40071271</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40071271</localId>
+            
+    <receivedAt>2026-11-28T06:40:00.000</receivedAt>
+            
+    <firstName>Caleb</firstName>
+            
+    <lastName>Rahman</lastName>
+            
+    <dateOfBirth>2006-12-07</dateOfBirth>
+            
+    <email>crahman@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000988</person>
+            
+    <lastEventAt>2026-11-28T06:46:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40079190</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40079190</localId>
+            
+    <receivedAt>2026-11-28T09:54:00.000</receivedAt>
+            
+    <firstName>Nora</firstName>
+            
+    <lastName>Patel</lastName>
+            
+    <dateOfBirth>2001-01-10</dateOfBirth>
+            
+    <email>npatel@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001025</person>
+            
+    <lastEventAt>2026-11-28T10:00:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40095028</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40095028</localId>
+            
+    <receivedAt>2026-11-28T16:22:00.000</receivedAt>
+            
+    <firstName>Chloe</firstName>
+            
+    <lastName>Iyer</lastName>
+            
+    <dateOfBirth>2005-05-22</dateOfBirth>
+            
+    <email>ciyer@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001173</person>
+            
+    <lastEventAt>2026-11-28T16:28:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40110866</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40110866</localId>
+            
+    <receivedAt>2016-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Gabriel</firstName>
+            
+    <lastName>Pereira</lastName>
+            
+    <dateOfBirth>1996-08-15</dateOfBirth>
+            
+    <email>gpereira@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10001284</person>
+            
+    <lastEventAt>2016-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40126704</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40126704</localId>
+            
+    <receivedAt>2026-11-29T02:04:00.000</receivedAt>
+            
+    <firstName>Mateo</firstName>
+            
+    <lastName>Duarte</lastName>
+            
+    <dateOfBirth>2004-10-10</dateOfBirth>
+            
+    <email>mduarte@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001358</person>
+            
+    <lastEventAt>2026-11-29T02:10:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40134623</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40134623</localId>
+            
+    <receivedAt>2026-11-29T05:18:00.000</receivedAt>
+            
+    <firstName>Yuki</firstName>
+            
+    <lastName>Shea</lastName>
+            
+    <dateOfBirth>2005-11-13</dateOfBirth>
+            
+    <email>yshea@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001395</person>
+            
+    <lastEventAt>2026-11-29T05:24:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40150461</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40150461</localId>
+            
+    <receivedAt>2026-11-29T13:23:00.000</receivedAt>
+            
+    <firstName>Mei</firstName>
+            
+    <lastName>Moreau</lastName>
+            
+    <dateOfBirth>2003-03-25</dateOfBirth>
+            
+    <email>mmoreau@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001543</person>
+            
+    <lastEventAt>2026-11-29T13:29:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40166299</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40166299</localId>
+            
+    <receivedAt>1996-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Tariq</firstName>
+            
+    <lastName>Silva</lastName>
+            
+    <dateOfBirth>1976-06-15</dateOfBirth>
+            
+    <email>tsilva@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10001654</person>
+            
+    <lastEventAt>1996-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40182137</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40182137</localId>
+            
+    <receivedAt>2026-11-30T00:42:00.000</receivedAt>
+            
+    <firstName>Rosa</firstName>
+            
+    <lastName>Ahmed</lastName>
+            
+    <dateOfBirth>2002-08-13</dateOfBirth>
+            
+    <email>rahmed@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001728</person>
+            
+    <lastEventAt>2026-11-30T00:48:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40190056</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40190056</localId>
+            
+    <receivedAt>2026-11-30T03:56:00.000</receivedAt>
+            
+    <firstName>Samir</firstName>
+            
+    <lastName>Byrne</lastName>
+            
+    <dateOfBirth>2003-09-16</dateOfBirth>
+            
+    <email>sbyrne@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001765</person>
+            
+    <lastEventAt>2026-11-30T04:02:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40205894</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>40205894</localId>
+            
+    <receivedAt>2026-11-30T12:01:00.000</receivedAt>
+            
+    <firstName>Omar</firstName>
+            
+    <lastName>Kowalski</lastName>
+            
+    <dateOfBirth>2001-01-01</dateOfBirth>
+            
+    <email>okowalsk@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001913</person>
+            
+    <lastEventAt>2026-11-30T12:07:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>BDL_STUDENT|40221732</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>40221732</localId>
+            
+    <receivedAt>1974-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Nadia</firstName>
+            
+    <lastName>Medeiros</lastName>
+            
+    <dateOfBirth>1956-04-15</dateOfBirth>
+            
+    <email>nmedeiro@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10002024</person>
+            
+    <lastEventAt>1974-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|40031676</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>40031676</localId>
+            
+    <receivedAt>2008-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Lucas</firstName>
+            
+    <lastName>Vargas</lastName>
+            
+    <dateOfBirth>1988-06-15</dateOfBirth>
+            
+    <email>lvargas@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000766</person>
+            
+    <lastEventAt>2008-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|40087109</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>40087109</localId>
+            
+    <receivedAt>1988-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Wyatt</firstName>
+            
+    <lastName>Ferreira</lastName>
+            
+    <dateOfBirth>1968-04-15</dateOfBirth>
+            
+    <email>wferreir@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10001136</person>
+            
+    <lastEventAt>1988-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|40142542</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>40142542</localId>
+            
+    <receivedAt>2013-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Kwame</firstName>
+            
+    <lastName>Tran</lastName>
+            
+    <dateOfBirth>1993-02-15</dateOfBirth>
+            
+    <email>ktran@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10001506</person>
+            
+    <lastEventAt>2013-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|40197975</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>40197975</localId>
+            
+    <receivedAt>1993-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Lena</firstName>
+            
+    <lastName>Fitzgerald</lastName>
+            
+    <dateOfBirth>1973-12-15</dateOfBirth>
+            
+    <email>lfitzger@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10001876</person>
+            
+    <lastEventAt>1993-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|70011884</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>70011884</localId>
+            
+    <receivedAt>2011-08-29T09:00:00.000</receivedAt>
+            
+    <firstName>Hannah</firstName>
+            
+    <lastName>Lindqvist</lastName>
+            
+    <dateOfBirth>1990-10-10</dateOfBirth>
+            
+    <email>hlindqvi@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000544</person>
+            
+    <lastEventAt>2011-08-29T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|70042117</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>70042117</localId>
+            
+    <receivedAt>2026-11-26T19:06:00.000</receivedAt>
+            
+    <firstName>Aisha</firstName>
+            
+    <lastName>Bello</lastName>
+            
+    <dateOfBirth>1999-06-30</dateOfBirth>
+            
+    <email>abello@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>PROF_STUDENT</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000285</person>
+            
+    <lastEventAt>2026-11-26T19:12:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|70052233</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>70052233</localId>
+            
+    <receivedAt>2026-11-21T09:00:00.000</receivedAt>
+            
+    <firstName>Nathan</firstName>
+            
+    <lastName>Osei</lastName>
+            
+    <dateOfBirth>2001-02-14</dateOfBirth>
+            
+    <email>nathan.osei@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>PROF_STUDENT</affiliationHint>
+            
+    <stage>Mastered</stage>
+            
+    <outcome>Kept separate</outcome>
+            
+    <matchScore>86</matchScore>
+            
+    <matchedRule>R3 Name + DOB (fuzzy)</matchedRule>
+            
+    <lastEventAt>2026-11-21T09:00:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>CHAN_STUDENT|70061190</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>70061190</localId>
+            
+    <receivedAt>2026-12-02T10:05:00.000</receivedAt>
+            
+    <firstName>Priyanka</firstName>
+            
+    <lastName>Iyer</lastName>
+            
+    <dateOfBirth>2000-12-12</dateOfBirth>
+            
+    <email>priyanka.iyer@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Validation failed</outcome>
+            
+    <matchedRule>Q02 Invalid email</matchedRule>
+            
+    <lastEventAt>2026-12-02T10:05:00.000</lastEventAt>
+            
+    <nextAction>Campus steward decision</nextAction>
+            
+    <waitingOn>CHAN steward</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10003311</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10003311</localId>
+            
+    <receivedAt>1980-09-01T09:00:00.000</receivedAt>
+            
+    <firstName>Thomas</firstName>
+            
+    <lastName>Whitaker</lastName>
+            
+    <dateOfBirth>1949-08-19</dateOfBirth>
+            
+    <email>twhitake@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>98</matchScore>
+            
+    <matchedRule>R2 Same national ID hash</matchedRule>
+            
+    <person>UM10000248</person>
+            
+    <lastEventAt>1980-09-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10020871</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10020871</localId>
+            
+    <receivedAt>1990-02-01T09:00:00.000</receivedAt>
+            
+    <firstName>Marcus</firstName>
+            
+    <lastName>Johnson</lastName>
+            
+    <dateOfBirth>1963-12-02</dateOfBirth>
+            
+    <email>mjohnson@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000433</person>
+            
+    <lastEventAt>1990-02-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10112233</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10112233</localId>
+            
+    <receivedAt>2026-11-26T12:38:00.000</receivedAt>
+            
+    <firstName>Priya</firstName>
+            
+    <lastName>Natarajan</lastName>
+            
+    <dateOfBirth>1988-02-27</dateOfBirth>
+            
+    <email>pnataraj@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000211</person>
+            
+    <lastEventAt>2026-11-26T12:44:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10287734</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>UMP</campus>
+            
+    <localId>10287734</localId>
+            
+    <receivedAt>2026-11-26T23:57:00.000</receivedAt>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <dateOfBirth>1988-03-21</dateOfBirth>
+            
+    <email>gkim@umassp.edu</email>
+            
+    <postalCode>02169</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000396</person>
+            
+    <lastEventAt>2026-11-27T00:03:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10330981</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>10330981</localId>
+            
+    <receivedAt>2026-11-27T06:25:00.000</receivedAt>
+            
+    <firstName>Hannah</firstName>
+            
+    <lastName>Lindqvist</lastName>
+            
+    <dateOfBirth>1990-10-10</dateOfBirth>
+            
+    <email>hlindqvi@umassmed.edu</email>
+            
+    <postalCode>01605</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000544</person>
+            
+    <lastEventAt>2026-11-27T06:31:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10377001</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10377001</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Thomas</firstName>
+            
+    <lastName>Whitaker</lastName>
+            
+    <dateOfBirth>1949-08-19</dateOfBirth>
+            
+    <email>twhitake@umass.edu</email>
+            
+    <phone>+14135550119</phone>
+            
+    <postalCode>01002</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-1310612089</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10399870</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>10399870</localId>
+            
+    <receivedAt>2026-11-27T03:11:00.000</receivedAt>
+            
+    <firstName>Jordan</firstName>
+            
+    <lastName>Taylor</lastName>
+            
+    <dateOfBirth>1979-07-07</dateOfBirth>
+            
+    <email>jtaylor@umassd.edu</email>
+            
+    <postalCode>02720</postalCode>
+            
+    <affiliationHint>ADJUNCT</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000507</person>
+            
+    <lastEventAt>2026-11-27T03:17:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10399870-2</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10399870-2</localId>
+            
+    <receivedAt>2026-11-25T10:00:00.000</receivedAt>
+            
+    <firstName>Jordan</firstName>
+            
+    <lastName>Taylor</lastName>
+            
+    <dateOfBirth>1979-07-07</dateOfBirth>
+            
+    <email>jtaylor@uml.edu</email>
+            
+    <postalCode>02740</postalCode>
+            
+    <affiliationHint>ADJUNCT</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R2 Same HR EmplID</matchedRule>
+            
+    <person>UM10000507</person>
+            
+    <lastEventAt>2026-11-25T10:00:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10433870</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>10433870</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Jordan</firstName>
+            
+    <lastName>Taylor</lastName>
+            
+    <dateOfBirth>1979-07-07</dateOfBirth>
+            
+    <email>jtaylor@umassd.edu</email>
+            
+    <phone>+15085550190</phone>
+            
+    <postalCode>02747</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-2deef593dd</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10456721</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10456721</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Maya</firstName>
+            
+    <lastName>Okafor</lastName>
+            
+    <dateOfBirth>1997-04-12</dateOfBirth>
+            
+    <email>maya.okafor@umb.edu</email>
+            
+    <phone>+16175556305</phone>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>98</matchScore>
+            
+    <matchedRule>R2 Same national ID hash</matchedRule>
+            
+    <person>SRC-3b60bac41f</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10456721-N</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10456721-N</localId>
+            
+    <receivedAt>2026-11-18T09:30:00.000</receivedAt>
+            
+    <firstName>Maya</firstName>
+            
+    <lastName>Okafor-Lee</lastName>
+            
+    <dateOfBirth>1997-04-12</dateOfBirth>
+            
+    <email>mokafor@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Steward-matched</outcome>
+            
+    <matchScore>84</matchScore>
+            
+    <matchedRule>R4 DOB + email</matchedRule>
+            
+    <person>UM10000137</person>
+            
+    <lastEventAt>2026-11-18T09:30:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10511234</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10511234</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Priya</firstName>
+            
+    <lastName>Natarajan</lastName>
+            
+    <dateOfBirth>1988-02-27</dateOfBirth>
+            
+    <email>pnataraj@umass.edu</email>
+            
+    <phone>+14135550110</phone>
+            
+    <postalCode>01002</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-b72f016e5a</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10567012</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10567012</localId>
+            
+    <receivedAt>2026-11-26T11:01:00.000</receivedAt>
+            
+    <firstName>Daniel</firstName>
+            
+    <lastName>Reyes</lastName>
+            
+    <dateOfBirth>2004-11-03</dateOfBirth>
+            
+    <email>dreyes@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000174</person>
+            
+    <lastEventAt>2026-11-26T11:07:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10599120</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>UMP</campus>
+            
+    <localId>10599120</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <dateOfBirth>1988-03-21</dateOfBirth>
+            
+    <email>gkim@umassp.edu</email>
+            
+    <phone>+16175550142</phone>
+            
+    <postalCode>02108</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-f39453fee2</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10599121</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10599121</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <dateOfBirth>1988-03-21</dateOfBirth>
+            
+    <email>gkim@umassp.edu</email>
+            
+    <phone>+16175550142</phone>
+            
+    <postalCode>02108</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-21b13cd21a</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10601455</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10601455</localId>
+            
+    <receivedAt>2026-11-27T01:34:00.000</receivedAt>
+            
+    <firstName>Elena</firstName>
+            
+    <lastName>Petrova</lastName>
+            
+    <dateOfBirth>2000-05-17</dateOfBirth>
+            
+    <email>epetrova@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000470</person>
+            
+    <lastEventAt>2026-11-27T01:40:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10622001</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>10622001</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Laura</firstName>
+            
+    <lastName>Bennett</lastName>
+            
+    <dateOfBirth>1984-05-09</dateOfBirth>
+            
+    <email>lbennett@umassd.edu</email>
+            
+    <phone>+15085550171</phone>
+            
+    <postalCode>02747</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-de32544718</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10622002</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>10622002</localId>
+            
+    <receivedAt>2026-12-03T18:10:36.000</receivedAt>
+            
+    <firstName>Rahul</firstName>
+            
+    <lastName>Iyer</lastName>
+            
+    <dateOfBirth>1991-11-23</dateOfBirth>
+            
+    <email>riyer@umassmed.edu</email>
+            
+    <phone>+15085550128</phone>
+            
+    <postalCode>01604</postalCode>
+            
+    <affiliationHint>POSTDOC</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-ea9dfa8497</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700113</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10700113</localId>
+            
+    <receivedAt>2026-11-27T11:16:00.000</receivedAt>
+            
+    <firstName>Noah</firstName>
+            
+    <lastName>Walsh</lastName>
+            
+    <dateOfBirth>2002-02-04</dateOfBirth>
+            
+    <email>nwalsh@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000618</person>
+            
+    <lastEventAt>2026-11-27T11:22:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700226</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10700226</localId>
+            
+    <receivedAt>2026-11-27T16:07:00.000</receivedAt>
+            
+    <firstName>Ethan</firstName>
+            
+    <lastName>Kelleher</lastName>
+            
+    <dateOfBirth>1999-04-10</dateOfBirth>
+            
+    <email>ekellehe@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000692</person>
+            
+    <lastEventAt>2026-11-27T16:13:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700339</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10700339</localId>
+            
+    <receivedAt>2026-11-27T17:44:00.000</receivedAt>
+            
+    <firstName>Ava</firstName>
+            
+    <lastName>Novak</lastName>
+            
+    <dateOfBirth>1967-05-13</dateOfBirth>
+            
+    <email>anovak@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000729</person>
+            
+    <lastEventAt>2026-11-27T17:50:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700452</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10700452</localId>
+            
+    <receivedAt>2026-11-27T22:35:00.000</receivedAt>
+            
+    <firstName>Mia</firstName>
+            
+    <lastName>Murphy</lastName>
+            
+    <dateOfBirth>2001-07-19</dateOfBirth>
+            
+    <email>mmurphy@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000803</person>
+            
+    <lastEventAt>2026-11-27T22:41:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700565</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10700565</localId>
+            
+    <receivedAt>2026-11-28T00:12:00.000</receivedAt>
+            
+    <firstName>Mason</firstName>
+            
+    <lastName>Mendes</lastName>
+            
+    <dateOfBirth>1961-08-22</dateOfBirth>
+            
+    <email>mmendes@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000840</person>
+            
+    <lastEventAt>2026-11-28T00:18:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700678</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10700678</localId>
+            
+    <receivedAt>2026-11-28T08:17:00.000</receivedAt>
+            
+    <firstName>Caleb</firstName>
+            
+    <lastName>Rahman</lastName>
+            
+    <dateOfBirth>2006-12-07</dateOfBirth>
+            
+    <email>crahman@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000988</person>
+            
+    <lastEventAt>2026-11-28T08:23:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700791</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10700791</localId>
+            
+    <receivedAt>2026-11-28T11:31:00.000</receivedAt>
+            
+    <firstName>Owen</firstName>
+            
+    <lastName>Delgado</lastName>
+            
+    <dateOfBirth>1994-02-13</dateOfBirth>
+            
+    <email>odelgado@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001062</person>
+            
+    <lastEventAt>2026-11-28T11:37:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10700904</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10700904</localId>
+            
+    <receivedAt>2026-11-28T13:08:00.000</receivedAt>
+            
+    <firstName>Leah</firstName>
+            
+    <lastName>Doyle</lastName>
+            
+    <dateOfBirth>1962-03-16</dateOfBirth>
+            
+    <email>ldoyle@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001099</person>
+            
+    <lastEventAt>2026-11-28T13:14:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701017</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10701017</localId>
+            
+    <receivedAt>2026-11-28T17:59:00.000</receivedAt>
+            
+    <firstName>Chloe</firstName>
+            
+    <lastName>Iyer</lastName>
+            
+    <dateOfBirth>2005-05-22</dateOfBirth>
+            
+    <email>ciyer@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001173</person>
+            
+    <lastEventAt>2026-11-28T18:05:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701130</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10701130</localId>
+            
+    <receivedAt>2026-11-28T19:36:00.000</receivedAt>
+            
+    <firstName>Julian</firstName>
+            
+    <lastName>Amaral</lastName>
+            
+    <dateOfBirth>2001-06-25</dateOfBirth>
+            
+    <email>jamaral@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001210</person>
+            
+    <lastEventAt>2026-11-28T19:42:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701243</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10701243</localId>
+            
+    <receivedAt>2026-11-29T03:41:00.000</receivedAt>
+            
+    <firstName>Mateo</firstName>
+            
+    <lastName>Duarte</lastName>
+            
+    <dateOfBirth>2004-10-10</dateOfBirth>
+            
+    <email>mduarte@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001358</person>
+            
+    <lastEventAt>2026-11-29T03:47:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701356</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10701356</localId>
+            
+    <receivedAt>2026-11-29T06:55:00.000</receivedAt>
+            
+    <firstName>Arjun</firstName>
+            
+    <lastName>Nguyen</lastName>
+            
+    <dateOfBirth>1989-12-16</dateOfBirth>
+            
+    <email>anguyen@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001432</person>
+            
+    <lastEventAt>2026-11-29T07:01:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701469</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10701469</localId>
+            
+    <receivedAt>2026-11-29T10:09:00.000</receivedAt>
+            
+    <firstName>Fatima</firstName>
+            
+    <lastName>Haddad</lastName>
+            
+    <dateOfBirth>2002-01-19</dateOfBirth>
+            
+    <email>fhaddad@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001469</person>
+            
+    <lastEventAt>2026-11-29T10:15:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701582</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10701582</localId>
+            
+    <receivedAt>2026-11-29T15:00:00.000</receivedAt>
+            
+    <firstName>Mei</firstName>
+            
+    <lastName>Moreau</lastName>
+            
+    <dateOfBirth>2003-03-25</dateOfBirth>
+            
+    <email>mmoreau@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001543</person>
+            
+    <lastEventAt>2026-11-29T15:06:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701695</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10701695</localId>
+            
+    <receivedAt>2026-11-29T18:14:00.000</receivedAt>
+            
+    <firstName>Diego</firstName>
+            
+    <lastName>Hassan</lastName>
+            
+    <dateOfBirth>1996-04-01</dateOfBirth>
+            
+    <email>dhassan@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001580</person>
+            
+    <lastEventAt>2026-11-29T18:20:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701808</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10701808</localId>
+            
+    <receivedAt>2026-11-30T02:19:00.000</receivedAt>
+            
+    <firstName>Rosa</firstName>
+            
+    <lastName>Ahmed</lastName>
+            
+    <dateOfBirth>2002-08-13</dateOfBirth>
+            
+    <email>rahmed@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001728</person>
+            
+    <lastEventAt>2026-11-30T02:25:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10701921</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10701921</localId>
+            
+    <receivedAt>2026-11-30T05:33:00.000</receivedAt>
+            
+    <firstName>Keiko</firstName>
+            
+    <lastName>Quinn</lastName>
+            
+    <dateOfBirth>1984-10-19</dateOfBirth>
+            
+    <email>kquinn@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001802</person>
+            
+    <lastEventAt>2026-11-30T05:39:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10702034</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10702034</localId>
+            
+    <receivedAt>2026-11-30T08:47:00.000</receivedAt>
+            
+    <firstName>Bruno</firstName>
+            
+    <lastName>Leclerc</lastName>
+            
+    <dateOfBirth>1997-11-22</dateOfBirth>
+            
+    <email>bleclerc@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>FACULTY</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001839</person>
+            
+    <lastEventAt>2026-11-30T08:53:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10702147</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>10702147</localId>
+            
+    <receivedAt>2026-11-30T13:38:00.000</receivedAt>
+            
+    <firstName>Omar</firstName>
+            
+    <lastName>Kowalski</lastName>
+            
+    <dateOfBirth>2001-01-01</dateOfBirth>
+            
+    <email>okowalsk@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>STUDENT_EMP</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001913</person>
+            
+    <lastEventAt>2026-11-30T13:44:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10702260</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>10702260</localId>
+            
+    <receivedAt>2026-11-30T15:15:00.000</receivedAt>
+            
+    <firstName>Siobhan</firstName>
+            
+    <lastName>Santos</lastName>
+            
+    <dateOfBirth>1991-02-04</dateOfBirth>
+            
+    <email>ssantos@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001950</person>
+            
+    <lastEventAt>2026-11-30T15:21:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|10712455</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>10712455</localId>
+            
+    <receivedAt>2026-12-02T17:00:00.000</receivedAt>
+            
+    <firstName>Ines</firstName>
+            
+    <lastName>Barros</lastName>
+            
+    <dateOfBirth>1984-01-09</dateOfBirth>
+            
+    <email>ibarros@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Potential match</outcome>
+            
+    <matchScore>76</matchScore>
+            
+    <matchedRule>R4 DOB + email</matchedRule>
+            
+    <lastEventAt>2026-12-02T17:00:00.000</lastEventAt>
+            
+    <nextAction>Campus steward decision</nextAction>
+            
+    <waitingOn>AMH steward</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|AFF-00015</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>AFF-00015</localId>
+            
+    <receivedAt>2026-11-26T15:52:00.000</receivedAt>
+            
+    <firstName>Thomas</firstName>
+            
+    <lastName>Whitaker</lastName>
+            
+    <dateOfBirth>1949-08-19</dateOfBirth>
+            
+    <email>twhitake@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>EMERITUS</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000248</person>
+            
+    <lastEventAt>2026-11-26T15:58:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>HR_DIRECT|AFF-00027</sourceRecordId>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>AFF-00027</localId>
+            
+    <receivedAt>2023-01-01T09:00:00.000</receivedAt>
+            
+    <firstName>Marcus</firstName>
+            
+    <lastName>Johnson</lastName>
+            
+    <dateOfBirth>1963-12-02</dateOfBirth>
+            
+    <email>mjohnson@uml.edu</email>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>RETIREE</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>98</matchScore>
+            
+    <matchedRule>R2 Same national ID hash</matchedRule>
+            
+    <person>UM10000433</person>
+            
+    <lastEventAt>2023-01-01T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>PAGEUP|PU-77120</sourceRecordId>
+            
+    <sourceSystem>PAGEUP</sourceSystem>
+            
+    <campus>UMP</campus>
+            
+    <localId>PU-77120</localId>
+            
+    <receivedAt>2026-12-02T15:10:00.000</receivedAt>
+            
+    <firstName>Chris</firstName>
+            
+    <lastName>Alvarez</lastName>
+            
+    <email>calvarez@outlook.com</email>
+            
+    <postalCode>02111</postalCode>
+            
+    <affiliationHint>STAFF</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Validation failed</outcome>
+            
+    <matchedRule>Q01 Missing date of birth</matchedRule>
+            
+    <lastEventAt>2026-12-02T15:10:00.000</lastEventAt>
+            
+    <nextAction>Source correction</nextAction>
+            
+    <waitingOn>PageUp / UMass HR</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbcEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbcEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Bertha</firstName>
+            
+    <lastName>Boxer</lastName>
+            
+    <email>bertha@fcof.net</email>
+            
+    <phone>+18506444200</phone>
+            
+    <postalCode>32306</postalCode>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-04bdffbc0d</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbdEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbdEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Phyllis</firstName>
+            
+    <lastName>Cotton</lastName>
+            
+    <email>pcotton@abbottins.net</email>
+            
+    <phone>+17037571000</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-9ef60c7329</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbeEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbeEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Jeff</firstName>
+            
+    <lastName>Glimpse</lastName>
+            
+    <email>jeffg@jackson.com</email>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-be20e1a2d2</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbfEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbfEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Mike</firstName>
+            
+    <lastName>Braund</lastName>
+            
+    <email>likeb@metro.com</email>
+            
+    <phone>+14103812334</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-d0d1ada3e6</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbgEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbgEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Patricia</firstName>
+            
+    <lastName>Feager</lastName>
+            
+    <email>patricia_feager@is.com</email>
+            
+    <phone>+13367771970</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-42779687a2</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbhEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbhEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Brenda</firstName>
+            
+    <lastName>Mcclure</lastName>
+            
+    <email>brenda@cardinal.net</email>
+            
+    <phone>+18472625000</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-96ee4171a0</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbiEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbiEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Violet</firstName>
+            
+    <lastName>Maccleod</lastName>
+            
+    <email>violetm@emersontransport.com</email>
+            
+    <phone>+17703952370</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-80fbb080bd</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbjEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbjEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Kathy</firstName>
+            
+    <lastName>Snyder</lastName>
+            
+    <email>ksynder@tnr.net</email>
+            
+    <phone>+18602730123</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-5badc0fc45</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbkEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbkEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Tom</firstName>
+            
+    <lastName>James</lastName>
+            
+    <email>tom.james@delphi.chemicals.com</email>
+            
+    <phone>+19523463500</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-6e35c70aaf</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cblEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cblEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Shelly</firstName>
+            
+    <lastName>Brownell</lastName>
+            
+    <email>shellyb@westerntelecom.com</email>
+            
+    <phone>+14083269000</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-005d871fe1</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbmEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbmEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Pamela</firstName>
+            
+    <lastName>Owenby</lastName>
+            
+    <email>pam_owenby@hendricksontrading.com</email>
+            
+    <phone>+15703261571</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-48e706214b</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbnEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbnEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Norm</firstName>
+            
+    <lastName>May</lastName>
+            
+    <email>norm_may@greenwich.net</email>
+            
+    <phone>+14192893555</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-040fa3c0cf</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cboEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cboEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Pat</firstName>
+            
+    <lastName>Stumuller</lastName>
+            
+    <email>pat@pyramid.net</email>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-c97e749a74</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>FR</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbpEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbpEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Andy</firstName>
+            
+    <lastName>Young</lastName>
+            
+    <email>a_young@dickenson.com</email>
+            
+    <phone>+16202416200</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-fad29c40f0</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbqEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbqEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Kristen</firstName>
+            
+    <lastName>Akin</lastName>
+            
+    <email>kakin@athenahome.com</email>
+            
+    <phone>+14343693100</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-3c5cc97baf</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbrEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbrEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>David</firstName>
+            
+    <lastName>Monaco</lastName>
+            
+    <email>david@blues.com</email>
+            
+    <phone>+10334521299</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-5436efcad9</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbsEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbsEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Carolyn</firstName>
+            
+    <lastName>Crenshaw</lastName>
+            
+    <email>carolync@aceis.com</email>
+            
+    <phone>+12516792200</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-cb84ad5823</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbtEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbtEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Bill</firstName>
+            
+    <lastName>Dadio Jr</lastName>
+            
+    <email>bill_dadio@zenith.com</email>
+            
+    <phone>+16144315000</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-e9cecfbd75</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbuEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbuEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Jack</firstName>
+            
+    <lastName>Rogers</lastName>
+            
+    <email>jrogers@btca.com</email>
+            
+    <phone>+13362227000</phone>
+            
+    <postalCode>27215</postalCode>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-49dddfa4e6</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbvEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbvEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Eugena</firstName>
+            
+    <lastName>Luce</lastName>
+            
+    <email>eluce@pacificretail.com</email>
+            
+    <phone>+17812706500</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-348ec80235</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5cbwEAA</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5cbwEAA</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Sandra</firstName>
+            
+    <lastName>Eberhard</lastName>
+            
+    <email>sandra_e@highland.net</email>
+            
+    <phone>+16264400700</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-89fa87842d</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|00Qbm00000p5mZhEAI</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <localId>00Qbm00000p5mZhEAI</localId>
+            
+    <receivedAt>2026-12-03T18:09:58.000</receivedAt>
+            
+    <firstName>Betty</firstName>
+            
+    <lastName>Bair</lastName>
+            
+    <email>bblair@abankingco.com</email>
+            
+    <phone>+16102659100</phone>
+            
+    <affiliationHint>APPLICANT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-b92bd8ceee</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SALESFORCE|SF-0063Q00000Zk9</sourceRecordId>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>SF-0063Q00000Zk9</localId>
+            
+    <receivedAt>2026-11-30T16:20:00.000</receivedAt>
+            
+    <firstName>Sofia</firstName>
+            
+    <lastName>Marquez</lastName>
+            
+    <dateOfBirth>2008-01-14</dateOfBirth>
+            
+    <email>sofia.marquez08@gmail.com</email>
+            
+    <postalCode>78704</postalCode>
+            
+    <affiliationHint>ADMITTED</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10000322</person>
+            
+    <lastEventAt>2026-11-30T16:20:00.000</lastEventAt>
+            
+    <nextAction>Wait for IAM acknowledgement</nextAction>
+            
+    <waitingOn>Oracle IAM</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|01456782</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>01456782</localId>
+            
+    <receivedAt>2026-12-01T13:22:00.000</receivedAt>
+            
+    <firstName>Elena</firstName>
+            
+    <lastName>Petrova</lastName>
+            
+    <dateOfBirth>2000-05-17</dateOfBirth>
+            
+    <email>elena_petrova@student.uml.edu</email>
+            
+    <phone>+19785550123</phone>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-08515b63d9</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|01477001</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>LOW</campus>
+            
+    <localId>01477001</localId>
+            
+    <receivedAt>2026-12-02T14:15:00.000</receivedAt>
+            
+    <firstName>Olivia</firstName>
+            
+    <lastName>O'Brien</lastName>
+            
+    <dateOfBirth>2007-02-11</dateOfBirth>
+            
+    <email>olivia_obrien@student.uml.edu</email>
+            
+    <phone>+19785550188</phone>
+            
+    <postalCode>01854</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-eb79f61489</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|02455999</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>DAR</campus>
+            
+    <localId>02455999</localId>
+            
+    <receivedAt>2026-12-02T09:30:00.000</receivedAt>
+            
+    <firstName>Mateo</firstName>
+            
+    <lastName>Alvarez</lastName>
+            
+    <dateOfBirth>2006-09-21</dateOfBirth>
+            
+    <email>malvarez2@umassd.edu</email>
+            
+    <phone>+15085550164</phone>
+            
+    <postalCode>02747</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-c3267b25a3</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|02988411</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>02988411</localId>
+            
+    <receivedAt>2026-12-01T11:05:00.000</receivedAt>
+            
+    <firstName>Wei</firstName>
+            
+    <lastName>Zhang</lastName>
+            
+    <dateOfBirth>1998-06-02</dateOfBirth>
+            
+    <email>wei.zhang001@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-c7da153f5d</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|02988470</sourceRecordId>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campus>BOS</campus>
+            
+    <localId>02988470</localId>
+            
+    <receivedAt>2026-12-03T09:18:00.000</receivedAt>
+            
+    <firstName>Hannah</firstName>
+            
+    <lastName>Lindqvist</lastName>
+            
+    <dateOfBirth>1990-10-10</dateOfBirth>
+            
+    <email>h.lindqvist001@umb.edu</email>
+            
+    <phone>+16175550157</phone>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-15cf469011</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|33102845</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>33102845</localId>
+            
+    <receivedAt>2026-12-01T10:40:00.000</receivedAt>
+            
+    <firstName>Danny</firstName>
+            
+    <lastName>Reyes</lastName>
+            
+    <dateOfBirth>2004-11-03</dateOfBirth>
+            
+    <email>dreyes@umass.edu</email>
+            
+    <phone>+14135550177</phone>
+            
+    <postalCode>01002</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-9cc2f78064</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|33377410</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>33377410</localId>
+            
+    <receivedAt>2026-12-02T15:40:00.000</receivedAt>
+            
+    <firstName>Sofia</firstName>
+            
+    <lastName>Marquez</lastName>
+            
+    <dateOfBirth>2008-01-14</dateOfBirth>
+            
+    <email>smarquez@umass.edu</email>
+            
+    <phone>+14135550105</phone>
+            
+    <postalCode>01060</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-be06c132b0</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|34877120</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>34877120</localId>
+            
+    <receivedAt>2026-12-01T09:12:00.000</receivedAt>
+            
+    <firstName>Noah</firstName>
+            
+    <lastName>Fitzgerald</lastName>
+            
+    <dateOfBirth>2007-03-15</dateOfBirth>
+            
+    <email>nfitzgerald@umass.edu</email>
+            
+    <phone>+14135550142</phone>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-e2a6895b6c</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|34877190</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>34877190</localId>
+            
+    <receivedAt>2026-12-02T10:02:00.000</receivedAt>
+            
+    <firstName>Priya</firstName>
+            
+    <lastName>Natarajan</lastName>
+            
+    <dateOfBirth>1988-02-27</dateOfBirth>
+            
+    <email>pnataraj@umass.edu</email>
+            
+    <phone>+14135550110</phone>
+            
+    <postalCode>01002</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-2db8eb6a61</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|34877222</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>34877222</localId>
+            
+    <receivedAt>2026-12-03T08:05:00.000</receivedAt>
+            
+    <firstName>Kwame</firstName>
+            
+    <lastName>Mensah</lastName>
+            
+    <dateOfBirth>2005-12-30</dateOfBirth>
+            
+    <email>kmensah@umass.edu</email>
+            
+    <phone>+14135550133</phone>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-262da2db0e</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SIS|C0091234</sourceRecordId>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campus>CHAN</campus>
+            
+    <localId>C0091234</localId>
+            
+    <receivedAt>2026-12-02T08:47:00.000</receivedAt>
+            
+    <firstName>Aisha</firstName>
+            
+    <lastName>Bello</lastName>
+            
+    <dateOfBirth>1999-06-30</dateOfBirth>
+            
+    <email>aisha.bello@umassmed.edu</email>
+            
+    <phone>+15085550199</phone>
+            
+    <postalCode>01655</postalCode>
+            
+    <affiliationHint>PROF_STUDENT</affiliationHint>
+            
+    <stage>Matching</stage>
+            
+    <outcome>Pending</outcome>
+            
+    <person>SRC-975cd25982</person>
+            
+    <lastEventAt>2026-12-03T23:58:49.000</lastEventAt>
+            
+    <nextAction>Match and merge decides: auto-merge</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|33874120</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>33874120</localId>
+            
+    <receivedAt>2019-09-03T09:00:00.000</receivedAt>
+            
+    <firstName>Maya</firstName>
+            
+    <lastName>Okafor</lastName>
+            
+    <dateOfBirth>1997-04-12</dateOfBirth>
+            
+    <email>mokafor@umb.edu</email>
+            
+    <postalCode>02125</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>98</matchScore>
+            
+    <matchedRule>R2 Same national ID hash</matchedRule>
+            
+    <person>UM10000137</person>
+            
+    <lastEventAt>2019-09-03T09:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|34410987</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>34410987</localId>
+            
+    <receivedAt>2026-11-26T09:24:00.000</receivedAt>
+            
+    <firstName>Daniel</firstName>
+            
+    <lastName>Reyes</lastName>
+            
+    <dateOfBirth>2004-11-03</dateOfBirth>
+            
+    <email>dreyes@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000174</person>
+            
+    <lastEventAt>2026-11-26T09:30:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|34488120</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>34488120</localId>
+            
+    <receivedAt>2026-12-03T07:55:00.000</receivedAt>
+            
+    <firstName>Lucia</firstName>
+            
+    <lastName>Delgado</lastName>
+            
+    <dateOfBirth>2007-08-30</dateOfBirth>
+            
+    <email>delgado.family@gmail.com</email>
+            
+    <postalCode>01060</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Exception</stage>
+            
+    <outcome>Potential match</outcome>
+            
+    <matchScore>62</matchScore>
+            
+    <matchedRule>R5 Same email</matchedRule>
+            
+    <lastEventAt>2026-12-03T07:55:00.000</lastEventAt>
+            
+    <nextAction>Campus steward decision</nextAction>
+            
+    <waitingOn>Amherst steward</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|34501766</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>34501766</localId>
+            
+    <receivedAt>2026-12-01T12:30:00.000</receivedAt>
+            
+    <firstName>Kevin</firstName>
+            
+    <lastName>Brennan</lastName>
+            
+    <dateOfBirth>2006-03-08</dateOfBirth>
+            
+    <email>kbrennan@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>New identity</outcome>
+            
+    <matchScore>0</matchScore>
+            
+    <matchedRule>No candidate above 75</matchedRule>
+            
+    <person>UM10099991</person>
+            
+    <lastEventAt>2026-12-01T12:30:00.000</lastEventAt>
+            
+    <nextAction>Re-publish after NetID fix</nextAction>
+            
+    <waitingOn>Oracle IAM</waitingOn>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40007919</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40007919</localId>
+            
+    <receivedAt>2026-11-27T08:02:00.000</receivedAt>
+            
+    <firstName>Olivia</firstName>
+            
+    <lastName>Sullivan</lastName>
+            
+    <dateOfBirth>2001-01-01</dateOfBirth>
+            
+    <email>osulliva@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000581</person>
+            
+    <lastEventAt>2026-11-27T08:08:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40047514</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40047514</localId>
+            
+    <receivedAt>2026-11-28T01:49:00.000</receivedAt>
+            
+    <firstName>Isabella</firstName>
+            
+    <lastName>Rossi</lastName>
+            
+    <dateOfBirth>2003-09-25</dateOfBirth>
+            
+    <email>irossi@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000877</person>
+            
+    <lastEventAt>2026-11-28T01:55:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40063352</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40063352</localId>
+            
+    <receivedAt>2026-11-28T05:03:00.000</receivedAt>
+            
+    <firstName>Zoe</firstName>
+            
+    <lastName>Barros</lastName>
+            
+    <dateOfBirth>2005-11-04</dateOfBirth>
+            
+    <email>zbarros@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10000951</person>
+            
+    <lastEventAt>2026-11-28T05:09:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40102947</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40102947</localId>
+            
+    <receivedAt>2026-11-28T21:13:00.000</receivedAt>
+            
+    <firstName>Layla</firstName>
+            
+    <lastName>Costa</lastName>
+            
+    <dateOfBirth>2001-07-01</dateOfBirth>
+            
+    <email>lcosta@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001247</person>
+            
+    <lastEventAt>2026-11-28T21:19:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40118785</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40118785</localId>
+            
+    <receivedAt>2026-11-29T00:27:00.000</receivedAt>
+            
+    <firstName>Amara</firstName>
+            
+    <lastName>Lopes</lastName>
+            
+    <dateOfBirth>2003-09-07</dateOfBirth>
+            
+    <email>alopes@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001321</person>
+            
+    <lastEventAt>2026-11-29T00:33:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40158380</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40158380</localId>
+            
+    <receivedAt>2026-11-29T19:51:00.000</receivedAt>
+            
+    <firstName>Ines</firstName>
+            
+    <lastName>Cormier</lastName>
+            
+    <dateOfBirth>2005-05-04</dateOfBirth>
+            
+    <email>icormier@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001617</person>
+            
+    <lastEventAt>2026-11-29T19:57:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40174218</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40174218</localId>
+            
+    <receivedAt>2026-11-29T23:05:00.000</receivedAt>
+            
+    <firstName>Anh</firstName>
+            
+    <lastName>Brooks</lastName>
+            
+    <dateOfBirth>2001-07-10</dateOfBirth>
+            
+    <email>abrooks@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>UGRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001691</person>
+            
+    <lastEventAt>2026-11-29T23:11:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+      
+  <SourceRecord>
+            
+    <sourceRecordId>SPIRE|40213813</sourceRecordId>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campus>AMH</campus>
+            
+    <localId>40213813</localId>
+            
+    <receivedAt>2026-11-30T16:52:00.000</receivedAt>
+            
+    <firstName>Rafael</firstName>
+            
+    <lastName>Park</lastName>
+            
+    <dateOfBirth>2003-03-07</dateOfBirth>
+            
+    <email>rpark@umass.edu</email>
+            
+    <postalCode>01003</postalCode>
+            
+    <affiliationHint>GRAD</affiliationHint>
+            
+    <stage>Published</stage>
+            
+    <outcome>Auto-matched</outcome>
+            
+    <matchScore>100</matchScore>
+            
+    <matchedRule>R1 Same source key</matchedRule>
+            
+    <person>UM10001987</person>
+            
+    <lastEventAt>2026-11-30T16:58:00.000</lastEventAt>
+            
+    <nextAction>None</nextAction>
+            
+    <country>US</country>
+        
+  </SourceRecord>
+  
+</root>

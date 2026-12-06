@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<head>
+      
+  <creator>Uadmin</creator>
+      
+  <uuid>FBF6DF50-EF6D-11F1-8B49-00D8990089E3</uuid>
+      
+  <reference>HigherEdLanding</reference>
+      
+  <owner>Badministrator</owner>
+      
+  <schema>
+            
+    <module>ebx-root-1.0</module>
+            
+    <publicationName>HigherEdLanding</publicationName>
+        
+  </schema>
+      
+  <documentation>
+            
+    <localizedDocumentations>
+                  
+      <locale>en_US</locale>
+                  
+      <label>Higher Ed People 360 - Landing</label>
+                  
+      <description>Raw records exactly as received from each source, with load metadata.</description>
+              
+    </localizedDocumentations>
+            
+    <localizedDocumentations>
+                  
+      <locale>fr_FR</locale>
+              
+    </localizedDocumentations>
+            
+    <localizedDocumentations>
+                  
+      <locale>it_IT</locale>
+              
+    </localizedDocumentations>
+        
+  </documentation>
+      
+  <activated>true</activated>
+      
+  <lastUser>Uadmin</lastUser>
+  
+</head>

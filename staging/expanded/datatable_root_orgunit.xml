@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CHEM</orgUnitId>
+            
+    <name>Department of Chemistry</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-CNS</parentUnit>
+            
+    <hrDeptId>A20310</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CICS</orgUnitId>
+            
+    <name>Manning College of Information and Computer Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A10100</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CNS</orgUnitId>
+            
+    <name>College of Natural Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A20000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ISB</orgUnitId>
+            
+    <name>Isenberg School of Management</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A30000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-IT</orgUnitId>
+            
+    <name>Information Technology</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A90500</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-LIB</orgUnitId>
+            
+    <name>UMass Amherst Libraries</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A90100</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ROOT</orgUnitId>
+            
+    <name>UMass Amherst</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>A00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-BIO</orgUnitId>
+            
+    <name>Department of Biology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CSM</parentUnit>
+            
+    <hrDeptId>B20110</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CLA</orgUnitId>
+            
+    <name>College of Liberal Arts</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-ROOT</parentUnit>
+            
+    <hrDeptId>B10000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CM</orgUnitId>
+            
+    <name>College of Management</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-ROOT</parentUnit>
+            
+    <hrDeptId>B40000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CSM</orgUnitId>
+            
+    <name>College of Science and Mathematics</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-ROOT</parentUnit>
+            
+    <hrDeptId>B20000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-NUR</orgUnitId>
+            
+    <name>Manning College of Nursing and Health Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-ROOT</parentUnit>
+            
+    <hrDeptId>B30000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-ROOT</orgUnitId>
+            
+    <name>UMass Boston</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>B00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-GSBS</orgUnitId>
+            
+    <name>Morningside Graduate School of Biomedical Sciences</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-ROOT</parentUnit>
+            
+    <hrDeptId>C20000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-ROOT</orgUnitId>
+            
+    <name>UMass Chan Medical School</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>C00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-RTI</orgUnitId>
+            
+    <name>RNA Therapeutics Institute</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-SOM</parentUnit>
+            
+    <hrDeptId>C10900</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-SOM</orgUnitId>
+            
+    <name>T.H. Chan School of Medicine</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-ROOT</parentUnit>
+            
+    <hrDeptId>C10000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-TSN</orgUnitId>
+            
+    <name>Tan Chingfen Graduate School of Nursing</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-ROOT</parentUnit>
+            
+    <hrDeptId>C30000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-CCB</orgUnitId>
+            
+    <name>Charlton College of Business</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-ROOT</parentUnit>
+            
+    <hrDeptId>D20000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-COE</orgUnitId>
+            
+    <name>College of Engineering</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-ROOT</parentUnit>
+            
+    <hrDeptId>D10000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-ECE</orgUnitId>
+            
+    <name>Department of Electrical and Computer Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-COE</parentUnit>
+            
+    <hrDeptId>D10210</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-ROOT</orgUnitId>
+            
+    <name>UMass Dartmouth</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>D00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-SMAST</orgUnitId>
+            
+    <name>School for Marine Science and Technology</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-ROOT</parentUnit>
+            
+    <hrDeptId>D30000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LAW-ROOT</orgUnitId>
+            
+    <name>UMass School of Law</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>LAW</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>L00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LAW-SOL</orgUnitId>
+            
+    <name>UMass School of Law</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>LAW</campus>
+            
+    <parentUnit>LAW-ROOT</parentUnit>
+            
+    <hrDeptId>W10000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-CS</orgUnitId>
+            
+    <name>Miner School of Computer and Information Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-KCS</parentUnit>
+            
+    <hrDeptId>L10300</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-FCE</orgUnitId>
+            
+    <name>Francis College of Engineering</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ROOT</parentUnit>
+            
+    <hrDeptId>L20000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-KCS</orgUnitId>
+            
+    <name>Kennedy College of Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ROOT</parentUnit>
+            
+    <hrDeptId>L10000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-MSB</orgUnitId>
+            
+    <name>Manning School of Business</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ROOT</parentUnit>
+            
+    <hrDeptId>L40000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-ROOT</orgUnitId>
+            
+    <name>UMass Lowell</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>L00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-ZCH</orgUnitId>
+            
+    <name>Zuckerberg College of Health Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ROOT</parentUnit>
+            
+    <hrDeptId>L30000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>SYSTEM</orgUnitId>
+            
+    <name>UMass System (sample tenant)</name>
+            
+    <unitType>University system</unitType>
+            
+    <campus>UMP</campus>
+            
+    <hrDeptId>S00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-HR</orgUnitId>
+            
+    <name>University Human Resources</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>P20000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-OIR</orgUnitId>
+            
+    <name>Office of Institutional Research</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>P30000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-ROOT</orgUnitId>
+            
+    <name>UMass President's Office</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>U00000</hrDeptId>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-UITS</orgUnitId>
+            
+    <name>University Information Technology Services</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>P10000</hrDeptId>
+        
+  </OrgUnit>
+  
+</root>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <assistanceFunctions>
+            
+    <id>8</id>
+            
+    <tablePath>/root/ReconciliationCase</tablePath>
+            
+    <localizedLabelAndDescription>
+                  
+      <localizedDocumentations>
+                        
+        <locale>en_US</locale>
+                        
+        <label>Recommend a decision and draft the resolution note</label>
+                        
+        <description>Reads the case type, reason, match score and evidence, recommends one resolution (merge, link, keep separate, correct at source, reject) and drafts the steward's resolution note. The steward reviews before submitting.</description>
+                    
+      </localizedDocumentations>
+              
+    </localizedLabelAndDescription>
+            
+    <enabled>true</enabled>
+            
+    <LLM>3</LLM>
+            
+    <inputFields>
+                  
+      <field>/root/ReconciliationCase/caseType</field>
+                  
+      <alias>caseType</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/ReconciliationCase/reasonCode</field>
+                  
+      <alias>reason</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/ReconciliationCase/matchScore</field>
+                  
+      <alias>matchScore</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/ReconciliationCase/evidence</field>
+                  
+      <alias>evidence</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/ReconciliationCase/owningCampus</field>
+                  
+      <alias>owningCampus</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/ReconciliationCase/tier</field>
+                  
+      <alias>tier</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/ReconciliationCase/priority</field>
+                  
+      <alias>priority</alias>
+              
+    </inputFields>
+            
+    <outputFields>
+                  
+      <field>/root/ReconciliationCase/resolutionNote</field>
+              
+    </outputFields>
+            
+    <prompt>You assist an identity data steward at a multi-campus university. From the case facts, recommend exactly one resolution from: Merged, Linked to existing, New identity created, Kept separate, Corrected at source, Rejected. Then write a resolution note of at most 90 words with three parts: Decision (the resolution), Why (the evidence that supports it, citing the match score and reason), Impact (which campus and downstream systems are affected, and whether the case must be escalated to the enterprise tier because another campus is involved). Use plain business language. Never invent names, IDs, dates or scores that are not in the facts. If the evidence is insufficient, recommend Kept separate and say what evidence is missing.</prompt>
+            
+    <advanced_configuration>
+                  
+      <temperature>0.2</temperature>
+              
+    </advanced_configuration>
+        
+  </assistanceFunctions>
+      
+  <assistanceFunctions>
+            
+    <id>9</id>
+            
+    <tablePath>/root/Person</tablePath>
+            
+    <localizedLabelAndDescription>
+                  
+      <localizedDocumentations>
+                        
+        <locale>en_US</locale>
+                        
+        <label>Summarize this person's journey for stewards</label>
+                        
+        <description>Writes a short steward note: who this person is across campuses and roles, their lifecycle stage, match status and anything a steward should watch. Excludes date of birth, email and phone.</description>
+                    
+      </localizedDocumentations>
+              
+    </localizedLabelAndDescription>
+            
+    <enabled>true</enabled>
+            
+    <LLM>3</LLM>
+            
+    <inputFields>
+                  
+      <field>/root/Person/legalFirstName</field>
+                  
+      <alias>firstName</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/legalLastName</field>
+                  
+      <alias>lastName</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/lifecycleStage</field>
+                  
+      <alias>lifecycleStage</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/primaryCampus</field>
+                  
+      <alias>primaryCampus</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/primaryAffiliation</field>
+                  
+      <alias>primaryRole</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/personStatus</field>
+                  
+      <alias>status</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/ferpaDirectoryBlock</field>
+                  
+      <alias>ferpaBlock</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/advancement/alumniStatus</field>
+                  
+      <alias>alumniStatus</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/advancement/classYear</field>
+                  
+      <alias>classYear</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/stewardship/sourceRecordCount</field>
+                  
+      <alias>sourceRecords</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/stewardship/openCaseCount</field>
+                  
+      <alias>openCases</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Person/stewardship/matchStatus</field>
+                  
+      <alias>matchStatus</alias>
+              
+    </inputFields>
+            
+    <outputFields>
+                  
+      <field>/root/Person/stewardship/stewardNote</field>
+              
+    </outputFields>
+            
+    <prompt>You assist an identity data steward at a multi-campus university. Write a steward note of at most 70 words about this enterprise person record: their current lifecycle stage and primary role and campus, their alumni status and class year if any, how many source records feed the golden record, and the match status. End with one line starting 'Watch:' naming the single most useful thing for a steward to check (for example open cases, a FERPA directory block, a deceased flag, or several active roles). Do not include or guess personal contact details, dates of birth or identifiers that are not in the facts.</prompt>
+            
+    <advanced_configuration>
+                  
+      <temperature>0.3</temperature>
+              
+    </advanced_configuration>
+        
+  </assistanceFunctions>
+      
+  <assistanceFunctions>
+            
+    <id>10</id>
+            
+    <tablePath>/root/SourceRecord</tablePath>
+            
+    <localizedLabelAndDescription>
+                  
+      <localizedDocumentations>
+                        
+        <locale>en_US</locale>
+                        
+        <label>Explain where this record is and the next action</label>
+                        
+        <description>Answers the campus questions for one incoming record: where it is, why, and who needs to act. Fills Next action.</description>
+                    
+      </localizedDocumentations>
+              
+    </localizedLabelAndDescription>
+            
+    <enabled>true</enabled>
+            
+    <LLM>3</LLM>
+            
+    <inputFields>
+                  
+      <field>/root/SourceRecord/sourceSystem</field>
+                  
+      <alias>sourceSystem</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/SourceRecord/campus</field>
+                  
+      <alias>campus</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/SourceRecord/stage</field>
+                  
+      <alias>stage</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/SourceRecord/outcome</field>
+                  
+      <alias>outcome</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/SourceRecord/matchScore</field>
+                  
+      <alias>matchScore</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/SourceRecord/matchedRule</field>
+                  
+      <alias>matchedRule</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/SourceRecord/waitingOn</field>
+                  
+      <alias>waitingOn</alias>
+              
+    </inputFields>
+            
+    <outputFields>
+                  
+      <field>/root/SourceRecord/nextAction</field>
+              
+    </outputFields>
+            
+    <prompt>A campus sent a person record to the enterprise identity hub. From its processing stage, outcome, match score, matched rule and who it is waiting on, write one sentence of at most 30 words for the campus: where the record is now, why, and the next action with who must take it. Use plain business language, no system jargon, and do not invent facts.</prompt>
+            
+    <advanced_configuration>
+                  
+      <temperature>0.2</temperature>
+              
+    </advanced_configuration>
+        
+  </assistanceFunctions>
+  
+</root>

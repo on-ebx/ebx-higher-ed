@@ -1,0 +1,7 @@
+target/
+dist/
+*.class
+.DS_Store
+__pycache__/
+# Staging archives are committed; scratch exports are not.
+staging/tmp/

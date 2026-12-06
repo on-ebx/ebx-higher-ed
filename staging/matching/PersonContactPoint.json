@@ -1,0 +1,340 @@
+{
+ "matchingPolicies": [
+  {
+   "active": true,
+   "decisionTree": {
+    "falseNode": {
+     "falseNode": null,
+     "fields": [],
+     "function": null,
+     "name": "Not Match",
+     "params": [],
+     "trueNode": null
+    },
+    "fields": [
+     {
+      "algorithm": "ebx-addon-mame@exact",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/channel",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "minimumScore",
+        "value": "100"
+       }
+      ]
+     },
+     {
+      "algorithm": "ebx-addon-mame@exact",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/contactValue",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "minimumScore",
+        "value": "100"
+       }
+      ]
+     }
+    ],
+    "function": "All fields match",
+    "name": "Same channel and same value?",
+    "params": [],
+    "trueNode": {
+     "falseNode": null,
+     "fields": [],
+     "function": null,
+     "name": "Match",
+     "params": [],
+     "trueNode": null
+    }
+   },
+   "executePurge": "MANUAL",
+   "fields": [
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/channel",
+     "label": "Channel",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 1
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/contactValue",
+     "label": "Contact value",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 3
+    }
+   ],
+   "matchAgainstMergedRecords": false,
+   "matchingOnCreation": 0,
+   "matchingOnUpdate": 0,
+   "mergePolicyCode": "HigherEdContactSurvivorship",
+   "processCode": "HigherEdContactDedup",
+   "showMatchType": false,
+   "workflowOnCreate": null,
+   "workflowOnUpdate": null
+  }
+ ],
+ "mergePolicies": [
+  {
+   "applyPermission": false,
+   "autoCreateNewGoldenSource": null,
+   "code": "HigherEdContactSurvivorship",
+   "defaultFieldMergeFunctionChain": [
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "most frequent"
+    },
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "longest"
+    }
+   ],
+   "mode": "DISABLED",
+   "pkFieldMergeFunction": null,
+   "recordSelectionFunctionChain": [
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "mame.addon.reference.data.recordSelectionPolicy.wasGolden.label"
+    },
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "mame.addon.reference.data.recordSelectionPolicy.mostCompleted.label"
+    },
+    {
+     "constantValue": null,
+     "dateFieldPath": "System date",
+     "function": "mame.addon.reference.data.recordSelectionPolicy.lastUpdate.label"
+    }
+   ],
+   "relatedTables": [],
+   "survivors": [
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/verified",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/optedOut",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/isPrimary",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    }
+   ],
+   "useForManualMerge": true
+  }
+ ],
+ "table": "/root/PersonContactPoint",
+ "tableSettings": {
+  "afterModifyMergedRecords": "BOTH",
+  "defaultMatchingPolicy": "HigherEdContactDedup",
+  "hideMergedRecords": false,
+  "modifyMergedRecords": false,
+  "pauseMatching": false,
+  "viewMode": "HORIZONTAL"
+ },
+ "trustedSources": {
+  "fieldTrustedSources": [],
+  "sourceField": null,
+  "sources": [
+   {
+    "builtIn": false,
+    "code": "ADVANCE",
+    "description": "Advancement (alumni and donors)"
+   },
+   {
+    "builtIn": false,
+    "code": "BDL_STUDENT",
+    "description": "BDL Student (Boston, Dartmouth, Lowell)"
+   },
+   {
+    "builtIn": false,
+    "code": "CHAN_STUDENT",
+    "description": "UMass Chan student system"
+   },
+   {
+    "builtIn": false,
+    "code": "CRM",
+    "description": "CRM"
+   },
+   {
+    "builtIn": false,
+    "code": "DEMOCRM",
+    "description": "DEMOCRM"
+   },
+   {
+    "builtIn": true,
+    "code": "Data Steward decision",
+    "description": "Field that is superseded by Data Steward using the Supersede survivorship service is considered as coming from a source named Data Steward decision. During a merge process, the add-on will respect the trusted level of Data Steward decision to select the value to be survived in the golden record like any other sources"
+   },
+   {
+    "builtIn": false,
+    "code": "ECOM",
+    "description": "ECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "ECOM_CLIENTS_V5",
+    "description": "ECOM_CLIENTS_V5"
+   },
+   {
+    "builtIn": false,
+    "code": "ERP",
+    "description": "ERP"
+   },
+   {
+    "builtIn": false,
+    "code": "FIDELITE_MEMBRES_V5",
+    "description": "FIDELITE_MEMBRES_V5"
+   },
+   {
+    "builtIn": false,
+    "code": "HR_DIRECT",
+    "description": "Central HR (PeopleSoft HR Direct)"
+   },
+   {
+    "builtIn": false,
+    "code": "LOYALTY",
+    "description": "LOYALTY"
+   },
+   {
+    "builtIn": false,
+    "code": "MAGASINS_VENTES_V5",
+    "description": "MAGASINS_VENTES_V5"
+   },
+   {
+    "builtIn": false,
+    "code": "MDM",
+    "description": "MDM"
+   },
+   {
+    "builtIn": false,
+    "code": "PAGEUP",
+    "description": "Recruiting (PageUp)"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSONNES_SALESFORCE",
+    "description": "PERSONNES_SALESFORCE"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSONNES_SAP_SAMPLE",
+    "description": "PERSONNES_SAP_SAMPLE"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSVOLCRM",
+    "description": "PERSVOLCRM"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSVOLECOM",
+    "description": "PERSVOLECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSVOLERP",
+    "description": "PERSVOLERP"
+   },
+   {
+    "builtIn": false,
+    "code": "SALESFORCE",
+    "description": "SALESFORCE"
+   },
+   {
+    "builtIn": false,
+    "code": "SAP",
+    "description": "SAP"
+   },
+   {
+    "builtIn": false,
+    "code": "SPIRE",
+    "description": "Amherst student system (SPIRE)"
+   },
+   {
+    "builtIn": false,
+    "code": "STORES",
+    "description": "STORES"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KCRM",
+    "description": "VOL100KCRM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KECOM",
+    "description": "VOL100KECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KERP",
+    "description": "VOL100KERP"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KLOY",
+    "description": "VOL100KLOY"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL1MCRM",
+    "description": "VOL1MCRM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL1MECOM",
+    "description": "VOL1MECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL1MERP",
+    "description": "VOL1MERP"
+   }
+  ],
+  "tableTrustedSourceList": []
+ }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tablesIndex>
+      
+  <table filename="t_0002_v.xml" path="/search/association"/>
+      
+  <table filename="t_0001_v.xml" path="/search/searchStrategy"/>
+      
+  <table filename="t_0004_v.xml" path="/search/stopWords"/>
+      
+  <table filename="t_0003_v.xml" path="/search/stopWordsList"/>
+      
+  <table filename="t_0006_v.xml" path="/search/synonymsGroups"/>
+      
+  <table filename="t_0005_v.xml" path="/search/synonymsList"/>
+  
+</tablesIndex>

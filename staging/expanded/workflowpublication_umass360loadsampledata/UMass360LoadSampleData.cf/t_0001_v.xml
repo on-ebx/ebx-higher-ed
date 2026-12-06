@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <pnode x:card="15" x:creationTime="1a23de7ab2e" x:creator="Uadmin" x:lastTime="1a23de7aae9" x:lastUser="Uadmin" x:state="C" x:uuid="3D0FF4E0-EF64-11F1-8B49-00D8990089E3" x:version="2.0">
+    <idInProcess>-1</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Initial transition</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Transition initiale</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label>Transizione iniziale</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask xsi:nil="true"/>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a23de7ab38" x:creator="Uadmin" x:lastTime="1a23de7aae9" x:lastUser="Uadmin" x:state="C" x:uuid="3D117B80-EF64-11F1-8B49-00D8990089E3" x:version="2.0">
+    <idInProcess>0</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Load reference data and people</label>
+        <description>EBX Script umass360.loadReference (idempotent).</description>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>true</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask>
+      <bean>
+        <library xsi:nil="true"/>
+        <mode>script</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ScriptTaskExecuteScript</osdClass>
+        <scriptModePublicationName>umass360.loadReference</scriptModePublicationName>
+        <scriptModeParam x:emptyList="true"/>
+        <scriptModeOutputMappingParam x:emptyList="true"/>
+        <param x:nullList="true"/>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </scriptTask>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a23de7ab38" x:creator="Uadmin" x:lastTime="1a23de7aae9" x:lastUser="Uadmin" x:state="C" x:uuid="3D117B81-EF64-11F1-8B49-00D8990089E3" x:version="2.0">
+    <idInProcess>1</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Load journeys and reconciliation activity</label>
+        <description>EBX Script umass360.loadJourneys (idempotent).</description>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask>
+      <bean>
+        <library xsi:nil="true"/>
+        <mode>script</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ScriptTaskExecuteScript</osdClass>
+        <scriptModePublicationName>umass360.loadJourneys</scriptModePublicationName>
+        <scriptModeParam x:emptyList="true"/>
+        <scriptModeOutputMappingParam x:emptyList="true"/>
+        <param x:nullList="true"/>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </scriptTask>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+</x:table>

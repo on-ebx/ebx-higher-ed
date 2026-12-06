@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <BusinessObjectModels>
+            
+    <id>46</id>
+            
+    <name>PersonBO</name>
+            
+    <documentation>
+                  
+      <localizedDocumentations>
+                        
+        <locale>en_US</locale>
+                        
+        <label>Person (business object)</label>
+                        
+        <description>One human across campuses and roles: the Person record with its identifiers, addresses and contact points, matched and merged as one unit.</description>
+                    
+      </localizedDocumentations>
+              
+    </documentation>
+            
+    <mainTable>/root/Person</mainTable>
+        
+  </BusinessObjectModels>
+      
+  <Relationships>
+            
+    <id>54</id>
+            
+    <relationship>/root/Person/identifiers</relationship>
+        
+  </Relationships>
+      
+  <Relationships>
+            
+    <id>55</id>
+            
+    <relationship>/root/Person/addresses</relationship>
+        
+  </Relationships>
+      
+  <Relationships>
+            
+    <id>56</id>
+            
+    <relationship>/root/Person/contactPoints</relationship>
+        
+  </Relationships>
+      
+  <BOM_Relationship>
+            
+    <bom_fk>46</bom_fk>
+            
+    <relationship_fk>54</relationship_fk>
+        
+  </BOM_Relationship>
+      
+  <BOM_Relationship>
+            
+    <bom_fk>46</bom_fk>
+            
+    <relationship_fk>55</relationship_fk>
+        
+  </BOM_Relationship>
+      
+  <BOM_Relationship>
+            
+    <bom_fk>46</bom_fk>
+            
+    <relationship_fk>56</relationship_fk>
+        
+  </BOM_Relationship>
+  
+</root>

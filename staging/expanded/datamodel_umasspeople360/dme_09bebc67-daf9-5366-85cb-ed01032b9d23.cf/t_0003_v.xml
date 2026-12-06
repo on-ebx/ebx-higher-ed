@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <BOM_Relationship x:card="7" x:creationTime="1a23f77b8ec" x:creator="Uadmin" x:lastTime="1a23f77b8eb" x:lastUser="Uadmin" x:state="C" x:uuid="4828C2C0-EFA1-11F1-8B49-00D8990089E3" x:version="2.0">
+    <bom_fk>46</bom_fk>
+    <relationship_fk>54</relationship_fk>
+  </BOM_Relationship>
+  <BOM_Relationship x:card="7" x:creationTime="1a23f77b9c1" x:creator="Uadmin" x:lastTime="1a23f77b9c0" x:lastUser="Uadmin" x:state="C" x:uuid="48494310-EFA1-11F1-8B49-00D8990089E3" x:version="2.0">
+    <bom_fk>46</bom_fk>
+    <relationship_fk>55</relationship_fk>
+  </BOM_Relationship>
+  <BOM_Relationship x:card="7" x:creationTime="1a23f77bb18" x:creator="Uadmin" x:lastTime="1a23f77bb18" x:lastUser="Uadmin" x:state="C" x:uuid="487D9982-EFA1-11F1-8B49-00D8990089E3" x:version="2.0">
+    <bom_fk>46</bom_fk>
+    <relationship_fk>56</relationship_fk>
+  </BOM_Relationship>
+</x:table>

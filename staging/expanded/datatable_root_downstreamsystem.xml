@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <DownstreamSystem>
+            
+    <code>CAMPUS_DIR</code>
+            
+    <name>Campus directories</name>
+            
+    <systemType>Directory</systemType>
+            
+    <owner>Campus IT</owner>
+            
+    <deliveryChannel>Event</deliveryChannel>
+            
+    <active>true</active>
+            
+    <logo/>
+        
+  </DownstreamSystem>
+      
+  <DownstreamSystem>
+            
+    <code>LMS</code>
+            
+    <name>Learning management (Canvas / Moodle / Blackboard)</name>
+            
+    <systemType>Learning</systemType>
+            
+    <owner>Campus academic technology</owner>
+            
+    <deliveryChannel>Boomi</deliveryChannel>
+            
+    <active>true</active>
+            
+    <logo/>
+        
+  </DownstreamSystem>
+      
+  <DownstreamSystem>
+            
+    <code>ORACLE_IAM</code>
+            
+    <name>Oracle IAM / OAG</name>
+            
+    <systemType>Identity and access</systemType>
+            
+    <owner>UITS Identity team</owner>
+            
+    <deliveryChannel>Boomi</deliveryChannel>
+            
+    <active>true</active>
+            
+    <logo/>
+        
+  </DownstreamSystem>
+      
+  <DownstreamSystem>
+            
+    <code>SUMMIT</code>
+            
+    <name>Summit reporting</name>
+            
+    <systemType>Analytics</systemType>
+            
+    <owner>Institutional Research</owner>
+            
+    <deliveryChannel>Batch file</deliveryChannel>
+            
+    <active>true</active>
+            
+    <logo/>
+        
+  </DownstreamSystem>
+      
+  <DownstreamSystem>
+            
+    <code>UCARD</code>
+            
+    <name>ID card offices</name>
+            
+    <systemType>Card office</systemType>
+            
+    <owner>Campus card offices</owner>
+            
+    <deliveryChannel>Batch file</deliveryChannel>
+            
+    <active>true</active>
+            
+    <logo/>
+        
+  </DownstreamSystem>
+  
+</root>

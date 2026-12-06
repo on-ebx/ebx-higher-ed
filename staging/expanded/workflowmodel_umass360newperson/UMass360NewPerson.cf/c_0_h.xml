@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<head xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="14" x:creationTime="1a23deb3e5e" x:creator="Uadmin" x:lastTime="1a23df72c92" x:lastUser="Uadmin" x:uuid="C8B577E0-EF64-11F1-8B49-00D8990089E3" x:version="2.0">
+  <creator>Uadmin</creator>
+  <uuid>C8B26AA0-EF64-11F1-8B49-00D8990089E3</uuid>
+  <parentReference xsi:nil="true"/>
+  <persistenceInfo xsi:nil="true"/>
+  <owner>Badministrator</owner>
+  <schema>
+    <uri xsi:nil="true"/>
+    <module>ebx-root-1.0</module>
+    <pathInModule>/WEB-INF/ebx/schemas/workflow/workflow_definition_1.1.xsd</pathInModule>
+    <className xsi:nil="true"/>
+    <fileName xsi:nil="true"/>
+    <publicationName xsi:nil="true"/>
+    <variant xsi:nil="true"/>
+    <datasetExtensionBuilder xsi:nil="true"/>
+  </schema>
+  <documentation>
+    <localizedDocumentations>
+      <locale>en_US</locale>
+      <label>[Higher Ed People 360] Onboard a new person</label>
+      <description>Requester creates a person in an isolated dataspace -&gt; data-quality gate -&gt; identity steward checks duplicates and approves -&gt; new enterprise GUID published.</description>
+    </localizedDocumentations>
+    <localizedDocumentations>
+      <locale>fr_FR</locale>
+      <label>[Higher Ed People 360] Onboard a new person</label>
+      <description>Requester creates a person in an isolated dataspace -&gt; data-quality gate -&gt; identity steward checks duplicates and approves -&gt; new enterprise GUID published.</description>
+    </localizedDocumentations>
+    <localizedDocumentations>
+      <locale>it_IT</locale>
+      <label>[Higher Ed People 360] Onboard a new person</label>
+      <description>Requester creates a person in an isolated dataspace -&gt; data-quality gate -&gt; identity steward checks duplicates and approves -&gt; new enterprise GUID published.</description>
+    </localizedDocumentations>
+  </documentation>
+  <activated>true</activated>
+  <lastUser>Uadmin</lastUser>
+</head>

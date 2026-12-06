@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "id": "Uadmin",
+    "typeName": "Profile"
+  },
+  "parent": {
+    "id": "BReference",
+    "typeName": "Dataspace"
+  }
+}

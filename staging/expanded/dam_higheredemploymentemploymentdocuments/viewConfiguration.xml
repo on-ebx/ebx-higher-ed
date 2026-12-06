@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <digitalAssetComponentGroup>
+            
+    <carouselConfiguration>
+                  
+      <code>35C2E95E-61C8-4E48-9AAC-646C0A61D35C</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>de_DE</locale>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Burger Configuration</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>es_ES</locale>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>Burger Configuration</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>pt_BR</locale>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <viewMode>true</viewMode>
+                  
+      <viewModeConfiguration>mosaicView</viewModeConfiguration>
+                  
+      <displaySelectedAsset>false</displaySelectedAsset>
+                  
+      <displayQuickActions>false</displayQuickActions>
+                  
+      <expandSelectedDigitalAsset>true</expandSelectedDigitalAsset>
+                  
+      <thumbnailWidth>190</thumbnailWidth>
+                  
+      <thumbnailHeight>190</thumbnailHeight>
+                  
+      <displayLabelUnderThumbnail>true</displayLabelUnderThumbnail>
+                  
+      <verticalScroll>true</verticalScroll>
+                  
+      <maxColumn>5</maxColumn>
+                  
+      <maxLine>5</maxLine>
+              
+    </carouselConfiguration>
+        
+  </digitalAssetComponentGroup>
+  
+</root>

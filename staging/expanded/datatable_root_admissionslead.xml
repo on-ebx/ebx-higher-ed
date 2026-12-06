@@ -1,0 +1,846 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbcEAA</sfId>
+            
+    <firstName>Bertha</firstName>
+            
+    <lastName>Boxer</lastName>
+            
+    <email>bertha@fcof.net</email>
+            
+    <phone>(850) 644-4200</phone>
+            
+    <addressLine1>321 Westcott Building</addressLine1>
+            
+    <city>Tallahassee</city>
+            
+    <state>FL</state>
+            
+    <postalCode>32306</postalCode>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Web</leadSource>
+            
+    <company>Farmers Coop. of Florida</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbdEAA</sfId>
+            
+    <firstName>Phyllis</firstName>
+            
+    <lastName>Cotton</lastName>
+            
+    <email>pcotton@abbottins.net</email>
+            
+    <phone>(703) 757-1000</phone>
+            
+    <state>VA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Open - Not Contacted</leadStatus>
+            
+    <leadSource>Web</leadSource>
+            
+    <company>Abbott Insurance</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbeEAA</sfId>
+            
+    <firstName>Jeff</firstName>
+            
+    <lastName>Glimpse</lastName>
+            
+    <email>jeffg@jackson.com</email>
+            
+    <phone>886-2-25474189</phone>
+            
+    <country>Taiwan</country>
+            
+    <leadStatus>Open - Not Contacted</leadStatus>
+            
+    <leadSource>Phone Inquiry</leadSource>
+            
+    <company>Jackson Controls</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbfEAA</sfId>
+            
+    <firstName>Mike</firstName>
+            
+    <lastName>Braund</lastName>
+            
+    <email>likeb@metro.com</email>
+            
+    <phone>(410) 381-2334</phone>
+            
+    <state>MD</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Open - Not Contacted</leadStatus>
+            
+    <leadSource>Purchased List</leadSource>
+            
+    <company>Metropolitan Health Services</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbgEAA</sfId>
+            
+    <firstName>Patricia</firstName>
+            
+    <lastName>Feager</lastName>
+            
+    <email>patricia_feager@is.com</email>
+            
+    <phone>(336) 777-1970</phone>
+            
+    <state>NC</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Partner Referral</leadSource>
+            
+    <company>International Shipping Co.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbhEAA</sfId>
+            
+    <firstName>Brenda</firstName>
+            
+    <lastName>Mcclure</lastName>
+            
+    <email>brenda@cardinal.net</email>
+            
+    <phone>(847) 262-5000</phone>
+            
+    <state>IL</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Web</leadSource>
+            
+    <company>Cadinal Inc.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbiEAA</sfId>
+            
+    <firstName>Violet</firstName>
+            
+    <lastName>Maccleod</lastName>
+            
+    <email>violetm@emersontransport.com</email>
+            
+    <phone>(770) 395-2370</phone>
+            
+    <state>GA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Phone Inquiry</leadSource>
+            
+    <company>Emerson Transport</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbjEAA</sfId>
+            
+    <firstName>Kathy</firstName>
+            
+    <lastName>Snyder</lastName>
+            
+    <email>ksynder@tnr.net</email>
+            
+    <phone>(860) 273-0123</phone>
+            
+    <state>CT</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Purchased List</leadSource>
+            
+    <company>TNR Corp.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbkEAA</sfId>
+            
+    <firstName>Tom</firstName>
+            
+    <lastName>James</lastName>
+            
+    <email>tom.james@delphi.chemicals.com</email>
+            
+    <phone>(952) 346-3500</phone>
+            
+    <state>MN</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Web</leadSource>
+            
+    <company>Delphi Chemicals</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cblEAA</sfId>
+            
+    <firstName>Shelly</firstName>
+            
+    <lastName>Brownell</lastName>
+            
+    <email>shellyb@westerntelecom.com</email>
+            
+    <phone>(408) 326-9000</phone>
+            
+    <state>CA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Partner Referral</leadSource>
+            
+    <company>Western Telecommunications Corp.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbmEAA</sfId>
+            
+    <firstName>Pamela</firstName>
+            
+    <lastName>Owenby</lastName>
+            
+    <email>pam_owenby@hendricksontrading.com</email>
+            
+    <phone>(570) 326-1571</phone>
+            
+    <state>PA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Closed - Not Converted</leadStatus>
+            
+    <leadSource>Partner Referral</leadSource>
+            
+    <company>Hendrickson Trading</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbnEAA</sfId>
+            
+    <firstName>Norm</firstName>
+            
+    <lastName>May</lastName>
+            
+    <email>norm_may@greenwich.net</email>
+            
+    <phone>(419) 289-3555</phone>
+            
+    <state>OH</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Web</leadSource>
+            
+    <company>Greenwich Media</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cboEAA</sfId>
+            
+    <firstName>Pat</firstName>
+            
+    <lastName>Stumuller</lastName>
+            
+    <email>pat@pyramid.net</email>
+            
+    <phone>33562156600</phone>
+            
+    <country>France</country>
+            
+    <leadStatus>Closed - Converted</leadStatus>
+            
+    <leadSource>Phone Inquiry</leadSource>
+            
+    <company>Pyramid Construction Inc.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbpEAA</sfId>
+            
+    <firstName>Andy</firstName>
+            
+    <lastName>Young</lastName>
+            
+    <email>a_young@dickenson.com</email>
+            
+    <phone>(620) 241-6200</phone>
+            
+    <state>KS</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Closed - Converted</leadStatus>
+            
+    <leadSource>Purchased List</leadSource>
+            
+    <company>Dickenson plc</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbqEAA</sfId>
+            
+    <firstName>Kristen</firstName>
+            
+    <lastName>Akin</lastName>
+            
+    <email>kakin@athenahome.com</email>
+            
+    <phone>(434) 369-3100</phone>
+            
+    <state>VA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Partner Referral</leadSource>
+            
+    <company>Aethna Home Products</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbrEAA</sfId>
+            
+    <firstName>David</firstName>
+            
+    <lastName>Monaco</lastName>
+            
+    <email>david@blues.com</email>
+            
+    <phone>(033) 452-1299</phone>
+            
+    <country>Japan</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Purchased List</leadSource>
+            
+    <company>Blues Entertainment Corp.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbsEAA</sfId>
+            
+    <firstName>Carolyn</firstName>
+            
+    <lastName>Crenshaw</lastName>
+            
+    <email>carolync@aceis.com</email>
+            
+    <phone>(251) 679-2200</phone>
+            
+    <state>AL</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Closed - Not Converted</leadStatus>
+            
+    <leadSource>Phone Inquiry</leadSource>
+            
+    <company>Ace Iron and Steel Inc.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbtEAA</sfId>
+            
+    <firstName>Bill</firstName>
+            
+    <lastName>Dadio Jr</lastName>
+            
+    <email>bill_dadio@zenith.com</email>
+            
+    <phone>(614) 431-5000</phone>
+            
+    <state>OH</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Closed - Not Converted</leadStatus>
+            
+    <leadSource>Web</leadSource>
+            
+    <company>Zenith Industrial Partners</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbuEAA</sfId>
+            
+    <firstName>Jack</firstName>
+            
+    <lastName>Rogers</lastName>
+            
+    <email>jrogers@btca.com</email>
+            
+    <phone>(336) 222-7000</phone>
+            
+    <addressLine1>525 S. Lexington Ave</addressLine1>
+            
+    <city>Burlington</city>
+            
+    <state>NC</state>
+            
+    <postalCode>27215</postalCode>
+            
+    <country>USA</country>
+            
+    <leadStatus>Closed - Converted</leadStatus>
+            
+    <leadSource>Web</leadSource>
+            
+    <company>Burlington Textiles Corp of America</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbvEAA</sfId>
+            
+    <firstName>Eugena</firstName>
+            
+    <lastName>Luce</lastName>
+            
+    <email>eluce@pacificretail.com</email>
+            
+    <phone>(781) 270-6500</phone>
+            
+    <state>MA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Closed - Not Converted</leadStatus>
+            
+    <leadSource>Purchased List</leadSource>
+            
+    <company>Pacific Retail Group</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5cbwEAA</sfId>
+            
+    <firstName>Sandra</firstName>
+            
+    <lastName>Eberhard</lastName>
+            
+    <email>sandra_e@highland.net</email>
+            
+    <phone>(626) 440-0700</phone>
+            
+    <state>CA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Purchased List</leadSource>
+            
+    <company>Highland Manufacturing Ltd.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+      
+  <AdmissionsLead>
+            
+    <sfId>00Qbm00000p5mZhEAI</sfId>
+            
+    <firstName>Betty</firstName>
+            
+    <lastName>Bair</lastName>
+            
+    <email>bblair@abankingco.com</email>
+            
+    <phone>(610) 265-9100</phone>
+            
+    <state>PA</state>
+            
+    <country>USA</country>
+            
+    <leadStatus>Working - Contacted</leadStatus>
+            
+    <leadSource>Purchased List</leadSource>
+            
+    <company>American Banking Corp.</company>
+            
+    <createdDate>2026-09-03T18:25:28.000+0000</createdDate>
+            
+    <load>
+                  
+      <batchId>R20261203-180958-0720</batchId>
+                  
+      <connector>Salesforce Lead</connector>
+                  
+      <loadedAt>2026-12-03T18:09:58.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdmissionsLead>
+  
+</root>

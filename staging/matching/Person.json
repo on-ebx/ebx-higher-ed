@@ -1,0 +1,909 @@
+{
+ "matchingPolicies": [
+  {
+   "active": true,
+   "decisionTree": {
+    "falseNode": {
+     "falseNode": {
+      "falseNode": {
+       "falseNode": {
+        "falseNode": null,
+        "fields": [],
+        "function": null,
+        "name": "Not Match",
+        "params": [],
+        "trueNode": null
+       },
+       "fields": [
+        {
+         "algorithm": "ebx-addon-mame@jarowinkler",
+         "bothNullValueHandling": "NOT_MATCH",
+         "field": "/legalLastName",
+         "oneNullValueHandling": "NOT_MATCH",
+         "params": [
+          {
+           "name": "weight",
+           "value": "3"
+          },
+          {
+           "name": "jaroWinklerThreshold",
+           "value": "0.7"
+          }
+         ]
+        },
+        {
+         "algorithm": "ebx-addon-mame@jarowinkler",
+         "bothNullValueHandling": "NOT_MATCH",
+         "field": "/legalFirstName",
+         "oneNullValueHandling": "NOT_MATCH",
+         "params": [
+          {
+           "name": "weight",
+           "value": "2"
+          },
+          {
+           "name": "jaroWinklerThreshold",
+           "value": "0.7"
+          }
+         ]
+        },
+        {
+         "algorithm": "ebx-addon-mame@exact",
+         "bothNullValueHandling": "NOT_MATCH",
+         "field": "/dateOfBirth",
+         "oneNullValueHandling": "NOT_MATCH",
+         "params": [
+          {
+           "name": "weight",
+           "value": "3"
+          }
+         ]
+        },
+        {
+         "algorithm": "ebx-addon-mame@exact",
+         "bothNullValueHandling": "NOT_MATCH",
+         "field": "/root/PersonContactPoint/contactValue",
+         "oneNullValueHandling": "NOT_MATCH",
+         "params": [
+          {
+           "name": "weight",
+           "value": "3"
+          }
+         ]
+        },
+        {
+         "algorithm": "ebx-addon-mame@exact",
+         "bothNullValueHandling": "NOT_MATCH",
+         "field": "/root/PersonAddress/postalCode",
+         "oneNullValueHandling": "NOT_MATCH",
+         "params": [
+          {
+           "name": "weight",
+           "value": "1"
+          }
+         ]
+        }
+       ],
+       "function": "Average",
+       "name": "4. Weighted similarity at least 70 (steward review)?",
+       "params": [
+        {
+         "name": "minimumScore",
+         "value": "70"
+        }
+       ],
+       "trueNode": {
+        "falseNode": null,
+        "fields": [],
+        "function": null,
+        "name": "Suspect",
+        "params": [],
+        "trueNode": null
+       }
+      },
+      "fields": [
+       {
+        "algorithm": "ebx-addon-mame@jarowinkler",
+        "bothNullValueHandling": "NOT_MATCH",
+        "field": "/legalLastName",
+        "oneNullValueHandling": "NOT_MATCH",
+        "params": [
+         {
+          "name": "weight",
+          "value": "3"
+         },
+         {
+          "name": "jaroWinklerThreshold",
+          "value": "0.7"
+         }
+        ]
+       },
+       {
+        "algorithm": "ebx-addon-mame@jarowinkler",
+        "bothNullValueHandling": "NOT_MATCH",
+        "field": "/legalFirstName",
+        "oneNullValueHandling": "NOT_MATCH",
+        "params": [
+         {
+          "name": "weight",
+          "value": "2"
+         },
+         {
+          "name": "jaroWinklerThreshold",
+          "value": "0.7"
+         }
+        ]
+       },
+       {
+        "algorithm": "ebx-addon-mame@exact",
+        "bothNullValueHandling": "NOT_MATCH",
+        "field": "/dateOfBirth",
+        "oneNullValueHandling": "NOT_MATCH",
+        "params": [
+         {
+          "name": "weight",
+          "value": "3"
+         }
+        ]
+       },
+       {
+        "algorithm": "ebx-addon-mame@exact",
+        "bothNullValueHandling": "NOT_MATCH",
+        "field": "/root/PersonContactPoint/contactValue",
+        "oneNullValueHandling": "NOT_MATCH",
+        "params": [
+         {
+          "name": "weight",
+          "value": "3"
+         }
+        ]
+       },
+       {
+        "algorithm": "ebx-addon-mame@exact",
+        "bothNullValueHandling": "NOT_MATCH",
+        "field": "/root/PersonAddress/postalCode",
+        "oneNullValueHandling": "NOT_MATCH",
+        "params": [
+         {
+          "name": "weight",
+          "value": "1"
+         }
+        ]
+       }
+      ],
+      "function": "Average",
+      "name": "3. Weighted similarity at least 85 (auto-merge)?",
+      "params": [
+       {
+        "name": "minimumScore",
+        "value": "85"
+       }
+      ],
+      "trueNode": {
+       "falseNode": null,
+       "fields": [],
+       "function": null,
+       "name": "Match",
+       "params": [],
+       "trueNode": null
+      }
+     },
+     "fields": [
+      {
+       "algorithm": "ebx-addon-mame@exact",
+       "bothNullValueHandling": "NOT_MATCH",
+       "field": "/dateOfBirth",
+       "oneNullValueHandling": "NOT_MATCH",
+       "params": [
+        {
+         "name": "minimumScore",
+         "value": "100"
+        }
+       ]
+      },
+      {
+       "algorithm": "ebx-addon-mame@exact",
+       "bothNullValueHandling": "NOT_MATCH",
+       "field": "/legalLastName",
+       "oneNullValueHandling": "NOT_MATCH",
+       "params": [
+        {
+         "name": "minimumScore",
+         "value": "100"
+        }
+       ]
+      },
+      {
+       "algorithm": "ebx-addon-mame@jarowinkler",
+       "bothNullValueHandling": "NOT_MATCH",
+       "field": "/legalFirstName",
+       "oneNullValueHandling": "NOT_MATCH",
+       "params": [
+        {
+         "name": "minimumScore",
+         "value": "90"
+        },
+        {
+         "name": "jaroWinklerThreshold",
+         "value": "0.7"
+        }
+       ]
+      }
+     ],
+     "function": "All fields match",
+     "name": "2. Same date of birth and same legal name?",
+     "params": [],
+     "trueNode": {
+      "falseNode": null,
+      "fields": [],
+      "function": null,
+      "name": "Match",
+      "params": [],
+      "trueNode": null
+     }
+    },
+    "fields": [
+     {
+      "algorithm": "ebx-addon-mame@exact",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/root/PersonIdentifier/identifierValue",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "minimumScore",
+        "value": "100"
+       }
+      ]
+     }
+    ],
+    "function": "All fields match",
+    "name": "1. Shares a source identifier (deterministic)?",
+    "params": [],
+    "trueNode": {
+     "falseNode": null,
+     "fields": [],
+     "function": null,
+     "name": "Match",
+     "params": [],
+     "trueNode": null
+    }
+   },
+   "executePurge": "MANUAL",
+   "fields": [
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": "/root/PersonIdentifier/identifierValue",
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": null,
+     "label": "Any source identifier",
+     "location": {
+      "associationTable": "/root/PersonIdentifier/person",
+      "joinAssociatedTable": null,
+      "joinMatchingTable": null,
+      "mode": "SAME_DATASET",
+      "publicationName": null,
+      "referencedDataset": null,
+      "referencedDataspace": null
+     },
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "BY_FOREIGN_KEY",
+     "weight": 5
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": "/root/PersonContactPoint/contactValue",
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": null,
+     "label": "Any email or phone",
+     "location": {
+      "associationTable": "/root/PersonContactPoint/person",
+      "joinAssociatedTable": null,
+      "joinMatchingTable": null,
+      "mode": "SAME_DATASET",
+      "publicationName": null,
+      "referencedDataset": null,
+      "referencedDataspace": null
+     },
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "BY_FOREIGN_KEY",
+     "weight": 3
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": "/root/PersonAddress/postalCode",
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": null,
+     "label": "Any postal code",
+     "location": {
+      "associationTable": "/root/PersonAddress/person",
+      "joinAssociatedTable": null,
+      "joinMatchingTable": null,
+      "mode": "SAME_DATASET",
+      "publicationName": null,
+      "referencedDataset": null,
+      "referencedDataspace": null
+     },
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "BY_FOREIGN_KEY",
+     "weight": 1
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/legalLastName",
+     "label": "Legal last name",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 3
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/legalFirstName",
+     "label": "Legal first name",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 2
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/dateOfBirth",
+     "label": "Date of birth",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 3
+    }
+   ],
+   "matchAgainstMergedRecords": false,
+   "matchingOnCreation": 0,
+   "matchingOnUpdate": 0,
+   "mergePolicyCode": "HigherEdPersonSurvivorship",
+   "processCode": "HigherEdPersonBO",
+   "showMatchType": false,
+   "workflowOnCreate": null,
+   "workflowOnUpdate": null
+  }
+ ],
+ "mergePolicies": [
+  {
+   "applyPermission": false,
+   "autoCreateNewGoldenSource": null,
+   "code": "HigherEdPersonSurvivorship",
+   "defaultFieldMergeFunctionChain": [
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "most trusted source"
+    },
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "longest"
+    }
+   ],
+   "mode": "DISABLED",
+   "pkFieldMergeFunction": null,
+   "recordSelectionFunctionChain": [
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "mame.addon.reference.data.recordSelectionPolicy.wasGolden.label"
+    },
+    {
+     "constantValue": null,
+     "dateFieldPath": "System date",
+     "function": "mame.addon.reference.data.recordSelectionPolicy.firstAcquired.label"
+    },
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "mame.addon.reference.data.recordSelectionPolicy.mostTrustedSource.label"
+    },
+    {
+     "constantValue": null,
+     "dateFieldPath": null,
+     "function": "mame.addon.reference.data.recordSelectionPolicy.mostCompleted.label"
+    }
+   ],
+   "relatedTables": [
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Employment and appointment",
+     "path": "/root/Employment"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Source record (incoming identity)",
+     "path": "/root/SourceRecord"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Reconciliation case",
+     "path": "/root/ReconciliationCase"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Degree",
+     "path": "/root/Degree"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Consent and privacy",
+     "path": "/root/Consent"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Publication",
+     "path": "/root/Publication"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Affiliation",
+     "path": "/root/Affiliation"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Academic record",
+     "path": "/root/AcademicRecord"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Lifecycle event",
+     "path": "/root/LifecycleEvent"
+    },
+    {
+     "alignForeignKeys": "NONE",
+     "name": "Processing event",
+     "path": "/root/ProcessingEvent"
+    }
+   ],
+   "survivors": [
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/personalEmail",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": "System date",
+       "function": "last update"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/mobilePhone",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": "System date",
+       "function": "last update"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/preferredFirstName",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": "System date",
+       "function": "last update"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/pronouns",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": "System date",
+       "function": "last update"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/ferpaDirectoryBlock",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/confidential",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/deceased",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/stewardship/goldenSince",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "min"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/stewardship/sourceRecordCount",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/stewardship/lastReconciledAt",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "max"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/netId",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "most trusted source"
+      },
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "no merge"
+      }
+     ]
+    },
+    {
+     "condition": null,
+     "executeOnlyIfEmpty": false,
+     "field": "/universityEmail",
+     "mergeFunctionChain": [
+      {
+       "constantValue": null,
+       "dateFieldPath": null,
+       "function": "most trusted source"
+      },
+      {
+       "constantValue": null,
+       "dateFieldPath": "System date",
+       "function": "last update"
+      }
+     ]
+    }
+   ],
+   "useForManualMerge": true
+  }
+ ],
+ "table": "/root/Person",
+ "tableSettings": {
+  "afterModifyMergedRecords": "BOTH",
+  "defaultMatchingPolicy": "HigherEdPersonBO",
+  "hideMergedRecords": false,
+  "modifyMergedRecords": false,
+  "pauseMatching": false,
+  "viewMode": "HORIZONTAL"
+ },
+ "trustedSources": {
+  "fieldTrustedSources": [
+   {
+    "field": "/residency",
+    "trustedSourceList": [
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT",
+     "SALESFORCE",
+     "HR_DIRECT"
+    ]
+   },
+   {
+    "field": "/citizenshipCountry",
+    "trustedSourceList": [
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT",
+     "HR_DIRECT",
+     "SALESFORCE"
+    ]
+   },
+   {
+    "field": "/ferpaDirectoryBlock",
+    "trustedSourceList": [
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT"
+    ]
+   },
+   {
+    "field": "/dateOfBirth",
+    "trustedSourceList": [
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT",
+     "HR_DIRECT",
+     "ADVANCE",
+     "SALESFORCE"
+    ]
+   },
+   {
+    "field": "/legalFirstName",
+    "trustedSourceList": [
+     "HR_DIRECT",
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT",
+     "ADVANCE",
+     "SALESFORCE"
+    ]
+   },
+   {
+    "field": "/legalLastName",
+    "trustedSourceList": [
+     "HR_DIRECT",
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT",
+     "ADVANCE",
+     "SALESFORCE"
+    ]
+   },
+   {
+    "field": "/advancement/classYear",
+    "trustedSourceList": [
+     "ADVANCE",
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT"
+    ]
+   },
+   {
+    "field": "/advancement/alumniStatus",
+    "trustedSourceList": [
+     "ADVANCE",
+     "SPIRE",
+     "BDL_STUDENT",
+     "CHAN_STUDENT"
+    ]
+   },
+   {
+    "field": "/advancement/donorTier",
+    "trustedSourceList": [
+     "ADVANCE"
+    ]
+   },
+   {
+    "field": "/advancement/lastGiftDate",
+    "trustedSourceList": [
+     "ADVANCE"
+    ]
+   }
+  ],
+  "sourceField": "/stewardship/originSource",
+  "sources": [
+   {
+    "builtIn": false,
+    "code": "ADVANCE",
+    "description": "Advancement (alumni and donors)"
+   },
+   {
+    "builtIn": false,
+    "code": "BDL_STUDENT",
+    "description": "BDL Student (Boston, Dartmouth, Lowell)"
+   },
+   {
+    "builtIn": false,
+    "code": "CHAN_STUDENT",
+    "description": "UMass Chan student system"
+   },
+   {
+    "builtIn": false,
+    "code": "CRM",
+    "description": "CRM"
+   },
+   {
+    "builtIn": false,
+    "code": "DEMOCRM",
+    "description": "DEMOCRM"
+   },
+   {
+    "builtIn": true,
+    "code": "Data Steward decision",
+    "description": "Field that is superseded by Data Steward using the Supersede survivorship service is considered as coming from a source named Data Steward decision. During a merge process, the add-on will respect the trusted level of Data Steward decision to select the value to be survived in the golden record like any other sources"
+   },
+   {
+    "builtIn": false,
+    "code": "ECOM",
+    "description": "ECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "ECOM_CLIENTS_V5",
+    "description": "ECOM_CLIENTS_V5"
+   },
+   {
+    "builtIn": false,
+    "code": "ERP",
+    "description": "ERP"
+   },
+   {
+    "builtIn": false,
+    "code": "FIDELITE_MEMBRES_V5",
+    "description": "FIDELITE_MEMBRES_V5"
+   },
+   {
+    "builtIn": false,
+    "code": "HR_DIRECT",
+    "description": "Central HR (PeopleSoft HR Direct)"
+   },
+   {
+    "builtIn": false,
+    "code": "LOYALTY",
+    "description": "LOYALTY"
+   },
+   {
+    "builtIn": false,
+    "code": "MAGASINS_VENTES_V5",
+    "description": "MAGASINS_VENTES_V5"
+   },
+   {
+    "builtIn": false,
+    "code": "MDM",
+    "description": "MDM"
+   },
+   {
+    "builtIn": false,
+    "code": "PAGEUP",
+    "description": "Recruiting (PageUp)"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSONNES_SALESFORCE",
+    "description": "PERSONNES_SALESFORCE"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSONNES_SAP_SAMPLE",
+    "description": "PERSONNES_SAP_SAMPLE"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSVOLCRM",
+    "description": "PERSVOLCRM"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSVOLECOM",
+    "description": "PERSVOLECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "PERSVOLERP",
+    "description": "PERSVOLERP"
+   },
+   {
+    "builtIn": false,
+    "code": "SALESFORCE",
+    "description": "SALESFORCE"
+   },
+   {
+    "builtIn": false,
+    "code": "SAP",
+    "description": "SAP"
+   },
+   {
+    "builtIn": false,
+    "code": "SPIRE",
+    "description": "Amherst student system (SPIRE)"
+   },
+   {
+    "builtIn": false,
+    "code": "STORES",
+    "description": "STORES"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KCRM",
+    "description": "VOL100KCRM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KECOM",
+    "description": "VOL100KECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KERP",
+    "description": "VOL100KERP"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL100KLOY",
+    "description": "VOL100KLOY"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL1MCRM",
+    "description": "VOL1MCRM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL1MECOM",
+    "description": "VOL1MECOM"
+   },
+   {
+    "builtIn": false,
+    "code": "VOL1MERP",
+    "description": "VOL1MERP"
+   }
+  ],
+  "tableTrustedSourceList": [
+   "HR_DIRECT",
+   "SPIRE",
+   "BDL_STUDENT",
+   "CHAN_STUDENT",
+   "ADVANCE",
+   "SALESFORCE",
+   "PAGEUP"
+  ]
+ }
+}

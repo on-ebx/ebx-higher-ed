@@ -1,0 +1,2442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00001</affiliationId>
+            
+    <person>UM10000137</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-CS</orgUnit>
+            
+    <program>LOW-BS-CS</program>
+            
+    <title>Computer Science BS</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2015-09-02</startDate>
+            
+    <endDate>2019-05-18</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00002</affiliationId>
+            
+    <person>UM10000137</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <program>LOW-BS-CS</program>
+            
+    <title>Alumna, Class of 2019</title>
+            
+    <status>Active</status>
+            
+    <startDate>2019-05-18</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00003</affiliationId>
+            
+    <person>UM10000137</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-PHD-CS</program>
+            
+    <title>Computer Science PhD</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2019-09-03</startDate>
+            
+    <endDate>2024-05-10</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00004</affiliationId>
+            
+    <person>UM10000137</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <title>Graduate research assistant</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2019-09-03</startDate>
+            
+    <endDate>2024-05-31</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <endReason>Contract ended</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00005</affiliationId>
+            
+    <person>UM10000137</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <program>AMH-PHD-CS</program>
+            
+    <title>Alumna, PhD 2024</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-05-10</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00006</affiliationId>
+            
+    <person>UM10000137</person>
+            
+    <affiliationType>POSTDOC</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-RTI</orgUnit>
+            
+    <title>Postdoctoral fellow</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2024-07-01</startDate>
+            
+    <endDate>2025-08-15</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <endReason>Converted</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00007</affiliationId>
+            
+    <person>UM10000137</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CSM</orgUnit>
+            
+    <title>Assistant Professor of Computer Science</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00008</affiliationId>
+            
+    <person>UM10000174</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-ECE</orgUnit>
+            
+    <program>DAR-BS-EE</program>
+            
+    <title>Electrical Engineering BS</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2022-09-06</startDate>
+            
+    <endDate>2023-05-20</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Transferred</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00009</affiliationId>
+            
+    <person>UM10000174</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Computer Science BS</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-05</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00010</affiliationId>
+            
+    <person>UM10000174</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-LIB</orgUnit>
+            
+    <title>Library circulation assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-01-22</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00011</affiliationId>
+            
+    <person>UM10000211</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-IT</orgUnit>
+            
+    <title>Senior Systems Analyst</title>
+            
+    <status>Active</status>
+            
+    <startDate>2012-06-18</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00012</affiliationId>
+            
+    <person>UM10000211</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CSM</orgUnit>
+            
+    <program>BOS-MS-IT</program>
+            
+    <title>Information Technology MS (part-time)</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-09-03</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00013</affiliationId>
+            
+    <person>UM10000248</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <program>AMH-PHD-CHEM</program>
+            
+    <title>Alumnus, Class of 1971</title>
+            
+    <status>Active</status>
+            
+    <startDate>1971-05-30</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00014</affiliationId>
+            
+    <person>UM10000248</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CHEM</orgUnit>
+            
+    <title>Professor of Chemistry</title>
+            
+    <status>Ended</status>
+            
+    <startDate>1980-09-01</startDate>
+            
+    <endDate>2021-06-30</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <endReason>Retired</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00015</affiliationId>
+            
+    <person>UM10000248</person>
+            
+    <affiliationType>EMERITUS</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CHEM</orgUnit>
+            
+    <title>Professor Emeritus of Chemistry</title>
+            
+    <status>Active</status>
+            
+    <startDate>2021-07-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00016</affiliationId>
+            
+    <person>UM10000285</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <program>BOS-BSN</program>
+            
+    <title>Alumna, Class of 2021</title>
+            
+    <status>Active</status>
+            
+    <startDate>2021-05-28</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00017</affiliationId>
+            
+    <person>UM10000285</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-NUR</orgUnit>
+            
+    <program>BOS-BSN</program>
+            
+    <title>Nursing BSN</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2017-09-05</startDate>
+            
+    <endDate>2021-05-28</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00018</affiliationId>
+            
+    <person>UM10000285</person>
+            
+    <affiliationType>PROF_STUDENT</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-SOM</orgUnit>
+            
+    <program>CHAN-MD</program>
+            
+    <title>Doctor of Medicine</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-08-07</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00019</affiliationId>
+            
+    <person>UM10000322</person>
+            
+    <affiliationType>APPLICANT</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Applicant, Fall 2027</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2026-10-28</startDate>
+            
+    <endDate>2026-11-30</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <endReason>Converted</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00020</affiliationId>
+            
+    <person>UM10000322</person>
+            
+    <affiliationType>ADMITTED</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Admitted, Fall 2027</title>
+            
+    <status>Active</status>
+            
+    <startDate>2026-11-30</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00021</affiliationId>
+            
+    <person>UM10000359</person>
+            
+    <affiliationType>PROF_STUDENT</affiliationType>
+            
+    <campus>LAW</campus>
+            
+    <orgUnit>LAW-SOL</orgUnit>
+            
+    <program>LAW-JD</program>
+            
+    <title>Juris Doctor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-08-26</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00022</affiliationId>
+            
+    <person>UM10000396</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <program>BOS-BA-PSY</program>
+            
+    <title>Alumna, Class of 2010</title>
+            
+    <status>Active</status>
+            
+    <startDate>2010-05-30</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00023</affiliationId>
+            
+    <person>UM10000396</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CLA</orgUnit>
+            
+    <program>BOS-BA-PSY</program>
+            
+    <title>Psychology BA</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2006-09-05</startDate>
+            
+    <endDate>2010-05-30</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00024</affiliationId>
+            
+    <person>UM10000396</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>UMP</campus>
+            
+    <orgUnit>UMP-OIR</orgUnit>
+            
+    <title>Institutional Research Analyst</title>
+            
+    <status>Active</status>
+            
+    <startDate>2016-03-14</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00025</affiliationId>
+            
+    <person>UM10000433</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <program>LOW-BS-ME</program>
+            
+    <title>Alumnus, Class of 1985</title>
+            
+    <status>Active</status>
+            
+    <startDate>1985-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00026</affiliationId>
+            
+    <person>UM10000433</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-FCE</orgUnit>
+            
+    <title>Laboratory Manager</title>
+            
+    <status>Ended</status>
+            
+    <startDate>1990-02-01</startDate>
+            
+    <endDate>2022-12-31</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <endReason>Retired</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00027</affiliationId>
+            
+    <person>UM10000433</person>
+            
+    <affiliationType>RETIREE</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <title>Retiree</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2023-01-01</startDate>
+            
+    <endDate>2026-10-02</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <endReason>Deceased</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00028</affiliationId>
+            
+    <person>UM10000470</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-KCS</orgUnit>
+            
+    <program>LOW-MS-DS</program>
+            
+    <title>Data Science MS</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00029</affiliationId>
+            
+    <person>UM10000470</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-CS</orgUnit>
+            
+    <title>Teaching assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2026-01-20</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00030</affiliationId>
+            
+    <person>UM10000507</person>
+            
+    <affiliationType>ADJUNCT</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-CCB</orgUnit>
+            
+    <title>Adjunct Lecturer, Marketing</title>
+            
+    <status>Active</status>
+            
+    <startDate>2021-09-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00031</affiliationId>
+            
+    <person>UM10000507</person>
+            
+    <affiliationType>ADJUNCT</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-MSB</orgUnit>
+            
+    <title>Adjunct Lecturer, Business</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-01-17</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00032</affiliationId>
+            
+    <person>UM10000544</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-GSBS</orgUnit>
+            
+    <program>CHAN-PHD-BMS</program>
+            
+    <title>Biomedical Sciences PhD</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2011-08-29</startDate>
+            
+    <endDate>2016-05-29</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00033</affiliationId>
+            
+    <person>UM10000544</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-PHD-BMS</program>
+            
+    <title>Alumna, PhD 2016</title>
+            
+    <status>Active</status>
+            
+    <startDate>2016-05-29</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00034</affiliationId>
+            
+    <person>UM10000544</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-RTI</orgUnit>
+            
+    <title>Associate Professor, RNA Therapeutics</title>
+            
+    <status>Active</status>
+            
+    <startDate>2019-01-07</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00035</affiliationId>
+            
+    <person>UM10000581</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Computer Science Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00036</affiliationId>
+            
+    <person>UM10000618</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-NUR</orgUnit>
+            
+    <program>BOS-BSN</program>
+            
+    <title>Nursing Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-09-03</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00037</affiliationId>
+            
+    <person>UM10000618</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00038</affiliationId>
+            
+    <person>UM10000655</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-CCB</orgUnit>
+            
+    <program>DAR-MBA</program>
+            
+    <title>Business Administration Master</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00039</affiliationId>
+            
+    <person>UM10000692</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-ZCH</orgUnit>
+            
+    <title>Research Administrator</title>
+            
+    <status>Active</status>
+            
+    <startDate>2014-04-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00040</affiliationId>
+            
+    <person>UM10000692</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <program>LOW-BS-CS</program>
+            
+    <title>Alumnus, Class of 2003</title>
+            
+    <status>Active</status>
+            
+    <startDate>2003-05-28</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00041</affiliationId>
+            
+    <person>UM10000729</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-LIB</orgUnit>
+            
+    <title>Assistant Professor, UMass Amherst Libraries</title>
+            
+    <status>Active</status>
+            
+    <startDate>2017-05-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00042</affiliationId>
+            
+    <person>UM10000766</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-TSN</orgUnit>
+            
+    <program>CHAN-DNP</program>
+            
+    <title>Nursing Practice Professional</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2008-09-01</startDate>
+            
+    <endDate>2010-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00043</affiliationId>
+            
+    <person>UM10000766</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-DNP</program>
+            
+    <title>Alumnus, Class of 2010</title>
+            
+    <status>Active</status>
+            
+    <startDate>2010-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00044</affiliationId>
+            
+    <person>UM10000803</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CLA</orgUnit>
+            
+    <program>BOS-BA-PSY</program>
+            
+    <title>Psychology Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00045</affiliationId>
+            
+    <person>UM10000803</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00046</affiliationId>
+            
+    <person>UM10000840</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-FCE</orgUnit>
+            
+    <title>Accountant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2007-08-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00047</affiliationId>
+            
+    <person>UM10000877</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-PHD-CS</program>
+            
+    <title>Computer Science Doctoral</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00048</affiliationId>
+            
+    <person>UM10000914</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-ECE</orgUnit>
+            
+    <program>DAR-BS-EE</program>
+            
+    <title>Electrical Engineering Bachelor</title>
+            
+    <status>Ended</status>
+            
+    <startDate>1989-09-01</startDate>
+            
+    <endDate>1993-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00049</affiliationId>
+            
+    <person>UM10000914</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-BS-EE</program>
+            
+    <title>Alumnus, Class of 1993</title>
+            
+    <status>Active</status>
+            
+    <startDate>1993-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00050</affiliationId>
+            
+    <person>UM10000951</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Computer Science Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00051</affiliationId>
+            
+    <person>UM10000988</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-NUR</orgUnit>
+            
+    <program>BOS-BSN</program>
+            
+    <title>Nursing Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-05</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00052</affiliationId>
+            
+    <person>UM10000988</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00053</affiliationId>
+            
+    <person>UM10001025</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-CCB</orgUnit>
+            
+    <program>DAR-MBA</program>
+            
+    <title>Business Administration Master</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00054</affiliationId>
+            
+    <person>UM10001062</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-ZCH</orgUnit>
+            
+    <title>Admissions Counselor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2006-05-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00055</affiliationId>
+            
+    <person>UM10001099</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CHEM</orgUnit>
+            
+    <title>Professor, Department of Chemistry</title>
+            
+    <status>Active</status>
+            
+    <startDate>2009-06-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00056</affiliationId>
+            
+    <person>UM10001136</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-SOM</orgUnit>
+            
+    <program>CHAN-MD</program>
+            
+    <title>Medicine MD</title>
+            
+    <status>Ended</status>
+            
+    <startDate>1988-09-01</startDate>
+            
+    <endDate>1990-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00057</affiliationId>
+            
+    <person>UM10001136</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-MD</program>
+            
+    <title>Alumnus, Class of 1990</title>
+            
+    <status>Active</status>
+            
+    <startDate>1990-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00058</affiliationId>
+            
+    <person>UM10001173</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CLA</orgUnit>
+            
+    <program>BOS-BA-PSY</program>
+            
+    <title>Psychology Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00059</affiliationId>
+            
+    <person>UM10001173</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00060</affiliationId>
+            
+    <person>UM10001210</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-FCE</orgUnit>
+            
+    <title>Financial Aid Counselor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2018-09-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00061</affiliationId>
+            
+    <person>UM10001247</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-PHD-CS</program>
+            
+    <title>Computer Science Doctoral</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00062</affiliationId>
+            
+    <person>UM10001284</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-CCB</orgUnit>
+            
+    <program>DAR-MBA</program>
+            
+    <title>Business Administration Master</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2016-09-01</startDate>
+            
+    <endDate>2018-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00063</affiliationId>
+            
+    <person>UM10001284</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-MBA</program>
+            
+    <title>Alumnus, Class of 2018</title>
+            
+    <status>Active</status>
+            
+    <startDate>2018-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00064</affiliationId>
+            
+    <person>UM10001321</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Computer Science Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00065</affiliationId>
+            
+    <person>UM10001358</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-NUR</orgUnit>
+            
+    <program>BOS-BSN</program>
+            
+    <title>Nursing Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-03</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00066</affiliationId>
+            
+    <person>UM10001358</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00067</affiliationId>
+            
+    <person>UM10001395</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-CCB</orgUnit>
+            
+    <program>DAR-MBA</program>
+            
+    <title>Business Administration Master</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00068</affiliationId>
+            
+    <person>UM10001432</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-ZCH</orgUnit>
+            
+    <title>Accountant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2017-06-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00069</affiliationId>
+            
+    <person>UM10001469</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <title>Assistant Professor, Manning College of Information and Computer Sciences</title>
+            
+    <status>Active</status>
+            
+    <startDate>2020-07-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00070</affiliationId>
+            
+    <person>UM10001469</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Alumnus, Class of 2004</title>
+            
+    <status>Active</status>
+            
+    <startDate>2004-05-28</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00071</affiliationId>
+            
+    <person>UM10001506</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-GSBS</orgUnit>
+            
+    <program>CHAN-PHD-BMS</program>
+            
+    <title>Biomedical Sciences Doctoral</title>
+            
+    <status>Ended</status>
+            
+    <startDate>2013-09-01</startDate>
+            
+    <endDate>2015-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00072</affiliationId>
+            
+    <person>UM10001506</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-PHD-BMS</program>
+            
+    <title>Alumnus, Class of 2015</title>
+            
+    <status>Active</status>
+            
+    <startDate>2015-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00073</affiliationId>
+            
+    <person>UM10001543</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CLA</orgUnit>
+            
+    <program>BOS-BA-PSY</program>
+            
+    <title>Psychology Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00074</affiliationId>
+            
+    <person>UM10001543</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00075</affiliationId>
+            
+    <person>UM10001580</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-FCE</orgUnit>
+            
+    <title>Research Administrator</title>
+            
+    <status>Active</status>
+            
+    <startDate>2010-01-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00076</affiliationId>
+            
+    <person>UM10001580</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <program>LOW-BS-CS</program>
+            
+    <title>Alumnus, Class of 2007</title>
+            
+    <status>Active</status>
+            
+    <startDate>2007-05-28</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00077</affiliationId>
+            
+    <person>UM10001617</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-PHD-CS</program>
+            
+    <title>Computer Science Doctoral</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00078</affiliationId>
+            
+    <person>UM10001654</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-SMAST</orgUnit>
+            
+    <program>DAR-PHD-MAR</program>
+            
+    <title>Marine Science and Technology Doctoral</title>
+            
+    <status>Ended</status>
+            
+    <startDate>1996-09-01</startDate>
+            
+    <endDate>1998-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00079</affiliationId>
+            
+    <person>UM10001654</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-PHD-MAR</program>
+            
+    <title>Alumnus, Class of 1998</title>
+            
+    <status>Active</status>
+            
+    <startDate>1998-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00080</affiliationId>
+            
+    <person>UM10001691</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Computer Science Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00081</affiliationId>
+            
+    <person>UM10001728</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-NUR</orgUnit>
+            
+    <program>BOS-BSN</program>
+            
+    <title>Nursing Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-09-05</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00082</affiliationId>
+            
+    <person>UM10001728</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00083</affiliationId>
+            
+    <person>UM10001765</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-CCB</orgUnit>
+            
+    <program>DAR-MBA</program>
+            
+    <title>Business Administration Master</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00084</affiliationId>
+            
+    <person>UM10001802</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-ZCH</orgUnit>
+            
+    <title>Financial Aid Counselor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2009-07-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00085</affiliationId>
+            
+    <person>UM10001802</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <program>LOW-BS-CS</program>
+            
+    <title>Alumnus, Class of 2013</title>
+            
+    <status>Active</status>
+            
+    <startDate>2013-05-28</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00086</affiliationId>
+            
+    <person>UM10001839</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-LIB</orgUnit>
+            
+    <title>Professor, UMass Amherst Libraries</title>
+            
+    <status>Active</status>
+            
+    <startDate>2012-08-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00087</affiliationId>
+            
+    <person>UM10001876</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <orgUnit>CHAN-TSN</orgUnit>
+            
+    <program>CHAN-DNP</program>
+            
+    <title>Nursing Practice Professional</title>
+            
+    <status>Ended</status>
+            
+    <startDate>1993-09-01</startDate>
+            
+    <endDate>1995-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00088</affiliationId>
+            
+    <person>UM10001876</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-DNP</program>
+            
+    <title>Alumnus, Class of 1995</title>
+            
+    <status>Active</status>
+            
+    <startDate>1995-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00089</affiliationId>
+            
+    <person>UM10001913</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CLA</orgUnit>
+            
+    <program>BOS-BA-PSY</program>
+            
+    <title>Psychology Bachelor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00090</affiliationId>
+            
+    <person>UM10001913</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-15</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00091</affiliationId>
+            
+    <person>UM10001950</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>LOW</campus>
+            
+    <orgUnit>LOW-FCE</orgUnit>
+            
+    <title>Admissions Counselor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2021-02-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00092</affiliationId>
+            
+    <person>UM10001987</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-PHD-CS</program>
+            
+    <title>Computer Science Doctoral</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-09-04</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00093</affiliationId>
+            
+    <person>UM10002024</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <orgUnit>DAR-ECE</orgUnit>
+            
+    <program>DAR-BS-EE</program>
+            
+    <title>Electrical Engineering Bachelor</title>
+            
+    <status>Ended</status>
+            
+    <startDate>1974-09-01</startDate>
+            
+    <endDate>1978-05-25</endDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <endReason>Graduated</endReason>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00094</affiliationId>
+            
+    <person>UM10002024</person>
+            
+    <affiliationType>ALUM</affiliationType>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-BS-EE</program>
+            
+    <title>Alumnus, Class of 1978</title>
+            
+    <status>Active</status>
+            
+    <startDate>1978-05-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-00095</affiliationId>
+            
+    <person>UM10099991</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-BS-CS</program>
+            
+    <title>Computer Science BS</title>
+            
+    <status>Active</status>
+            
+    <startDate>2026-09-02</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+        
+  </Affiliation>
+  
+</root>

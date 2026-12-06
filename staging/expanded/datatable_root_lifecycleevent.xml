@@ -1,0 +1,2534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100001</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2015-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00001</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Computer Science BS</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100002</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2019-05-18</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00001</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Computer Science BS ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100003</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2019-05-18</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00002</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumna, Class of 2019</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100004</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2019-09-03</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00003</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science PhD</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100005</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2024-05-10</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00003</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science PhD ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100006</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2019-09-03</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00004</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Graduate research assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100007</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2024-05-31</eventDate>
+            
+    <eventType>Separated</eventType>
+            
+    <fromStage>Student employee</fromStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00004</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Graduate research assistant ended: Contract ended</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100008</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2024-05-10</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00005</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumna, PhD 2024</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100009</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2024-07-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00006</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Postdoctoral fellow</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100010</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2025-08-15</eventDate>
+            
+    <eventType>Appointment changed</eventType>
+            
+    <fromStage>Employee</fromStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00006</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Postdoctoral fellow ended: Converted</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100011</eventId>
+            
+    <person>UM10000137</person>
+            
+    <eventDate>2025-09-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00007</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Assistant Professor of Computer Science</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100012</eventId>
+            
+    <person>UM10000174</person>
+            
+    <eventDate>2022-09-06</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00008</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Electrical Engineering BS</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100013</eventId>
+            
+    <person>UM10000174</person>
+            
+    <eventDate>2023-05-20</eventDate>
+            
+    <eventType>Campus transfer</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00008</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Electrical Engineering BS ended: Transferred</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100014</eventId>
+            
+    <person>UM10000174</person>
+            
+    <eventDate>2023-09-05</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00009</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science BS</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100015</eventId>
+            
+    <person>UM10000174</person>
+            
+    <eventDate>2024-01-22</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00010</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Library circulation assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100016</eventId>
+            
+    <person>UM10000211</person>
+            
+    <eventDate>2012-06-18</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00011</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Senior Systems Analyst</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100017</eventId>
+            
+    <person>UM10000211</person>
+            
+    <eventDate>2024-09-03</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00012</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Information Technology MS (part-time)</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100018</eventId>
+            
+    <person>UM10000248</person>
+            
+    <eventDate>1971-05-30</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00013</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 1971</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100019</eventId>
+            
+    <person>UM10000248</person>
+            
+    <eventDate>1980-09-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00014</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Professor of Chemistry</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100020</eventId>
+            
+    <person>UM10000248</person>
+            
+    <eventDate>2021-06-30</eventDate>
+            
+    <eventType>Retired</eventType>
+            
+    <fromStage>Employee</fromStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00014</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Professor of Chemistry ended: Retired</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100021</eventId>
+            
+    <person>UM10000248</person>
+            
+    <eventDate>2021-07-01</eventDate>
+            
+    <eventType>Retired</eventType>
+            
+    <toStage>Retired</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00015</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Professor Emeritus of Chemistry</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100022</eventId>
+            
+    <person>UM10000285</person>
+            
+    <eventDate>2017-09-05</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00017</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Nursing BSN</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100023</eventId>
+            
+    <person>UM10000285</person>
+            
+    <eventDate>2021-05-28</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00017</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Nursing BSN ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100024</eventId>
+            
+    <person>UM10000285</person>
+            
+    <eventDate>2021-05-28</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00016</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumna, Class of 2021</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100025</eventId>
+            
+    <person>UM10000285</person>
+            
+    <eventDate>2023-08-07</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00018</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Doctor of Medicine</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100026</eventId>
+            
+    <person>UM10000322</person>
+            
+    <eventDate>2026-10-28</eventDate>
+            
+    <eventType>Applied</eventType>
+            
+    <toStage>Applicant</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00019</affiliation>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <description>Applicant, Fall 2027</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100027</eventId>
+            
+    <person>UM10000322</person>
+            
+    <eventDate>2026-11-30</eventDate>
+            
+    <eventType>Appointment changed</eventType>
+            
+    <fromStage>Applicant</fromStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00019</affiliation>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <description>Applicant, Fall 2027 ended: Converted</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100028</eventId>
+            
+    <person>UM10000322</person>
+            
+    <eventDate>2026-11-30</eventDate>
+            
+    <eventType>Admitted</eventType>
+            
+    <toStage>Applicant</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00020</affiliation>
+            
+    <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <description>Admitted, Fall 2027</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100029</eventId>
+            
+    <person>UM10000359</person>
+            
+    <eventDate>2024-08-26</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>LAW</campus>
+            
+    <affiliation>AFF-00021</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Juris Doctor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100030</eventId>
+            
+    <person>UM10000396</person>
+            
+    <eventDate>2006-09-05</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00023</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Psychology BA</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100031</eventId>
+            
+    <person>UM10000396</person>
+            
+    <eventDate>2010-05-30</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00023</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Psychology BA ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100032</eventId>
+            
+    <person>UM10000396</person>
+            
+    <eventDate>2010-05-30</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00022</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumna, Class of 2010</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100033</eventId>
+            
+    <person>UM10000396</person>
+            
+    <eventDate>2016-03-14</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>UMP</campus>
+            
+    <affiliation>AFF-00024</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Institutional Research Analyst</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100034</eventId>
+            
+    <person>UM10000433</person>
+            
+    <eventDate>1985-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00025</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 1985</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100035</eventId>
+            
+    <person>UM10000433</person>
+            
+    <eventDate>1990-02-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00026</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Laboratory Manager</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100036</eventId>
+            
+    <person>UM10000433</person>
+            
+    <eventDate>2022-12-31</eventDate>
+            
+    <eventType>Retired</eventType>
+            
+    <fromStage>Employee</fromStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00026</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Laboratory Manager ended: Retired</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100037</eventId>
+            
+    <person>UM10000433</person>
+            
+    <eventDate>2023-01-01</eventDate>
+            
+    <eventType>Retired</eventType>
+            
+    <toStage>Retired</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00027</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Retiree</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100038</eventId>
+            
+    <person>UM10000433</person>
+            
+    <eventDate>2026-10-02</eventDate>
+            
+    <eventType>Deceased</eventType>
+            
+    <fromStage>Retired</fromStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00027</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Retiree ended: Deceased</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100039</eventId>
+            
+    <person>UM10000470</person>
+            
+    <eventDate>2025-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00028</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Data Science MS</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100040</eventId>
+            
+    <person>UM10000470</person>
+            
+    <eventDate>2026-01-20</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00029</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Teaching assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100041</eventId>
+            
+    <person>UM10000507</person>
+            
+    <eventDate>2021-09-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00030</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Adjunct Lecturer, Marketing</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100042</eventId>
+            
+    <person>UM10000507</person>
+            
+    <eventDate>2023-01-17</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00031</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Adjunct Lecturer, Business</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100043</eventId>
+            
+    <person>UM10000544</person>
+            
+    <eventDate>2011-08-29</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00032</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Biomedical Sciences PhD</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100044</eventId>
+            
+    <person>UM10000544</person>
+            
+    <eventDate>2016-05-29</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00032</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Biomedical Sciences PhD ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100045</eventId>
+            
+    <person>UM10000544</person>
+            
+    <eventDate>2016-05-29</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00033</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumna, PhD 2016</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100046</eventId>
+            
+    <person>UM10000544</person>
+            
+    <eventDate>2019-01-07</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00034</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Associate Professor, RNA Therapeutics</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100047</eventId>
+            
+    <person>UM10000581</person>
+            
+    <eventDate>2023-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00035</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100048</eventId>
+            
+    <person>UM10000618</person>
+            
+    <eventDate>2024-09-03</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00036</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Nursing Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100049</eventId>
+            
+    <person>UM10000618</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00037</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100050</eventId>
+            
+    <person>UM10000655</person>
+            
+    <eventDate>2025-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00038</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Business Administration Master</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100051</eventId>
+            
+    <person>UM10000692</person>
+            
+    <eventDate>2003-05-28</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00040</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 2003</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100052</eventId>
+            
+    <person>UM10000692</person>
+            
+    <eventDate>2014-04-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00039</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Research Administrator</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100053</eventId>
+            
+    <person>UM10000729</person>
+            
+    <eventDate>2017-05-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00041</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Assistant Professor, UMass Amherst Libraries</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100054</eventId>
+            
+    <person>UM10000766</person>
+            
+    <eventDate>2008-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00042</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Nursing Practice Professional</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100055</eventId>
+            
+    <person>UM10000766</person>
+            
+    <eventDate>2010-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00042</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Nursing Practice Professional ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100056</eventId>
+            
+    <person>UM10000766</person>
+            
+    <eventDate>2010-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00043</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 2010</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100057</eventId>
+            
+    <person>UM10000803</person>
+            
+    <eventDate>2023-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00044</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Psychology Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100058</eventId>
+            
+    <person>UM10000803</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00045</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100059</eventId>
+            
+    <person>UM10000840</person>
+            
+    <eventDate>2007-08-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00046</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Accountant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100060</eventId>
+            
+    <person>UM10000877</person>
+            
+    <eventDate>2025-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00047</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Doctoral</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100061</eventId>
+            
+    <person>UM10000914</person>
+            
+    <eventDate>1989-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00048</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Electrical Engineering Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100062</eventId>
+            
+    <person>UM10000914</person>
+            
+    <eventDate>1993-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00048</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Electrical Engineering Bachelor ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100063</eventId>
+            
+    <person>UM10000914</person>
+            
+    <eventDate>1993-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00049</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 1993</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100064</eventId>
+            
+    <person>UM10000951</person>
+            
+    <eventDate>2024-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00050</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100065</eventId>
+            
+    <person>UM10000988</person>
+            
+    <eventDate>2025-09-05</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00051</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Nursing Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100066</eventId>
+            
+    <person>UM10000988</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00052</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100067</eventId>
+            
+    <person>UM10001025</person>
+            
+    <eventDate>2023-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00053</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Business Administration Master</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100068</eventId>
+            
+    <person>UM10001062</person>
+            
+    <eventDate>2006-05-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00054</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Admissions Counselor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100069</eventId>
+            
+    <person>UM10001099</person>
+            
+    <eventDate>2009-06-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00055</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Professor, Department of Chemistry</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100070</eventId>
+            
+    <person>UM10001136</person>
+            
+    <eventDate>1988-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00056</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Medicine MD</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100071</eventId>
+            
+    <person>UM10001136</person>
+            
+    <eventDate>1990-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00056</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Medicine MD ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100072</eventId>
+            
+    <person>UM10001136</person>
+            
+    <eventDate>1990-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00057</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 1990</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100073</eventId>
+            
+    <person>UM10001173</person>
+            
+    <eventDate>2024-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00058</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Psychology Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100074</eventId>
+            
+    <person>UM10001173</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00059</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100075</eventId>
+            
+    <person>UM10001210</person>
+            
+    <eventDate>2018-09-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00060</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Financial Aid Counselor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100076</eventId>
+            
+    <person>UM10001247</person>
+            
+    <eventDate>2023-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00061</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Doctoral</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100077</eventId>
+            
+    <person>UM10001284</person>
+            
+    <eventDate>2016-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00062</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Business Administration Master</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100078</eventId>
+            
+    <person>UM10001284</person>
+            
+    <eventDate>2018-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00062</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Business Administration Master ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100079</eventId>
+            
+    <person>UM10001284</person>
+            
+    <eventDate>2018-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00063</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 2018</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100080</eventId>
+            
+    <person>UM10001321</person>
+            
+    <eventDate>2025-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00064</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100081</eventId>
+            
+    <person>UM10001358</person>
+            
+    <eventDate>2023-09-03</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00065</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Nursing Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100082</eventId>
+            
+    <person>UM10001358</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00066</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100083</eventId>
+            
+    <person>UM10001395</person>
+            
+    <eventDate>2024-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00067</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Business Administration Master</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100084</eventId>
+            
+    <person>UM10001432</person>
+            
+    <eventDate>2017-06-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00068</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Accountant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100085</eventId>
+            
+    <person>UM10001469</person>
+            
+    <eventDate>2004-05-28</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00070</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 2004</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100086</eventId>
+            
+    <person>UM10001469</person>
+            
+    <eventDate>2020-07-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00069</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Assistant Professor, Manning College of Information and Computer Sciences</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100087</eventId>
+            
+    <person>UM10001506</person>
+            
+    <eventDate>2013-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00071</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Biomedical Sciences Doctoral</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100088</eventId>
+            
+    <person>UM10001506</person>
+            
+    <eventDate>2015-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00071</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Biomedical Sciences Doctoral ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100089</eventId>
+            
+    <person>UM10001506</person>
+            
+    <eventDate>2015-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00072</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 2015</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100090</eventId>
+            
+    <person>UM10001543</person>
+            
+    <eventDate>2025-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00073</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Psychology Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100091</eventId>
+            
+    <person>UM10001543</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00074</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100092</eventId>
+            
+    <person>UM10001580</person>
+            
+    <eventDate>2007-05-28</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00076</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 2007</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100093</eventId>
+            
+    <person>UM10001580</person>
+            
+    <eventDate>2010-01-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00075</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Research Administrator</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100094</eventId>
+            
+    <person>UM10001617</person>
+            
+    <eventDate>2024-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00077</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Doctoral</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100095</eventId>
+            
+    <person>UM10001654</person>
+            
+    <eventDate>1996-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00078</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Marine Science and Technology Doctoral</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100096</eventId>
+            
+    <person>UM10001654</person>
+            
+    <eventDate>1998-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00078</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Marine Science and Technology Doctoral ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100097</eventId>
+            
+    <person>UM10001654</person>
+            
+    <eventDate>1998-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00079</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 1998</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100098</eventId>
+            
+    <person>UM10001691</person>
+            
+    <eventDate>2023-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00080</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100099</eventId>
+            
+    <person>UM10001728</person>
+            
+    <eventDate>2024-09-05</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00081</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Nursing Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100100</eventId>
+            
+    <person>UM10001728</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00082</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100101</eventId>
+            
+    <person>UM10001765</person>
+            
+    <eventDate>2025-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00083</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Business Administration Master</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100102</eventId>
+            
+    <person>UM10001802</person>
+            
+    <eventDate>2009-07-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00084</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Financial Aid Counselor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100103</eventId>
+            
+    <person>UM10001802</person>
+            
+    <eventDate>2013-05-28</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00085</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 2013</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100104</eventId>
+            
+    <person>UM10001839</person>
+            
+    <eventDate>2012-08-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00086</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Professor, UMass Amherst Libraries</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100105</eventId>
+            
+    <person>UM10001876</person>
+            
+    <eventDate>1993-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00087</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Nursing Practice Professional</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100106</eventId>
+            
+    <person>UM10001876</person>
+            
+    <eventDate>1995-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00087</affiliation>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <description>Nursing Practice Professional ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100107</eventId>
+            
+    <person>UM10001876</person>
+            
+    <eventDate>1995-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>CHAN</campus>
+            
+    <affiliation>AFF-00088</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 1995</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100108</eventId>
+            
+    <person>UM10001913</person>
+            
+    <eventDate>2023-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00089</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Psychology Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100109</eventId>
+            
+    <person>UM10001913</person>
+            
+    <eventDate>2025-09-15</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Student employee</toStage>
+            
+    <campus>BOS</campus>
+            
+    <affiliation>AFF-00090</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Student assistant</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100110</eventId>
+            
+    <person>UM10001950</person>
+            
+    <eventDate>2021-02-01</eventDate>
+            
+    <eventType>Hired</eventType>
+            
+    <toStage>Employee</toStage>
+            
+    <campus>LOW</campus>
+            
+    <affiliation>AFF-00091</affiliation>
+            
+    <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <description>Admissions Counselor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100111</eventId>
+            
+    <person>UM10001987</person>
+            
+    <eventDate>2025-09-04</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00092</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science Doctoral</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100112</eventId>
+            
+    <person>UM10002024</person>
+            
+    <eventDate>1974-09-01</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00093</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Electrical Engineering Bachelor</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100113</eventId>
+            
+    <person>UM10002024</person>
+            
+    <eventDate>1978-05-25</eventDate>
+            
+    <eventType>Graduated</eventType>
+            
+    <fromStage>Student</fromStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00093</affiliation>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <description>Electrical Engineering Bachelor ended: Graduated</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100114</eventId>
+            
+    <person>UM10002024</person>
+            
+    <eventDate>1978-05-25</eventDate>
+            
+    <eventType>Converted to alumni</eventType>
+            
+    <toStage>Alumni</toStage>
+            
+    <campus>DAR</campus>
+            
+    <affiliation>AFF-00094</affiliation>
+            
+    <sourceSystem>ADVANCE</sourceSystem>
+            
+    <description>Alumnus, Class of 1978</description>
+        
+  </LifecycleEvent>
+      
+  <LifecycleEvent>
+            
+    <eventId>LE-100115</eventId>
+            
+    <person>UM10099991</person>
+            
+    <eventDate>2026-09-02</eventDate>
+            
+    <eventType>Matriculated</eventType>
+            
+    <toStage>Student</toStage>
+            
+    <campus>AMH</campus>
+            
+    <affiliation>AFF-00095</affiliation>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <description>Computer Science BS</description>
+        
+  </LifecycleEvent>
+  
+</root>

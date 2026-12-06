@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <AcademicTerm>
+            
+    <termCode>2014FA</termCode>
+            
+    <name>Fall 2014</name>
+            
+    <academicYear>2014-15</academicYear>
+            
+    <startDate>2014-09-02</startDate>
+            
+    <endDate>2014-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2014SP</termCode>
+            
+    <name>Spring 2014</name>
+            
+    <academicYear>2013-14</academicYear>
+            
+    <startDate>2014-01-20</startDate>
+            
+    <endDate>2014-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2015FA</termCode>
+            
+    <name>Fall 2015</name>
+            
+    <academicYear>2015-16</academicYear>
+            
+    <startDate>2015-09-02</startDate>
+            
+    <endDate>2015-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2015SP</termCode>
+            
+    <name>Spring 2015</name>
+            
+    <academicYear>2014-15</academicYear>
+            
+    <startDate>2015-01-20</startDate>
+            
+    <endDate>2015-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2016FA</termCode>
+            
+    <name>Fall 2016</name>
+            
+    <academicYear>2016-17</academicYear>
+            
+    <startDate>2016-09-02</startDate>
+            
+    <endDate>2016-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2016SP</termCode>
+            
+    <name>Spring 2016</name>
+            
+    <academicYear>2015-16</academicYear>
+            
+    <startDate>2016-01-20</startDate>
+            
+    <endDate>2016-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2017FA</termCode>
+            
+    <name>Fall 2017</name>
+            
+    <academicYear>2017-18</academicYear>
+            
+    <startDate>2017-09-02</startDate>
+            
+    <endDate>2017-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2017SP</termCode>
+            
+    <name>Spring 2017</name>
+            
+    <academicYear>2016-17</academicYear>
+            
+    <startDate>2017-01-20</startDate>
+            
+    <endDate>2017-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2018FA</termCode>
+            
+    <name>Fall 2018</name>
+            
+    <academicYear>2018-19</academicYear>
+            
+    <startDate>2018-09-02</startDate>
+            
+    <endDate>2018-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2018SP</termCode>
+            
+    <name>Spring 2018</name>
+            
+    <academicYear>2017-18</academicYear>
+            
+    <startDate>2018-01-20</startDate>
+            
+    <endDate>2018-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2019FA</termCode>
+            
+    <name>Fall 2019</name>
+            
+    <academicYear>2019-20</academicYear>
+            
+    <startDate>2019-09-02</startDate>
+            
+    <endDate>2019-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2019SP</termCode>
+            
+    <name>Spring 2019</name>
+            
+    <academicYear>2018-19</academicYear>
+            
+    <startDate>2019-01-20</startDate>
+            
+    <endDate>2019-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2020FA</termCode>
+            
+    <name>Fall 2020</name>
+            
+    <academicYear>2020-21</academicYear>
+            
+    <startDate>2020-09-02</startDate>
+            
+    <endDate>2020-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2020SP</termCode>
+            
+    <name>Spring 2020</name>
+            
+    <academicYear>2019-20</academicYear>
+            
+    <startDate>2020-01-20</startDate>
+            
+    <endDate>2020-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2021FA</termCode>
+            
+    <name>Fall 2021</name>
+            
+    <academicYear>2021-22</academicYear>
+            
+    <startDate>2021-09-02</startDate>
+            
+    <endDate>2021-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2021SP</termCode>
+            
+    <name>Spring 2021</name>
+            
+    <academicYear>2020-21</academicYear>
+            
+    <startDate>2021-01-20</startDate>
+            
+    <endDate>2021-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2022FA</termCode>
+            
+    <name>Fall 2022</name>
+            
+    <academicYear>2022-23</academicYear>
+            
+    <startDate>2022-09-02</startDate>
+            
+    <endDate>2022-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2022SP</termCode>
+            
+    <name>Spring 2022</name>
+            
+    <academicYear>2021-22</academicYear>
+            
+    <startDate>2022-01-20</startDate>
+            
+    <endDate>2022-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2023FA</termCode>
+            
+    <name>Fall 2023</name>
+            
+    <academicYear>2023-24</academicYear>
+            
+    <startDate>2023-09-02</startDate>
+            
+    <endDate>2023-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2023SP</termCode>
+            
+    <name>Spring 2023</name>
+            
+    <academicYear>2022-23</academicYear>
+            
+    <startDate>2023-01-20</startDate>
+            
+    <endDate>2023-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2024FA</termCode>
+            
+    <name>Fall 2024</name>
+            
+    <academicYear>2024-25</academicYear>
+            
+    <startDate>2024-09-02</startDate>
+            
+    <endDate>2024-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2024SP</termCode>
+            
+    <name>Spring 2024</name>
+            
+    <academicYear>2023-24</academicYear>
+            
+    <startDate>2024-01-20</startDate>
+            
+    <endDate>2024-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2025FA</termCode>
+            
+    <name>Fall 2025</name>
+            
+    <academicYear>2025-26</academicYear>
+            
+    <startDate>2025-09-02</startDate>
+            
+    <endDate>2025-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2025SP</termCode>
+            
+    <name>Spring 2025</name>
+            
+    <academicYear>2024-25</academicYear>
+            
+    <startDate>2025-01-20</startDate>
+            
+    <endDate>2025-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2026FA</termCode>
+            
+    <name>Fall 2026</name>
+            
+    <academicYear>2026-27</academicYear>
+            
+    <startDate>2026-09-02</startDate>
+            
+    <endDate>2026-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2026SP</termCode>
+            
+    <name>Spring 2026</name>
+            
+    <academicYear>2025-26</academicYear>
+            
+    <startDate>2026-01-20</startDate>
+            
+    <endDate>2026-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2027FA</termCode>
+            
+    <name>Fall 2027</name>
+            
+    <academicYear>2027-28</academicYear>
+            
+    <startDate>2027-09-02</startDate>
+            
+    <endDate>2027-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2027SP</termCode>
+            
+    <name>Spring 2027</name>
+            
+    <academicYear>2026-27</academicYear>
+            
+    <startDate>2027-01-20</startDate>
+            
+    <endDate>2027-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2028FA</termCode>
+            
+    <name>Fall 2028</name>
+            
+    <academicYear>2028-29</academicYear>
+            
+    <startDate>2028-09-02</startDate>
+            
+    <endDate>2028-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2028SP</termCode>
+            
+    <name>Spring 2028</name>
+            
+    <academicYear>2027-28</academicYear>
+            
+    <startDate>2028-01-20</startDate>
+            
+    <endDate>2028-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2029FA</termCode>
+            
+    <name>Fall 2029</name>
+            
+    <academicYear>2029-30</academicYear>
+            
+    <startDate>2029-09-02</startDate>
+            
+    <endDate>2029-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2029SP</termCode>
+            
+    <name>Spring 2029</name>
+            
+    <academicYear>2028-29</academicYear>
+            
+    <startDate>2029-01-20</startDate>
+            
+    <endDate>2029-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2030FA</termCode>
+            
+    <name>Fall 2030</name>
+            
+    <academicYear>2030-31</academicYear>
+            
+    <startDate>2030-09-02</startDate>
+            
+    <endDate>2030-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2030SP</termCode>
+            
+    <name>Spring 2030</name>
+            
+    <academicYear>2029-30</academicYear>
+            
+    <startDate>2030-01-20</startDate>
+            
+    <endDate>2030-05-15</endDate>
+        
+  </AcademicTerm>
+  
+</root>

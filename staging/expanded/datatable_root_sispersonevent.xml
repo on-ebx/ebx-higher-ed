@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000101</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-01T09:12:00</eventTimestamp>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campusCode>UMass Amherst</campusCode>
+            
+    <localStudentId>34877120</localStudentId>
+            
+    <firstName>noah</firstName>
+            
+    <middleName>James</middleName>
+            
+    <lastName>FITZGERALD</lastName>
+            
+    <birthDate>03/15/2007</birthDate>
+            
+    <email>NFITZGERALD@UMASS.EDU</email>
+            
+    <personalEmail>noah.fitz@gmail.com</personalEmail>
+            
+    <phone>(413) 555-0142</phone>
+            
+    <addressLine1>12 Orchard Hill Dr</addressLine1>
+            
+    <city>Amherst</city>
+            
+    <state>Massachusetts</state>
+            
+    <postalCode>01003</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>United States</citizenship>
+            
+    <programCode>AMH-BS-CS</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>FR</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000102</eventId>
+            
+    <eventType>STUDENT_UPDATED</eventType>
+            
+    <eventTimestamp>2026-12-01T10:40:00</eventTimestamp>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campusCode>UMass Amherst</campusCode>
+            
+    <localStudentId>33102845</localStudentId>
+            
+    <firstName>Danny</firstName>
+            
+    <lastName>Reyes</lastName>
+            
+    <preferredName>Danny</preferredName>
+            
+    <birthDate>11/03/2004</birthDate>
+            
+    <email>dreyes@umass.edu</email>
+            
+    <personalEmail>danny.reyes04@gmail.com</personalEmail>
+            
+    <phone>413.555.0177</phone>
+            
+    <addressLine1>88 Main St</addressLine1>
+            
+    <addressLine2>Apt 3</addressLine2>
+            
+    <city>Amherst</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01002</postalCode>
+            
+    <country>US</country>
+            
+    <citizenship>US</citizenship>
+            
+    <programCode>AMH-BS-CS</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>JR</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000103</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-01T11:05:00</eventTimestamp>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campusCode>UMass Boston</campusCode>
+            
+    <localStudentId>02988411</localStudentId>
+            
+    <firstName>Wei</firstName>
+            
+    <lastName>Zhang</lastName>
+            
+    <birthDate>1998-06-02</birthDate>
+            
+    <email>wei.zhang001@umb.edu</email>
+            
+    <personalEmail>zhangwei98@163.com</personalEmail>
+            
+    <phone>+86 138 0013 8000</phone>
+            
+    <addressLine1>100 Morrissey Blvd</addressLine1>
+            
+    <city>Boston</city>
+            
+    <state>mass.</state>
+            
+    <postalCode>02125</postalCode>
+            
+    <country>United States</country>
+            
+    <citizenship>China</citizenship>
+            
+    <programCode>BOS-MS-IT</programCode>
+            
+    <career>GRAD</career>
+            
+    <classLevel>GR</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000104</eventId>
+            
+    <eventType>STUDENT_UPDATED</eventType>
+            
+    <eventTimestamp>2026-12-01T13:22:00</eventTimestamp>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campusCode>UMass Lowell</campusCode>
+            
+    <localStudentId>01456782</localStudentId>
+            
+    <firstName>elena</firstName>
+            
+    <lastName>petrova</lastName>
+            
+    <birthDate>05/17/2000</birthDate>
+            
+    <email>Elena_Petrova@student.uml.edu</email>
+            
+    <personalEmail>elena.petrova@yahoo.com</personalEmail>
+            
+    <phone>978 555 0123</phone>
+            
+    <addressLine1>220 Pawtucket Blvd</addressLine1>
+            
+    <city>Lowell</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01854</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>Russia</citizenship>
+            
+    <programCode>LOW-BS-CS</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>SR</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000105</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-02T08:47:00</eventTimestamp>
+            
+    <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <campusCode>UMass Chan Medical School</campusCode>
+            
+    <localStudentId>C0091234</localStudentId>
+            
+    <firstName>Aisha</firstName>
+            
+    <middleName>N.</middleName>
+            
+    <lastName>Bello</lastName>
+            
+    <birthDate>06/30/1999</birthDate>
+            
+    <email>aisha.bello@umassmed.edu</email>
+            
+    <phone>(508) 555-0199</phone>
+            
+    <addressLine1>55 Lake Ave N</addressLine1>
+            
+    <city>Worcester</city>
+            
+    <state>Massachusetts</state>
+            
+    <postalCode>01655</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>Nigeria</citizenship>
+            
+    <programCode>CHAN-MD</programCode>
+            
+    <career>MED</career>
+            
+    <classLevel>MD3</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000106</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-02T09:30:00</eventTimestamp>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campusCode>UMass Dartmouth</campusCode>
+            
+    <localStudentId>02455999</localStudentId>
+            
+    <firstName>Mateo</firstName>
+            
+    <lastName>Alvarez</lastName>
+            
+    <birthDate>2006-09-21</birthDate>
+            
+    <email>malvarez2@umassd.edu</email>
+            
+    <personalEmail>mateo.alv@outlook.com</personalEmail>
+            
+    <phone>508-555-0164</phone>
+            
+    <addressLine1>285 Old Westport Rd</addressLine1>
+            
+    <city>North Dartmouth</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02747</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>Mexico</citizenship>
+            
+    <programCode>DAR-BS-ECE</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>SO</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000107</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-02T10:02:00</eventTimestamp>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campusCode>UMass Amherst</campusCode>
+            
+    <localStudentId>34877190</localStudentId>
+            
+    <firstName>Priya</firstName>
+            
+    <lastName>Natarajan</lastName>
+            
+    <birthDate>02/27/1988</birthDate>
+            
+    <email>pnataraj@umass.edu</email>
+            
+    <personalEmail>priya.n@gmail.com</personalEmail>
+            
+    <phone>413-555-0110</phone>
+            
+    <addressLine1>9 Lincoln Ave</addressLine1>
+            
+    <city>Amherst</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01002</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>India</citizenship>
+            
+    <programCode>AMH-PHD-CS</programCode>
+            
+    <career>GRAD</career>
+            
+    <classLevel>GR</classLevel>
+            
+    <enrollmentStatus>Part-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000108</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-02T14:15:00</eventTimestamp>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campusCode>UMass Lowell</campusCode>
+            
+    <localStudentId>01477001</localStudentId>
+            
+    <firstName>Olivia</firstName>
+            
+    <lastName>O'Brien</lastName>
+            
+    <preferredName>Liv</preferredName>
+            
+    <birthDate>2007-02-11</birthDate>
+            
+    <email>olivia_obrien@student.uml.edu</email>
+            
+    <phone>9785550188</phone>
+            
+    <addressLine1>1 University Ave</addressLine1>
+            
+    <city>Lowell</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01854</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>USA</citizenship>
+            
+    <programCode>LOW-BS-NURS</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>FR</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000109</eventId>
+            
+    <eventType>STUDENT_UPDATED</eventType>
+            
+    <eventTimestamp>2026-12-02T15:40:00</eventTimestamp>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campusCode>UMass Amherst</campusCode>
+            
+    <localStudentId>33377410</localStudentId>
+            
+    <firstName>Sofia</firstName>
+            
+    <lastName>Marquez</lastName>
+            
+    <birthDate>01/14/2008</birthDate>
+            
+    <email>smarquez@umass.edu</email>
+            
+    <personalEmail>sofia.marquez08@gmail.com</personalEmail>
+            
+    <phone>(413) 555-0105</phone>
+            
+    <addressLine1>45 Elm St</addressLine1>
+            
+    <city>Northampton</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01060</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>USA</citizenship>
+            
+    <programCode>AMH-BS-CS</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>FR</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027FA</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000110</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-03T08:05:00</eventTimestamp>
+            
+    <sourceSystem>SPIRE</sourceSystem>
+            
+    <campusCode>UMass Amherst</campusCode>
+            
+    <localStudentId>34877222</localStudentId>
+            
+    <firstName>Kwame</firstName>
+            
+    <lastName>Mensah</lastName>
+            
+    <birthDate>2005-12-30</birthDate>
+            
+    <email>kmensah@umass.edu</email>
+            
+    <personalEmail>kwame.mensah@gmail.com</personalEmail>
+            
+    <phone>+1 413 555 0133</phone>
+            
+    <addressLine1>300 Massachusetts Ave</addressLine1>
+            
+    <city>Amherst</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01003</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>Ghana</citizenship>
+            
+    <programCode>AMH-BS-CS</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>SO</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000111</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-03T09:18:00</eventTimestamp>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campusCode>UMass Boston</campusCode>
+            
+    <localStudentId>02988470</localStudentId>
+            
+    <firstName>Hannah</firstName>
+            
+    <lastName>Lindqvist</lastName>
+            
+    <birthDate>10/10/1990</birthDate>
+            
+    <email>h.lindqvist001@umb.edu</email>
+            
+    <personalEmail>hannah.lindqvist@icloud.com</personalEmail>
+            
+    <phone>617 555 0157</phone>
+            
+    <addressLine1>7 Columbia Rd</addressLine1>
+            
+    <city>Dorchester</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02125</postalCode>
+            
+    <country>USA</country>
+            
+    <citizenship>Sweden</citizenship>
+            
+    <programCode>BOS-MS-IT</programCode>
+            
+    <career>GRAD</career>
+            
+    <classLevel>GR</classLevel>
+            
+    <enrollmentStatus>Part-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+      
+  <SisPersonEvent>
+            
+    <eventId>SIS-2026-000112</eventId>
+            
+    <eventType>STUDENT_ENROLLED</eventType>
+            
+    <eventTimestamp>2026-12-03T10:44:00</eventTimestamp>
+            
+    <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <campusCode>UMass Dartmouth</campusCode>
+            
+    <firstName>Zoe</firstName>
+            
+    <lastName>Patel</lastName>
+            
+    <birthDate>13/45/2006</birthDate>
+            
+    <email>zoe.patel@</email>
+            
+    <phone>555</phone>
+            
+    <state>ZZ</state>
+            
+    <country>Atlantis</country>
+            
+    <programCode>DAR-BS-ECE</programCode>
+            
+    <career>UGRD</career>
+            
+    <classLevel>FR</classLevel>
+            
+    <enrollmentStatus>Full-time</enrollmentStatus>
+            
+    <termCode>2027SP</termCode>
+            
+    <load>
+                  
+      <batchId>R20261203-235111-0753</batchId>
+                  
+      <connector>Kafka highered.sis.person</connector>
+                  
+      <loadedAt>2026-12-03T23:51:20.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </SisPersonEvent>
+  
+</root>

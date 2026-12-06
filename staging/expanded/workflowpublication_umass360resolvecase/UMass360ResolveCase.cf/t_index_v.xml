@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tablesIndex>
+      
+  <table filename="t_0003_v.xml" path="/root/definition/pcoordinate"/>
+      
+  <table filename="t_0002_v.xml" path="/root/definition/plink"/>
+      
+  <table filename="t_0001_v.xml" path="/root/definition/pnode"/>
+  
+</tablesIndex>

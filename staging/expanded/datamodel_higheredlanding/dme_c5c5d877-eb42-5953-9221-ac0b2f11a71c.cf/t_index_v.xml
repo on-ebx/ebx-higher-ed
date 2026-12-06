@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tablesIndex>
+      
+  <table filename="t_0003_v.xml" path="/root/components"/>
+      
+  <table filename="t_0001_v.xml" path="/root/defaultLayouts"/>
+      
+  <table filename="t_0002_v.xml" path="/root/layouts"/>
+      
+  <table filename="t_0006_v.xml" path="/root/metadata/ComponentDependencies"/>
+      
+  <table filename="t_0004_v.xml" path="/root/metadata/ComponentMetadata"/>
+      
+  <table filename="t_0005_v.xml" path="/root/metadata/LayoutDependencies"/>
+  
+</tablesIndex>

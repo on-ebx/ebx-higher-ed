@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <AdvancementConstituent>
+            
+    <constituentId>ADV-0000137</constituentId>
+            
+    <firstName>Maya</firstName>
+            
+    <lastName>Okafor</lastName>
+            
+    <birthDate>1997-04-12</birthDate>
+            
+    <email>maya.okafor@gmail.com</email>
+            
+    <phone>6175556305</phone>
+            
+    <addressLine1>980 Pleasant Street</addressLine1>
+            
+    <city>Boston</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02125</postalCode>
+            
+    <country>US</country>
+            
+    <classYear>2019</classYear>
+            
+    <degreeCampus>LOW</degreeCampus>
+            
+    <degreeProgram>Computer Science BS</degreeProgram>
+            
+    <alumniStatus>Alumni</alumniStatus>
+            
+    <donorTier>Annual fund</donorTier>
+            
+    <lastGiftDate>2026-06-30</lastGiftDate>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0724</batchId>
+                  
+      <connector>Databricks advancement</connector>
+                  
+      <loadedAt>2026-12-03T18:10:37.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdvancementConstituent>
+      
+  <AdvancementConstituent>
+            
+    <constituentId>ADV-0000248</constituentId>
+            
+    <firstName>Thomas</firstName>
+            
+    <lastName>Whitaker</lastName>
+            
+    <birthDate>1949-08-19</birthDate>
+            
+    <email>tom.whitaker@comcast.net</email>
+            
+    <phone>4135550119</phone>
+            
+    <addressLine1>14 Spring St</addressLine1>
+            
+    <city>Amherst</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01002</postalCode>
+            
+    <country>US</country>
+            
+    <classYear>1971</classYear>
+            
+    <degreeCampus>AMH</degreeCampus>
+            
+    <degreeProgram>Chemistry PhD</degreeProgram>
+            
+    <alumniStatus>Alumni</alumniStatus>
+            
+    <donorTier>Major gift</donorTier>
+            
+    <lastGiftDate>2026-11-20</lastGiftDate>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0724</batchId>
+                  
+      <connector>Databricks advancement</connector>
+                  
+      <loadedAt>2026-12-03T18:10:37.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdvancementConstituent>
+      
+  <AdvancementConstituent>
+            
+    <constituentId>ADV-0000396</constituentId>
+            
+    <firstName>Grace</firstName>
+            
+    <lastName>Kim</lastName>
+            
+    <birthDate>1988-03-21</birthDate>
+            
+    <email>grace.kim88@gmail.com</email>
+            
+    <phone>6175550142</phone>
+            
+    <addressLine1>1 Beacon St</addressLine1>
+            
+    <city>Boston</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02108</postalCode>
+            
+    <country>US</country>
+            
+    <classYear>2010</classYear>
+            
+    <degreeCampus>BOS</degreeCampus>
+            
+    <degreeProgram>Economics BA</degreeProgram>
+            
+    <alumniStatus>Alumni</alumniStatus>
+            
+    <donorTier>Leadership</donorTier>
+            
+    <lastGiftDate>2025-12-15</lastGiftDate>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0724</batchId>
+                  
+      <connector>Databricks advancement</connector>
+                  
+      <loadedAt>2026-12-03T18:10:37.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdvancementConstituent>
+      
+  <AdvancementConstituent>
+            
+    <constituentId>ADV-0001201</constituentId>
+            
+    <firstName>Robert</firstName>
+            
+    <lastName>Chen-Alvarez</lastName>
+            
+    <birthDate>1975-03-02</birthDate>
+            
+    <email>rchenalvarez@alumni.example.org</email>
+            
+    <phone>6175550102</phone>
+            
+    <addressLine1>22 Commonwealth Ave</addressLine1>
+            
+    <city>Boston</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02116</postalCode>
+            
+    <country>US</country>
+            
+    <classYear>1997</classYear>
+            
+    <degreeCampus>AMH</degreeCampus>
+            
+    <degreeProgram>Mechanical Engineering BS</degreeProgram>
+            
+    <alumniStatus>Alumni</alumniStatus>
+            
+    <donorTier>Major gift</donorTier>
+            
+    <lastGiftDate>2026-10-01</lastGiftDate>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0724</batchId>
+                  
+      <connector>Databricks advancement</connector>
+                  
+      <loadedAt>2026-12-03T18:10:37.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdvancementConstituent>
+      
+  <AdvancementConstituent>
+            
+    <constituentId>ADV-0001202</constituentId>
+            
+    <firstName>Susan</firstName>
+            
+    <lastName>Murphy</lastName>
+            
+    <birthDate>1958-12-12</birthDate>
+            
+    <email>smurphy58@aol.com</email>
+            
+    <phone>9785550111</phone>
+            
+    <addressLine1>4 Merrimack St</addressLine1>
+            
+    <city>Lowell</city>
+            
+    <state>MA</state>
+            
+    <postalCode>01852</postalCode>
+            
+    <country>US</country>
+            
+    <classYear>1980</classYear>
+            
+    <degreeCampus>LOW</degreeCampus>
+            
+    <degreeProgram>Nursing BS</degreeProgram>
+            
+    <alumniStatus>Alumni</alumniStatus>
+            
+    <donorTier>Annual fund</donorTier>
+            
+    <lastGiftDate>2026-04-22</lastGiftDate>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0724</batchId>
+                  
+      <connector>Databricks advancement</connector>
+                  
+      <loadedAt>2026-12-03T18:10:37.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdvancementConstituent>
+      
+  <AdvancementConstituent>
+            
+    <constituentId>ADV-0001203</constituentId>
+            
+    <firstName>David</firstName>
+            
+    <lastName>Okonkwo</lastName>
+            
+    <birthDate>1983-07-19</birthDate>
+            
+    <email>dokonkwo@friends.example.org</email>
+            
+    <phone>5085550144</phone>
+            
+    <addressLine1>8 Union St</addressLine1>
+            
+    <city>New Bedford</city>
+            
+    <state>MA</state>
+            
+    <postalCode>02740</postalCode>
+            
+    <country>US</country>
+            
+    <alumniStatus>Friend</alumniStatus>
+            
+    <donorTier>Leadership</donorTier>
+            
+    <lastGiftDate>2026-09-09</lastGiftDate>
+            
+    <load>
+                  
+      <batchId>R20261203-181036-0724</batchId>
+                  
+      <connector>Databricks advancement</connector>
+                  
+      <loadedAt>2026-12-03T18:10:37.000</loadedAt>
+                  
+      <processingStatus>New</processingStatus>
+              
+    </load>
+        
+  </AdvancementConstituent>
+  
+</root>

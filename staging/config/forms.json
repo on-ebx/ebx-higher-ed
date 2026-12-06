@@ -1,0 +1,3646 @@
+{
+ "exportedAt": "2026-12-06T10:09:26.310Z",
+ "model": "urn:ebx:publication:UMassPeople360",
+ "rows": [
+  {
+   "id": 82,
+   "label": "Higher Ed People 360 · Person 360",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Person",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Person 360",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Person",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Overview"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "p-hero",
+           "title": "/legalFirstName",
+           "sub": [
+            "/legalLastName",
+            "/enterpriseGuid",
+            "/netId",
+            "/pronouns"
+           ],
+           "chips": [
+            "/lifecycleStage",
+            "/primaryAffiliation",
+            "/primaryCampus",
+            "/iamStatus",
+            "/stewardship/matchStatus"
+           ],
+           "status": "/personStatus",
+           "meter": "/stewardship/dataQualityScore"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "facts",
+           "id": "p-facts",
+           "items": [
+            "/primaryCampus",
+            "/stewardship/sourceRecordCount",
+            "/stewardship/openCaseCount",
+            "/advancement/alumniStatus",
+            "/stewardship/goldenSince"
+           ],
+           "count": "/affiliations"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "validation",
+           "id": "p-val",
+           "title": {
+            "en-US": "To review"
+           },
+           "sev": {
+            "error": true,
+            "warning": true,
+            "info": false
+           },
+           "group": "severity",
+           "max": 5,
+           "links": true,
+           "hideEmpty": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "p-id",
+           "title": {
+            "en-US": "Legal identity"
+           },
+           "fields": [
+            {
+             "p": "/legalFirstName"
+            },
+            {
+             "p": "/legalMiddleName"
+            },
+            {
+             "p": "/legalLastName"
+            },
+            {
+             "p": "/nameSuffix"
+            },
+            {
+             "p": "/preferredFirstName"
+            },
+            {
+             "p": "/pronouns"
+            },
+            {
+             "p": "/dateOfBirth"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "p-contact",
+           "title": {
+            "en-US": "Contact"
+           },
+           "fields": [
+            {
+             "p": "/universityEmail"
+            },
+            {
+             "p": "/personalEmail"
+            },
+            {
+             "p": "/mobilePhone"
+            },
+            {
+             "p": "/homeAddress/line1"
+            },
+            {
+             "p": "/homeAddress/line2"
+            },
+            {
+             "p": "/homeAddress/city"
+            },
+            {
+             "p": "/homeAddress/state"
+            },
+            {
+             "p": "/homeAddress/postalCode"
+            },
+            {
+             "p": "/homeAddress/country"
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "p-uni",
+           "title": {
+            "en-US": "At the university"
+           },
+           "fields": [
+            {
+             "p": "/primaryCampus"
+            },
+            {
+             "p": "/primaryAffiliation"
+            },
+            {
+             "p": "/lifecycleStage"
+            },
+            {
+             "p": "/personStatus"
+            },
+            {
+             "p": "/netId"
+            },
+            {
+             "p": "/iamStatus"
+            },
+            {
+             "p": "/residency"
+            },
+            {
+             "p": "/citizenshipCountry"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "p-priv",
+           "title": {
+            "en-US": "Privacy and status"
+           },
+           "fields": [
+            {
+             "p": "/ferpaDirectoryBlock",
+             "w": "yesno"
+            },
+            {
+             "p": "/confidential",
+             "w": "yesno"
+            },
+            {
+             "p": "/deceased",
+             "w": "yesno"
+            },
+            {
+             "p": "/deceasedDate"
+            }
+           ],
+           "note": {
+            "en-US": "A FERPA directory block or a confidential flag stops directory publication to every downstream system."
+           }
+          },
+          {
+           "type": "checklist",
+           "id": "p-ready",
+           "title": {
+            "en-US": "Ready to publish"
+           },
+           "items": [
+            {
+             "label": {
+              "en-US": "Legal name complete"
+             },
+             "when": {
+              "filled": "/legalLastName"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Date of birth on record"
+             },
+             "when": {
+              "filled": "/dateOfBirth"
+             }
+            },
+            {
+             "label": {
+              "en-US": "NetID assigned"
+             },
+             "when": {
+              "filled": "/netId"
+             }
+            },
+            {
+             "label": {
+              "en-US": "University email assigned"
+             },
+             "when": {
+              "filled": "/universityEmail"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Primary campus set"
+             },
+             "when": {
+              "filled": "/primaryCampus"
+             }
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "p-stew",
+           "title": {
+            "en-US": "Stewardship"
+           },
+           "fields": [
+            {
+             "p": "/stewardship/originSource"
+            },
+            {
+             "p": "/stewardship/goldenSince"
+            },
+            {
+             "p": "/stewardship/lastReconciledAt"
+            },
+            {
+             "p": "/stewardship/sourceRecordCount"
+            },
+            {
+             "p": "/stewardship/openCaseCount"
+            },
+            {
+             "p": "/stewardship/dataQualityScore"
+            },
+            {
+             "p": "/stewardship/matchStatus"
+            },
+            {
+             "p": "/stewardship/stewardNote",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Use the AI assistant on Steward note to summarise this person's journey (no date of birth, email or phone is sent)."
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Roles and lineage"
+      },
+      "rows": [
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "p-aff-type",
+           "title": {
+            "en-US": "Roles by type"
+           },
+           "a": "/affiliations",
+           "by": "/affiliationType",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bars",
+           "top": 8,
+           "hideCreate": true
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "p-aff-camp",
+           "title": {
+            "en-US": "Roles by campus"
+           },
+           "a": "/affiliations",
+           "by": "/campus",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "timeline",
+           "id": "p-life",
+           "title": {
+            "en-US": "Status lineage"
+           },
+           "a": "/lifecycle",
+           "date": "/eventDate",
+           "titleField": "/eventType",
+           "detail": "/description",
+           "max": 20,
+           "hideCreate": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-affs",
+           "a": "/affiliations",
+           "style": "native",
+           "title": {
+            "en-US": "Affiliations (concurrent roles allowed)"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/affiliations",
+       "/lifecycle"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "Academic and employment"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-acad",
+           "a": "/academicRecords",
+           "style": "native",
+           "title": {
+            "en-US": "Academic records"
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-emp",
+           "a": "/employments",
+           "style": "native",
+           "title": {
+            "en-US": "Employment and appointments"
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-deg",
+           "a": "/degrees",
+           "style": "native",
+           "title": {
+            "en-US": "Degrees conferred"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/academicRecords",
+       "/employments",
+       "/degrees"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "Identity resolution"
+      },
+      "rows": [
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "p-src",
+           "title": {
+            "en-US": "Source keys by system"
+           },
+           "a": "/sourceRecords",
+           "by": "/sourceSystem",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "p-cs",
+           "title": {
+            "en-US": "Reconciliation cases by status"
+           },
+           "a": "/cases",
+           "by": "/status",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bars",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-srcs",
+           "a": "/sourceRecords",
+           "style": "native",
+           "title": {
+            "en-US": "Source records linked to this enterprise GUID"
+           },
+           "note": {
+            "en-US": "Every campus and central system key that resolves to this person."
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-cases",
+           "a": "/cases",
+           "style": "native",
+           "title": {
+            "en-US": "Reconciliation cases"
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "timeline",
+           "id": "p-tl",
+           "title": {
+            "en-US": "Processing timeline"
+           },
+           "a": "/timeline",
+           "date": "/occurredAt",
+           "titleField": "/stage",
+           "detail": "/detail",
+           "max": 20,
+           "hideCreate": true,
+           "color": {
+            "field": "/outcome",
+            "map": {
+             "Success": "ok",
+             "Warning": "warn",
+             "Failure": "bad",
+             "Info": "info"
+            }
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/sourceRecords",
+       "/cases"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "Alumni and advancement"
+      },
+      "rows": [
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "p-adv",
+           "title": {
+            "en-US": "Alumni and advancement"
+           },
+           "fields": [
+            {
+             "p": "/advancement/classYear"
+            },
+            {
+             "p": "/advancement/alumniStatus"
+            },
+            {
+             "p": "/advancement/donorTier"
+            },
+            {
+             "p": "/advancement/lastGiftDate"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "grid",
+           "id": "p-deg2",
+           "a": "/degrees",
+           "style": "native",
+           "title": {
+            "en-US": "Degrees"
+           }
+          }
+         ]
+        ],
+        "ratio": "12"
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Consent and publication"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-cons",
+           "a": "/consents",
+           "style": "native",
+           "title": {
+            "en-US": "Consents (FERPA release, communications)"
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "p-pub",
+           "title": {
+            "en-US": "Publications by status"
+           },
+           "a": "/publications",
+           "by": "/status",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "p-pubd",
+           "title": {
+            "en-US": "Publications by system"
+           },
+           "a": "/publications",
+           "by": "/downstreamSystem",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bars",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-pubs",
+           "a": "/publications",
+           "style": "native",
+           "title": {
+            "en-US": "Delivered to downstream systems"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/consents",
+       "/publications"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "History"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "history",
+           "id": "p-hist",
+           "title": {
+            "en-US": "Change history"
+           },
+           "fields": [
+            "/legalFirstName",
+            "/legalLastName",
+            "/lifecycleStage",
+            "/primaryAffiliation",
+            "/primaryCampus",
+            "/personStatus",
+            "/iamStatus",
+            "/ferpaDirectoryBlock",
+            "/universityEmail"
+           ],
+           "max": 15,
+           "author": true
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 83,
+   "label": "Higher Ed People 360 · Reconciliation case",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/ReconciliationCase",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Reconciliation case",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/ReconciliationCase",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Case"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "c-hero",
+           "title": "/caseId",
+           "sub": [
+            "/caseType",
+            "/owningCampus",
+            "/assignedTo"
+           ],
+           "chips": [
+            "/priority",
+            "/tier",
+            "/reasonCode",
+            "/resolution"
+           ],
+           "status": "/status",
+           "meter": "/matchScore"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "stepper",
+           "id": "c-step",
+           "title": {
+            "en-US": "Where is it now?"
+           },
+           "field": "/status",
+           "steps": [
+            "Open",
+            "Assigned",
+            "In review",
+            "Escalated",
+            "Resolved",
+            "Closed"
+           ],
+           "exits": []
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "validation",
+           "id": "c-val",
+           "title": {
+            "en-US": "To review"
+           },
+           "sev": {
+            "error": true,
+            "warning": true,
+            "info": false
+           },
+           "group": "severity",
+           "max": 5,
+           "links": true,
+           "hideEmpty": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "c-what",
+           "title": {
+            "en-US": "What happened, and why?"
+           },
+           "fields": [
+            {
+             "p": "/caseType"
+            },
+            {
+             "p": "/reasonCode"
+            },
+            {
+             "p": "/matchScore"
+            },
+            {
+             "p": "/evidence",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "c-who",
+           "title": {
+            "en-US": "Who needs to act?"
+           },
+           "fields": [
+            {
+             "p": "/owningCampus"
+            },
+            {
+             "p": "/tier"
+            },
+            {
+             "p": "/priority"
+            },
+            {
+             "p": "/status"
+            },
+            {
+             "p": "/assignedTo"
+            },
+            {
+             "p": "/openedAt"
+            },
+            {
+             "p": "/dueAt"
+            }
+           ],
+           "note": {
+            "en-US": "Escalate to the Enterprise tier when another campus's records are affected."
+           }
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "linked",
+           "id": "c-src",
+           "title": {
+            "en-US": "Incoming record (as the campus sent it)"
+           },
+           "fk": "/sourceRecord",
+           "fields": [
+            "/sourceSystem",
+            "/campus",
+            "/localId",
+            "/firstName",
+            "/lastName",
+            "/dateOfBirth",
+            "/email",
+            "/stage",
+            "/outcome"
+           ],
+           "open": true
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "c-cand",
+           "title": {
+            "en-US": "Candidate enterprise person"
+           },
+           "fk": "/candidatePerson",
+           "fields": [
+            "/enterpriseGuid",
+            "/legalFirstName",
+            "/legalLastName",
+            "/dateOfBirth",
+            "/primaryCampus",
+            "/lifecycleStage",
+            "/netId"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "c-res",
+           "title": {
+            "en-US": "What was resolved?"
+           },
+           "fields": [
+            {
+             "p": "/resolution"
+            },
+            {
+             "p": "/resolvedPerson"
+            },
+            {
+             "p": "/resolvedAt"
+            },
+            {
+             "p": "/resolutionNote",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Use the AI assistant on Resolution note to get a recommended decision with its evidence. Review it before submitting."
+           }
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "c-resp",
+           "title": {
+            "en-US": "Surviving enterprise person"
+           },
+           "fk": "/resolvedPerson",
+           "fields": [
+            "/enterpriseGuid",
+            "/legalFirstName",
+            "/legalLastName",
+            "/primaryCampus"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "21"
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Case timeline"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "timeline",
+           "id": "c-tl",
+           "title": {
+            "en-US": "Every step of this case"
+           },
+           "a": "/timeline",
+           "date": "/occurredAt",
+           "titleField": "/stage",
+           "detail": "/detail",
+           "max": 30,
+           "hideCreate": true,
+           "color": {
+            "field": "/outcome",
+            "map": {
+             "Success": "ok",
+             "Warning": "warn",
+             "Failure": "bad",
+             "Info": "info"
+            }
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/timeline"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "History"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "history",
+           "id": "c-hist",
+           "title": {
+            "en-US": "Change history"
+           },
+           "fields": [
+            "/status",
+            "/assignedTo",
+            "/tier",
+            "/priority",
+            "/resolution",
+            "/resolvedPerson",
+            "/resolutionNote"
+           ],
+           "max": 15,
+           "author": true
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 84,
+   "label": "Higher Ed People 360 · Incoming source record",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/SourceRecord",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Incoming source record",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/SourceRecord",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Record"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "s-hero",
+           "title": "/firstName",
+           "sub": [
+            "/lastName",
+            "/sourceSystem",
+            "/campus",
+            "/localId"
+           ],
+           "chips": [
+            "/outcome",
+            "/matchedRule",
+            "/affiliationHint"
+           ],
+           "status": "/stage",
+           "meter": "/matchScore"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "stepper",
+           "id": "s-step",
+           "title": {
+            "en-US": "Where is my record?"
+           },
+           "field": "/stage",
+           "steps": [
+            "Received",
+            "Validated",
+            "Matching",
+            "Mastered",
+            "Published"
+           ],
+           "exits": [
+            "Exception",
+            "Rejected"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "s-now",
+           "title": {
+            "en-US": "Where it is now and who acts"
+           },
+           "fields": [
+            {
+             "p": "/stage"
+            },
+            {
+             "p": "/outcome"
+            },
+            {
+             "p": "/matchScore"
+            },
+            {
+             "p": "/matchedRule"
+            },
+            {
+             "p": "/lastEventAt"
+            },
+            {
+             "p": "/waitingOn"
+            },
+            {
+             "p": "/nextAction"
+            }
+           ],
+           "note": {
+            "en-US": "Use the AI assistant on Next action for a plain-language status for the campus."
+           }
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "s-person",
+           "title": {
+            "en-US": "Resolved enterprise person"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/legalFirstName",
+            "/legalLastName",
+            "/primaryCampus",
+            "/lifecycleStage"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "s-recv",
+           "title": {
+            "en-US": "As received from the campus"
+           },
+           "fields": [
+            {
+             "p": "/sourceRecordId"
+            },
+            {
+             "p": "/sourceSystem"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/localId"
+            },
+            {
+             "p": "/receivedAt"
+            },
+            {
+             "p": "/firstName"
+            },
+            {
+             "p": "/lastName"
+            },
+            {
+             "p": "/dateOfBirth"
+            },
+            {
+             "p": "/email"
+            },
+            {
+             "p": "/phone"
+            },
+            {
+             "p": "/postalCode"
+            },
+            {
+             "p": "/affiliationHint"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Journey"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "timeline",
+           "id": "s-tl",
+           "title": {
+            "en-US": "Processing journey"
+           },
+           "a": "/timeline",
+           "date": "/occurredAt",
+           "titleField": "/stage",
+           "detail": "/detail",
+           "max": 30,
+           "hideCreate": true,
+           "color": {
+            "field": "/outcome",
+            "map": {
+             "Success": "ok",
+             "Warning": "warn",
+             "Failure": "bad",
+             "Info": "info"
+            }
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "s-cases",
+           "a": "/cases",
+           "style": "native",
+           "title": {
+            "en-US": "Reconciliation cases raised"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/timeline",
+       "/cases"
+      ]
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 85,
+   "label": "Higher Ed People 360 · Affiliation",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Affiliation",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Affiliation",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Affiliation",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Affiliation"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "a-hero",
+           "title": "/title",
+           "sub": [
+            "/person",
+            "/campus",
+            "/orgUnit"
+           ],
+           "chips": [
+            "/affiliationType",
+            "/endReason"
+           ],
+           "status": "/status"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "a-role",
+           "title": {
+            "en-US": "Role"
+           },
+           "fields": [
+            {
+             "p": "/affiliationType"
+            },
+            {
+             "p": "/title"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/orgUnit"
+            },
+            {
+             "p": "/program"
+            },
+            {
+             "p": "/isPrimary",
+             "w": "yesno"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "a-dates",
+           "title": {
+            "en-US": "Dates and status"
+           },
+           "fields": [
+            {
+             "p": "/status"
+            },
+            {
+             "p": "/startDate"
+            },
+            {
+             "p": "/endDate"
+            },
+            {
+             "p": "/endReason"
+            },
+            {
+             "p": "/sourceSystem"
+            }
+           ],
+           "note": {
+            "en-US": "Ending a role? Set the end date and end reason, and record the matching lifecycle event."
+           }
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "linked",
+           "id": "a-p",
+           "title": {
+            "en-US": "Person"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/lifecycleStage",
+            "/primaryAffiliation",
+            "/primaryCampus"
+           ],
+           "open": true
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "a-prog",
+           "title": {
+            "en-US": "Program"
+           },
+           "fk": "/program",
+           "fields": [
+            "/name",
+            "/degreeLevel",
+            "/campus"
+           ],
+           "open": false
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 86,
+   "label": "Higher Ed People 360 · Lifecycle event",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/LifecycleEvent",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Lifecycle event",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/LifecycleEvent",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Event"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "l-hero",
+           "title": "/eventType",
+           "sub": [
+            "/eventDate",
+            "/person",
+            "/campus"
+           ],
+           "chips": [
+            "/fromStage",
+            "/toStage",
+            "/sourceSystem"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "l-what",
+           "title": {
+            "en-US": "Transition"
+           },
+           "fields": [
+            {
+             "p": "/eventType"
+            },
+            {
+             "p": "/eventDate"
+            },
+            {
+             "p": "/fromStage"
+            },
+            {
+             "p": "/toStage"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/description",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "l-src",
+           "title": {
+            "en-US": "Provenance"
+           },
+           "fields": [
+            {
+             "p": "/sourceSystem"
+            },
+            {
+             "p": "/approvedBy"
+            },
+            {
+             "p": "/affiliation"
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "21"
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "linked",
+           "id": "l-p",
+           "title": {
+            "en-US": "Person"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/lifecycleStage",
+            "/primaryCampus"
+           ],
+           "open": true
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "l-a",
+           "title": {
+            "en-US": "Affiliation"
+           },
+           "fk": "/affiliation",
+           "fields": [
+            "/affiliationType",
+            "/title",
+            "/status",
+            "/startDate",
+            "/endDate"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 87,
+   "label": "Higher Ed People 360 · Academic record",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/AcademicRecord",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Academic record",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/AcademicRecord",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Academic record"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "r-hero",
+           "title": "/studentId",
+           "sub": [
+            "/person",
+            "/campus",
+            "/program"
+           ],
+           "chips": [
+            "/career",
+            "/classLevel",
+            "/enrollmentStatus"
+           ],
+           "status": "/academicStanding"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "r-prog",
+           "title": {
+            "en-US": "Program"
+           },
+           "fields": [
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/studentId"
+            },
+            {
+             "p": "/program"
+            },
+            {
+             "p": "/career"
+            },
+            {
+             "p": "/admitTerm"
+            },
+            {
+             "p": "/expectedGradTerm"
+            },
+            {
+             "p": "/advisor"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "r-prog2",
+           "title": {
+            "en-US": "Progress"
+           },
+           "fields": [
+            {
+             "p": "/classLevel"
+            },
+            {
+             "p": "/enrollmentStatus"
+            },
+            {
+             "p": "/academicStanding"
+            },
+            {
+             "p": "/cumulativeGpa"
+            },
+            {
+             "p": "/creditsEarned"
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "linked",
+           "id": "r-p",
+           "title": {
+            "en-US": "Student"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/lifecycleStage",
+            "/ferpaDirectoryBlock"
+           ],
+           "open": true
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "r-pr",
+           "title": {
+            "en-US": "Program"
+           },
+           "fk": "/program",
+           "fields": [
+            "/name",
+            "/degreeLevel",
+            "/orgUnit",
+            "/stem"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 88,
+   "label": "Higher Ed People 360 · Employment and appointment",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Employment",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Employment and appointment",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Employment",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Appointment"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "e-hero",
+           "title": "/jobTitle",
+           "sub": [
+            "/person",
+            "/orgUnit",
+            "/campus"
+           ],
+           "chips": [
+            "/employeeClass",
+            "/facultyRank",
+            "/tenureStatus",
+            "/unionCode"
+           ],
+           "status": "/status"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "e-job",
+           "title": {
+            "en-US": "Position"
+           },
+           "fields": [
+            {
+             "p": "/jobTitle"
+            },
+            {
+             "p": "/hrEmplId"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/orgUnit"
+            },
+            {
+             "p": "/supervisor"
+            },
+            {
+             "p": "/employeeClass"
+            },
+            {
+             "p": "/facultyRank"
+            },
+            {
+             "p": "/tenureStatus"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "e-terms",
+           "title": {
+            "en-US": "Terms"
+           },
+           "fields": [
+            {
+             "p": "/status"
+            },
+            {
+             "p": "/fte"
+            },
+            {
+             "p": "/unionCode"
+            },
+            {
+             "p": "/startDate"
+            },
+            {
+             "p": "/endDate"
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "21"
+       },
+       {
+        "columns": 3,
+        "blocks": [
+         [
+          {
+           "type": "linked",
+           "id": "e-p",
+           "title": {
+            "en-US": "Employee"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/lifecycleStage",
+            "/primaryAffiliation"
+           ],
+           "open": true
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "e-o",
+           "title": {
+            "en-US": "Organizational unit"
+           },
+           "fk": "/orgUnit",
+           "fields": [
+            "/unitType",
+            "/campus",
+            "/parentUnit",
+            "/hrDeptId"
+           ],
+           "open": true
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "e-s",
+           "title": {
+            "en-US": "Supervisor"
+           },
+           "fk": "/supervisor",
+           "fields": [
+            "/enterpriseGuid",
+            "/primaryAffiliation"
+           ],
+           "open": false
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 89,
+   "label": "Higher Ed People 360 · Degree",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Degree",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Degree",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Degree",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Degree"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "d-hero",
+           "title": "/degreeName",
+           "sub": [
+            "/person",
+            "/campus",
+            "/conferredDate"
+           ],
+           "chips": [
+            "/degreeLevel",
+            "/honors"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "d-d",
+           "title": {
+            "en-US": "Degree"
+           },
+           "fields": [
+            {
+             "p": "/degreeName"
+            },
+            {
+             "p": "/degreeLevel"
+            },
+            {
+             "p": "/program"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/conferredDate"
+            },
+            {
+             "p": "/honors"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "d-p",
+           "title": {
+            "en-US": "Graduate"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/advancement/alumniStatus",
+            "/advancement/classYear"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 90,
+   "label": "Higher Ed People 360 · Consent and privacy",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Consent",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Consent and privacy",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Consent",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Consent"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "n-hero",
+           "title": "/consentType",
+           "sub": [
+            "/person",
+            "/effectiveDate",
+            "/expiryDate"
+           ],
+           "chips": [
+            "/sourceSystem"
+           ],
+           "status": "/status"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "n-c",
+           "title": {
+            "en-US": "Consent"
+           },
+           "fields": [
+            {
+             "p": "/consentType"
+            },
+            {
+             "p": "/status"
+            },
+            {
+             "p": "/effectiveDate"
+            },
+            {
+             "p": "/expiryDate"
+            },
+            {
+             "p": "/sourceSystem"
+            },
+            {
+             "p": "/note",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "n-p",
+           "title": {
+            "en-US": "Person"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/ferpaDirectoryBlock",
+            "/confidential"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 91,
+   "label": "Higher Ed People 360 · Processing event",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/ProcessingEvent",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Processing event",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/ProcessingEvent",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Event"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "v-hero",
+           "title": "/stage",
+           "sub": [
+            "/occurredAt",
+            "/actor",
+            "/campus"
+           ],
+           "chips": [
+            "/actorType"
+           ],
+           "status": "/outcome"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "v-e",
+           "title": {
+            "en-US": "What happened"
+           },
+           "fields": [
+            {
+             "p": "/stage"
+            },
+            {
+             "p": "/occurredAt"
+            },
+            {
+             "p": "/actorType"
+            },
+            {
+             "p": "/actor"
+            },
+            {
+             "p": "/outcome"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/detail",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "v-s",
+           "title": {
+            "en-US": "Source record"
+           },
+           "fk": "/sourceRecord",
+           "fields": [
+            "/sourceSystem",
+            "/localId",
+            "/stage",
+            "/outcome"
+           ],
+           "open": true
+          },
+          {
+           "type": "linked",
+           "id": "v-c",
+           "title": {
+            "en-US": "Reconciliation case"
+           },
+           "fk": "/reconciliationCase",
+           "fields": [
+            "/status",
+            "/caseType",
+            "/priority"
+           ],
+           "open": false
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 92,
+   "label": "Higher Ed People 360 · Publication",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Publication",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Publication",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Publication",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Delivery"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "u-hero",
+           "title": "/publicationId",
+           "sub": [
+            "/downstreamSystem",
+            "/person",
+            "/sentAt"
+           ],
+           "chips": [
+            "/changeType"
+           ],
+           "status": "/status"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "stepper",
+           "id": "u-step",
+           "title": {
+            "en-US": "Delivery"
+           },
+           "field": "/status",
+           "steps": [
+            "Pending",
+            "Sent",
+            "Acknowledged"
+           ],
+           "exits": [
+            "Failed",
+            "Retrying"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "u-d",
+           "title": {
+            "en-US": "Delivery"
+           },
+           "fields": [
+            {
+             "p": "/downstreamSystem"
+            },
+            {
+             "p": "/changeType"
+            },
+            {
+             "p": "/status"
+            },
+            {
+             "p": "/sentAt"
+            },
+            {
+             "p": "/acknowledgedAt"
+            },
+            {
+             "p": "/attempts"
+            },
+            {
+             "p": "/errorMessage",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "A failure here raises a Publication failure case for the owning campus."
+           }
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "u-p",
+           "title": {
+            "en-US": "Person delivered"
+           },
+           "fk": "/person",
+           "fields": [
+            "/enterpriseGuid",
+            "/netId",
+            "/iamStatus",
+            "/ferpaDirectoryBlock"
+           ],
+           "open": true
+          },
+          {
+           "type": "linked",
+           "id": "u-e",
+           "title": {
+            "en-US": "Triggering event"
+           },
+           "fk": "/triggeringEvent",
+           "fields": [
+            "/stage",
+            "/occurredAt",
+            "/detail"
+           ],
+           "open": false
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 93,
+   "label": "Higher Ed People 360 · Campus",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Campus",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Campus",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Campus",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Campus"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "k-hero",
+           "title": "/name",
+           "sub": [
+            "/city",
+            "/studentSystem"
+           ],
+           "chips": [
+            "/campusType",
+            "/code"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "gallery",
+           "id": "k-photo",
+           "title": {
+            "en-US": "Campus"
+           },
+           "a": "",
+           "media": "",
+           "caption": "",
+           "fields": [
+            "/campusImage"
+           ],
+           "perRow": 1,
+           "fit": "cover"
+          }
+         ],
+         [
+          {
+           "type": "map",
+           "id": "k-map",
+           "title": {
+            "en-US": "Where it is"
+           },
+           "lat": "/latitude",
+           "lng": "/longitude"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "aggregates",
+           "id": "k-a1",
+           "title": {
+            "en-US": "Organization"
+           },
+           "a": "/orgUnits",
+           "items": [
+            {
+             "label": {
+              "en-US": "Org units"
+             },
+             "fn": "count"
+            }
+           ],
+           "hideCreate": true
+          },
+          {
+           "type": "aggregates",
+           "id": "k-a3",
+           "title": {
+            "en-US": "Incoming records"
+           },
+           "a": "/sourceRecords",
+           "items": [
+            {
+             "label": {
+              "en-US": "Source records"
+             },
+             "fn": "count"
+            },
+            {
+             "label": {
+              "en-US": "Average match score"
+             },
+             "fn": "avg",
+             "field": "/matchScore"
+            }
+           ],
+           "hideCreate": true
+          }
+         ],
+         [
+          {
+           "type": "aggregates",
+           "id": "k-a2",
+           "title": {
+            "en-US": "Programs"
+           },
+           "a": "/programs",
+           "items": [
+            {
+             "label": {
+              "en-US": "Programs"
+             },
+             "fn": "count"
+            }
+           ],
+           "hideCreate": true
+          },
+          {
+           "type": "aggregates",
+           "id": "k-a4",
+           "title": {
+            "en-US": "Identity cases"
+           },
+           "a": "/cases",
+           "items": [
+            {
+             "label": {
+              "en-US": "Cases"
+             },
+             "fn": "count"
+            }
+           ],
+           "hideCreate": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "k-c3",
+           "title": {
+            "en-US": "Programs by degree level"
+           },
+           "a": "/programs",
+           "by": "/degreeLevel",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bar",
+           "top": 12,
+           "hideCreate": true
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "k-c1",
+           "title": {
+            "en-US": "Incoming records by stage"
+           },
+           "a": "/sourceRecords",
+           "by": "/stage",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          },
+          {
+           "type": "chart",
+           "id": "k-c2",
+           "title": {
+            "en-US": "Cases by status"
+           },
+           "a": "/cases",
+           "by": "/status",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bars",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "k-p",
+           "title": {
+            "en-US": "Campus"
+           },
+           "fields": [
+            {
+             "p": "/code"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/shortName"
+            },
+            {
+             "p": "/city"
+            },
+            {
+             "p": "/campusType"
+            },
+            {
+             "p": "/studentSystem"
+            },
+            {
+             "p": "/founded"
+            },
+            {
+             "p": "/websiteUrl"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "k-g",
+           "title": {
+            "en-US": "Location, brand and images"
+           },
+           "fields": [
+            {
+             "p": "/latitude"
+            },
+            {
+             "p": "/longitude"
+            },
+            {
+             "p": "/stateProvince"
+            },
+            {
+             "p": "/country"
+            },
+            {
+             "p": "/colorHex"
+            },
+            {
+             "p": "/campusImage"
+            },
+            {
+             "p": "/logo"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Organization and programs"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "k-o",
+           "a": "/orgUnits",
+           "style": "native",
+           "title": {
+            "en-US": "Organizational units"
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "k-pr",
+           "a": "/programs",
+           "style": "native",
+           "title": {
+            "en-US": "Academic programs"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/orgUnits",
+       "/programs"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "Identity operations"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "k-s",
+           "a": "/sourceRecords",
+           "style": "native",
+           "title": {
+            "en-US": "Incoming source records"
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "k-cs",
+           "a": "/cases",
+           "style": "native",
+           "title": {
+            "en-US": "Reconciliation cases"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/sourceRecords",
+       "/cases"
+      ]
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 94,
+   "label": "Higher Ed People 360 · Organizational unit",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/OrgUnit",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Organizational unit",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/OrgUnit",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Unit"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "o-hero",
+           "title": "/name",
+           "sub": [
+            "/campus",
+            "/parentUnit",
+            "/hrDeptId"
+           ],
+           "chips": [
+            "/unitType"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "o-p",
+           "title": {
+            "en-US": "Unit"
+           },
+           "fields": [
+            {
+             "p": "/orgUnitId"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/unitType"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/parentUnit"
+            },
+            {
+             "p": "/hrDeptId"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "o-par",
+           "title": {
+            "en-US": "Parent unit"
+           },
+           "fk": "/parentUnit",
+           "fields": [
+            "/unitType",
+            "/campus"
+           ],
+           "open": false
+          }
+         ]
+        ],
+        "ratio": "21"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "o-sub",
+           "a": "/subUnits",
+           "style": "native",
+           "title": {
+            "en-US": "Sub-units"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/subUnits"
+      ]
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 95,
+   "label": "Higher Ed People 360 · Academic program",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/AcademicProgram",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Academic program",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/AcademicProgram",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Program"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "g-hero",
+           "title": "/name",
+           "sub": [
+            "/campus",
+            "/orgUnit",
+            "/cipCode"
+           ],
+           "chips": [
+            "/degreeLevel",
+            "/stem"
+           ],
+           "status": "/status"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "g-p",
+           "title": {
+            "en-US": "Program"
+           },
+           "fields": [
+            {
+             "p": "/programCode"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/orgUnit"
+            },
+            {
+             "p": "/degreeLevel"
+            },
+            {
+             "p": "/cipCode"
+            },
+            {
+             "p": "/stem",
+             "w": "yesno"
+            },
+            {
+             "p": "/status"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "linked",
+           "id": "g-o",
+           "title": {
+            "en-US": "Offered by"
+           },
+           "fk": "/orgUnit",
+           "fields": [
+            "/unitType",
+            "/campus",
+            "/parentUnit"
+           ],
+           "open": true
+          }
+         ]
+        ],
+        "ratio": "21"
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 96,
+   "label": "Higher Ed People 360 · Academic term",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/AcademicTerm",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Academic term",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/AcademicTerm",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Term"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "t-hero",
+           "title": "/name",
+           "sub": [
+            "/termCode",
+            "/academicYear"
+           ],
+           "chips": []
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "t-p",
+           "title": {
+            "en-US": "Term"
+           },
+           "fields": [
+            {
+             "p": "/termCode"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/academicYear"
+            },
+            {
+             "p": "/startDate"
+            },
+            {
+             "p": "/endDate"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 97,
+   "label": "Higher Ed People 360 · Source system",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/SourceSystem",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Source system",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/SourceSystem",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "System"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "y-hero",
+           "title": "/name",
+           "sub": [
+            "/vendor",
+            "/campus",
+            "/integrationChannel"
+           ],
+           "chips": [
+            "/systemType",
+            "/code"
+           ],
+           "meter": "/trustScore"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "y-p",
+           "title": {
+            "en-US": "System"
+           },
+           "fields": [
+            {
+             "p": "/code"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/systemType"
+            },
+            {
+             "p": "/vendor"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/integrationChannel"
+            },
+            {
+             "p": "/trustScore"
+            },
+            {
+             "p": "/active",
+             "w": "yesno"
+            },
+            {
+             "p": "/authoritativeFor",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Trust score and the survivorship ranking decide which system wins each golden-record field."
+           }
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "y-c",
+           "title": {
+            "en-US": "Records by outcome"
+           },
+           "a": "/sourceRecords",
+           "by": "/outcome",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Source records"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "y-g",
+           "a": "/sourceRecords",
+           "style": "native",
+           "title": {
+            "en-US": "Records sent by this system"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/sourceRecords"
+      ]
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 98,
+   "label": "Higher Ed People 360 · Downstream system",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/DownstreamSystem",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Downstream system",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/DownstreamSystem",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "System"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "w-hero",
+           "title": "/name",
+           "sub": [
+            "/owner",
+            "/deliveryChannel"
+           ],
+           "chips": [
+            "/systemType",
+            "/code"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "w-p",
+           "title": {
+            "en-US": "System"
+           },
+           "fields": [
+            {
+             "p": "/code"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/systemType"
+            },
+            {
+             "p": "/owner"
+            },
+            {
+             "p": "/deliveryChannel"
+            },
+            {
+             "p": "/active",
+             "w": "yesno"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "w-c",
+           "title": {
+            "en-US": "Deliveries by status"
+           },
+           "a": "/publications",
+           "by": "/status",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Publications"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "w-g",
+           "a": "/publications",
+           "style": "native",
+           "title": {
+            "en-US": "Deliveries"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/publications"
+      ]
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 99,
+   "label": "Higher Ed People 360 · Affiliation type",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/AffiliationType",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Affiliation type",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/AffiliationType",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Type"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "f-hero",
+           "title": "/name",
+           "sub": [
+            "/code",
+            "/precedence"
+           ],
+           "chips": [
+            "/category"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "f-p",
+           "title": {
+            "en-US": "Type"
+           },
+           "fields": [
+            {
+             "p": "/code"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/category"
+            },
+            {
+             "p": "/precedence"
+            },
+            {
+             "p": "/description",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Precedence decides the primary affiliation when a person holds several roles (1 = highest)."
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  },
+  {
+   "id": 100,
+   "label": "Higher Ed People 360 · Reason code",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/ReasonCode",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Reason code",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/ReasonCode",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Reason"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "x-hero",
+           "title": "/name",
+           "sub": [
+            "/code",
+            "/slaHours"
+           ],
+           "chips": [
+            "/category",
+            "/defaultTier"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "x-p",
+           "title": {
+            "en-US": "Reason"
+           },
+           "fields": [
+            {
+             "p": "/code"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/category"
+            },
+            {
+             "p": "/defaultTier"
+            },
+            {
+             "p": "/slaHours"
+            },
+            {
+             "p": "/explanation",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "x-c",
+           "title": {
+            "en-US": "Cases by status"
+           },
+           "a": "/cases",
+           "by": "/status",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Cases"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "x-g",
+           "a": "/cases",
+           "style": "native",
+           "title": {
+            "en-US": "Cases with this reason"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/cases"
+      ]
+     }
+    ]
+   },
+   "version": null,
+   "previousForm": null,
+   "updatedBy": null,
+   "updatedOn": null
+  }
+ ]
+}

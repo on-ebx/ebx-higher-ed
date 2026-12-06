@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<head xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="14" x:creationTime="1a23dd51d4e" x:creator="Uebx-systemUser" x:lastTime="1a23dd51c79" x:lastUser="Uebx-systemUser" x:uuid="6849F6E0-EF61-11F1-8B49-00D8990089E3" x:version="2.0">
+  <creator>Uebx-systemUser</creator>
+  <uuid>68469B80-EF61-11F1-8B49-00D8990089E3</uuid>
+  <parentReference xsi:nil="true"/>
+  <persistenceInfo xsi:nil="true"/>
+  <owner>Uadmin</owner>
+  <schema>
+    <uri xsi:nil="true"/>
+    <module>ebx-manager</module>
+    <pathInModule>/WEB-INF/ebx/schemas/scriptFunctionDefinition_1.0.xsd</pathInModule>
+    <className xsi:nil="true"/>
+    <fileName xsi:nil="true"/>
+    <publicationName xsi:nil="true"/>
+    <variant xsi:nil="true"/>
+    <datasetExtensionBuilder xsi:nil="true"/>
+  </schema>
+  <documentation>
+    <localizedDocumentations>
+      <locale>en_US</locale>
+      <label>Scripts</label>
+      <description xsi:nil="true"/>
+    </localizedDocumentations>
+    <localizedDocumentations>
+      <locale>fr_FR</locale>
+      <label>Scripts</label>
+      <description xsi:nil="true"/>
+    </localizedDocumentations>
+    <localizedDocumentations>
+      <locale>it_IT</locale>
+      <label>Script</label>
+      <description xsi:nil="true"/>
+    </localizedDocumentations>
+  </documentation>
+  <activated>true</activated>
+  <lastUser>Uebx-systemUser</lastUser>
+</head>

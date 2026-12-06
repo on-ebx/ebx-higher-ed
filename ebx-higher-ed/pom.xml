@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Maven build of ebx-higher-ed. The EBX jars are not on Maven Central: install them in your
+	repository first (mvn install:install-file -Dfile=ebx-lib.jar -DgroupId=com.tibco.ebx -DartifactId=ebx-lib
+	-Dversion=6.3.0 -Dpackaging=jar).
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>com.on.ebx</groupId>
+	<artifactId>ebx-higher-ed</artifactId>
+	<version>0.1.0-SNAPSHOT</version>
+	<packaging>war</packaging>
+	<name>EBX Higher Ed</name>
+	<description>Person 360 master data accelerator for colleges and universities: one governed identity for every student, applicant, employee, faculty member and alum across SIS, HR, admissions and advancement.</description>
+
+	<properties>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<maven.compiler.release>8</maven.compiler.release>
+		<ebx.version>6.3.0</ebx.version>
+	</properties>
+
+	<dependencies>
+		<dependency>
+			<groupId>com.tibco.ebx</groupId>
+			<artifactId>ebx-lib</artifactId>
+			<version>${ebx.version}</version>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>jakarta.servlet</groupId>
+			<artifactId>jakarta.servlet-api</artifactId>
+			<version>5.0.0</version>
+			<scope>provided</scope>
+		</dependency>
+	</dependencies>
+
+	<build>
+		<finalName>ebx-higher-ed</finalName>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-war-plugin</artifactId>
+				<version>3.4.0</version>
+				<configuration>
+					<failOnMissingWebXml>false</failOnMissingWebXml>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+</project>
