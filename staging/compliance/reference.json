@@ -1,0 +1,258 @@
+{
+ "_about": "Reference rows for the campus compliance tables (docs/compliance.md). Checked 2026-12-07 against eCFR (34 CFR 668.46, 34 CFR 106.45) and FEMA (IS-200.c, IS-700.b). Loaded by tools/compliance_seed.py.",
+ "ComplianceRegulation": [
+  {
+   "code": "CLERY",
+   "name": "Jeanne Clery Act (20 U.S.C. 1092(f)), 34 CFR 668.46",
+   "level": "FEDERAL",
+   "area": "CAMPUS_SAFETY",
+   "privacyRegulation": null,
+   "sourceUrl": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-D/section-668.46",
+   "notes": "Annual Security Report, daily crime log, timely warnings. Timely warnings withhold the names and identifying information of victims (668.46(e)(1)); statistics do not identify the victim or the accused (668.46(c)(7)). Supporting records kept 7 years (Clery Center guidance): a RECORDKEEPING hold in ebx-privacy.",
+   "jurisdiction": "US"
+  },
+  {
+   "code": "TITLE_IX",
+   "name": "Title IX (20 U.S.C. 1681), 34 CFR Part 106 (2020 rule)",
+   "level": "FEDERAL",
+   "area": "CIVIL_RIGHTS",
+   "privacyRegulation": null,
+   "sourceUrl": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-106/subpart-D/section-106.45",
+   "notes": "The 2024 rule was vacated nationwide on 2025-01-09 (Tennessee v. Cardona); the Department enforces the 2020 rule. Coordinator, investigators, decision-makers and informal-resolution facilitators must be trained and free of conflicts of interest (106.45(b)(1)(iii)). Case records, appeals, informal resolutions and training materials kept 7 years (106.45(b)(10)): a RECORDKEEPING hold in ebx-privacy.",
+   "jurisdiction": "US"
+  },
+  {
+   "code": "FEMA_NIMS",
+   "name": "National Incident Management System / Incident Command System (FEMA)",
+   "level": "FEDERAL",
+   "area": "EMERGENCY_MANAGEMENT",
+   "privacyRegulation": null,
+   "sourceUrl": "https://emilms.fema.gov/is_0200c/groups/224.html",
+   "notes": "Expected of institutions receiving federal preparedness grants. EBX keeps who holds which ICS position and their training, per campus; running incidents stays in the emergency management tool.",
+   "jurisdiction": "US"
+  },
+  {
+   "code": "FERPA",
+   "name": "FERPA (20 U.S.C. 1232g), 34 CFR Part 99",
+   "level": "FEDERAL",
+   "area": "PRIVACY",
+   "privacyRegulation": "FERPA",
+   "sourceUrl": "https://studentprivacy.ed.gov/ferpa",
+   "notes": "Governed in ebx-privacy (domain HIGHER_ED_PEOPLE).",
+   "jurisdiction": "US"
+  },
+  {
+   "code": "GLBA_SR",
+   "name": "GLBA Safeguards Rule, 16 CFR Part 314",
+   "level": "FEDERAL",
+   "area": "PRIVACY",
+   "privacyRegulation": "GLBA_SR",
+   "sourceUrl": "https://www.ftc.gov/node/85367",
+   "notes": "Governed in ebx-privacy (breach notice to the FTC).",
+   "jurisdiction": "US"
+  },
+  {
+   "code": "US_MA_93H",
+   "name": "Massachusetts c. 93H (data breaches)",
+   "level": "STATE",
+   "area": "PRIVACY",
+   "jurisdiction": "US-MA",
+   "privacyRegulation": "US_MA_93H",
+   "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93H/Section3",
+   "notes": "Governed in ebx-privacy."
+  },
+  {
+   "code": "US_NH_359C",
+   "name": "New Hampshire RSA 359-C:20 (data breaches)",
+   "level": "STATE",
+   "area": "PRIVACY",
+   "jurisdiction": "US-NH",
+   "privacyRegulation": "US_NH_359C",
+   "sourceUrl": "https://gc.nh.gov/rsa/html/XXXI/359-C/359-C-20.htm",
+   "notes": "Governed in ebx-privacy."
+  }
+ ],
+ "CleryOffense": [
+  {
+   "code": "MURDER",
+   "name": "Murder and nonnegligent manslaughter",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "NEG_MANSLAUGHTER",
+   "name": "Negligent manslaughter",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "RAPE",
+   "name": "Rape",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "FONDLING",
+   "name": "Fondling",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "INCEST",
+   "name": "Incest",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "STATUTORY_RAPE",
+   "name": "Statutory rape",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "ROBBERY",
+   "name": "Robbery",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "AGG_ASSAULT",
+   "name": "Aggravated assault",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "BURGLARY",
+   "name": "Burglary",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "MV_THEFT",
+   "name": "Motor vehicle theft",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "ARSON",
+   "name": "Arson",
+   "group": "CRIMINAL_OFFENSE"
+  },
+  {
+   "code": "LARCENY",
+   "name": "Larceny-theft",
+   "group": "HATE_CRIME_ONLY"
+  },
+  {
+   "code": "SIMPLE_ASSAULT",
+   "name": "Simple assault",
+   "group": "HATE_CRIME_ONLY"
+  },
+  {
+   "code": "INTIMIDATION",
+   "name": "Intimidation",
+   "group": "HATE_CRIME_ONLY"
+  },
+  {
+   "code": "VANDALISM",
+   "name": "Destruction, damage or vandalism of property",
+   "group": "HATE_CRIME_ONLY"
+  },
+  {
+   "code": "DATING_VIOLENCE",
+   "name": "Dating violence",
+   "group": "VAWA"
+  },
+  {
+   "code": "DOMESTIC_VIOLENCE",
+   "name": "Domestic violence",
+   "group": "VAWA"
+  },
+  {
+   "code": "STALKING",
+   "name": "Stalking",
+   "group": "VAWA"
+  },
+  {
+   "code": "LIQUOR",
+   "name": "Liquor law violations",
+   "group": "ARREST_REFERRAL"
+  },
+  {
+   "code": "DRUG",
+   "name": "Drug law violations",
+   "group": "ARREST_REFERRAL"
+  },
+  {
+   "code": "WEAPONS",
+   "name": "Illegal weapons possession",
+   "group": "ARREST_REFERRAL"
+  }
+ ],
+ "CleryBiasCategory": [
+  {
+   "code": "RACE",
+   "name": "Race"
+  },
+  {
+   "code": "RELIGION",
+   "name": "Religion"
+  },
+  {
+   "code": "GENDER",
+   "name": "Gender"
+  },
+  {
+   "code": "GENDER_IDENTITY",
+   "name": "Gender identity"
+  },
+  {
+   "code": "SEXUAL_ORIENTATION",
+   "name": "Sexual orientation"
+  },
+  {
+   "code": "ETHNICITY",
+   "name": "Ethnicity"
+  },
+  {
+   "code": "NATIONAL_ORIGIN",
+   "name": "National origin"
+  },
+  {
+   "code": "DISABILITY",
+   "name": "Disability"
+  }
+ ],
+ "IcsPosition": [
+  {
+   "code": "IC",
+   "name": "Incident Commander",
+   "staff": "COMMAND"
+  },
+  {
+   "code": "PIO",
+   "name": "Public Information Officer",
+   "staff": "COMMAND_STAFF"
+  },
+  {
+   "code": "SO",
+   "name": "Safety Officer",
+   "staff": "COMMAND_STAFF"
+  },
+  {
+   "code": "LNO",
+   "name": "Liaison Officer",
+   "staff": "COMMAND_STAFF"
+  },
+  {
+   "code": "OSC",
+   "name": "Operations Section Chief",
+   "staff": "GENERAL_STAFF"
+  },
+  {
+   "code": "PSC",
+   "name": "Planning Section Chief",
+   "staff": "GENERAL_STAFF"
+  },
+  {
+   "code": "LSC",
+   "name": "Logistics Section Chief",
+   "staff": "GENERAL_STAFF"
+  },
+  {
+   "code": "FSC",
+   "name": "Finance/Administration Section Chief",
+   "staff": "GENERAL_STAFF"
+  }
+ ]
+}
