@@ -22,8 +22,9 @@ launchers and the DAM files.
    `shasum -a 256 -c ebx-higher-ed-<version>.zip.sha256`, then unzip.
 2. Copy the module next to `ebx.war`: `tools/install.sh <tomcat>/webapps` (or copy `ebx-higher-ed.war` by hand; keep the
    name, it is the module's context path `/ebx-higher-ed`).
-3. Give the installer its settings, as environment variables or JVM system properties (`-D…`), for example in Tomcat's
-   `setenv.sh`:
+3. Give the installer its settings, as environment variables, JVM system properties (`-D…`, e.g. in Tomcat's
+   `setenv.sh`) or in the file `<catalina.base>/conf/ebx-higher-ed.properties` (same names, `NAME=value` lines; read each
+   time the module starts, so a WAR dropped into a running Tomcat installs without a restart):
 
    ```bash
    export HIGHERED_INSTALL_URL=http://localhost:8080          # this server, as it answers itself
@@ -35,7 +36,7 @@ launchers and the DAM files.
 4. Start (or restart) EBX. The installer waits for EBX to answer, then logs one line per step, each starting with
    `ebx-higher-ed:`, and ends with `installed.` or `installed with N problem(s): …`.
 5. Check: `EBX_AUTH=<login>:<password> tools/smoke.sh http://localhost:8080` (every line `ok`).
-6. Remove `HIGHERED_INSTALL_PASSWORD` from the settings once installed (a restart without it leaves the installation
+6. Remove `HIGHERED_INSTALL_PASSWORD` from the settings (or the properties file) once installed (a restart without it leaves the installation
    as it is).
 
 ## What each step does

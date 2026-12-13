@@ -7,7 +7,7 @@ First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see
 - **One-step install.** On first start, with `HIGHERED_INSTALL_URL/USER/PASSWORD` set, the module imports the staging
   archive and applies the roles, the Match and Merge rules (through the Match and Merge MCP endpoint), the Layout Designer
   forms, explorers and home pages, the toolbox launchers, the menu icons and the DAM files (`HIGHERED_ASSETS_DIR`).
-  Idempotent; `HIGHERED_INSTALL_FORCE` and `HIGHERED_FORCE_MATCHING` re-apply data and matching on purpose.
+  Settings from the environment, JVM properties or `conf/ebx-higher-ed.properties` (no restart needed). Idempotent; `HIGHERED_INSTALL_FORCE` and `HIGHERED_FORCE_MATCHING` re-apply data and matching on purpose.
 - **Two university systems, three perspectives**: `HigherEdPeople360`, `HigherEdPeople360CSU`, `HigherEdPeople360All`,
   on the same data, each with its Person 360 timeline explorer and its scoped lists.
 - **Archive refreshed** (101 components): the Credential table (transcripts and certifications) with its DAM component

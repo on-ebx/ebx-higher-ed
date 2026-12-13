@@ -26,7 +26,8 @@ import jakarta.servlet.annotation.WebListener;
 /**
  * Installs the Higher Ed People 360 accelerator when the module starts, so that deploying the WAR is the whole install.
  *
- * <p>It is off unless three settings are given (environment variables or JVM system properties):
+ * <p>It is off unless three settings are given (environment variables, JVM system properties, or the file
+ * {@code <catalina.base>/conf/ebx-higher-ed.properties}):
  * {@code HIGHERED_INSTALL_URL} (the server's own address, e.g. {@code http://localhost:8080}), {@code HIGHERED_INSTALL_USER}
  * and {@code HIGHERED_INSTALL_PASSWORD} (an administrator). It then waits for EBX to answer and runs, in order:</p>
  * <ol>
@@ -66,7 +67,7 @@ public class HigherEdAutoInstaller implements ServletContextListener
 		final String password = setting("HIGHERED_INSTALL_PASSWORD");
 		if (base == null || user == null || password == null)
 		{
-			LOG.info("ebx-higher-ed: automatic install is off (set HIGHERED_INSTALL_URL, HIGHERED_INSTALL_USER and HIGHERED_INSTALL_PASSWORD to turn it on).");
+			LOG.info("ebx-higher-ed: automatic install is off (set HIGHERED_INSTALL_URL, HIGHERED_INSTALL_USER and HIGHERED_INSTALL_PASSWORD, or put them in conf/ebx-higher-ed.properties, to turn it on).");
 			return;
 		}
 		final ServletContext context = event.getServletContext();
@@ -77,6 +78,11 @@ public class HigherEdAutoInstaller implements ServletContextListener
 		worker.start();
 	}
 
+	/**
+	 * A setting: environment variable, else JVM system property, else the file {@code <catalina.base>/conf/ebx-higher-ed.properties}
+	 * (read at each start, so a WAR deployed while Tomcat runs installs without a restart; remove the password from it
+	 * once installed).
+	 */
 	static String setting(final String name)
 	{
 		String value = System.getenv(name);
@@ -84,7 +90,33 @@ public class HigherEdAutoInstaller implements ServletContextListener
 		{
 			value = System.getProperty(name);
 		}
-		return value == null || value.isEmpty() ? null : value;
+		if (value == null || value.isEmpty())
+		{
+			value = HigherEdAutoInstaller.fileSettings().getProperty(name);
+		}
+		return value == null || value.trim().isEmpty() ? null : value.trim();
+	}
+
+	static java.util.Properties fileSettings()
+	{
+		final java.util.Properties p = new java.util.Properties();
+		final String base = System.getProperty("catalina.base");
+		if (base != null)
+		{
+			final Path file = Paths.get(base, "conf", "ebx-higher-ed.properties");
+			if (Files.isRegularFile(file))
+			{
+				try (InputStream in = Files.newInputStream(file))
+				{
+					p.load(in);
+				}
+				catch (final IOException e)
+				{
+					LOG.warning("ebx-higher-ed: cannot read " + file + ": " + e.getMessage());
+				}
+			}
+		}
+		return p;
 	}
 
 	static boolean flag(final String name)
