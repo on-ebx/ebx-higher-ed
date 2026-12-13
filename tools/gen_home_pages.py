@@ -11,6 +11,7 @@ WEEK = "not(date-less-than(./receivedAt, '{now-7d}'))"
 PREV = "date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}'))"
 D28 = "not(date-less-than(./receivedAt, '{now-28d}'))"
 AUTO = "(./outcome = 'Auto-matched' or ./outcome = 'New identity')"
+DONE = "./outcome != 'Pending'"  # a share counts decided records only (pending ones are not yet matched or created)
 OPEN = "./status != 'Resolved' and ./status != 'Closed'"
 L = lambda en: {'en-US': en}
 def AND(*p): p = [x for x in p if x]; return ' and '.join('(' + x + ')' if ' or ' in x else x for x in p)
@@ -35,18 +36,18 @@ def page(view, scope):
     if view == 'lead':
         row(dict(type='facts', frame='none', items=[
             fig('Records received', 'last 7 days', 'SourceRecord', AND(sr, WEEK), prevPred=AND(sr, PREV), better='up'),
-            fig('Handled automatically', 'matched or created with no steward', 'SourceRecord', AND(sr, WEEK, AUTO), percentOf=AND(sr, WEEK),
-                prevPred=AND(sr, PREV, AUTO), prevPercentOf=AND(sr, PREV), good='70', warn='60', better='up'),
+            fig('Handled automatically', 'matched or created with no steward', 'SourceRecord', AND(sr, WEEK, AUTO), percentOf=AND(sr, WEEK, DONE),
+                prevPred=AND(sr, PREV, AUTO), prevPercentOf=AND(sr, PREV, DONE), good='70', warn='60', better='up'),
             fig('Open cases', 'waiting for a steward', 'ReconciliationCase', AND(rc, OPEN), good='5', warn='10', better='down'),
             fig('Past the deadline', 'open cases older than allowed', 'ReconciliationCase', AND(rc, OPEN, "date-less-than(./dueAt, '{now}')"), good='0', warn='3', better='down'),
             fig('Failed deliveries', 'a downstream system refused', 'Publication', AND(pub, "./status = 'Failed'"), good='0', warn='2', better='down')]))
         row(dict(type='chart', frame='panel', title=L('Records received per week'), by='week', field='./receivedAt', weeks=12, **src('SourceRecord', sr)),
-            dict(type='chart', frame='panel', title=L('Handled automatically, per week'), by='week', field='./receivedAt', weeks=12, sharePred=AUTO, **src('SourceRecord', sr)))
+            dict(type='chart', frame='panel', title=L('Handled automatically, per week'), by='week', field='./receivedAt', weeks=12, sharePred=AUTO, **src('SourceRecord', AND(sr, DONE))))
         row(dict(type='map', frame='panel', title=L('Records received this week, by campus'), lat='./latitude', lng='./longitude', sub='./city', max=50, h=340,
                  cTable='/root/SourceRecord', cField='./campus', cPred=AND(sr, WEEK), **src('Campus', camp)),
             dict(type='chart', frame='panel', title=L('Cases resolved per week'), by='week', field='./resolvedAt', weeks=12, **src('ReconciliationCase', AND(rc, "./status = 'Resolved'"))),
             ratio='11')
-        row(dict(type='quality', frame='panel', title=L('Golden record completeness'), cfields=['./universityEmail', './dateOfBirth', './netId', './primaryCampus'],
+        row(dict(type='quality', frame='panel', title=L('Golden record completeness'), cfields=['./netId', './personalEmail', './mobilePhone', './homeAddress/line1', './citizenshipCountry', './preferredLanguage', './countryOfBirth'],
                  group='./primaryCampus', chart='bars', validation=False, good=90, warn=70, **src('Person', AND(sc('./primaryCampus'), './Linked_Field_State = 1'))))
     if view == 'stew':
         row(dict(type='facts', frame='none', items=[
@@ -67,13 +68,13 @@ def page(view, scope):
     if view == 'intg':
         row(dict(type='facts', frame='none', items=[
             fig('Records received', 'last 7 days', 'SourceRecord', AND(sr, WEEK), prevPred=AND(sr, PREV), better='up'),
-            fig('Matched automatically', 'last 7 days', 'SourceRecord', AND(sr, WEEK, AUTO), percentOf=AND(sr, WEEK), prevPred=AND(sr, PREV, AUTO), prevPercentOf=AND(sr, PREV),
+            fig('Matched automatically', 'last 7 days', 'SourceRecord', AND(sr, WEEK, AUTO), percentOf=AND(sr, WEEK, DONE), prevPred=AND(sr, PREV, AUTO), prevPercentOf=AND(sr, PREV, DONE),
                 good='70', warn='60', better='up'),
             fig('Delivered', 'acknowledged by downstream systems, last 7 days', 'Publication', AND(pub, "./status = 'Acknowledged'", "not(date-less-than(./sentAt, '{now-7d}'))"),
                 percentOf=AND(pub, "not(date-less-than(./sentAt, '{now-7d}'))"), good='98', warn='95', better='up'),
             fig('Failed deliveries', 'waiting for a fix', 'Publication', AND(pub, "./status = 'Failed'"), good='0', warn='2', better='down')]))
         row(dict(type='chart', frame='panel', title=L('Records per source system, last 7 days'), by='value', field='./sourceSystem', chart='bars', groups=10, **src('SourceRecord', AND(sr, WEEK))),
-            dict(type='chart', frame='panel', title=L('Matched automatically per source system, last 4 weeks'), by='value', field='./sourceSystem', chart='bars', groups=10, sharePred=AUTO, **src('SourceRecord', AND(sr, D28))))
+            dict(type='chart', frame='panel', title=L('Matched automatically per source system, last 4 weeks'), by='value', field='./sourceSystem', chart='bars', groups=10, sharePred=AUTO, **src('SourceRecord', AND(sr, D28, DONE))))
         row(dict(type='chart', frame='panel', title=L('Delivered per downstream system, last 4 weeks'), by='value', field='./downstreamSystem', chart='bars', groups=6,
                  sharePred="./status = 'Acknowledged'", **src('Publication', AND(pub, "not(date-less-than(./sentAt, '{now-28d}'))"))),
             dict(type='records', frame='panel', title=L('Failed deliveries'), cols=['./person', './downstreamSystem', './errorMessage', './sentAt'], sort='./sentAt', desc=True,
@@ -88,5 +89,8 @@ for scope in SCOPES:
         p, title, name, persp = page(view, scope)
         code = 'HE-%s-%s' % (scope, view.upper())
         out[code] = dict(page=p, label='%s · %s' % (title, name), persp=persp, view=view)
-json.dump(out, open('/home/claude/pages/pages.json', 'w'), indent=1)
+import os
+repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+rows = [dict(code=k, label=v['label'], isDefault=False, editors='administrator', page=v['page']) for k, v in out.items()]
+json.dump({'table': 'HomePage', 'rows': rows}, open(os.path.join(repo, 'staging', 'config', 'homepages.json'), 'w'), indent=1, ensure_ascii=False)
 print({k: (v['label'], len(v['page']['blocks'])) for k, v in out.items()})

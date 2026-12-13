@@ -3,7 +3,7 @@ packaged into the module for HigherEdAutoInstaller. Run after export_config.py."
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.makedirs(os.path.join(ROOT, "staging", "config", "rest"), exist_ok=True)
-for f in ["forms.json", "explorers.json", "launchers.json"]:
+for f in ["forms.json", "explorers.json", "launchers.json", "homepages.json"]:
     d = json.load(open(os.path.join(ROOT, "staging", "config", f)))
     rows = []
     for r in d["rows"]:

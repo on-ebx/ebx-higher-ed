@@ -1,12 +1,20 @@
 package com.on.ebx.highered;
 
 import java.io.ByteArrayOutputStream;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.nio.file.StandardCopyOption;
+import java.util.ArrayList;
 import java.util.Base64;
+import java.util.List;
+import java.util.Set;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
@@ -16,126 +24,468 @@ import jakarta.servlet.ServletContextListener;
 import jakarta.servlet.annotation.WebListener;
 
 /**
- * Installs the Higher Ed accelerator on first deployment.
+ * Installs the Higher Ed People 360 accelerator when the module starts, so that deploying the WAR is the whole install.
  *
- * <p>Off unless the environment (or JVM system properties) names a technical account:
- * {@code HIGHERED_INSTALL_URL} (for example http://localhost:8080), {@code HIGHERED_INSTALL_USER} and
- * {@code HIGHERED_INSTALL_PASSWORD}. No credential is stored in the module.</p>
- *
- * <p>Once EBX answers, it checks whether the HigherEdMastering dataspace exists. If not, it posts the
- * packaged staging archive ({@code WEB-INF/staging/ebx.higher.ed.zip}) to the staging REST API, which
- * creates the dataspaces, data models, datasets, workflow models and publications, perspective, views,
- * profiles and digital-asset drives in one step, then upserts the layout and launcher rows packaged under
- * {@code WEB-INF/staging/config}. Matching rules are applied by {@code tools/apply_config.py}.
- * Set {@code HIGHERED_INSTALL_FORCE=true} to import over an existing installation.</p>
+ * <p>It is off unless three settings are given (environment variables or JVM system properties):
+ * {@code HIGHERED_INSTALL_URL} (the server's own address, e.g. {@code http://localhost:8080}), {@code HIGHERED_INSTALL_USER}
+ * and {@code HIGHERED_INSTALL_PASSWORD} (an administrator). It then waits for EBX to answer and runs, in order:</p>
+ * <ol>
+ * <li>the Selection Studio workflow roles in the directory (upsert);</li>
+ * <li>the packaged staging archive {@code WEB-INF/staging/ebx.higher.ed.zip}, when the {@code HigherEdMastering} dataspace
+ * does not exist yet: dataspaces, data models and publications, datasets with their data, workflow models and publications,
+ * the three perspectives and their permissions, views, DAM components and drives;</li>
+ * <li>Match and Merge: {@code WEB-INF/staging/matching/<Table>.json} through EBX's Match and Merge MCP endpoint, Person last;
+ * a table that already has a configuration is left alone;</li>
+ * <li>the Layout Designer forms, explorers and home pages and the toolbox workflow launchers (upsert by key);</li>
+ * <li>the DAM files of the two drives, copied from {@code WEB-INF/assets} into {@code HIGHERED_ASSETS_DIR} (the folder that
+ * holds the drive folders, e.g. {@code <ebx home>/../ebx-ps-fasttrack-data/assets}); skipped when it is not set.</li>
+ * </ol>
+ * <p>Every step is idempotent: a restart re-applies the configuration rows and leaves data and matching alone. Optional:
+ * {@code HIGHERED_INSTALL_FORCE=true} imports the archive over an existing installation; {@code HIGHERED_FORCE_MATCHING=true}
+ * replaces existing Match and Merge configurations (their exclusion decisions are lost); {@code HIGHERED_MATCH_MCP} names the
+ * Match and Merge MCP server when it is neither {@code match-merge-admin} nor {@code match-merge}.</p>
+ * <p>Each step logs a line starting with {@code ebx-higher-ed:}; the last one says whether everything succeeded.</p>
  */
 @WebListener
-public class HigherEdAutoInstaller implements ServletContextListener {
-
+public class HigherEdAutoInstaller implements ServletContextListener
+{
 	private static final Logger LOG = Logger.getLogger("ebx-higher-ed");
 	private static final String STAGING = "/ebx-dataservices/rest/staging/v1";
 	private static final String DATA = "/ebx-dataservices/rest/data/v1";
+	private static final String MCP = "/ebx-assistant/mcp/v1/";
+	private static final String MODEL = "urn:ebx:publication:UMassPeople360";
+	private static final String[] MATCH_TABLES = { "PersonAddress", "PersonContactPoint", "PersonIdentifier", "Person" };
+	private static final String[] PERSPECTIVES = { "HigherEdPeople360", "HigherEdPeople360CSU", "HigherEdPeople360All" };
+	private static final String[] ROLES = { "HigherEdReviewer", "HigherEdChair", "HigherEdSelectionStaff" };
 
 	@Override
-	public void contextInitialized(ServletContextEvent event) {
+	public void contextInitialized(final ServletContextEvent event)
+	{
 		final String base = setting("HIGHERED_INSTALL_URL");
 		final String user = setting("HIGHERED_INSTALL_USER");
 		final String password = setting("HIGHERED_INSTALL_PASSWORD");
-		if (base == null || user == null || password == null) {
-			LOG.info("ebx-higher-ed: automatic install is off (HIGHERED_INSTALL_URL/USER/PASSWORD not set).");
+		if (base == null || user == null || password == null)
+		{
+			LOG.info("ebx-higher-ed: automatic install is off (set HIGHERED_INSTALL_URL, HIGHERED_INSTALL_USER and HIGHERED_INSTALL_PASSWORD to turn it on).");
 			return;
 		}
 		final ServletContext context = event.getServletContext();
-		final String auth = "Basic " + Base64.getEncoder().encodeToString((user + ":" + password).getBytes(StandardCharsets.UTF_8));
-		final boolean force = "true".equalsIgnoreCase(setting("HIGHERED_INSTALL_FORCE"));
-		Thread worker = new Thread(() -> install(context, base.replaceAll("/+$", ""), auth, force), "ebx-higher-ed-installer");
+		final Installer installer = new Installer(context, base.replaceAll("/+$", ""),
+			"Basic " + Base64.getEncoder().encodeToString((user + ":" + password).getBytes(StandardCharsets.UTF_8)));
+		final Thread worker = new Thread(installer::run, "ebx-higher-ed-installer");
 		worker.setDaemon(true);
 		worker.start();
 	}
 
-	private static String setting(String name) {
+	static String setting(final String name)
+	{
 		String value = System.getenv(name);
-		if (value == null || value.isEmpty()) value = System.getProperty(name);
+		if (value == null || value.isEmpty())
+		{
+			value = System.getProperty(name);
+		}
 		return value == null || value.isEmpty() ? null : value;
 	}
 
-	private void install(ServletContext context, String base, String auth, boolean force) {
-		try {
-			if (!waitForEbx(base, auth)) {
-				LOG.warning("ebx-higher-ed: EBX did not answer within 10 minutes; automatic install skipped.");
+	static boolean flag(final String name)
+	{
+		return "true".equalsIgnoreCase(setting(name));
+	}
+
+	/** One install run. Package-visible for tests. */
+	static final class Installer
+	{
+		private final ServletContext context;
+		private final String base;
+		private final String auth;
+		private String mcpServer;
+		private final List<String> failures = new ArrayList<String>();
+
+		Installer(final ServletContext pContext, final String pBase, final String pAuth)
+		{
+			this.context = pContext;
+			this.base = pBase;
+			this.auth = pAuth;
+		}
+
+		void run()
+		{
+			try
+			{
+				if (!this.waitForEbx())
+				{
+					LOG.warning("ebx-higher-ed: EBX did not answer within 10 minutes; automatic install skipped.");
+					return;
+				}
+				this.roles();
+				if (!this.archive())
+				{
+					LOG.warning("ebx-higher-ed: install stopped: the staging archive was not imported (see above).");
+					return;
+				}
+				this.matching();
+				this.rows("forms.json", "BLayoutDesigner/LayoutDesigner/root/FormLayout");
+				this.rows("explorers.json", "BLayoutDesigner/LayoutDesigner/root/ExplorerLayout");
+				this.rows("homepages.json", "BLayoutDesigner/LayoutDesigner/root/HomePage");
+				this.rows("launchers.json", "BTechnicalConfiguration/TechnicalConfiguration/root/WorkflowLauncher");
+				this.icons();
+				this.assets();
+				if (this.failures.isEmpty())
+				{
+					LOG.info("ebx-higher-ed: installed. Open the perspective \"Higher Ed People 360\".");
+				}
+				else
+				{
+					LOG.warning("ebx-higher-ed: installed with " + this.failures.size() + " problem(s): " + String.join("; ", this.failures));
+				}
+			}
+			catch (final Exception e)
+			{
+				LOG.log(Level.WARNING, "ebx-higher-ed: automatic install failed", e);
+			}
+		}
+
+		private boolean waitForEbx() throws InterruptedException
+		{
+			for (int i = 0; i < 120; i++)
+			{
+				try
+				{
+					if (this.call("GET", STAGING + "/domains", null, null, "application/json").status == 200)
+					{
+						return true;
+					}
+				}
+				catch (final IOException ignored)
+				{
+					// EBX is still starting
+				}
+				Thread.sleep(5000);
+			}
+			return false;
+		}
+
+		private void roles() throws IOException
+		{
+			final StringBuilder body = new StringBuilder("{\"rows\":[");
+			for (int i = 0; i < ROLES.length; i++)
+			{
+				body.append(i == 0 ? "" : ",").append("{\"content\":{\"name\":{\"content\":\"").append(ROLES[i]).append("\"}}}");
+			}
+			body.append("]}");
+			final Answer a = this.call("POST", DATA + "/Bebx-directory/ebx-directory/directory/roles?updateOrInsert=true", "application/json",
+				body.toString().getBytes(StandardCharsets.UTF_8), "application/json");
+			this.report("roles " + String.join(", ", ROLES), a);
+		}
+
+		/** True when the accelerator's data is there afterwards (imported now or already present). */
+		private boolean archive() throws IOException
+		{
+			final boolean present = this.call("GET", DATA + "/BHigherEdMastering", null, null, "application/json").status == 200;
+			if (present && !flag("HIGHERED_INSTALL_FORCE"))
+			{
+				LOG.info("ebx-higher-ed: staging archive: already installed (HigherEdMastering exists), not imported again.");
+				return true;
+			}
+			final byte[] zip = this.read("/WEB-INF/staging/ebx.higher.ed.zip");
+			if (zip == null)
+			{
+				this.failures.add("WEB-INF/staging/ebx.higher.ed.zip is missing from the module");
+				return false;
+			}
+			final Answer a = this.call("POST", STAGING + "/archives", "application/zip", zip, "application/json");
+			this.report("staging archive import", a);
+			return a.ok();
+		}
+
+		private void matching() throws IOException
+		{
+			for (final String table : MATCH_TABLES)
+			{
+				final byte[] config = this.read("/WEB-INF/staging/matching/" + table + ".json");
+				if (config == null)
+				{
+					continue;
+				}
+				final String args = "{\"table\":\"/root/" + table + "\",\"dataModel\":\"" + MODEL + "\"";
+				final Answer existing = this.tool("get_matching_config", args + "}");
+				if (existing != null && existing.ok() && Answer.success(existing.body) && !flag("HIGHERED_FORCE_MATCHING"))
+				{
+					LOG.info("ebx-higher-ed: matching /root/" + table + ": already configured, kept.");
+					continue;
+				}
+				final Answer applied = this.tool("apply_matching_config", args + ",\"config\":" + new String(config, StandardCharsets.UTF_8) + "}");
+				if (applied != null && applied.ok() && Answer.success(applied.body))
+				{
+					LOG.info("ebx-higher-ed: matching /root/" + table + ": applied.");
+				}
+				else
+				{
+					this.failures.add("matching /root/" + table + (applied == null ? ": no Match and Merge MCP server" : ": " + applied.shortBody()));
+				}
+			}
+		}
+
+		/** A Match and Merge MCP tool call; null when no server answers. */
+		private Answer tool(final String name, final String arguments) throws IOException
+		{
+			final String server = this.mcpServer();
+			if (server == null)
+			{
+				return null;
+			}
+			final String body = "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"" + name + "\",\"arguments\":" + arguments + "}}";
+			return this.call("POST", MCP + server, "application/json", body.getBytes(StandardCharsets.UTF_8), "application/json, text/event-stream");
+		}
+
+		private String mcpServer() throws IOException
+		{
+			if (this.mcpServer != null)
+			{
+				return this.mcpServer;
+			}
+			final String named = setting("HIGHERED_MATCH_MCP");
+			for (final String candidate : named != null ? new String[] { named } : new String[] { "match-merge-admin", "match-merge" })
+			{
+				final Answer a = this.call("POST", MCP + candidate, "application/json",
+					"{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\"}".getBytes(StandardCharsets.UTF_8), "application/json, text/event-stream");
+				if (a.ok() && a.body.contains("\"result\"") && a.body.contains("apply_matching_config"))
+				{
+					this.mcpServer = candidate;
+					return candidate;
+				}
+			}
+			return null;
+		}
+
+		/** Upserts a packaged rows file (already in the data REST "rows" shape). */
+		private void rows(final String file, final String table) throws IOException
+		{
+			final byte[] rows = this.read("/WEB-INF/staging/config/rest/" + file);
+			if (rows == null)
+			{
+				LOG.info("ebx-higher-ed: " + file + ": not packaged, skipped.");
 				return;
 			}
-			int existing = call("GET", base + DATA + "/BHigherEdMastering", auth, null, null)[0];
-			if (existing == 200 && !force) {
-				LOG.info("ebx-higher-ed: already installed (HigherEdMastering exists); nothing to do.");
+			this.report(file, this.call("POST", DATA + "/" + table + "?updateOrInsert=true", "application/json", rows, "application/json"));
+		}
+
+		/**
+		 * The perspectives were exported from a server where their menu icons were served by ebx-connectors; this module
+		 * serves the same files under /ebx-higher-ed/www/people360/icons, so each icon address is pointed there.
+		 */
+		private void icons() throws IOException
+		{
+			final String from = "/ebx-connectors/www/common/people360/";
+			final String to = "/ebx-higher-ed/www/people360/";
+			for (final String perspective : PERSPECTIVES)
+			{
+				final String items = DATA + "/Bebx-manager/" + perspective + "/domain/menuItem";
+				final Answer list = this.call("GET", items + "?pageSize=2000&includeLabel=no&includeSelector=false&includeDetails=false", null, null, "application/json");
+				if (!list.ok())
+				{
+					this.failures.add("icons of " + perspective + ": HTTP " + list.status);
+					continue;
+				}
+				int moved = 0;
+				for (final String[] item : HigherEdAutoInstaller.iconsToMove(list.body, from))
+				{
+					final String body = "{\"content\":{\"icon\":{\"content\":{\"type\":{\"content\":\"url\"},\"reference\":{\"content\":\""
+						+ item[1].replace(from, to) + "\"}}}}}";
+					final Answer a = this.call("PUT", items + "/" + item[0], "application/json", body.getBytes(StandardCharsets.UTF_8), "application/json");
+					if (a.ok())
+					{
+						moved++;
+					}
+					else
+					{
+						this.failures.add("icon of " + perspective + " item " + item[0] + ": HTTP " + a.status);
+					}
+				}
+				LOG.info("ebx-higher-ed: icons of " + perspective + ": " + moved + " pointed to " + to + ".");
+			}
+		}
+
+		private void assets() throws IOException
+		{
+			final String target = setting("HIGHERED_ASSETS_DIR");
+			if (target == null)
+			{
+				LOG.info("ebx-higher-ed: DAM files: skipped (set HIGHERED_ASSETS_DIR to the folder that holds the drive folders HigherEdImages and HigherEdDocuments).");
 				return;
 			}
-			byte[] archive = read(context, "/WEB-INF/staging/ebx.higher.ed.zip");
-			if (archive == null) {
-				LOG.warning("ebx-higher-ed: WEB-INF/staging/ebx.higher.ed.zip is missing from the module.");
-				return;
+			int copied = 0;
+			final Set<String> paths = HigherEdAutoInstaller.allPaths(this.context, "/WEB-INF/assets/");
+			for (final String path : paths)
+			{
+				final Path out = Paths.get(target, path.substring("/WEB-INF/assets/".length()));
+				if (Files.exists(out))
+				{
+					continue;
+				}
+				try (InputStream in = this.context.getResourceAsStream(path))
+				{
+					if (in == null)
+					{
+						continue;
+					}
+					Files.createDirectories(out.getParent());
+					Files.copy(in, out, StandardCopyOption.REPLACE_EXISTING);
+					copied++;
+				}
 			}
-			int[] imported = call("POST", base + STAGING + "/archives", auth, "application/zip", archive);
-			LOG.info("ebx-higher-ed: staging import answered HTTP " + imported[0] + ".");
-			if (imported[0] >= 300) return;
-			upsert(context, base, auth, "forms.json", "BLayoutDesigner/LayoutDesigner/root/FormLayout");
-			upsert(context, base, auth, "explorers.json", "BLayoutDesigner/LayoutDesigner/root/ExplorerLayout");
-			upsert(context, base, auth, "launchers.json", "BTechnicalConfiguration/TechnicalConfiguration/root/WorkflowLauncher");
-			LOG.info("ebx-higher-ed: installed. Run tools/apply_config.py once to apply the matching rules.");
-		} catch (Exception e) {
-			LOG.log(Level.WARNING, "ebx-higher-ed: automatic install failed", e);
+			LOG.info("ebx-higher-ed: DAM files: " + copied + " copied to " + target + " (" + paths.size() + " packaged; existing files kept).");
 		}
-	}
 
-	private boolean waitForEbx(String base, String auth) throws InterruptedException {
-		for (int i = 0; i < 120; i++) {
-			try {
-				if (call("GET", base + STAGING + "/domains", auth, null, null)[0] == 200) return true;
-			} catch (Exception ignored) {
-				// EBX is still starting
+		private void report(final String what, final Answer a)
+		{
+			if (a.ok())
+			{
+				LOG.info("ebx-higher-ed: " + what + ": HTTP " + a.status + ".");
 			}
-			Thread.sleep(5000);
-		}
-		return false;
-	}
-
-	/** Posts the packaged rows file as-is: each row is already in the data REST "rows" shape. */
-	private void upsert(ServletContext context, String base, String auth, String file, String table) throws Exception {
-		byte[] rows = read(context, "/WEB-INF/staging/config/rest/" + file);
-		if (rows == null) {
-			LOG.info("ebx-higher-ed: " + file + " not packaged; skipped.");
-			return;
-		}
-		int[] answer = call("POST", base + DATA + "/" + table + "?updateOrInsert=true", auth, "application/json", rows);
-		LOG.info("ebx-higher-ed: " + file + " upsert answered HTTP " + answer[0] + ".");
-	}
-
-	private static byte[] read(ServletContext context, String path) throws Exception {
-		try (InputStream in = context.getResourceAsStream(path)) {
-			if (in == null) return null;
-			ByteArrayOutputStream out = new ByteArrayOutputStream();
-			byte[] buffer = new byte[8192];
-			int n;
-			while ((n = in.read(buffer)) > 0) out.write(buffer, 0, n);
-			return out.toByteArray();
-		}
-	}
-
-	private static int[] call(String method, String url, String auth, String contentType, byte[] body) throws Exception {
-		HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
-		c.setRequestMethod(method);
-		c.setRequestProperty("Authorization", auth);
-		c.setConnectTimeout(10000);
-		c.setReadTimeout(600000);
-		if (body != null) {
-			c.setDoOutput(true);
-			c.setRequestProperty("Content-Type", contentType);
-			try (OutputStream out = c.getOutputStream()) {
-				out.write(body);
+			else
+			{
+				this.failures.add(what + ": HTTP " + a.status + " " + a.shortBody());
 			}
 		}
-		int status = c.getResponseCode();
-		c.disconnect();
-		return new int[] { status };
+
+		private byte[] read(final String path) throws IOException
+		{
+			try (InputStream in = this.context.getResourceAsStream(path))
+			{
+				if (in == null)
+				{
+					return null;
+				}
+				final ByteArrayOutputStream out = new ByteArrayOutputStream();
+				final byte[] buffer = new byte[8192];
+				int n;
+				while ((n = in.read(buffer)) > 0)
+				{
+					out.write(buffer, 0, n);
+				}
+				return out.toByteArray();
+			}
+		}
+
+		private Answer call(final String method, final String path, final String contentType, final byte[] body, final String accept) throws IOException
+		{
+			final HttpURLConnection c = (HttpURLConnection) new URL(this.base + path).openConnection();
+			c.setRequestMethod(method);
+			c.setRequestProperty("Authorization", this.auth);
+			c.setRequestProperty("Accept", accept);
+			c.setConnectTimeout(10000);
+			c.setReadTimeout(900000);
+			if (body != null)
+			{
+				c.setDoOutput(true);
+				c.setRequestProperty("Content-Type", contentType);
+				try (OutputStream out = c.getOutputStream())
+				{
+					out.write(body);
+				}
+			}
+			final int status = c.getResponseCode();
+			String text = "";
+			try (InputStream in = status >= 400 ? c.getErrorStream() : c.getInputStream())
+			{
+				if (in != null)
+				{
+					final ByteArrayOutputStream out = new ByteArrayOutputStream();
+					final byte[] buffer = new byte[8192];
+					int n;
+					while ((n = in.read(buffer)) > 0 && out.size() < 1_000_000)
+					{
+						out.write(buffer, 0, n);
+					}
+					text = out.toString("UTF-8");
+				}
+			}
+			finally
+			{
+				c.disconnect();
+			}
+			return new Answer(status, text);
+		}
+	}
+
+	/**
+	 * The menu items of a data REST answer whose icon address starts with {@code pFrom}: {id, address}. Reads the rows one by
+	 * one ({@code "id":{"content":N}} starts a row), so it needs no JSON library.
+	 */
+	static List<String[]> iconsToMove(final String pBody, final String pFrom)
+	{
+		final List<String[]> out = new ArrayList<String[]>();
+		final java.util.regex.Matcher ids = java.util.regex.Pattern.compile("\"id\":\\{\"content\":(\\d+)\\}").matcher(pBody);
+		final List<int[]> starts = new ArrayList<int[]>();
+		while (ids.find())
+		{
+			starts.add(new int[] { ids.start(), Integer.parseInt(ids.group(1)) });
+		}
+		final java.util.regex.Pattern ref = java.util.regex.Pattern.compile("\"reference\":\\{\"content\":\"(" + java.util.regex.Pattern.quote(pFrom) + "[^\"]*)\"");
+		for (int i = 0; i < starts.size(); i++)
+		{
+			final int end = i + 1 < starts.size() ? starts.get(i + 1)[0] : pBody.length();
+			final String row = pBody.substring(starts.get(i)[0], end);
+			final java.util.regex.Matcher m = ref.matcher(row);
+			if (m.find())
+			{
+				out.add(new String[] { String.valueOf(starts.get(i)[1]), m.group(1) });
+			}
+		}
+		return out;
+	}
+
+	/** Every resource path under a folder of the web application, recursively. */
+	static Set<String> allPaths(final ServletContext pContext, final String pFolder)
+	{
+		final Set<String> out = new java.util.TreeSet<String>();
+		final Set<String> here = pContext.getResourcePaths(pFolder);
+		if (here == null)
+		{
+			return out;
+		}
+		for (final String p : here)
+		{
+			if (p.endsWith("/"))
+			{
+				out.addAll(HigherEdAutoInstaller.allPaths(pContext, p));
+			}
+			else
+			{
+				out.add(p);
+			}
+		}
+		return out;
+	}
+
+	/** An HTTP answer: status and body (cut at 1 MB). */
+	static final class Answer
+	{
+		final int status;
+		final String body;
+
+		Answer(final int pStatus, final String pBody)
+		{
+			this.status = pStatus;
+			this.body = pBody == null ? "" : pBody;
+		}
+
+		/** Whether an MCP tool answer says success (the tool's JSON travels as an escaped text inside the JSON-RPC answer). */
+		static boolean success(final String pBody)
+		{
+			return pBody.contains("\\\"success\\\":true") || pBody.contains("\"success\":true");
+		}
+
+		boolean ok()
+		{
+			return this.status >= 200 && this.status < 300;
+		}
+
+		String shortBody()
+		{
+			final String b = this.body.replaceAll("\\s+", " ");
+			return b.length() > 240 ? b.substring(0, 240) + "…" : b;
+		}
 	}
 }
