@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--XML schema generated from EBX(R) DMA instance [reference=UMassPeople360] on Fri Dec 04 18:27:48 EST 2026 by user [admin].--><xs:schema xmlns:ebxbnd="urn:ebx-schemas:binding_1.0" xmlns:ebxs="urn:ebx-schemas:session_1.0" xmlns:fmt="urn:ebx-schemas:format_1.0" xmlns:osd="urn:ebx-schemas:common_1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+<!--XML schema generated from EBX(R) DMA instance [reference=UMassPeople360] on Sun Dec 06 22:08:44 EST 2026 by user [admin].--><xs:schema xmlns:ebxbnd="urn:ebx-schemas:binding_1.0" xmlns:ebxs="urn:ebx-schemas:session_1.0" xmlns:fmt="urn:ebx-schemas:format_1.0" xmlns:osd="urn:ebx-schemas:common_1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
       
   <xs:import namespace="urn:ebx-schemas:common_1.0" schemaLocation="http://schema.orchestranetworks.com/common_1.0.xsd"/>
       
@@ -3374,6 +3374,36 @@
                     <osd:description>Campus ID card, passport, visa, I-20 and other identity documents.</osd:description>
                                                         
                   </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="applications" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Applications</osd:label>
+                                                            
+                    <osd:description>Every application this person has made, as student, research scholar or faculty candidate.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/Application/applicant</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
                                                   
                 </xs:annotation>
                                             
@@ -8322,6 +8352,2300 @@
                   <xs:documentation xml:lang="en-US">
                                                             
                     <osd:label>Description</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="Rubric">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Rubric</osd:label>
+                                          
+              <osd:description>The scoring contract of a selection: weighted criteria on a 0-4 scale with anchors, fixed before review starts.</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/code </primaryKeys>
+                                                
+                <defaultLabel>${./name}</defaultLabel>
+                                                
+                <recordForm osd:class="com.on.ebx.layout.runtime.ConfigurableForm"/>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="code" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Rubric code</osd:label>
+                                                            
+                    <osd:description>Rubric code</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="name" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                            
+                    <osd:description>Name</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="track">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Track</osd:label>
+                                                            
+                    <osd:description>Track</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Undergraduate admission"/>
+                                                            
+                    <xs:enumeration value="Graduate admission"/>
+                                                            
+                    <xs:enumeration value="Research degree"/>
+                                                            
+                    <xs:enumeration value="Research scholar"/>
+                                                            
+                    <xs:enumeration value="Faculty position"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="description" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>How to use this rubric</osd:label>
+                                                            
+                    <osd:description>How to use this rubric</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="version" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Version</osd:label>
+                                                            
+                    <osd:description>Version</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="locked" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Locked for review</osd:label>
+                                                            
+                    <osd:description>Locked for review</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="aiDisclosure" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>AI use disclosure</osd:label>
+                                                            
+                    <osd:description>AI use disclosure</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="criteria" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Criteria</osd:label>
+                                                            
+                    <osd:description>The weighted criteria and their 4-to-1 anchors.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/RubricCriterion/rubric</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="RubricCriterion">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Rubric criterion</osd:label>
+                                          
+              <osd:description>One weighted criterion with its 0-4 anchors and the evidence to look for at each career stage.</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/criterionId </primaryKeys>
+                                                
+                <defaultLabel>${./name} (${./weight}%)</defaultLabel>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="criterionId" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Criterion ID</osd:label>
+                                                            
+                    <osd:description>Criterion ID</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="rubric" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Rubric</osd:label>
+                                                            
+                    <osd:description>Rubric</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Rubric</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="sortOrder" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Order</osd:label>
+                                                            
+                    <osd:description>Order</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="category">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Category</osd:label>
+                                                            
+                    <osd:description>Category</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Academic preparation"/>
+                                                            
+                    <xs:enumeration value="Research excellence"/>
+                                                            
+                    <xs:enumeration value="Teaching and mentoring"/>
+                                                            
+                    <xs:enumeration value="Service and leadership"/>
+                                                            
+                    <xs:enumeration value="Program fit and goals"/>
+                                                            
+                    <xs:enumeration value="Feasibility and plan"/>
+                                                            
+                    <xs:enumeration value="Recommendations"/>
+                                                            
+                    <xs:enumeration value="Context and resilience"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="name" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Criterion</osd:label>
+                                                            
+                    <osd:description>Criterion</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="weight">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Weight (%)</osd:label>
+                                                            
+                    <osd:description>Weight (%)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:decimal">
+                                                            
+                    <xs:minInclusive value="0"/>
+                                                            
+                    <xs:maxInclusive value="100"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="mustHave" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Must-have</osd:label>
+                                                            
+                    <osd:description>Must-have</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="anchor4" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>4 · Exceptional</osd:label>
+                                                            
+                    <osd:description>4 · Exceptional</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="anchor3" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>3 · Strong</osd:label>
+                                                            
+                    <osd:description>3 · Strong</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="anchor2" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>2 · Adequate</osd:label>
+                                                            
+                    <osd:description>2 · Adequate</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="anchor1" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>1 · Limited</osd:label>
+                                                            
+                    <osd:description>1 · Limited</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="evidenceStudent" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Evidence to look for · students</osd:label>
+                                                            
+                    <osd:description>Evidence to look for · students</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="evidenceScholar" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Evidence to look for · research scholars</osd:label>
+                                                            
+                    <osd:description>Evidence to look for · research scholars</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="evidenceFaculty" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Evidence to look for · faculty</osd:label>
+                                                            
+                    <osd:description>Evidence to look for · faculty</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="Opportunity">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Opportunity</osd:label>
+                                          
+              <osd:description>Something people apply to: an admission intake, a research position, a fellowship or a faculty search.</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/opportunityCode </primaryKeys>
+                                                
+                <defaultLabel>${./title}</defaultLabel>
+                                                
+                <recordForm osd:class="com.on.ebx.layout.runtime.ConfigurableForm"/>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="opportunityCode" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Opportunity code</osd:label>
+                                                            
+                    <osd:description>Opportunity code</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="title" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Title</osd:label>
+                                                            
+                    <osd:description>Title</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="track">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Track</osd:label>
+                                                            
+                    <osd:description>Track</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Undergraduate admission"/>
+                                                            
+                    <xs:enumeration value="Graduate admission"/>
+                                                            
+                    <xs:enumeration value="Research degree"/>
+                                                            
+                    <xs:enumeration value="Research scholar"/>
+                                                            
+                    <xs:enumeration value="Faculty position"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="campus" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Campus</osd:label>
+                                                            
+                    <osd:description>Campus</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Campus</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="orgUnit" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Department or unit</osd:label>
+                                                            
+                    <osd:description>Department or unit</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/OrgUnit</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="program" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Program</osd:label>
+                                                            
+                    <osd:description>Program</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/AcademicProgram</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="cycle" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Cycle</osd:label>
+                                                            
+                    <osd:description>Cycle</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="seats" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Seats or positions</osd:label>
+                                                            
+                    <osd:description>Seats or positions</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="opensOn" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Opens</osd:label>
+                                                            
+                    <osd:description>Opens</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="deadline" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Deadline</osd:label>
+                                                            
+                    <osd:description>Deadline</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="rubric" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Rubric</osd:label>
+                                                            
+                    <osd:description>Rubric</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Rubric</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="chair" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Committee chair</osd:label>
+                                                            
+                    <osd:description>Committee chair</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Person</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="status">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Status</osd:label>
+                                                            
+                    <osd:description>Status</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Draft"/>
+                                                            
+                    <xs:enumeration value="Open"/>
+                                                            
+                    <xs:enumeration value="In review"/>
+                                                            
+                    <xs:enumeration value="Decided"/>
+                                                            
+                    <xs:enumeration value="Closed"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="description" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Description</osd:label>
+                                                            
+                    <osd:description>Description</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="aiDisclosure" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>AI use disclosure (shown to applicants)</osd:label>
+                                                            
+                    <osd:description>AI use disclosure (shown to applicants)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="applications" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Applicant pool</osd:label>
+                                                            
+                    <osd:description>Every application to this opportunity.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/Application/opportunity</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="Application">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Application</osd:label>
+                                          
+              <osd:description>One person applying to one opportunity: materials, evidence, reviews, calibrated score and decision.</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/applicationId </primaryKeys>
+                                                
+                <defaultLabel>${./applicant} · ${./opportunity}</defaultLabel>
+                                                
+                <recordForm osd:class="com.on.ebx.layout.runtime.ConfigurableForm"/>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>resolveIdentityOnCreate</name>
+                                                
+                <type>afterCreate</type>
+                                            
+              </osd:trigger>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>resolveIdentityOnModify</name>
+                                                
+                <type>afterModify</type>
+                                            
+              </osd:trigger>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="applicationId" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Application ID</osd:label>
+                                                            
+                    <osd:description>Application ID</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="applicant" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Applicant</osd:label>
+                                                            
+                    <osd:description>Applicant</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Person</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="opportunity" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Opportunity</osd:label>
+                                                            
+                    <osd:description>Opportunity</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Opportunity</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="submittedOn" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Submitted</osd:label>
+                                                            
+                    <osd:description>Submitted</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="status">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Status</osd:label>
+                                                            
+                    <osd:description>Status</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Incomplete"/>
+                                                            
+                    <xs:enumeration value="Ready for review"/>
+                                                            
+                    <xs:enumeration value="In review"/>
+                                                            
+                    <xs:enumeration value="Shortlisted"/>
+                                                            
+                    <xs:enumeration value="Interview"/>
+                                                            
+                    <xs:enumeration value="Finalist"/>
+                                                            
+                    <xs:enumeration value="Offer"/>
+                                                            
+                    <xs:enumeration value="Accepted"/>
+                                                            
+                    <xs:enumeration value="Declined"/>
+                                                            
+                    <xs:enumeration value="Not selected"/>
+                                                            
+                    <xs:enumeration value="Withdrawn"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="identityStatus">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Identity</osd:label>
+                                                            
+                    <osd:description>Identity</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Resolved: known to the university"/>
+                                                            
+                    <xs:enumeration value="Resolved: new to the university"/>
+                                                            
+                    <xs:enumeration value="Unresolved: possible duplicate person"/>
+                                                            
+                    <xs:enumeration value="Unresolved: merged into another person record"/>
+                                                            
+                    <xs:enumeration value="Unresolved: not linked to a person"/>
+                                                            
+                    <xs:enumeration value="Unresolved: person not found"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="knownAs" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Known to the university as</osd:label>
+                                                            
+                    <osd:description>Known to the university as</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="researchTags" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Research or interest tags</osd:label>
+                                                            
+                    <osd:description>Research or interest tags</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="priorDegree" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Highest degree</osd:label>
+                                                            
+                    <osd:description>Highest degree</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="priorInstitution" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Institution</osd:label>
+                                                            
+                    <osd:description>Institution</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="gpa" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>GPA</osd:label>
+                                                            
+                    <osd:description>GPA</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="gpaScale" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>GPA scale</osd:label>
+                                                            
+                    <osd:description>GPA scale</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="publications" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Peer-reviewed outputs</osd:label>
+                                                            
+                    <osd:description>Peer-reviewed outputs</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="fwciPercentile">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Field-normalised citation percentile</osd:label>
+                                                            
+                    <osd:description>Field-normalised citation percentile</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:int">
+                                                            
+                    <xs:minInclusive value="0"/>
+                                                            
+                    <xs:maxInclusive value="100"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="grantsUsd" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Grant funding (USD)</osd:label>
+                                                            
+                    <osd:description>Grant funding (USD)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="teachingYears" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Teaching experience (years)</osd:label>
+                                                            
+                    <osd:description>Teaching experience (years)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="orcid" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>ORCID iD</osd:label>
+                                                            
+                    <osd:description>ORCID iD</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="cvReceived" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>CV received</osd:label>
+                                                            
+                    <osd:description>CV received</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="statementReceived" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Statement received</osd:label>
+                                                            
+                    <osd:description>Statement received</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="transcriptReceived" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Transcript received</osd:label>
+                                                            
+                    <osd:description>Transcript received</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="lettersRequired" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Letters required</osd:label>
+                                                            
+                    <osd:description>Letters required</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="lettersReceived" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Letters received</osd:label>
+                                                            
+                    <osd:description>Letters received</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="interviewAt" type="xs:dateTime">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Interview</osd:label>
+                                                            
+                    <osd:description>Interview</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="aiBrief" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Reviewer brief (AI-prepared, verify)</osd:label>
+                                                            
+                    <osd:description>Reviewer brief (AI-prepared, verify)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="aiChecks" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Completeness and consistency checks (AI-prepared, verify)</osd:label>
+                                                            
+                    <osd:description>Completeness and consistency checks (AI-prepared, verify)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="aiScoreExplanation" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>How the score is built (AI-prepared, verify)</osd:label>
+                                                            
+                    <osd:description>How the score is built (AI-prepared, verify)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="aiLetterDraft" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Decision letter draft (AI-prepared, edit before sending)</osd:label>
+                                                            
+                    <osd:description>Decision letter draft (AI-prepared, edit before sending)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="score" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Score (0-100)</osd:label>
+                                                            
+                    <osd:description>Score (0-100)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="spread" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Reviewer spread (levels)</osd:label>
+                                                            
+                    <osd:description>Reviewer spread (levels)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="reviewsDone" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Reviews submitted</osd:label>
+                                                            
+                    <osd:description>Reviews submitted</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="needsCalibration" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Needs calibration</osd:label>
+                                                            
+                    <osd:description>Needs calibration</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="band" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Band</osd:label>
+                                                            
+                    <osd:description>Band</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="rankInPool" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Rank in pool</osd:label>
+                                                            
+                    <osd:description>Rank in pool</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="materialsComplete" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Materials complete (%)</osd:label>
+                                                            
+                    <osd:description>Materials complete (%)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="decision">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Decision</osd:label>
+                                                            
+                    <osd:description>Decision</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Admit"/>
+                                                            
+                    <xs:enumeration value="Hire"/>
+                                                            
+                    <xs:enumeration value="Offer fellowship"/>
+                                                            
+                    <xs:enumeration value="Waitlist"/>
+                                                            
+                    <xs:enumeration value="Decline"/>
+                                                            
+                    <xs:enumeration value="Defer"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="decisionRationale" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Decision rationale</osd:label>
+                                                            
+                    <osd:description>Decision rationale</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="decidedBy" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Decided by</osd:label>
+                                                            
+                    <osd:description>Decided by</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Person</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="decidedOn" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Decided on</osd:label>
+                                                            
+                    <osd:description>Decided on</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="reviews" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Reviews</osd:label>
+                                                            
+                    <osd:description>Every reviewer's rubric evaluation of this application.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/Review/application</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="Review">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Review</osd:label>
+                                          
+              <osd:description>One reviewer's rubric evaluation of an application at one stage.</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/reviewId </primaryKeys>
+                                                
+                <defaultLabel>${./reviewer} · ${./stage}</defaultLabel>
+                                                
+                <recordForm osd:class="com.on.ebx.layout.runtime.ConfigurableForm"/>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>recalcApplicationOnCreate</name>
+                                                
+                <type>afterCreate</type>
+                                            
+              </osd:trigger>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>recalcApplicationOnModify</name>
+                                                
+                <type>afterModify</type>
+                                            
+              </osd:trigger>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>recalcApplicationOnDelete</name>
+                                                
+                <type>afterDelete</type>
+                                            
+              </osd:trigger>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="reviewId" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Review ID</osd:label>
+                                                            
+                    <osd:description>Review ID</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="application" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Application</osd:label>
+                                                            
+                    <osd:description>Application</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Application</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="reviewer" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Reviewer</osd:label>
+                                                            
+                    <osd:description>Reviewer</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Person</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="stage">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Stage</osd:label>
+                                                            
+                    <osd:description>Stage</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Screening"/>
+                                                            
+                    <xs:enumeration value="Interview"/>
+                                                            
+                    <xs:enumeration value="Finalist"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="noConflict" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>No conflict of interest declared</osd:label>
+                                                            
+                    <osd:description>No conflict of interest declared</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="status">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Status</osd:label>
+                                                            
+                    <osd:description>Status</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Assigned"/>
+                                                            
+                    <xs:enumeration value="In progress"/>
+                                                            
+                    <xs:enumeration value="Submitted"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="recommendation">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Recommendation</osd:label>
+                                                            
+                    <osd:description>Recommendation</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:enumeration value="Strongly advance"/>
+                                                            
+                    <xs:enumeration value="Advance"/>
+                                                            
+                    <xs:enumeration value="Hold"/>
+                                                            
+                    <xs:enumeration value="Do not advance"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="comments" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Comments</osd:label>
+                                                            
+                    <osd:description>Comments</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="submittedOn" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Submitted on</osd:label>
+                                                            
+                    <osd:description>Submitted on</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="composite" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Composite (0-100)</osd:label>
+                                                            
+                    <osd:description>Composite (0-100)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="aiReviewCheck" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Review check (AI-prepared, verify)</osd:label>
+                                                            
+                    <osd:description>Review check (AI-prepared, verify)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="scores" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Criterion scores</osd:label>
+                                                            
+                    <osd:description>One 0-4 score with evidence per rubric criterion.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/ReviewScore/review</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="ReviewScore">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Review score</osd:label>
+                                          
+              <osd:description>One criterion scored by one reviewer: 0-4, or empty when unable to evaluate, with the evidence behind it.</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/scoreId </primaryKeys>
+                                                
+                <defaultLabel>${./criterion}: ${./score}</defaultLabel>
+                                            
+              </osd:table>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>recalcReviewOnCreate</name>
+                                                
+                <type>afterCreate</type>
+                                            
+              </osd:trigger>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>recalcReviewOnModify</name>
+                                                
+                <type>afterModify</type>
+                                            
+              </osd:trigger>
+                                          
+              <osd:trigger class="com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger">
+                                                
+                <name>recalcReviewOnDelete</name>
+                                                
+                <type>afterDelete</type>
+                                            
+              </osd:trigger>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="scoreId" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Score ID</osd:label>
+                                                            
+                    <osd:description>Score ID</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="review" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Review</osd:label>
+                                                            
+                    <osd:description>Review</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Review</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="criterion" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Criterion</osd:label>
+                                                            
+                    <osd:description>Criterion</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/RubricCriterion</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="score">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Score (0-4)</osd:label>
+                                                            
+                    <osd:description>Score (0-4)</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:int">
+                                                            
+                    <xs:minInclusive value="0"/>
+                                                            
+                    <xs:maxInclusive value="4"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="evidenceNote" type="osd:text">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Evidence</osd:label>
+                                                            
+                    <osd:description>Evidence</osd:description>
                                                         
                   </xs:documentation>
                                                   

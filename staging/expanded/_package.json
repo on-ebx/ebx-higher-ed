@@ -175,7 +175,11 @@
         "/root/SourceRecord",
         "/root/ReconciliationCase",
         "/root/ProcessingEvent",
-        "/root/Publication"
+        "/root/Publication",
+        "/root/Rubric",
+        "/root/Opportunity",
+        "/root/Application",
+        "/root/Review"
       ],
       "name":"com.on.ebx.layout.runtime.ConfigurableForm",
       "canBreakCycles":false
@@ -201,7 +205,7 @@
     {
       "sourceLabel":"Datamodel:Higher Ed People 360",
       "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
+      "targetLabel":"Java class [com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger]",
       "source":{
         "typeName":"Datamodel",
         "context":{
@@ -209,18 +213,19 @@
         },
         "id":"UMassPeople360"
       },
-      "type":"StagingElement",
+      "type":"Java",
       "paths":[
-        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
+        "/root/Application",
+        "/root/Application",
+        "/root/Review",
+        "/root/Review",
+        "/root/Review",
+        "/root/ReviewScore",
+        "/root/ReviewScore",
+        "/root/ReviewScore"
       ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
+      "name":"com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger",
+      "canBreakCycles":false
     },
     {
       "sourceLabel":"Datamodel:Higher Ed People 360",
@@ -235,31 +240,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"UMassPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
+        "used dataset from the table reference defined on node /root/Person/homeAddress/country in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -307,7 +288,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
+        "used dataset from the table reference defined on node /root/Person/preferredLanguage in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -331,7 +312,31 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Person/preferredLanguage in PublicationName: ReferenceDataHub"
+        "used dataset from the table reference defined on node /root/Campus/country in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -379,55 +384,79 @@
       },
       "type":"StagingElement",
       "paths":[
+        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
         "used dataset from the table reference defined on node /root/Campus/stateProvince in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"UMassPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Person/homeAddress/country in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"UMassPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Campus/country in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -451,7 +480,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in PublicationName: ReferenceDataHub"
+        "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -499,7 +528,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
+        "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -541,7 +570,11 @@
         "/root/SourceRecord",
         "/root/ReconciliationCase",
         "/root/ProcessingEvent",
-        "/root/Publication"
+        "/root/Publication",
+        "/root/Rubric",
+        "/root/Opportunity",
+        "/root/Application",
+        "/root/Review"
       ],
       "name":"com.on.ebx.layout.runtime.ConfigurableForm",
       "canBreakCycles":false
@@ -567,7 +600,7 @@
     {
       "sourceLabel":"DatamodelPublication:UMassPeople360",
       "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
+      "targetLabel":"Java class [com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger]",
       "source":{
         "typeName":"DatamodelPublication",
         "context":{
@@ -575,66 +608,19 @@
         },
         "id":"UMassPeople360"
       },
-      "type":"StagingElement",
+      "type":"Java",
       "paths":[
-        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
+        "/root/Application",
+        "/root/Application",
+        "/root/Review",
+        "/root/Review",
+        "/root/Review",
+        "/root/ReviewScore",
+        "/root/ReviewScore",
+        "/root/ReviewScore"
       ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:UMassPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"UMassPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Campus/stateProvince in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:UMassPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"UMassPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
+      "name":"com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger",
+      "canBreakCycles":false
     },
     {
       "sourceLabel":"DatamodelPublication:UMassPeople360",
@@ -650,54 +636,6 @@
       "type":"StagingElement",
       "paths":[
         "used dataset from the table reference defined on node /root/Campus/country in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:UMassPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"UMassPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:UMassPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"UMassPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -745,7 +683,127 @@
       },
       "type":"StagingElement",
       "paths":[
+        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:UMassPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Person/citizenshipCountry in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:UMassPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:UMassPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:UMassPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
         "used dataset from the table reference defined on node /root/Person/preferredLanguage in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:UMassPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"UMassPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Campus/stateProvince in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -793,7 +851,31 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Person/citizenshipCountry in PublicationName: ReferenceDataHub"
+        "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdStaging",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdStaging"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -842,30 +924,6 @@
       "type":"StagingElement",
       "paths":[
         "used dataset from the table reference defined on node /root/StagedPerson/country in PublicationName: ReferenceDataHub"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdStaging",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdStaging"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -8967,6 +9025,1590 @@
         "id":"/root/referenceData/pattern"
       },
       "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "administrator"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_RestartToken"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ResumeProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Disable"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Unpublish"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_TerminateProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "allocationManager"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Allocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Reallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Deallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_viewWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_launchWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ViewCompletedWorkflow"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "administrator"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_RestartToken"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ResumeProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Disable"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Unpublish"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_TerminateProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "allocationManager"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Allocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Reallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Deallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_viewWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_launchWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ViewCompletedWorkflow"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:admin admin (admin)",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "userReference"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Uadmin"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "administrator"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_RestartToken"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ResumeProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Disable"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Unpublish"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_TerminateProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "allocationManager"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Allocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Reallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Deallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_viewWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_launchWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ViewCompletedWorkflow"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:admin admin (admin)",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "userReference"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Uadmin"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "administrator"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_RestartToken"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ResumeProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Disable"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Unpublish"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_TerminateProcess"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "allocationManager"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Allocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Reallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_Deallocate"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_viewWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_launchWorkflows"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[all profiles]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "advancedPermissionsFor_ViewCompletedWorkflow"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Beveryone"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
+    },
+    {
+      "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+      "isWeak":true,
+      "targetLabel":"Profile:[administrator]",
+      "source":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "offerPolicyToProfiles"
+      ],
+      "stagingElementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"Badministrator"
+      },
+      "canBreakCycles":false
     }
   ],
   "globalImportOptions":{
@@ -9283,7 +10925,7 @@
         "id":"UMassPeople360"
       },
       "name":"datamodel_umasspeople360",
-      "hash":"1829bf0100724ab7e73707ab6a300c2d458a3994d4de0cedc1b0e0d3d3a93ecd",
+      "hash":"d813d4e158975caca5f0f53ad2ab559e858c994ff36ad17e9e280b933ee00788",
       "dependencies":[
         {
           "sourceLabel":"Datamodel:Higher Ed People 360",
@@ -9316,7 +10958,11 @@
             "/root/SourceRecord",
             "/root/ReconciliationCase",
             "/root/ProcessingEvent",
-            "/root/Publication"
+            "/root/Publication",
+            "/root/Rubric",
+            "/root/Opportunity",
+            "/root/Application",
+            "/root/Review"
           ],
           "name":"com.on.ebx.layout.runtime.ConfigurableForm",
           "canBreakCycles":false
@@ -9342,7 +10988,7 @@
         {
           "sourceLabel":"Datamodel:Higher Ed People 360",
           "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
+          "targetLabel":"Java class [com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger]",
           "source":{
             "typeName":"Datamodel",
             "context":{
@@ -9350,18 +10996,19 @@
             },
             "id":"UMassPeople360"
           },
-          "type":"StagingElement",
+          "type":"Java",
           "paths":[
-            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
+            "/root/Application",
+            "/root/Application",
+            "/root/Review",
+            "/root/Review",
+            "/root/Review",
+            "/root/ReviewScore",
+            "/root/ReviewScore",
+            "/root/ReviewScore"
           ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
+          "name":"com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger",
+          "canBreakCycles":false
         },
         {
           "sourceLabel":"Datamodel:Higher Ed People 360",
@@ -9376,31 +11023,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"UMassPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
+            "used dataset from the table reference defined on node /root/Person/homeAddress/country in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9448,7 +11071,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
+            "used dataset from the table reference defined on node /root/Person/preferredLanguage in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9472,7 +11095,31 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Person/preferredLanguage in PublicationName: ReferenceDataHub"
+            "used dataset from the table reference defined on node /root/Campus/country in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9520,55 +11167,79 @@
           },
           "type":"StagingElement",
           "paths":[
+            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
             "used dataset from the table reference defined on node /root/Campus/stateProvince in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"UMassPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Person/homeAddress/country in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"UMassPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Campus/country in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9618,7 +11289,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in PublicationName: ReferenceDataHub"
+            "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9666,7 +11337,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
+            "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9674,30 +11345,6 @@
               "Dataspace":"BReferenceData"
             },
             "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:HigherEdStaging",
-          "isWeak":true,
-          "targetLabel":"Dataset:Higher Ed People 360",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdStaging"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: UMassPeople360"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BHigherEdMastering"
-            },
-            "id":"HigherEdPeople360"
           },
           "canBreakCycles":true
         },
@@ -9738,7 +11385,31 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/program in PublicationName: UMassPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/affiliationHint in PublicationName: UMassPeople360"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:HigherEdStaging",
+          "isWeak":true,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdStaging"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: UMassPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9786,7 +11457,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/affiliationHint in PublicationName: UMassPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/program in PublicationName: UMassPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -9808,7 +11479,7 @@
         "id":"UMassPeople360"
       },
       "name":"datamodelpublication_umasspeople360",
-      "hash":"e98b90a717a5f82c07737292e461c5c52e1f1ab58b4ae9b52799408b1d3a416f",
+      "hash":"d8523e6e8c14d2a490212f9c40b9d8510b732aaebf89a52589c296d5b5ded467",
       "dependencies":[
         {
           "sourceLabel":"DatamodelPublication:UMassPeople360",
@@ -9841,7 +11512,11 @@
             "/root/SourceRecord",
             "/root/ReconciliationCase",
             "/root/ProcessingEvent",
-            "/root/Publication"
+            "/root/Publication",
+            "/root/Rubric",
+            "/root/Opportunity",
+            "/root/Application",
+            "/root/Review"
           ],
           "name":"com.on.ebx.layout.runtime.ConfigurableForm",
           "canBreakCycles":false
@@ -9867,7 +11542,7 @@
         {
           "sourceLabel":"DatamodelPublication:UMassPeople360",
           "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
+          "targetLabel":"Java class [com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger]",
           "source":{
             "typeName":"DatamodelPublication",
             "context":{
@@ -9875,66 +11550,19 @@
             },
             "id":"UMassPeople360"
           },
-          "type":"StagingElement",
+          "type":"Java",
           "paths":[
-            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
+            "/root/Application",
+            "/root/Application",
+            "/root/Review",
+            "/root/Review",
+            "/root/Review",
+            "/root/ReviewScore",
+            "/root/ReviewScore",
+            "/root/ReviewScore"
           ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:UMassPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"UMassPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Campus/stateProvince in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:UMassPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"UMassPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
+          "name":"com.orchestranetworks.dsl.script.trigger.ScriptBuiltinTableTrigger",
+          "canBreakCycles":false
         },
         {
           "sourceLabel":"DatamodelPublication:UMassPeople360",
@@ -9950,54 +11578,6 @@
           "type":"StagingElement",
           "paths":[
             "used dataset from the table reference defined on node /root/Campus/country in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:UMassPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"UMassPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:UMassPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"UMassPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10045,7 +11625,127 @@
           },
           "type":"StagingElement",
           "paths":[
+            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:UMassPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Person/citizenshipCountry in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:UMassPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:UMassPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Person/homeAddress/state in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:UMassPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
             "used dataset from the table reference defined on node /root/Person/preferredLanguage in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:UMassPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"UMassPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Campus/stateProvince in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10093,7 +11793,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Person/citizenshipCountry in PublicationName: ReferenceDataHub"
+            "used dataset from the table reference defined on node /root/PersonAddress/country in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10143,6 +11843,30 @@
           },
           "type":"StagingElement",
           "paths":[
+            "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdStaging",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdStaging"
+          },
+          "type":"StagingElement",
+          "paths":[
             "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in PublicationName: ReferenceDataHub"
           ],
           "stagingElementId":{
@@ -10181,30 +11905,6 @@
         {
           "sourceLabel":"DatamodelPublication:HigherEdStaging",
           "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdStaging"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/citizenship in PublicationName: ReferenceDataHub"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdStaging",
-          "isWeak":false,
           "targetLabel":"Dataset:Higher Ed People 360",
           "source":{
             "typeName":"DatamodelPublication",
@@ -10215,7 +11915,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/program in PublicationName: UMassPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: UMassPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10263,7 +11963,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: UMassPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/orgUnit in PublicationName: UMassPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10311,7 +12011,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/orgUnit in PublicationName: UMassPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/program in PublicationName: UMassPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -16131,7 +17831,7 @@
         "id":"HigherEdPeople360"
       },
       "name":"perspective_higheredpeople360",
-      "hash":"3986502a849be6898d3281872196e6da161b19f03f292d0e08f15bd8d43246fc",
+      "hash":"240a3b72fd2321754decd510659d96f1b5cb0c166475e786c74ad7fc2ae2ba4b",
       "dependencies":[
         {
           "sourceLabel":"Perspective:Higher Ed People 360",
@@ -20877,6 +22577,2257 @@
           "canBreakCycles":false
         }
       ]
+    },
+    {
+      "elementId":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "name":"workflowmodel_higheredreviewapplication",
+      "hash":"ac9deec3645c03649fea592757406f245740f19585098adfe29217d1e7a58e10",
+      "dependencies":[
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "administrator"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_RestartToken"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ResumeProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Disable"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Unpublish"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_TerminateProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "allocationManager"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Allocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Reallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Deallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_viewWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_launchWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ViewCompletedWorkflow"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"WorkflowModel",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "name":"workflowmodel_highereddecideapplication",
+      "hash":"09e248dbd30e03b7ad1597b2df3dd68354129e27de5a961d724db9e176a71134",
+      "dependencies":[
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "administrator"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_RestartToken"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ResumeProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Disable"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Unpublish"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_TerminateProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "allocationManager"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Allocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Reallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Deallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_viewWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_launchWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ViewCompletedWorkflow"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdSelectionStaff]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdSelectionStaff"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdSelectionStaff]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdSelectionStaff"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowModel",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdReviewApplication"
+      },
+      "name":"workflowpublication_higheredreviewapplication",
+      "hash":"8b2e3e98e6d976ca9f6fba7592f2a69d2f285d3087b31d4a3bf7557e4b370617",
+      "dependencies":[
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:admin admin (admin)",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "userReference"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Uadmin"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "administrator"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_RestartToken"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ResumeProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Disable"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Unpublish"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_TerminateProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "allocationManager"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Allocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Reallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Deallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_viewWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_launchWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ViewCompletedWorkflow"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdReviewer]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdReviewApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdReviewer"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"WorkflowPublication",
+        "context":{
+
+        },
+        "id":"HigherEdDecideApplication"
+      },
+      "name":"workflowpublication_highereddecideapplication",
+      "hash":"028007eee69a8c5c1a73d24471aa41809cfdde9288ce680616c0dd5e06d118ca",
+      "dependencies":[
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:admin admin (admin)",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "userReference"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Uadmin"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "administrator"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_RestartToken"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ResumeProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Disable"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Unpublish"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_TerminateProcess"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "allocationManager"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Allocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Reallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_Deallocate"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_viewWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_launchWorkflows"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[all profiles]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "advancedPermissionsFor_ViewCompletedWorkflow"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Beveryone"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdSelectionStaff]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdSelectionStaff"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdSelectionStaff]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdSelectionStaff"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[administrator]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyToProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"Badministrator"
+          },
+          "canBreakCycles":false
+        },
+        {
+          "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
+          "isWeak":true,
+          "targetLabel":"Profile:[HigherEdChair]",
+          "source":{
+            "typeName":"WorkflowPublication",
+            "context":{
+
+            },
+            "id":"HigherEdDecideApplication"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "offerPolicyProfiles"
+          ],
+          "stagingElementId":{
+            "typeName":"Profile",
+            "context":{
+
+            },
+            "id":"RHigherEdChair"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"RHigherEdReviewer"
+      },
+      "name":"profile_rhigheredreviewer",
+      "hash":"e2f3cc0467cbe85a371bdc1c35226374a21ae103c1c7f268e78eceb2759447c1",
+      "dependencies":[
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"RHigherEdChair"
+      },
+      "name":"profile_rhigheredchair",
+      "hash":"faf40ebb9c18c9bb8fb422a4bc43a2f1d9bab336b29ce32b06c9758d4d639a95",
+      "dependencies":[
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"Profile",
+        "context":{
+
+        },
+        "id":"RHigherEdSelectionStaff"
+      },
+      "name":"profile_rhigheredselectionstaff",
+      "hash":"d8459fa98640d6c0edc48e3fa23f08b08c6c04981623cd7d9b123c23a193ba88",
+      "dependencies":[
+      ]
     }
   ],
   "uniqueName":"ebx.higher.ed",
@@ -20960,5 +24911,5 @@
     ],
     "hashAlgorithm":"SHA-256 plus s&p"
   },
-  "hash":"fa6206b2a3fb3b597c5f051a6b48b332a0b923b3c0725e55e5f28041c7b1624d"
+  "hash":"6ce85db6c04ca88ae7aa2ba94ba9e45e9ef34bef848048fa9604a9b9ad508597"
 }

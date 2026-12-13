@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423880-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>-1</fromNode>
+    <toNode>0</toNode>
+    <role>other</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423881-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>0</fromNode>
+    <toNode>1</toNode>
+    <role>other</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423882-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>1</fromNode>
+    <toNode>2</toNode>
+    <role>other</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423883-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>2</fromNode>
+    <toNode>3</toNode>
+    <role>ifTrue</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423884-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>2</fromNode>
+    <toNode>9</toNode>
+    <role>ifFalse</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423885-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>3</fromNode>
+    <toNode>4</toNode>
+    <role>ifTrue</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423886-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>3</fromNode>
+    <toNode>7</toNode>
+    <role>ifFalse</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423887-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>4</fromNode>
+    <toNode>5</toNode>
+    <role>other</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423888-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>5</fromNode>
+    <toNode>6</toNode>
+    <role>ifTrue</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E423889-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>5</fromNode>
+    <toNode>7</toNode>
+    <role>ifFalse</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E42388A-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>7</fromNode>
+    <toNode>8</toNode>
+    <role>other</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E42388B-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>8</fromNode>
+    <toNode>3</toNode>
+    <role>ifTrue</role>
+  </plink>
+  <plink x:card="8" x:creationTime="1a24e71bc08" x:creator="Uadmin" x:lastTime="1a24e71bb7a" x:lastUser="Uadmin" x:state="C" x:uuid="4E42388C-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <fromNode>8</fromNode>
+    <toNode>9</toNode>
+    <role>ifFalse</role>
+  </plink>
+</x:table>

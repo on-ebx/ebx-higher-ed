@@ -1,0 +1,103 @@
+uses core.rest as rest;
+uses core.json as json;
+uses core.data as db;
+uses core.list as list;
+uses core.string as s;
+
+/**
+ * GET /persons?guid=|netId=|email= : the governed golden person, the roles it holds or held
+ * on every campus, and its identity status. For a FERPA directory block or a confidential flag
+ * the directory fields (NetID, email) are withheld.
+ */
+function err(code: int, message: string): rest_response
+begin
+  var o := instanceOf<json_object>();
+  json.putString(o, 'error', message);
+  return rest.responseOf(code, json.ofObject(o));
+end
+
+function txt(v: string): json_value
+begin
+  if isNull(v) then return json.ofNull();
+  return json.ofString(v);
+end
+
+export function lookupPerson(guid: string, netId: string, email: string): rest_response
+begin
+  if isNull(guid) and isNull(netId) and isNull(email) then return err(400i, 'Give guid, netId or email');
+  const ds := db.findDataspace('HigherEdMastering');
+  const dataset := db.findDataset(ds, 'HigherEdPeople360');
+  var q := db.createQuery('select p.enterpriseGuid as "pguid", p.legalFirstName as "pfirst", p.legalLastName as "plast", p.preferredFirstName as "ppref", p.netId as "pnet", p.universityEmail as "pmail", p.lifecycleStage as "pstage", p.personStatus as "pstatus", cast(p.ferpaDirectoryBlock as varchar(5)) as "pferpa", cast(p.confidential as varchar(5)) as "pconf", p.stewardship.matchStatus as "pmatch", cast(p."Linked_Field_State" as varchar(5)) as "plfs" from h."Person" p where p.enterpriseGuid = ? or p.netId = ? or lower(p.universityEmail) = ?');
+  db.addDataset(q, 'h', dataset);
+  var g := '~';
+  var n := '~';
+  var e := '~';
+  if isNotNull(guid) then g := guid;
+  if isNotNull(netId) then n := netId;
+  if isNotNull(email) then e := s.toLowerCase(email);
+  db.setParameter(q, 0i, g);
+  db.setParameter(q, 1i, n);
+  db.setParameter(q, 2i, e);
+  const p := db.fetchFirst(q);
+  if isNull(p) then return err(404i, 'No person found');
+
+  const pg := db.field<string>(p, 'pguid');
+  var o := instanceOf<json_object>();
+  json.put(o, 'enterpriseGuid', txt(pg));
+  json.put(o, 'legalFirstName', txt(db.field<string>(p, 'pfirst')));
+  json.put(o, 'legalLastName', txt(db.field<string>(p, 'plast')));
+  json.put(o, 'preferredFirstName', txt(db.field<string>(p, 'ppref')));
+  json.put(o, 'lifecycleStage', txt(db.field<string>(p, 'pstage')));
+  json.put(o, 'personStatus', txt(db.field<string>(p, 'pstatus')));
+  const ferpa := db.field<string>(p, 'pferpa');
+  const conf := db.field<string>(p, 'pconf');
+  var restricted := false;
+  if isNotNull(ferpa) then
+  begin
+    if ferpa = 'true' then restricted := true;
+  end
+  if isNotNull(conf) then
+  begin
+    if conf = 'true' then restricted := true;
+  end
+  json.put(o, 'directoryRestricted', json.ofBoolean(restricted));
+  if not restricted then
+  begin
+    json.put(o, 'netId', txt(db.field<string>(p, 'pnet')));
+    json.put(o, 'universityEmail', txt(db.field<string>(p, 'pmail')));
+  end
+  var identity := 'golden';
+  const lfs := db.field<string>(p, 'plfs');
+  const ms := db.field<string>(p, 'pmatch');
+  if isNotNull(lfs) then
+  begin
+    if lfs = '2' then identity := 'merged duplicate';
+  end
+  if isNotNull(ms) then
+  begin
+    if ms = 'Has suspects' then identity := 'possible duplicate';
+  end
+  json.putString(o, 'identityStatus', identity);
+  json.put(o, 'matchStatus', txt(ms));
+
+  var q2 := db.createQuery('select t.name as "rname", t.category as "rcat", c.name as "rcampus", f.title as "rtitle", f.status as "rstatus", cast(f.startDate as varchar(10)) as "rstart", cast(f.endDate as varchar(10)) as "rend" from h."Affiliation" f join h."AffiliationType" t on f.affiliationType.code = t.code join h."Campus" c on f.campus.code = c.code where f.person.enterpriseGuid = ? order by f.startDate desc');
+  db.addDataset(q2, 'h', dataset);
+  db.setParameter(q2, 0i, pg);
+  var roles := instanceOf<list<json_value>>();
+  var rs := db.executeQuery(q2);
+  for t in rs do
+  begin
+    var r := instanceOf<json_object>();
+    json.put(r, 'role', txt(db.field<string>(t, 'rname')));
+    json.put(r, 'category', txt(db.field<string>(t, 'rcat')));
+    json.put(r, 'campus', txt(db.field<string>(t, 'rcampus')));
+    json.put(r, 'title', txt(db.field<string>(t, 'rtitle')));
+    json.put(r, 'status', txt(db.field<string>(t, 'rstatus')));
+    json.put(r, 'startDate', txt(db.field<string>(t, 'rstart')));
+    json.put(r, 'endDate', txt(db.field<string>(t, 'rend')));
+    list.add(roles, json.ofObject(r));
+  end
+  db.close(rs);
+  json.put(o, 'roles', json.ofArray(roles));
+  return rest.responseOf(200, json.ofObject(o));
+end

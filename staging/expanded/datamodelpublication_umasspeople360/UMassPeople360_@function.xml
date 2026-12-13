@@ -1,2 +1,869 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<root/>
+<root>
+      
+  <function>
+            
+    <fieldPath>/root/Application/identityStatus</fieldPath>
+            
+    <revisionId>1839731292332032</revisionId>
+            
+    <revisionDate>2026-12-06T22:03:10.168</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <indexed>true</indexed>
+            
+    <script>uses core.data as db;
+uses core.complex as cp;
+references model "UMassPeople360" as m;
+
+/**
+ * Identity resolution status of the applicant against the governed person record:
+ * merged duplicate, possible duplicate, known to the university, or new to it.
+ * Reviewers see this before the first read; nothing here judges the applicant.
+ */
+export function getValue(): string
+begin
+  const fk := _ebx.record.applicant;
+  if isNull(fk) then return 'Unresolved: not linked to a person';
+  const guid := cp.formatPrimaryKey(fk);
+  var q := sql `select p."Linked_Field_State" as lfs, p.stewardship.matchStatus as ms, (select count(*) from m."Affiliation" f where f.person.enterpriseGuid = p.enterpriseGuid) as nf from m."Person" p where p.enterpriseGuid = ?`;
+  db.addDataset(q, 'm', _ebx.dataset);
+  db.setParameter(q, 0i, guid);
+  const t := db.fetchFirst(q);
+  if isNull(t) then return 'Unresolved: person not found';
+  if isNotNull(t.lfs) then
+  begin
+    if ('' | t.lfs) = '2' then return 'Unresolved: merged into another person record';
+  end
+  if isNotNull(t.ms) then
+  begin
+    if t.ms = 'Has suspects' then return 'Unresolved: possible duplicate person';
+  end
+  if t.nf &gt; 0 then return 'Resolved: known to the university';
+  return 'Resolved: new to the university';
+end
+</script>
+        
+  </function>
+      
+  <function>
+            
+    <fieldPath>/root/Application/knownAs</fieldPath>
+            
+    <revisionId>1839731291638784</revisionId>
+            
+    <revisionDate>2026-12-06T22:03:09.491</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <indexed>true</indexed>
+            
+    <script>uses core.data as db;
+uses core.complex as cp;
+references model "UMassPeople360" as m;
+
+/**
+ * How the university already knows this applicant, from the golden person's roles
+ * on every campus (newest first): role, title, campus and years. Recomputed on read,
+ * so it always reflects the current enterprise record.
+ */
+export function getValue(): string
+begin
+  const fk := _ebx.record.applicant;
+  if isNull(fk) then return null;
+  var q := sql `select t.name as tn, c.shortName as cn, f.title as ti, f.status as st, year(f.startDate) as ys, year(f.endDate) as ye from m."Affiliation" f join m."AffiliationType" t on f.affiliationType.code = t.code join m."Campus" c on f.campus.code = c.code where f.person.enterpriseGuid = ? order by f.startDate desc`;
+  db.addDataset(q, 'm', _ebx.dataset);
+  db.setParameter(q, 0i, cp.formatPrimaryKey(fk));
+  var rs := db.executeQuery(q);
+  var out := '';
+  for t in rs do
+  begin
+    var line := '' | t.tn;
+    if isNotNull(t.ti) then line := line | ' (' | t.ti | ')';
+    line := line | ', ' | t.cn;
+    if isNotNull(t.ye) then line := line | ', ' | t.ys | '-' | t.ye;
+    else if isNotNull(t.ys) then line := line | ', since ' | t.ys;
+    if out = '' then out := line; else out := out | '; ' | line;
+  end
+  db.close(rs);
+  if out = '' then return 'No current or past role at the university';
+  return out;
+end
+</script>
+        
+  </function>
+      
+  <trigger>
+            
+    <tablePath>/root/Application</tablePath>
+            
+    <name>resolveIdentityOnCreate</name>
+            
+    <revisionId>1839731344989184</revisionId>
+            
+    <revisionDate>2026-12-06T22:04:01.591</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.complex as cp;
+uses core.string as str;
+references model "UMassPeople360" as m;
+
+/**
+ * Identity resolution for a new application (same rules as resolveIdentityOnModify):
+ * identityStatus and knownAs from the applicant's golden person record and roles.
+ */
+export procedure onAfterCreate()
+begin
+  var known := 'Not linked to a person';
+  var status := 'Unresolved: not linked to a person';
+  const fk := _ebx.record.applicant;
+  if isNotNull(fk) then
+  begin
+    const guid := cp.formatPrimaryKey(fk);
+    var q1 := sql `select p."Linked_Field_State" as lfs, p.stewardship.matchStatus as ms from m."Person" p where p.enterpriseGuid = ?`;
+    db.addDataset(q1, 'm', _ebx.dataset);
+    db.setParameter(q1, 0i, guid);
+    const p := db.fetchFirst(q1);
+
+    var q2 := sql `select t.name as tn, c.shortName as cn, f.title as ti, year(f.startDate) as ys, year(f.endDate) as ye from m."Affiliation" f join m."AffiliationType" t on f.affiliationType.code = t.code join m."Campus" c on f.campus.code = c.code where f.person.enterpriseGuid = ? order by f.startDate desc`;
+    db.addDataset(q2, 'm', _ebx.dataset);
+    db.setParameter(q2, 0i, guid);
+    var rs := db.executeQuery(q2);
+    var out := '';
+    var n := 0i;
+    for t in rs do
+    begin
+      var line := '' | t.tn;
+      if isNotNull(t.ti) then line := line | ' (' | t.ti | ')';
+      line := line | ', ' | t.cn;
+      if isNotNull(t.ye) then line := line | ', ' | t.ys | '-' | t.ye;
+      else if isNotNull(t.ys) then line := line | ', since ' | t.ys;
+      if n = 0i then out := line; else out := out | '; ' | line;
+      n := n + 1i;
+    end
+    db.close(rs);
+
+    if n = 0i then known := 'No current or past role at the university'; else known := out;
+    if isNull(p) then status := 'Unresolved: person not found';
+    else
+    begin
+      var merged := false;
+      var suspect := false;
+      if isNotNull(p.lfs) then merged := ('' | p.lfs) = '2';
+      if isNotNull(p.ms) then suspect := p.ms = 'Has suspects';
+      if merged then status := 'Unresolved: merged into another person record';
+      else if suspect then status := 'Unresolved: possible duplicate person';
+      else if n &gt; 0i then status := 'Resolved: known to the university';
+      else status := 'Resolved: new to the university';
+    end
+  end
+
+  const apps := db.findTable&lt;m.Application&gt;(_ebx.dataset);
+  const pk := cp.parsePrimaryKey&lt;primarykeyof m.Application&gt;(_ebx.record.applicationId);
+  var rec := db.lookupRecordForUpdate(_ebx.transaction, apps, pk);
+  if isNotNull(rec) then
+  begin
+    rec.knownAs := known;
+    rec.identityStatus := status;
+    db.saveRecord(rec);
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/Application</tablePath>
+            
+    <name>resolveIdentityOnModify</name>
+            
+    <revisionId>1839731332950016</revisionId>
+            
+    <revisionDate>2026-12-06T22:03:49.834</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.complex as cp;
+uses core.string as str;
+references model "UMassPeople360" as m;
+
+/**
+ * Identity resolution for the applicant, written onto the application so reviewers
+ * see it before the first read:
+ * - identityStatus: merged duplicate / possible duplicate (unresolved), or known / new (resolved)
+ * - knownAs: every role the golden person holds or held, newest first (role, title, campus, years)
+ * Writes only when a value changed, so it never loops.
+ */
+export procedure onAfterModify()
+begin
+  var known := 'Not linked to a person';
+  var status := 'Unresolved: not linked to a person';
+  const fk := _ebx.record.applicant;
+  if isNotNull(fk) then
+  begin
+    const guid := cp.formatPrimaryKey(fk);
+    var q1 := sql `select p."Linked_Field_State" as lfs, p.stewardship.matchStatus as ms from m."Person" p where p.enterpriseGuid = ?`;
+    db.addDataset(q1, 'm', _ebx.dataset);
+    db.setParameter(q1, 0i, guid);
+    const p := db.fetchFirst(q1);
+
+    var q2 := sql `select t.name as tn, c.shortName as cn, f.title as ti, year(f.startDate) as ys, year(f.endDate) as ye from m."Affiliation" f join m."AffiliationType" t on f.affiliationType.code = t.code join m."Campus" c on f.campus.code = c.code where f.person.enterpriseGuid = ? order by f.startDate desc`;
+    db.addDataset(q2, 'm', _ebx.dataset);
+    db.setParameter(q2, 0i, guid);
+    var rs := db.executeQuery(q2);
+    var out := '';
+    var n := 0i;
+    for t in rs do
+    begin
+      var line := '' | t.tn;
+      if isNotNull(t.ti) then line := line | ' (' | t.ti | ')';
+      line := line | ', ' | t.cn;
+      if isNotNull(t.ye) then line := line | ', ' | t.ys | '-' | t.ye;
+      else if isNotNull(t.ys) then line := line | ', since ' | t.ys;
+      if n = 0i then out := line; else out := out | '; ' | line;
+      n := n + 1i;
+    end
+    db.close(rs);
+
+    if n = 0i then known := 'No current or past role at the university'; else known := out;
+    if isNull(p) then status := 'Unresolved: person not found';
+    else
+    begin
+      var merged := false;
+      var suspect := false;
+      if isNotNull(p.lfs) then merged := ('' | p.lfs) = '2';
+      if isNotNull(p.ms) then suspect := p.ms = 'Has suspects';
+      if merged then status := 'Unresolved: merged into another person record';
+      else if suspect then status := 'Unresolved: possible duplicate person';
+      else if n &gt; 0i then status := 'Resolved: known to the university';
+      else status := 'Resolved: new to the university';
+    end
+  end
+
+  var changed := false;
+  const curKnown := _ebx.record.knownAs;
+  const curStatus := _ebx.record.identityStatus;
+  if str.isBlank(curKnown) then changed := true; else if curKnown &lt;&gt; known then changed := true;
+  if str.isBlank(curStatus) then changed := true; else if curStatus &lt;&gt; status then changed := true;
+  if changed then
+  begin
+    const apps := db.findTable&lt;m.Application&gt;(_ebx.dataset);
+    const pk := cp.parsePrimaryKey&lt;primarykeyof m.Application&gt;(_ebx.record.applicationId);
+    var rec := db.lookupRecordForUpdate(_ebx.transaction, apps, pk);
+    if isNotNull(rec) then
+    begin
+      rec.knownAs := known;
+      rec.identityStatus := status;
+      db.saveRecord(rec);
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/Review</tablePath>
+            
+    <name>recalcApplicationOnCreate</name>
+            
+    <revisionId>1839730907837440</revisionId>
+            
+    <revisionDate>2026-12-06T21:56:54.685</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.math as math;
+uses core.complex as cp;
+uses core.list as list;
+references model "UMassPeople360" as m;
+
+/**
+ * Keeps the application's evaluation summary current when a review is added
+ * (same rules as recalcApplicationOnModify). Scores come only from human reviewers.
+ */
+export procedure onAfterCreate()
+begin
+  const fk := _ebx.record.application;
+  if isNotNull(fk) then
+  begin
+    const appId := cp.formatPrimaryKey(fk);
+
+    var q1 := sql `select count(*) as n, avg(r.composite) as av from m."Review" r where r.application.applicationId = ? and r.status = 'Submitted' and r.composite is not null`;
+    db.addDataset(q1, 'm', _ebx.dataset);
+    db.setParameter(q1, 0i, appId);
+    const s1 := db.fetchFirst(q1);
+
+    var q2 := sql `select max(x.rng) as sp from (select max(s.score) - min(s.score) as rng from m."ReviewScore" s join m."Review" r on s.review.reviewId = r.reviewId where r.application.applicationId = ? and r.status = 'Submitted' and s.score is not null group by s.criterion.criterionId) x`;
+    db.addDataset(q2, 'm', _ebx.dataset);
+    db.setParameter(q2, 0i, appId);
+    const s2 := db.fetchFirst(q2);
+
+    var n: int := 0i;
+    var score: decimal := null;
+    var hasScore := false;
+    var spread: int := null;
+    var calib := false;
+    var band := 'Awaiting reviews';
+    if isNotNull(s1) then
+    begin
+      if isNotNull(s1.n) then n := s1.n;
+      if n &gt; 0i then
+      begin
+        score := math.round(s1.av * 10) / 10;
+        hasScore := true;
+      end
+    end
+    if hasScore and isNotNull(s2) then
+    begin
+      if isNotNull(s2.sp) then
+      begin
+        spread := s2.sp;
+        calib := spread &gt;= 2i;
+      end
+    end
+    if hasScore and n &gt;= 2i then
+    begin
+      if score &gt;= 85 then band := 'Exceptional';
+      else if score &gt;= 75 then band := 'Strong';
+      else if score &gt;= 65 then band := 'Viable';
+      else band := 'Not yet competitive';
+    end
+
+    const apps := db.findTable&lt;m.Application&gt;(_ebx.dataset);
+    var app := db.lookupRecordForUpdate(_ebx.transaction, apps, fk);
+    if isNotNull(app) then
+    begin
+      const opp := app.opportunity;
+      app.reviewsDone := n;
+      app.score := score;
+      app.spread := spread;
+      app.needsCalibration := calib;
+      app.band := band;
+      db.saveRecord(app);
+
+      if isNotNull(opp) then
+      begin
+        var ids := instanceOf&lt;list&lt;string&gt;&gt;();
+        var scs := instanceOf&lt;list&lt;decimal&gt;&gt;();
+        var elig := instanceOf&lt;list&lt;boolean&gt;&gt;();
+        var old := instanceOf&lt;list&lt;decimal&gt;&gt;();
+        list.add(ids, appId);
+        if hasScore then list.add(scs, score); else list.add(scs, 0);
+        list.add(elig, hasScore and n &gt;= 2i);
+        list.add(old, -2);
+        var q3 := sql `select a.applicationId as id, a.score as sc, a.reviewsDone as rd, a.rankInPool as rk from m."Application" a where a.opportunity.opportunityCode = ? and a.applicationId &lt;&gt; ?`;
+        db.addDataset(q3, 'm', _ebx.dataset);
+        db.setParameter(q3, 0i, cp.formatPrimaryKey(opp));
+        db.setParameter(q3, 1i, appId);
+        var rs := db.executeQuery(q3);
+        for t in rs do
+        begin
+          list.add(ids, t.id);
+          var ok := false;
+          if isNotNull(t.sc) and isNotNull(t.rd) then ok := t.rd &gt;= 2i;
+          if ok then list.add(scs, t.sc); else list.add(scs, 0);
+          list.add(elig, ok);
+          if isNotNull(t.rk) then list.add(old, t.rk); else list.add(old, -1);
+        end
+        db.close(rs);
+
+        var i := 0i;
+        while i &lt; ids.size do
+        begin
+          var newRank: int := null;
+          var target := -1;
+          if elig[i] then
+          begin
+            var r := 1i;
+            var j := 0i;
+            while j &lt; ids.size do
+            begin
+              if elig[j] and scs[j] &gt; scs[i] then r := r + 1i;
+              j := j + 1i;
+            end
+            newRank := r;
+            target := r;
+          end
+          if target &lt;&gt; old[i] then
+          begin
+            const otherId: string := ids[i];
+            const otherPk := cp.parsePrimaryKey&lt;primarykeyof m.Application&gt;(otherId);
+            var other := db.lookupRecordForUpdate(_ebx.transaction, apps, otherPk);
+            if isNotNull(other) then
+            begin
+              other.rankInPool := newRank;
+              db.saveRecord(other);
+            end
+          end
+          i := i + 1i;
+        end
+      end
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/Review</tablePath>
+            
+    <name>recalcApplicationOnDelete</name>
+            
+    <revisionId>1839730908522496</revisionId>
+            
+    <revisionDate>2026-12-06T21:56:55.354</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.math as math;
+uses core.complex as cp;
+uses core.list as list;
+references model "UMassPeople360" as m;
+
+/**
+ * Keeps the application's evaluation summary current when a review is removed
+ * (same rules as recalcApplicationOnModify). Scores come only from human reviewers.
+ */
+export procedure onAfterDelete()
+begin
+  const fk := _ebx.record.application;
+  if isNotNull(fk) then
+  begin
+    const appId := cp.formatPrimaryKey(fk);
+
+    var q1 := sql `select count(*) as n, avg(r.composite) as av from m."Review" r where r.application.applicationId = ? and r.status = 'Submitted' and r.composite is not null`;
+    db.addDataset(q1, 'm', _ebx.dataset);
+    db.setParameter(q1, 0i, appId);
+    const s1 := db.fetchFirst(q1);
+
+    var q2 := sql `select max(x.rng) as sp from (select max(s.score) - min(s.score) as rng from m."ReviewScore" s join m."Review" r on s.review.reviewId = r.reviewId where r.application.applicationId = ? and r.status = 'Submitted' and s.score is not null group by s.criterion.criterionId) x`;
+    db.addDataset(q2, 'm', _ebx.dataset);
+    db.setParameter(q2, 0i, appId);
+    const s2 := db.fetchFirst(q2);
+
+    var n: int := 0i;
+    var score: decimal := null;
+    var hasScore := false;
+    var spread: int := null;
+    var calib := false;
+    var band := 'Awaiting reviews';
+    if isNotNull(s1) then
+    begin
+      if isNotNull(s1.n) then n := s1.n;
+      if n &gt; 0i then
+      begin
+        score := math.round(s1.av * 10) / 10;
+        hasScore := true;
+      end
+    end
+    if hasScore and isNotNull(s2) then
+    begin
+      if isNotNull(s2.sp) then
+      begin
+        spread := s2.sp;
+        calib := spread &gt;= 2i;
+      end
+    end
+    if hasScore and n &gt;= 2i then
+    begin
+      if score &gt;= 85 then band := 'Exceptional';
+      else if score &gt;= 75 then band := 'Strong';
+      else if score &gt;= 65 then band := 'Viable';
+      else band := 'Not yet competitive';
+    end
+
+    const apps := db.findTable&lt;m.Application&gt;(_ebx.dataset);
+    var app := db.lookupRecordForUpdate(_ebx.transaction, apps, fk);
+    if isNotNull(app) then
+    begin
+      const opp := app.opportunity;
+      app.reviewsDone := n;
+      app.score := score;
+      app.spread := spread;
+      app.needsCalibration := calib;
+      app.band := band;
+      db.saveRecord(app);
+
+      if isNotNull(opp) then
+      begin
+        var ids := instanceOf&lt;list&lt;string&gt;&gt;();
+        var scs := instanceOf&lt;list&lt;decimal&gt;&gt;();
+        var elig := instanceOf&lt;list&lt;boolean&gt;&gt;();
+        var old := instanceOf&lt;list&lt;decimal&gt;&gt;();
+        list.add(ids, appId);
+        if hasScore then list.add(scs, score); else list.add(scs, 0);
+        list.add(elig, hasScore and n &gt;= 2i);
+        list.add(old, -2);
+        var q3 := sql `select a.applicationId as id, a.score as sc, a.reviewsDone as rd, a.rankInPool as rk from m."Application" a where a.opportunity.opportunityCode = ? and a.applicationId &lt;&gt; ?`;
+        db.addDataset(q3, 'm', _ebx.dataset);
+        db.setParameter(q3, 0i, cp.formatPrimaryKey(opp));
+        db.setParameter(q3, 1i, appId);
+        var rs := db.executeQuery(q3);
+        for t in rs do
+        begin
+          list.add(ids, t.id);
+          var ok := false;
+          if isNotNull(t.sc) and isNotNull(t.rd) then ok := t.rd &gt;= 2i;
+          if ok then list.add(scs, t.sc); else list.add(scs, 0);
+          list.add(elig, ok);
+          if isNotNull(t.rk) then list.add(old, t.rk); else list.add(old, -1);
+        end
+        db.close(rs);
+
+        var i := 0i;
+        while i &lt; ids.size do
+        begin
+          var newRank: int := null;
+          var target := -1;
+          if elig[i] then
+          begin
+            var r := 1i;
+            var j := 0i;
+            while j &lt; ids.size do
+            begin
+              if elig[j] and scs[j] &gt; scs[i] then r := r + 1i;
+              j := j + 1i;
+            end
+            newRank := r;
+            target := r;
+          end
+          if target &lt;&gt; old[i] then
+          begin
+            const otherId: string := ids[i];
+            const otherPk := cp.parsePrimaryKey&lt;primarykeyof m.Application&gt;(otherId);
+            var other := db.lookupRecordForUpdate(_ebx.transaction, apps, otherPk);
+            if isNotNull(other) then
+            begin
+              other.rankInPool := newRank;
+              db.saveRecord(other);
+            end
+          end
+          i := i + 1i;
+        end
+      end
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/Review</tablePath>
+            
+    <name>recalcApplicationOnModify</name>
+            
+    <revisionId>1839730879865856</revisionId>
+            
+    <revisionDate>2026-12-06T21:56:27.369</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.math as math;
+uses core.complex as cp;
+uses core.list as list;
+references model "UMassPeople360" as m;
+
+/**
+ * Keeps the application's evaluation summary current whenever one of its reviews changes:
+ * score = mean composite of submitted reviews (one decimal); reviewsDone = submitted reviews;
+ * spread = largest disagreement on any one criterion; calibration is flagged at a spread of 2+;
+ * band needs two submitted reviews; rankInPool orders the opportunity's banded applications by score.
+ * Scores come only from human reviewers. Nothing here selects, rejects or changes a status.
+ */
+export procedure onAfterModify()
+begin
+  const fk := _ebx.record.application;
+  if isNotNull(fk) then
+  begin
+    const appId := cp.formatPrimaryKey(fk);
+
+    var q1 := sql `select count(*) as n, avg(r.composite) as av from m."Review" r where r.application.applicationId = ? and r.status = 'Submitted' and r.composite is not null`;
+    db.addDataset(q1, 'm', _ebx.dataset);
+    db.setParameter(q1, 0i, appId);
+    const s1 := db.fetchFirst(q1);
+
+    var q2 := sql `select max(x.rng) as sp from (select max(s.score) - min(s.score) as rng from m."ReviewScore" s join m."Review" r on s.review.reviewId = r.reviewId where r.application.applicationId = ? and r.status = 'Submitted' and s.score is not null group by s.criterion.criterionId) x`;
+    db.addDataset(q2, 'm', _ebx.dataset);
+    db.setParameter(q2, 0i, appId);
+    const s2 := db.fetchFirst(q2);
+
+    var n: int := 0i;
+    var score: decimal := null;
+    var hasScore := false;
+    var spread: int := null;
+    var calib := false;
+    var band := 'Awaiting reviews';
+    if isNotNull(s1) then
+    begin
+      if isNotNull(s1.n) then n := s1.n;
+      if n &gt; 0i then
+      begin
+        score := math.round(s1.av * 10) / 10;
+        hasScore := true;
+      end
+    end
+    if hasScore and isNotNull(s2) then
+    begin
+      if isNotNull(s2.sp) then
+      begin
+        spread := s2.sp;
+        calib := spread &gt;= 2i;
+      end
+    end
+    if hasScore and n &gt;= 2i then
+    begin
+      if score &gt;= 85 then band := 'Exceptional';
+      else if score &gt;= 75 then band := 'Strong';
+      else if score &gt;= 65 then band := 'Viable';
+      else band := 'Not yet competitive';
+    end
+
+    const apps := db.findTable&lt;m.Application&gt;(_ebx.dataset);
+    var app := db.lookupRecordForUpdate(_ebx.transaction, apps, fk);
+    if isNotNull(app) then
+    begin
+      const opp := app.opportunity;
+      app.reviewsDone := n;
+      app.score := score;
+      app.spread := spread;
+      app.needsCalibration := calib;
+      app.band := band;
+      db.saveRecord(app);
+
+      if isNotNull(opp) then
+      begin
+        // Re-rank the pool: rank = 1 + number of banded applications with a higher score.
+        var ids := instanceOf&lt;list&lt;string&gt;&gt;();
+        var scs := instanceOf&lt;list&lt;decimal&gt;&gt;();
+        var elig := instanceOf&lt;list&lt;boolean&gt;&gt;();
+        var old := instanceOf&lt;list&lt;decimal&gt;&gt;();
+        list.add(ids, appId);
+        if hasScore then list.add(scs, score); else list.add(scs, 0);
+        list.add(elig, hasScore and n &gt;= 2i);
+        list.add(old, -2);
+        var q3 := sql `select a.applicationId as id, a.score as sc, a.reviewsDone as rd, a.rankInPool as rk from m."Application" a where a.opportunity.opportunityCode = ? and a.applicationId &lt;&gt; ?`;
+        db.addDataset(q3, 'm', _ebx.dataset);
+        db.setParameter(q3, 0i, cp.formatPrimaryKey(opp));
+        db.setParameter(q3, 1i, appId);
+        var rs := db.executeQuery(q3);
+        for t in rs do
+        begin
+          list.add(ids, t.id);
+          var ok := false;
+          if isNotNull(t.sc) and isNotNull(t.rd) then ok := t.rd &gt;= 2i;
+          if ok then list.add(scs, t.sc); else list.add(scs, 0);
+          list.add(elig, ok);
+          if isNotNull(t.rk) then list.add(old, t.rk); else list.add(old, -1);
+        end
+        db.close(rs);
+
+        var i := 0i;
+        while i &lt; ids.size do
+        begin
+          var newRank: int := null;
+          var target := -1;
+          if elig[i] then
+          begin
+            var r := 1i;
+            var j := 0i;
+            while j &lt; ids.size do
+            begin
+              if elig[j] and scs[j] &gt; scs[i] then r := r + 1i;
+              j := j + 1i;
+            end
+            newRank := r;
+            target := r;
+          end
+          if target &lt;&gt; old[i] then
+          begin
+            const otherId: string := ids[i];
+            const otherPk := cp.parsePrimaryKey&lt;primarykeyof m.Application&gt;(otherId);
+            var other := db.lookupRecordForUpdate(_ebx.transaction, apps, otherPk);
+            if isNotNull(other) then
+            begin
+              other.rankInPool := newRank;
+              db.saveRecord(other);
+            end
+          end
+          i := i + 1i;
+        end
+      end
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/ReviewScore</tablePath>
+            
+    <name>recalcReviewOnCreate</name>
+            
+    <revisionId>1839730782152704</revisionId>
+            
+    <revisionDate>2026-12-06T21:54:51.946</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.math as math;
+uses core.complex as cp;
+references model "UMassPeople360" as m;
+
+/**
+ * Recomputes the parent review's composite (0-100) from its criterion scores:
+ * sum(weight x score) / sum(weight of scored criteria) / 4 x 100, one decimal.
+ * Criteria left empty (unable to evaluate) are excluded from both sums.
+ */
+export procedure onAfterCreate()
+begin
+  const fk := _ebx.record.review;
+  if isNotNull(fk) then
+  begin
+    const reviewId := cp.formatPrimaryKey(fk);
+    var q := sql `select sum(c.weight * s.score) as ws, sum(c.weight) as w from m."ReviewScore" s join m."RubricCriterion" c on s.criterion.criterionId = c.criterionId where s.review.reviewId = ? and s.score is not null`;
+    db.addDataset(q, 'm', _ebx.dataset);
+    db.setParameter(q, 0i, reviewId);
+    const t := db.fetchFirst(q);
+    ref comp: decimal := null;
+    if isNotNull(t) then
+    begin
+      if isNotNull(t.w) then
+      begin
+        if t.w &gt; 0 then comp := math.round(t.ws * 1000 / (t.w * 4)) / 10;
+      end
+    end
+    const reviews := db.findTable&lt;m.Review&gt;(_ebx.dataset);
+    var rec := db.lookupRecordForUpdate(_ebx.transaction, reviews, fk);
+    if isNotNull(rec) then
+    begin
+      rec.composite := comp;
+      db.saveRecord(rec);
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/ReviewScore</tablePath>
+            
+    <name>recalcReviewOnDelete</name>
+            
+    <revisionId>1839730808771584</revisionId>
+            
+    <revisionDate>2026-12-06T21:55:17.941</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.math as math;
+uses core.complex as cp;
+references model "UMassPeople360" as m;
+
+/**
+ * Recomputes the parent review's composite (0-100) after a criterion score is removed.
+ */
+export procedure onAfterDelete()
+begin
+  const fk := _ebx.record.review;
+  if isNotNull(fk) then
+  begin
+    const reviewId := cp.formatPrimaryKey(fk);
+    var q := sql `select sum(c.weight * s.score) as ws, sum(c.weight) as w from m."ReviewScore" s join m."RubricCriterion" c on s.criterion.criterionId = c.criterionId where s.review.reviewId = ? and s.score is not null`;
+    db.addDataset(q, 'm', _ebx.dataset);
+    db.setParameter(q, 0i, reviewId);
+    const t := db.fetchFirst(q);
+    ref comp: decimal := null;
+    if isNotNull(t) then
+    begin
+      if isNotNull(t.w) then
+      begin
+        if t.w &gt; 0 then comp := math.round(t.ws * 1000 / (t.w * 4)) / 10;
+      end
+    end
+    const reviews := db.findTable&lt;m.Review&gt;(_ebx.dataset);
+    var rec := db.lookupRecordForUpdate(_ebx.transaction, reviews, fk);
+    if isNotNull(rec) then
+    begin
+      rec.composite := comp;
+      db.saveRecord(rec);
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/ReviewScore</tablePath>
+            
+    <name>recalcReviewOnModify</name>
+            
+    <revisionId>1839730807954432</revisionId>
+            
+    <revisionDate>2026-12-06T21:55:17.143</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.math as math;
+uses core.complex as cp;
+references model "UMassPeople360" as m;
+
+/**
+ * Recomputes the parent review's composite (0-100) from its criterion scores:
+ * sum(weight x score) / sum(weight of scored criteria) / 4 x 100, one decimal.
+ * Criteria left empty (unable to evaluate) are excluded from both sums.
+ */
+export procedure onAfterModify()
+begin
+  const fk := _ebx.record.review;
+  if isNotNull(fk) then
+  begin
+    const reviewId := cp.formatPrimaryKey(fk);
+    var q := sql `select sum(c.weight * s.score) as ws, sum(c.weight) as w from m."ReviewScore" s join m."RubricCriterion" c on s.criterion.criterionId = c.criterionId where s.review.reviewId = ? and s.score is not null`;
+    db.addDataset(q, 'm', _ebx.dataset);
+    db.setParameter(q, 0i, reviewId);
+    const t := db.fetchFirst(q);
+    ref comp: decimal := null;
+    if isNotNull(t) then
+    begin
+      if isNotNull(t.w) then
+      begin
+        if t.w &gt; 0 then comp := math.round(t.ws * 1000 / (t.w * 4)) / 10;
+      end
+    end
+    const reviews := db.findTable&lt;m.Review&gt;(_ebx.dataset);
+    var rec := db.lookupRecordForUpdate(_ebx.transaction, reviews, fk);
+    if isNotNull(rec) then
+    begin
+      rec.composite := comp;
+      db.saveRecord(rec);
+    end
+  end
+end
+</script>
+        
+  </trigger>
+  
+</root>

@@ -1672,7 +1672,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a23df7f2ea" x:creator="Uadmin" x:lastTime="1a2434dbb7b" x:lastUser="Uadmin" x:state="C" x:uuid="B90214A0-EF66-11F1-8B49-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a23df7f2ea" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="B90214A0-EF66-11F1-8B49-00D8990089E3" x:version="2.0">
     <id>1852</id>
     <name xsi:nil="true"/>
     <type>section</type>
@@ -1689,7 +1689,7 @@
       </localizedDocumentations>
     </label>
     <parent xsi:nil="true"/>
-    <order>6000</order>
+    <order>7000</order>
     <allowedDevices x:emptyList="true"/>
     <hasTopSeparator>false</hasTopSeparator>
     <icon xsi:nil="true"/>
@@ -2145,7 +2145,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a23df7f2ef" x:creator="Uadmin" x:lastTime="1a2434dbb7b" x:lastUser="Uadmin" x:state="C" x:uuid="B902D7F1-EF66-11F1-8B49-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a23df7f2ef" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="B902D7F1-EF66-11F1-8B49-00D8990089E3" x:version="2.0">
     <id>1861</id>
     <name xsi:nil="true"/>
     <type>section</type>
@@ -2162,7 +2162,7 @@
       </localizedDocumentations>
     </label>
     <parent xsi:nil="true"/>
-    <order>7000</order>
+    <order>8000</order>
     <allowedDevices x:emptyList="true"/>
     <hasTopSeparator>true</hasTopSeparator>
     <icon xsi:nil="true"/>
@@ -2587,7 +2587,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2434dbb80" x:creator="Uadmin" x:lastTime="1a2434dbb7b" x:lastUser="Uadmin" x:state="C" x:uuid="1FED7800-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2434dbb80" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="1FED7800-F037-11F1-8B49-00D8990089E3" x:version="2.0">
     <id>1873</id>
     <name xsi:nil="true"/>
     <type>section</type>
@@ -2604,7 +2604,7 @@
       </localizedDocumentations>
     </label>
     <parent xsi:nil="true"/>
-    <order>5000</order>
+    <order>6000</order>
     <allowedDevices x:emptyList="true"/>
     <hasTopSeparator>false</hasTopSeparator>
     <icon xsi:nil="true"/>
@@ -3575,6 +3575,679 @@
       <serviceParameters>
         <name>viewPublication</name>
         <value>HigherEdProgramsByDegreeLevel</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>scope</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>firstCallDisplay</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>trackingInfo</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a930" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C22300-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1893</id>
+    <name xsi:nil="true"/>
+    <type>section</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Selection Studio</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Selection Studio</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent xsi:nil="true"/>
+    <order>5000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon xsi:nil="true"/>
+    <action xsi:nil="true"/>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a935" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C2E650-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1894</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Applicant pool</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Vivier de candidats</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1893</parent>
+    <order>1000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-users</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-layout-designer@Explorer</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Application</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>ldxExplorer</name>
+        <value>38</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a93e" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C445E0-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1895</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Needs calibration</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>A calibrer</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1893</parent>
+    <order>2000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-balance-scale</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-layout-designer@Explorer</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Application[./needsCalibration='true']</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>ldxExplorer</name>
+        <value>38</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a944" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C53040-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1896</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Opportunities</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Opportunites</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1893</parent>
+    <order>3000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-bullhorn</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-layout-designer@Explorer</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Opportunity</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>ldxExplorer</name>
+        <value>39</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a947" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C5A570-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1897</id>
+    <name xsi:nil="true"/>
+    <type>group</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>By track</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Par parcours</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1893</parent>
+    <order>4000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-sitemap</reference>
+    </icon>
+    <action xsi:nil="true"/>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a94d" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C68FD0-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1898</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Student admissions</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Admissions etudiants</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1897</parent>
+    <order>1000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-user</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-layout-designer@Explorer</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Application[starts-with(./applicationId,'APP-UG') or starts-with(./applicationId,'APP-GR')]</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>ldxExplorer</name>
+        <value>38</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a94e" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C6B6E0-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1899</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Research degrees and scholars</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Doctorats et chercheurs</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1897</parent>
+    <order>2000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-flask</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-layout-designer@Explorer</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Application[starts-with(./applicationId,'APP-RD') or starts-with(./applicationId,'APP-RS')]</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>ldxExplorer</name>
+        <value>38</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a955" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C7C850-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1900</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Faculty searches</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Recrutement enseignants</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1897</parent>
+    <order>3000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-university</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-layout-designer@Explorer</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Application[starts-with(./applicationId,'APP-FAC')]</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>ldxExplorer</name>
+        <value>38</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a958" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C83D80-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1901</id>
+    <name xsi:nil="true"/>
+    <type>group</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Data</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Donnees</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>1893</parent>
+    <order>5000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-database</reference>
+    </icon>
+    <action xsi:nil="true"/>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a95d" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C900D0-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1902</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label xsi:nil="true"/>
+    <parent>1901</parent>
+    <order>1000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-file-text-o</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>version</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Application</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>viewPublication</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>scope</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>firstCallDisplay</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>trackingInfo</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a95f" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35C94EF0-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1903</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label xsi:nil="true"/>
+    <parent>1901</parent>
+    <order>2000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-check-square-o</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>version</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Review</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>viewPublication</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>scope</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>firstCallDisplay</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>trackingInfo</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a966" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35CA6060-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1904</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label xsi:nil="true"/>
+    <parent>1901</parent>
+    <order>3000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-list-ol</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>version</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ReviewScore</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>viewPublication</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>scope</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>firstCallDisplay</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>trackingInfo</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a969" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35CAD590-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1905</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label xsi:nil="true"/>
+    <parent>1901</parent>
+    <order>4000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-th-list</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>version</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/Rubric</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>viewPublication</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>scope</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>firstCallDisplay</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>trackingInfo</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a24e77a96c" x:creator="Uadmin" x:lastTime="1a24e77a925" x:lastUser="Uadmin" x:state="C" x:uuid="35CB4AC0-F1EB-11F1-B104-00D8990089E3" x:version="2.0">
+    <id>1906</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label xsi:nil="true"/>
+    <parent>1901</parent>
+    <order>5000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>css</type>
+      <reference>fa-tags</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>version</name>
+        <value xsi:nil="true"/>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/RubricCriterion</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>viewPublication</name>
+        <value xsi:nil="true"/>
       </serviceParameters>
       <serviceParameters>
         <name>scope</name>

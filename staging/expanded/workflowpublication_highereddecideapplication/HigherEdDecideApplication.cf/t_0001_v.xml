@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <pnode x:card="15" x:creationTime="1a24e722852" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC84320-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>-1</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Initial transition</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>Transition initiale</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label>Transizione iniziale</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask xsi:nil="true"/>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722857" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC90670-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>0</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label xsi:nil="true"/>
+        <description>Child dataspace of Higher Ed People 360 - Mastering: nothing is visible to applicants, other reviewers or campuses until confirmed.</description>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>true</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep>synchronous</executionModeOfNextStep>
+    <userTask xsi:nil="true"/>
+    <scriptTask>
+      <bean>
+        <library>true</library>
+        <mode>library</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ScriptTaskCreateBranchI18n</osdClass>
+        <scriptModePublicationName xsi:nil="true"/>
+        <scriptModeParam x:nullList="true"/>
+        <scriptModeOutputMappingParam x:nullList="true"/>
+        <param>
+          <paramName>initialBranch</paramName>
+          <paramValue>HigherEdMastering</paramValue>
+        </param>
+        <param>
+          <paramName>label</paramName>
+          <paramValue>Committee decision</paramValue>
+        </param>
+        <param>
+          <paramName>description</paramName>
+          <paramValue>Created by [Higher Ed Selection Studio] Record a committee decision</paramValue>
+        </param>
+        <param>
+          <paramName>ensureBranchClosingOnWorkflowTermination</paramName>
+          <paramValue>true</paramValue>
+        </param>
+        <outputMappingParam>
+          <paramName>newHome</paramName>
+          <paramValue>workDataspace</paramValue>
+        </outputMappingParam>
+      </bean>
+    </scriptTask>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722857" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC90671-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>1</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>[Selection Studio] Record the decision and rationale (committee chair)</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask>
+      <version>2</version>
+      <offerPolicy>
+        <profiles>RHigherEdChair</profiles>
+        <offeredToProfiles>RHigherEdChair</offeredToProfiles>
+        <offeredToProfiles>Badministrator</offeredToProfiles>
+        <offeredToNotificationMail xsi:nil="true"/>
+        <allocatedToNotificationMail xsi:nil="true"/>
+        <deallocatedToNotificationMail xsi:nil="true"/>
+        <workItemDeletedNotificationMail xsi:nil="true"/>
+        <userTaskCompleteNotificationMail xsi:nil="true"/>
+        <workItemAllocatedToAnotherUserNotificationMail xsi:nil="true"/>
+        <mailCC xsi:nil="true"/>
+        <previousUserTaskIdReferenceForAllocation xsi:nil="true"/>
+      </offerPolicy>
+      <followUp xsi:nil="true"/>
+      <threshold xsi:nil="true"/>
+      <action>
+        <enableReject>true</enableReject>
+        <enableConfirmationRequest>true</enableConfirmationRequest>
+        <customizedAcceptLabel>
+          <localizedDocumentations>
+            <locale>en</locale>
+            <label>Submit the decision</label>
+          </localizedDocumentations>
+        </customizedAcceptLabel>
+        <customizedAcceptConfirmationMessage xsi:nil="true"/>
+        <customizedAcceptWaitMessage xsi:nil="true"/>
+        <customizedAcceptWaitMessageTitle xsi:nil="true"/>
+        <customizedRejectLabel>
+          <localizedDocumentations>
+            <locale>en</locale>
+            <label>Cancel</label>
+          </localizedDocumentations>
+        </customizedRejectLabel>
+        <customizedRejectConfirmationMessage xsi:nil="true"/>
+        <customizedRejectWaitMessage xsi:nil="true"/>
+        <customizedRejectWaitMessageTitle xsi:nil="true"/>
+        <serviceDeclarationKey>ebx-root-1.0@default</serviceDeclarationKey>
+        <enableComment>true</enableComment>
+        <commentStrategyCode>requiredIfRejected</commentStrategyCode>
+        <input>
+          <parameters>
+            <name>service</name>
+            <value>@default</value>
+          </parameters>
+          <parameters>
+            <name>branch</name>
+            <value>${workDataspace}</value>
+          </parameters>
+          <parameters>
+            <name>instance</name>
+            <value>HigherEdPeople360</value>
+          </parameters>
+          <parameters>
+            <name>xpath</name>
+            <value>${recordXpath}</value>
+          </parameters>
+        </input>
+        <output xsi:nil="true"/>
+      </action>
+      <bean xsi:nil="true"/>
+      <termination>
+        <completionStrategy>allWorkItemsCompleted</completionStrategy>
+        <rejectionThreshold>0</rejectionThreshold>
+      </termination>
+      <agentAccess>allowed</agentAccess>
+      <agentGuidance>askHuman</agentGuidance>
+      <agentInstruction>Open the Application. Show its score, band, rank in pool, calibration flag and the output of 'Explain how the score is built'. The chair, not you, chooses the decision. After the chair states it, fill Decision, Decision rationale (in the chair's words), Decided by and Decided on, show the changes and wait for confirmation.</agentInstruction>
+    </userTask>
+    <scriptTask xsi:nil="true"/>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722857" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC90672-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>2</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Submitted?</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask xsi:nil="true"/>
+    <condition>
+      <bean>
+        <library>true</library>
+        <mode>library</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ConditionIsLastUserTaskAccepted</osdClass>
+        <scriptModePublicationName xsi:nil="true"/>
+        <scriptModeParam x:nullList="true"/>
+        <scriptModeOutputMappingParam x:nullList="true"/>
+        <param x:nullList="true"/>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </condition>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722857" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC90673-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>3</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Data quality OK? (no blocking errors)</label>
+        <description>Runs EBX validation on the work dataspace.</description>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask xsi:nil="true"/>
+    <condition>
+      <bean>
+        <library>true</library>
+        <mode>library</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ConditionIsBranchValid</osdClass>
+        <scriptModePublicationName xsi:nil="true"/>
+        <scriptModeParam x:nullList="true"/>
+        <scriptModeOutputMappingParam x:nullList="true"/>
+        <param>
+          <paramName>branchName</paramName>
+          <paramValue>${workDataspace}</paramValue>
+        </param>
+        <param>
+          <paramName>adaptationName</paramName>
+          <paramValue>HigherEdPeople360</paramValue>
+        </param>
+        <param>
+          <paramName>severity</paramName>
+          <paramValue>error</paramValue>
+        </param>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </condition>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722857" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC90674-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>4</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>[Selection Studio] Check the decision and prepare the letter (staff)</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask>
+      <version>2</version>
+      <offerPolicy>
+        <profiles>RHigherEdSelectionStaff</profiles>
+        <offeredToProfiles>RHigherEdSelectionStaff</offeredToProfiles>
+        <offeredToProfiles>Badministrator</offeredToProfiles>
+        <offeredToNotificationMail xsi:nil="true"/>
+        <allocatedToNotificationMail xsi:nil="true"/>
+        <deallocatedToNotificationMail xsi:nil="true"/>
+        <workItemDeletedNotificationMail xsi:nil="true"/>
+        <userTaskCompleteNotificationMail xsi:nil="true"/>
+        <workItemAllocatedToAnotherUserNotificationMail xsi:nil="true"/>
+        <mailCC xsi:nil="true"/>
+        <previousUserTaskIdReferenceForAllocation xsi:nil="true"/>
+      </offerPolicy>
+      <followUp xsi:nil="true"/>
+      <threshold xsi:nil="true"/>
+      <action>
+        <enableReject>true</enableReject>
+        <enableConfirmationRequest>true</enableConfirmationRequest>
+        <customizedAcceptLabel>
+          <localizedDocumentations>
+            <locale>en</locale>
+            <label>Approve and publish</label>
+          </localizedDocumentations>
+        </customizedAcceptLabel>
+        <customizedAcceptConfirmationMessage xsi:nil="true"/>
+        <customizedAcceptWaitMessage xsi:nil="true"/>
+        <customizedAcceptWaitMessageTitle xsi:nil="true"/>
+        <customizedRejectLabel>
+          <localizedDocumentations>
+            <locale>en</locale>
+            <label>Send back to the chair</label>
+          </localizedDocumentations>
+        </customizedRejectLabel>
+        <customizedRejectConfirmationMessage xsi:nil="true"/>
+        <customizedRejectWaitMessage xsi:nil="true"/>
+        <customizedRejectWaitMessageTitle xsi:nil="true"/>
+        <serviceDeclarationKey>ebx-root-1.0@compare</serviceDeclarationKey>
+        <enableComment>true</enableComment>
+        <commentStrategyCode>requiredIfRejected</commentStrategyCode>
+        <input>
+          <parameters>
+            <name>service</name>
+            <value>@compare</value>
+          </parameters>
+          <parameters>
+            <name>branch</name>
+            <value>${workDataspace}</value>
+          </parameters>
+          <parameters>
+            <name>instance</name>
+            <value>HigherEdPeople360</value>
+          </parameters>
+          <parameters>
+            <name>xpath</name>
+            <value>${recordXpath}</value>
+          </parameters>
+          <parameters>
+            <name>compare.branch</name>
+            <value>HigherEdMastering</value>
+          </parameters>
+          <parameters>
+            <name>compare.instance</name>
+            <value>HigherEdPeople360</value>
+          </parameters>
+          <parameters>
+            <name>compare.xpath</name>
+            <value>${recordXpath}</value>
+          </parameters>
+        </input>
+        <output xsi:nil="true"/>
+      </action>
+      <bean xsi:nil="true"/>
+      <termination>
+        <completionStrategy>allWorkItemsCompleted</completionStrategy>
+        <rejectionThreshold>0</rejectionThreshold>
+      </termination>
+      <agentAccess>allowed</agentAccess>
+      <agentGuidance>askHuman</agentGuidance>
+      <agentInstruction>Compare with mastering and confirm the decision has a rationale, a decider and a date. Run 'Draft the decision letter' and show the draft for staff to edit. Flag a decision that conflicts with the recorded calibration flag or with an incomplete file. Wait for the human.</agentInstruction>
+    </userTask>
+    <scriptTask xsi:nil="true"/>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722857" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC90675-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>5</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Approved?</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask xsi:nil="true"/>
+    <condition>
+      <bean>
+        <library>true</library>
+        <mode>library</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ConditionIsLastUserTaskAccepted</osdClass>
+        <scriptModePublicationName xsi:nil="true"/>
+        <scriptModeParam x:nullList="true"/>
+        <scriptModeOutputMappingParam x:nullList="true"/>
+        <param x:nullList="true"/>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </condition>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722858" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC92D80-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>6</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Merge into mastering (publish)</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask>
+      <bean>
+        <library>true</library>
+        <mode>library</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ScriptTaskMergeBranch</osdClass>
+        <scriptModePublicationName xsi:nil="true"/>
+        <scriptModeParam x:nullList="true"/>
+        <scriptModeOutputMappingParam x:nullList="true"/>
+        <param>
+          <paramName>branchName</paramName>
+          <paramValue>${workDataspace}</paramValue>
+        </param>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </scriptTask>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722858" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC92D81-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>7</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>[Selection Studio] Complete the decision record (committee chair)</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask>
+      <version>2</version>
+      <offerPolicy>
+        <profiles>RHigherEdChair</profiles>
+        <offeredToProfiles>RHigherEdChair</offeredToProfiles>
+        <offeredToProfiles>Badministrator</offeredToProfiles>
+        <offeredToNotificationMail xsi:nil="true"/>
+        <allocatedToNotificationMail xsi:nil="true"/>
+        <deallocatedToNotificationMail xsi:nil="true"/>
+        <workItemDeletedNotificationMail xsi:nil="true"/>
+        <userTaskCompleteNotificationMail xsi:nil="true"/>
+        <workItemAllocatedToAnotherUserNotificationMail xsi:nil="true"/>
+        <mailCC xsi:nil="true"/>
+        <previousUserTaskIdReferenceForAllocation>1</previousUserTaskIdReferenceForAllocation>
+      </offerPolicy>
+      <followUp xsi:nil="true"/>
+      <threshold xsi:nil="true"/>
+      <action>
+        <enableReject>true</enableReject>
+        <enableConfirmationRequest>true</enableConfirmationRequest>
+        <customizedAcceptLabel>
+          <localizedDocumentations>
+            <locale>en</locale>
+            <label>Resubmit</label>
+          </localizedDocumentations>
+        </customizedAcceptLabel>
+        <customizedAcceptConfirmationMessage xsi:nil="true"/>
+        <customizedAcceptWaitMessage xsi:nil="true"/>
+        <customizedAcceptWaitMessageTitle xsi:nil="true"/>
+        <customizedRejectLabel>
+          <localizedDocumentations>
+            <locale>en</locale>
+            <label>Cancel</label>
+          </localizedDocumentations>
+        </customizedRejectLabel>
+        <customizedRejectConfirmationMessage xsi:nil="true"/>
+        <customizedRejectWaitMessage xsi:nil="true"/>
+        <customizedRejectWaitMessageTitle xsi:nil="true"/>
+        <serviceDeclarationKey>ebx-root-1.0@default</serviceDeclarationKey>
+        <enableComment>true</enableComment>
+        <commentStrategyCode>requiredIfRejected</commentStrategyCode>
+        <input>
+          <parameters>
+            <name>service</name>
+            <value>@default</value>
+          </parameters>
+          <parameters>
+            <name>branch</name>
+            <value>${workDataspace}</value>
+          </parameters>
+          <parameters>
+            <name>instance</name>
+            <value>HigherEdPeople360</value>
+          </parameters>
+          <parameters>
+            <name>xpath</name>
+            <value>${recordXpath}</value>
+          </parameters>
+        </input>
+        <output xsi:nil="true"/>
+      </action>
+      <bean xsi:nil="true"/>
+      <termination>
+        <completionStrategy>allWorkItemsCompleted</completionStrategy>
+        <rejectionThreshold>0</rejectionThreshold>
+      </termination>
+      <agentAccess>allowed</agentAccess>
+      <agentGuidance>askHuman</agentGuidance>
+      <agentInstruction>Read the staff comment and validation report and list what is missing from the decision record. Wait for the chair.</agentInstruction>
+    </userTask>
+    <scriptTask xsi:nil="true"/>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722858" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC92D82-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>8</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Resubmitted?</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask xsi:nil="true"/>
+    <condition>
+      <bean>
+        <library>true</library>
+        <mode>library</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ConditionIsLastUserTaskAccepted</osdClass>
+        <scriptModePublicationName xsi:nil="true"/>
+        <scriptModeParam x:nullList="true"/>
+        <scriptModeOutputMappingParam x:nullList="true"/>
+        <param x:nullList="true"/>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </condition>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+  <pnode x:card="15" x:creationTime="1a24e722858" x:creator="Uadmin" x:lastTime="1a24e7227fb" x:lastUser="Uadmin" x:state="C" x:uuid="5EC92D83-F1EA-11F1-B104-00D8990089E3" x:version="2.0">
+    <idInProcess>9</idInProcess>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Close the work dataspace</label>
+        <description>Cancelled: nothing reaches the enterprise record.</description>
+      </localizedDocumentations>
+    </documentation>
+    <firstInProcess>false</firstInProcess>
+    <hiddenInGraphicalView>false</hiddenInGraphicalView>
+    <executionModeOfNextStep xsi:nil="true"/>
+    <userTask xsi:nil="true"/>
+    <scriptTask>
+      <bean>
+        <library>true</library>
+        <mode>library</mode>
+        <osdClass>ebx-root-1.0@com.orchestranetworks.workflow.beans.ScriptTaskCloseBranch</osdClass>
+        <scriptModePublicationName xsi:nil="true"/>
+        <scriptModeParam x:nullList="true"/>
+        <scriptModeOutputMappingParam x:nullList="true"/>
+        <param>
+          <paramName>branchName</paramName>
+          <paramValue>${workDataspace}</paramValue>
+        </param>
+        <outputMappingParam x:nullList="true"/>
+      </bean>
+    </scriptTask>
+    <condition xsi:nil="true"/>
+    <waitTask xsi:nil="true"/>
+    <subWorkflowsInvocation xsi:nil="true"/>
+  </pnode>
+</x:table>

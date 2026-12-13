@@ -3,7 +3,7 @@
  "rows": [
   {
    "id": 82,
-   "label": "Higher Ed People 360 · Person 360",
+   "label": "Higher Ed People 360 \u00b7 Person 360",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/Person",
    "active": true,
@@ -28,6 +28,7 @@
           {
            "type": "hero",
            "id": "p-hero",
+           "image": "/photo",
            "title": "/legalFirstName",
            "sub": [
             "/legalLastName",
@@ -63,6 +64,68 @@
             "/stewardship/goldenSince"
            ],
            "count": "/affiliations"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "gantt",
+           "id": "p-roles",
+           "title": {
+            "en-US": "Roles over time"
+           },
+           "a": "/affiliations",
+           "start": "/startDate",
+           "end": "/endDate",
+           "actualStart": "/startDate",
+           "actualEnd": "/endDate",
+           "label": "/affiliationType",
+           "status": "/status",
+           "colors": {
+            "Active": "accent",
+            "Ended": "muted"
+           },
+           "note": {
+            "en-US": "Each bar is one role (student, employee, alumnus\u2026) from its start to its end; a running role goes up to today."
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "ratio": "11",
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-systems",
+           "title": {
+            "en-US": "Which systems know this person"
+           },
+           "a": "/sourceRecords",
+           "style": "native",
+           "note": {
+            "en-US": "Every record a campus or central system sent for this enterprise ID, and what EBX did with it."
+           }
+          }
+         ],
+         [
+          {
+           "type": "timeline",
+           "id": "p-events",
+           "title": {
+            "en-US": "Life events"
+           },
+           "a": "/lifecycle",
+           "date": "/eventDate",
+           "titleField": "/eventType",
+           "max": 8,
+           "hideCreate": true
           }
          ]
         ]
@@ -334,6 +397,93 @@
       "count": []
      },
      {
+      "id": "t-idc",
+      "label": {
+       "en-US": "Identifiers, contacts and survivorship"
+      },
+      "count": [
+       "/identifiers"
+      ],
+      "rows": [
+       {
+        "columns": 2,
+        "ratio": "11",
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-ids",
+           "title": {
+            "en-US": "Identifiers"
+           },
+           "a": "/identifiers",
+           "style": "native",
+           "note": {
+            "en-US": "Every ID any system holds for this person. A shared identifier is the strongest match signal."
+           }
+          }
+         ],
+         [
+          {
+           "type": "grid",
+           "id": "p-cps",
+           "title": {
+            "en-US": "Contact points"
+           },
+           "a": "/contactPoints",
+           "style": "native"
+          },
+          {
+           "type": "grid",
+           "id": "p-addr",
+           "title": {
+            "en-US": "Addresses"
+           },
+           "a": "/addresses",
+           "style": "native"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "sourceValues",
+           "id": "p-surv",
+           "title": {
+            "en-US": "Who wins each field (survivorship)"
+           },
+           "source": "/stewardship/originSource",
+           "onlyDifferent": false,
+           "max": 6,
+           "note": {
+            "en-US": "What each merged source sent and the value the golden record kept (highlighted). Policy HigherEdPersonSurvivorship: most trusted source first (HR Direct, SPIRE, BDL Student, Chan Student, Advancement, Admissions CRM, Recruiting); contact details follow the most recent update; FERPA block, confidential and deceased follow the most restrictive value."
+           }
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "p-pubs2",
+           "title": {
+            "en-US": "Published to"
+           },
+           "a": "/publications",
+           "style": "native"
+          }
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "label": {
        "en-US": "Roles and lineage"
       },
@@ -485,6 +635,262 @@
        "en-US": "Identity resolution"
       },
       "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "trail",
+           "title": {
+            "en-US": "Source records and where each one has been"
+           },
+           "rows": [
+            {
+             "id": "first",
+             "label": "First name"
+            },
+            {
+             "id": "last",
+             "label": "Last name"
+            },
+            {
+             "id": "dob",
+             "label": "Date of birth"
+            },
+            {
+             "id": "email",
+             "label": "Email"
+            },
+            {
+             "id": "postal",
+             "label": "Postal code"
+            },
+            {
+             "id": "state",
+             "label": "State / province"
+            },
+            {
+             "id": "country",
+             "label": "Country"
+            }
+           ],
+           "steps": [
+            {
+             "id": "staging",
+             "label": "Staging (cleansed)",
+             "tone": "info",
+             "dataspace": "HigherEdStaging",
+             "dataset": "HigherEdStaging",
+             "table": "/root/StagedPerson",
+             "where": {
+              "field": "/stagingId",
+              "from": "self",
+              "path": "/sourceRecordId"
+             },
+             "hint": "Cleansed, standardised and given match keys",
+             "status": [
+              {
+               "label": "Stage",
+               "path": "/processing/stage"
+              },
+              {
+               "label": "Quality",
+               "path": "/quality/dqStatus",
+               "tones": {
+                "Pass": "ok",
+                "Warning": "warn",
+                "Fail": "bad"
+               }
+              }
+             ],
+             "info": [
+              {
+               "label": "DQ score",
+               "path": "/quality/dqScore"
+              },
+              {
+               "label": "Issues",
+               "path": "/quality/dqIssues"
+              },
+              {
+               "label": "Name key",
+               "path": "/matchKeys/nameKey"
+              },
+              {
+               "label": "Birth year",
+               "path": "/matchKeys/birthYear"
+              },
+              {
+               "label": "Email key",
+               "path": "/matchKeys/emailKey"
+              },
+              {
+               "label": "Promoted",
+               "path": "/processing/promotedAt"
+              }
+             ],
+             "fields": {
+              "first": "/firstName",
+              "last": "/lastName",
+              "dob": "/birthDate",
+              "email": "/email",
+              "postal": "/postalCode",
+              "state": "/stateProvince",
+              "country": "/country"
+             },
+             "missingLabel": {
+              "en-US": "No staging row: this record was loaded straight into mastering"
+             }
+            },
+            {
+             "id": "landing",
+             "label": "Landing (as received)",
+             "tone": "muted",
+             "dataspace": "HigherEdLanding",
+             "dataset": "HigherEdLanding",
+             "table": {
+              "from": "staging",
+              "path": "/landingTable"
+             },
+             "tables": {
+              "SisPersonEvent": "/root/SisPersonEvent",
+              "AdmissionsLead": "/root/AdmissionsLead",
+              "HrWorker": "/root/HrWorker",
+              "AdvancementConstituent": "/root/AdvancementConstituent"
+             },
+             "key": {
+              "from": "staging",
+              "path": "/landingRef"
+             },
+             "hint": "Exactly what the source system sent",
+             "status": [
+              {
+               "label": "Load",
+               "path": "/load/processingStatus"
+              }
+             ],
+             "info": [
+              {
+               "label": "Batch",
+               "path": "/load/batchId"
+              },
+              {
+               "label": "Connector",
+               "path": "/load/connector"
+              },
+              {
+               "label": "Loaded",
+               "path": "/load/loadedAt"
+              }
+             ],
+             "fields": {
+              "first": "/firstName",
+              "last": "/lastName",
+              "dob": "/birthDate",
+              "email": "/email",
+              "postal": "/postalCode",
+              "state": "/state",
+              "country": "/country"
+             },
+             "missingLabel": {
+              "en-US": "No landing row to show (no staging row points to one)"
+             }
+            },
+            {
+             "id": "mastering",
+             "label": "Mastering (source record)",
+             "tone": "accent",
+             "self": true,
+             "open": true,
+             "hint": "Matched against existing people",
+             "status": [
+              {
+               "label": "Stage",
+               "path": "/stage",
+               "tones": {
+                "Mastered": "ok",
+                "Published": "ok",
+                "Exception": "bad",
+                "Rejected": "bad",
+                "Matching": "info"
+               }
+              },
+              {
+               "label": "Outcome",
+               "path": "/outcome",
+               "tones": {
+                "Auto-matched": "ok",
+                "New identity": "ok",
+                "Steward-matched": "ok",
+                "Potential match": "warn",
+                "Validation failed": "bad",
+                "Rejected": "bad"
+               }
+              }
+             ],
+             "info": [
+              {
+               "label": "Match score",
+               "path": "/matchScore"
+              },
+              {
+               "label": "Rule",
+               "path": "/matchedRule"
+              },
+              {
+               "label": "Waiting on",
+               "path": "/waitingOn"
+              },
+              {
+               "label": "Next action",
+               "path": "/nextAction"
+              }
+             ],
+             "fields": {
+              "first": "/firstName",
+              "last": "/lastName",
+              "dob": "/dateOfBirth",
+              "email": "/email",
+              "postal": "/postalCode"
+             }
+            }
+           ],
+           "order": [
+            "landing",
+            "staging",
+            "mastering"
+           ],
+           "id": "p-trail",
+           "a": "/sourceRecords",
+           "max": 20,
+           "summary": [
+            {
+             "label": "Source",
+             "path": "/sourceSystem"
+            },
+            {
+             "label": "Stage",
+             "path": "/stage",
+             "tones": {
+              "Mastered": "ok",
+              "Published": "ok",
+              "Exception": "bad",
+              "Rejected": "bad"
+             }
+            },
+            {
+             "label": "Outcome",
+             "path": "/outcome"
+            },
+            {
+             "label": "Received",
+             "path": "/receivedAt"
+            }
+           ]
+          }
+         ]
+        ]
+       },
        {
         "columns": 2,
         "blocks": [
@@ -768,7 +1174,7 @@
   },
   {
    "id": 83,
-   "label": "Higher Ed People 360 · Reconciliation case",
+   "label": "Higher Ed People 360 \u00b7 Reconciliation case",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/ReconciliationCase",
    "active": true,
@@ -1105,7 +1511,7 @@
   },
   {
    "id": 84,
-   "label": "Higher Ed People 360 · Incoming source record",
+   "label": "Higher Ed People 360 \u00b7 Incoming source record",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/SourceRecord",
    "active": true,
@@ -1170,6 +1576,272 @@
             "Exception",
             "Rejected"
            ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "trail",
+           "title": {
+            "en-US": "Where this record has been"
+           },
+           "rows": [
+            {
+             "id": "first",
+             "label": "First name"
+            },
+            {
+             "id": "last",
+             "label": "Last name"
+            },
+            {
+             "id": "dob",
+             "label": "Date of birth"
+            },
+            {
+             "id": "email",
+             "label": "Email"
+            },
+            {
+             "id": "postal",
+             "label": "Postal code"
+            },
+            {
+             "id": "state",
+             "label": "State / province"
+            },
+            {
+             "id": "country",
+             "label": "Country"
+            }
+           ],
+           "steps": [
+            {
+             "id": "staging",
+             "label": "Staging (cleansed)",
+             "tone": "info",
+             "dataspace": "HigherEdStaging",
+             "dataset": "HigherEdStaging",
+             "table": "/root/StagedPerson",
+             "where": {
+              "field": "/stagingId",
+              "from": "self",
+              "path": "/sourceRecordId"
+             },
+             "hint": "Cleansed, standardised and given match keys",
+             "status": [
+              {
+               "label": "Stage",
+               "path": "/processing/stage"
+              },
+              {
+               "label": "Quality",
+               "path": "/quality/dqStatus",
+               "tones": {
+                "Pass": "ok",
+                "Warning": "warn",
+                "Fail": "bad"
+               }
+              }
+             ],
+             "info": [
+              {
+               "label": "DQ score",
+               "path": "/quality/dqScore"
+              },
+              {
+               "label": "Issues",
+               "path": "/quality/dqIssues"
+              },
+              {
+               "label": "Name key",
+               "path": "/matchKeys/nameKey"
+              },
+              {
+               "label": "Birth year",
+               "path": "/matchKeys/birthYear"
+              },
+              {
+               "label": "Email key",
+               "path": "/matchKeys/emailKey"
+              },
+              {
+               "label": "Promoted",
+               "path": "/processing/promotedAt"
+              }
+             ],
+             "fields": {
+              "first": "/firstName",
+              "last": "/lastName",
+              "dob": "/birthDate",
+              "email": "/email",
+              "postal": "/postalCode",
+              "state": "/stateProvince",
+              "country": "/country"
+             },
+             "missingLabel": {
+              "en-US": "No staging row: this record was loaded straight into mastering"
+             }
+            },
+            {
+             "id": "landing",
+             "label": "Landing (as received)",
+             "tone": "muted",
+             "dataspace": "HigherEdLanding",
+             "dataset": "HigherEdLanding",
+             "table": {
+              "from": "staging",
+              "path": "/landingTable"
+             },
+             "tables": {
+              "SisPersonEvent": "/root/SisPersonEvent",
+              "AdmissionsLead": "/root/AdmissionsLead",
+              "HrWorker": "/root/HrWorker",
+              "AdvancementConstituent": "/root/AdvancementConstituent"
+             },
+             "key": {
+              "from": "staging",
+              "path": "/landingRef"
+             },
+             "hint": "Exactly what the source system sent",
+             "status": [
+              {
+               "label": "Load",
+               "path": "/load/processingStatus"
+              }
+             ],
+             "info": [
+              {
+               "label": "Batch",
+               "path": "/load/batchId"
+              },
+              {
+               "label": "Connector",
+               "path": "/load/connector"
+              },
+              {
+               "label": "Loaded",
+               "path": "/load/loadedAt"
+              }
+             ],
+             "fields": {
+              "first": "/firstName",
+              "last": "/lastName",
+              "dob": "/birthDate",
+              "email": "/email",
+              "postal": "/postalCode",
+              "state": "/state",
+              "country": "/country"
+             },
+             "missingLabel": {
+              "en-US": "No landing row to show (no staging row points to one)"
+             }
+            },
+            {
+             "id": "mastering",
+             "label": "Mastering",
+             "tone": "accent",
+             "self": true,
+             "open": false,
+             "hint": "Matched against existing people",
+             "status": [
+              {
+               "label": "Stage",
+               "path": "/stage",
+               "tones": {
+                "Mastered": "ok",
+                "Published": "ok",
+                "Exception": "bad",
+                "Rejected": "bad",
+                "Matching": "info"
+               }
+              },
+              {
+               "label": "Outcome",
+               "path": "/outcome",
+               "tones": {
+                "Auto-matched": "ok",
+                "New identity": "ok",
+                "Steward-matched": "ok",
+                "Potential match": "warn",
+                "Validation failed": "bad",
+                "Rejected": "bad"
+               }
+              }
+             ],
+             "info": [
+              {
+               "label": "Match score",
+               "path": "/matchScore"
+              },
+              {
+               "label": "Rule",
+               "path": "/matchedRule"
+              },
+              {
+               "label": "Waiting on",
+               "path": "/waitingOn"
+              },
+              {
+               "label": "Next action",
+               "path": "/nextAction"
+              }
+             ],
+             "fields": {
+              "first": "/firstName",
+              "last": "/lastName",
+              "dob": "/dateOfBirth",
+              "email": "/email",
+              "postal": "/postalCode"
+             }
+            },
+            {
+             "id": "golden",
+             "label": "Golden person",
+             "tone": "ok",
+             "table": "/root/Person",
+             "key": {
+              "from": "self",
+              "path": "/person"
+             },
+             "hint": "The enterprise identity this record feeds",
+             "missingLabel": "No golden person yet",
+             "status": [
+              {
+               "label": "Since",
+               "path": "/stewardship/goldenSince"
+              }
+             ],
+             "info": [
+              {
+               "label": "Sources",
+               "path": "/stewardship/sourceRecordCount"
+              },
+              {
+               "label": "Origin",
+               "path": "/stewardship/originSource"
+              }
+             ],
+             "fields": {
+              "first": "/legalFirstName",
+              "last": "/legalLastName",
+              "dob": "/dateOfBirth",
+              "email": "/universityEmail",
+              "country": "/citizenshipCountry"
+             }
+            }
+           ],
+           "order": [
+            "landing",
+            "staging",
+            "mastering",
+            "golden"
+           ],
+           "id": "s-trail"
           }
          ]
         ]
@@ -1351,7 +2023,7 @@
   },
   {
    "id": 85,
-   "label": "Higher Ed People 360 · Affiliation",
+   "label": "Higher Ed People 360 \u00b7 Affiliation",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/Affiliation",
    "active": true,
@@ -1505,7 +2177,7 @@
   },
   {
    "id": 86,
-   "label": "Higher Ed People 360 · Lifecycle event",
+   "label": "Higher Ed People 360 \u00b7 Lifecycle event",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/LifecycleEvent",
    "active": true,
@@ -1652,7 +2324,7 @@
   },
   {
    "id": 87,
-   "label": "Higher Ed People 360 · Academic record",
+   "label": "Higher Ed People 360 \u00b7 Academic record",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/AcademicRecord",
    "active": true,
@@ -1806,7 +2478,7 @@
   },
   {
    "id": 88,
-   "label": "Higher Ed People 360 · Employment and appointment",
+   "label": "Higher Ed People 360 \u00b7 Employment and appointment",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/Employment",
    "active": true,
@@ -1978,7 +2650,7 @@
   },
   {
    "id": 89,
-   "label": "Higher Ed People 360 · Degree",
+   "label": "Higher Ed People 360 \u00b7 Degree",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/Degree",
    "active": true,
@@ -2078,7 +2750,7 @@
   },
   {
    "id": 90,
-   "label": "Higher Ed People 360 · Consent and privacy",
+   "label": "Higher Ed People 360 \u00b7 Consent and privacy",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/Consent",
    "active": true,
@@ -2180,7 +2852,7 @@
   },
   {
    "id": 91,
-   "label": "Higher Ed People 360 · Processing event",
+   "label": "Higher Ed People 360 \u00b7 Processing event",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/ProcessingEvent",
    "active": true,
@@ -2300,7 +2972,7 @@
   },
   {
    "id": 92,
-   "label": "Higher Ed People 360 · Publication",
+   "label": "Higher Ed People 360 \u00b7 Publication",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/Publication",
    "active": true,
@@ -2447,7 +3119,7 @@
   },
   {
    "id": 93,
-   "label": "Higher Ed People 360 · Campus",
+   "label": "Higher Ed People 360 \u00b7 Campus",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/Campus",
    "active": true,
@@ -2824,7 +3496,7 @@
   },
   {
    "id": 94,
-   "label": "Higher Ed People 360 · Organizational unit",
+   "label": "Higher Ed People 360 \u00b7 Organizational unit",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/OrgUnit",
    "active": true,
@@ -2940,7 +3612,7 @@
   },
   {
    "id": 95,
-   "label": "Higher Ed People 360 · Academic program",
+   "label": "Higher Ed People 360 \u00b7 Academic program",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/AcademicProgram",
    "active": true,
@@ -3048,7 +3720,7 @@
   },
   {
    "id": 96,
-   "label": "Higher Ed People 360 · Academic term",
+   "label": "Higher Ed People 360 \u00b7 Academic term",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/AcademicTerm",
    "active": true,
@@ -3124,7 +3796,7 @@
   },
   {
    "id": 97,
-   "label": "Higher Ed People 360 · Source system",
+   "label": "Higher Ed People 360 \u00b7 Source system",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/SourceSystem",
    "active": true,
@@ -3267,7 +3939,7 @@
   },
   {
    "id": 98,
-   "label": "Higher Ed People 360 · Downstream system",
+   "label": "Higher Ed People 360 \u00b7 Downstream system",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/DownstreamSystem",
    "active": true,
@@ -3394,7 +4066,7 @@
   },
   {
    "id": 99,
-   "label": "Higher Ed People 360 · Affiliation type",
+   "label": "Higher Ed People 360 \u00b7 Affiliation type",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/AffiliationType",
    "active": true,
@@ -3477,7 +4149,7 @@
   },
   {
    "id": 100,
-   "label": "Higher Ed People 360 · Reason code",
+   "label": "Higher Ed People 360 \u00b7 Reason code",
    "model": "urn:ebx:publication:UMassPeople360",
    "table": "/root/ReasonCode",
    "active": true,
@@ -3602,6 +4274,1471 @@
    },
    "version": null,
    "previousForm": null
+  },
+  {
+   "id": 101,
+   "label": "Higher Ed Selection Studio \u00b7 Application 360",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Application",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Application 360",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Application",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Evaluation"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "a-hero",
+           "title": "/applicant",
+           "sub": [
+            "/applicationId",
+            "/opportunity",
+            "/submittedOn"
+           ],
+           "chips": [
+            "/status",
+            "/band",
+            "/identityStatus"
+           ],
+           "status": "/status",
+           "meter": "/score"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "facts",
+           "id": "a-facts",
+           "items": [
+            "/score",
+            "/reviewsDone",
+            "/spread",
+            "/rankInPool",
+            "/materialsComplete"
+           ],
+           "count": "/reviews"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "validation",
+           "id": "a-val",
+           "title": {
+            "en-US": "To resolve"
+           },
+           "sev": {
+            "error": true,
+            "warning": true,
+            "info": false
+           },
+           "group": "severity",
+           "max": 5,
+           "links": true,
+           "hideEmpty": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "a-known",
+           "title": {
+            "en-US": "Who the university already knows"
+           },
+           "fields": [
+            {
+             "p": "/identityStatus"
+            },
+            {
+             "p": "/knownAs",
+             "w": "area",
+             "wide": true
+            },
+            {
+             "p": "/applicant"
+            }
+           ],
+           "note": {
+            "en-US": "Resolved against the governed person record across every campus: current and past roles, newest first."
+           }
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "a-score",
+           "title": {
+            "en-US": "Score and calibration"
+           },
+           "fields": [
+            {
+             "p": "/score"
+            },
+            {
+             "p": "/band"
+            },
+            {
+             "p": "/rankInPool"
+            },
+            {
+             "p": "/reviewsDone"
+            },
+            {
+             "p": "/spread"
+            },
+            {
+             "p": "/needsCalibration",
+             "w": "yesno"
+            }
+           ],
+           "note": {
+            "en-US": "Scores come only from faculty reviewers using the published rubric. A band needs two submitted reviews; a spread of 2 or more levels on any criterion asks the committee to calibrate."
+           }
+          },
+          {
+           "type": "checklist",
+           "id": "a-ready",
+           "title": {
+            "en-US": "Ready for committee"
+           },
+           "items": [
+            {
+             "label": {
+              "en-US": "Identity resolved"
+             },
+             "when": {
+              "filled": "/identityStatus"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Reviewer brief prepared"
+             },
+             "when": {
+              "filled": "/aiBrief"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Completeness checked"
+             },
+             "when": {
+              "filled": "/aiChecks"
+             }
+            },
+            {
+             "label": {
+              "en-US": "At least one review submitted"
+             },
+             "when": {
+              "filled": "/score"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Band assigned"
+             },
+             "when": {
+              "filled": "/rankInPool"
+             }
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "a-rec",
+           "title": {
+            "en-US": "Reviewer recommendations"
+           },
+           "a": "/reviews",
+           "by": "/recommendation",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 6,
+           "hideCreate": true
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "a-rst",
+           "title": {
+            "en-US": "Reviews by status"
+           },
+           "a": "/reviews",
+           "by": "/status",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bars",
+           "top": 6,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "a-reviews",
+           "a": "/reviews",
+           "style": "native",
+           "title": {
+            "en-US": "Reviews"
+           },
+           "note": {
+            "en-US": "Open a review to see each criterion score and its evidence."
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/reviews"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "Evidence"
+      },
+      "rows": [
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "a-study",
+           "title": {
+            "en-US": "Prior study"
+           },
+           "fields": [
+            {
+             "p": "/priorDegree"
+            },
+            {
+             "p": "/priorInstitution"
+            },
+            {
+             "p": "/gpa"
+            },
+            {
+             "p": "/gpaScale"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "a-research",
+           "title": {
+            "en-US": "Research and teaching"
+           },
+           "fields": [
+            {
+             "p": "/publications"
+            },
+            {
+             "p": "/fwciPercentile"
+            },
+            {
+             "p": "/grantsUsd"
+            },
+            {
+             "p": "/teachingYears"
+            },
+            {
+             "p": "/orcid"
+            },
+            {
+             "p": "/researchTags"
+            }
+           ],
+           "note": {
+            "en-US": "Field-normalised indicators only, in line with DORA and CoARA: no journal impact factors or h-index."
+           }
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "a-mat",
+           "title": {
+            "en-US": "Materials"
+           },
+           "fields": [
+            {
+             "p": "/cvReceived",
+             "w": "yesno"
+            },
+            {
+             "p": "/statementReceived",
+             "w": "yesno"
+            },
+            {
+             "p": "/transcriptReceived",
+             "w": "yesno"
+            },
+            {
+             "p": "/lettersRequired"
+            },
+            {
+             "p": "/lettersReceived"
+            },
+            {
+             "p": "/materialsComplete"
+            },
+            {
+             "p": "/interviewAt"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "AI preparation"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "a-ai",
+           "title": {
+            "en-US": "Prepared for reviewers"
+           },
+           "fields": [
+            {
+             "p": "/aiBrief",
+             "w": "area",
+             "wide": true
+            },
+            {
+             "p": "/aiChecks",
+             "w": "area",
+             "wide": true
+            },
+            {
+             "p": "/aiScoreExplanation",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "AI-prepared text supports reviewers: it summarises and checks, and never scores, ranks, selects or rejects anyone. Verify it against the file."
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "Decision"
+      },
+      "rows": [
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "a-dec",
+           "title": {
+            "en-US": "Committee decision"
+           },
+           "fields": [
+            {
+             "p": "/decision"
+            },
+            {
+             "p": "/decisionRationale",
+             "w": "area",
+             "wide": true
+            },
+            {
+             "p": "/decidedBy"
+            },
+            {
+             "p": "/decidedOn"
+            }
+           ],
+           "note": {
+            "en-US": "Recorded by the committee or search chair through the decision workflow. Every decision needs a rationale, a decider and a date."
+           }
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "a-letter",
+           "title": {
+            "en-US": "Letter"
+           },
+           "fields": [
+            {
+             "p": "/aiLetterDraft",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Draft only: staff edit and send it. It communicates the recorded decision and never makes one."
+           }
+          }
+         ]
+        ],
+        "ratio": "11"
+       }
+      ],
+      "count": []
+     },
+     {
+      "label": {
+       "en-US": "History"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "history",
+           "id": "a-hist",
+           "title": {
+            "en-US": "Change history"
+           },
+           "fields": [
+            "/status",
+            "/score",
+            "/band",
+            "/rankInPool",
+            "/needsCalibration",
+            "/decision",
+            "/decidedBy"
+           ],
+           "max": 15,
+           "author": true
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   }
+  },
+  {
+   "id": 102,
+   "label": "Higher Ed Selection Studio \u00b7 Review",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Review",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Review",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Review",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Review"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "r-hero",
+           "title": "/reviewer",
+           "sub": [
+            "/application",
+            "/stage",
+            "/submittedOn"
+           ],
+           "chips": [
+            "/status",
+            "/recommendation"
+           ],
+           "status": "/status",
+           "meter": "/composite"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "validation",
+           "id": "r-val",
+           "title": {
+            "en-US": "To resolve"
+           },
+           "sev": {
+            "error": true,
+            "warning": true,
+            "info": false
+           },
+           "group": "severity",
+           "max": 5,
+           "links": true,
+           "hideEmpty": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "r-main",
+           "title": {
+            "en-US": "Your evaluation"
+           },
+           "fields": [
+            {
+             "p": "/noConflict",
+             "w": "yesno"
+            },
+            {
+             "p": "/recommendation"
+            },
+            {
+             "p": "/comments",
+             "w": "area",
+             "wide": true
+            },
+            {
+             "p": "/composite"
+            }
+           ],
+           "note": {
+            "en-US": "Score each criterion against its anchors and cite the evidence. The composite recalculates when you save."
+           }
+          },
+          {
+           "type": "checklist",
+           "id": "r-ready",
+           "title": {
+            "en-US": "Before you submit"
+           },
+           "items": [
+            {
+             "label": {
+              "en-US": "No conflict of interest declared"
+             },
+             "when": {
+              "filled": "/noConflict"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Recommendation chosen"
+             },
+             "when": {
+              "filled": "/recommendation"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Comments written"
+             },
+             "when": {
+              "filled": "/comments"
+             }
+            },
+            {
+             "label": {
+              "en-US": "Form checked"
+             },
+             "when": {
+              "filled": "/aiReviewCheck"
+             }
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "r-ai",
+           "title": {
+            "en-US": "Form check (AI-prepared)"
+           },
+           "fields": [
+            {
+             "p": "/aiReviewCheck",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Flags gaps in your own form. It never proposes scores."
+           }
+          }
+         ]
+        ],
+        "ratio": "21"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "r-scores",
+           "a": "/scores",
+           "style": "native",
+           "title": {
+            "en-US": "Criterion scores (0-4, with evidence)"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/scores"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "History"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "history",
+           "id": "r-hist",
+           "title": {
+            "en-US": "Change history"
+           },
+           "fields": [
+            "/status",
+            "/recommendation",
+            "/composite",
+            "/noConflict"
+           ],
+           "max": 15,
+           "author": true
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   }
+  },
+  {
+   "id": 103,
+   "label": "Higher Ed Selection Studio \u00b7 Opportunity",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Opportunity",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Opportunity",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Opportunity",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Pool"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "o-hero",
+           "title": "/title",
+           "sub": [
+            "/opportunityCode",
+            "/campus",
+            "/cycle"
+           ],
+           "chips": [
+            "/track",
+            "/status"
+           ],
+           "status": "/status"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "facts",
+           "id": "o-facts",
+           "items": [
+            "/seats",
+            "/opensOn",
+            "/deadline",
+            "/rubric",
+            "/chair"
+           ],
+           "count": "/applications"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "o-band",
+           "title": {
+            "en-US": "Applications by band"
+           },
+           "a": "/applications",
+           "by": "/band",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bars",
+           "top": 6,
+           "hideCreate": true
+          }
+         ],
+         [
+          {
+           "type": "chart",
+           "id": "o-st",
+           "title": {
+            "en-US": "Applications by status"
+           },
+           "a": "/applications",
+           "by": "/status",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "o-id",
+           "title": {
+            "en-US": "Applicants by identity status"
+           },
+           "a": "/applications",
+           "by": "/identityStatus",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "bars",
+           "top": 6,
+           "hideCreate": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "o-apps",
+           "a": "/applications",
+           "style": "native",
+           "title": {
+            "en-US": "Applicant pool"
+           },
+           "note": {
+            "en-US": "Rank in pool orders banded applications by reviewer score; the committee decides."
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/applications"
+      ]
+     },
+     {
+      "label": {
+       "en-US": "Details"
+      },
+      "rows": [
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "o-det",
+           "title": {
+            "en-US": "Opportunity"
+           },
+           "fields": [
+            {
+             "p": "/opportunityCode"
+            },
+            {
+             "p": "/title"
+            },
+            {
+             "p": "/track"
+            },
+            {
+             "p": "/campus"
+            },
+            {
+             "p": "/orgUnit"
+            },
+            {
+             "p": "/program"
+            },
+            {
+             "p": "/cycle"
+            },
+            {
+             "p": "/seats"
+            },
+            {
+             "p": "/opensOn"
+            },
+            {
+             "p": "/deadline"
+            },
+            {
+             "p": "/rubric"
+            },
+            {
+             "p": "/chair"
+            },
+            {
+             "p": "/status"
+            },
+            {
+             "p": "/description",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "o-ai",
+           "title": {
+            "en-US": "AI disclosure shown to applicants"
+           },
+           "fields": [
+            {
+             "p": "/aiDisclosure",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "21"
+       }
+      ],
+      "count": []
+     }
+    ]
+   }
+  },
+  {
+   "id": 104,
+   "label": "Higher Ed Selection Studio \u00b7 Rubric",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Rubric",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Rubric",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Rubric",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "id": "t-matrix",
+      "label": {
+       "en-US": "Scoring matrix"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "m-hero",
+           "title": "/name",
+           "sub": [
+            "/track",
+            "/code"
+           ],
+           "chips": [
+            "/version"
+           ],
+           "status": "/locked"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "ratio": "21",
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "m-how",
+           "title": {
+            "en-US": "How to score"
+           },
+           "fields": [
+            {
+             "p": "/description",
+             "w": "area",
+             "wide": true,
+             "ro": true,
+             "label": {
+              "en-US": " "
+             }
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "m-ai",
+           "title": {
+            "en-US": "AI disclosure"
+           },
+           "fields": [
+            {
+             "p": "/aiDisclosure",
+             "w": "area",
+             "wide": true,
+             "ro": true,
+             "label": {
+              "en-US": " "
+             }
+            }
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "scale",
+           "id": "m-scale",
+           "title": {
+            "en-US": "Criteria and anchors"
+           },
+           "a": "/criteria",
+           "sort": "/sortOrder",
+           "category": "/category",
+           "name": "/name",
+           "weight": "/weight",
+           "must": "/mustHave",
+           "open": true,
+           "levels": [
+            {
+             "field": "/anchor4",
+             "value": "4",
+             "label": {
+              "en-US": "Exceptional"
+             },
+             "tone": "ok"
+            },
+            {
+             "field": "/anchor3",
+             "value": "3",
+             "label": {
+              "en-US": "Strong"
+             },
+             "tone": "info"
+            },
+            {
+             "field": "/anchor2",
+             "value": "2",
+             "label": {
+              "en-US": "Meets"
+             },
+             "tone": "warn"
+            },
+            {
+             "field": "/anchor1",
+             "value": "1",
+             "label": {
+              "en-US": "Limited"
+             },
+             "tone": "bad"
+            }
+           ],
+           "evidence": [
+            "/evidenceStudent",
+            "/evidenceScholar",
+            "/evidenceFaculty"
+           ],
+           "evidenceLabel": {
+            "en-US": "Evidence to read"
+           },
+           "note": {
+            "en-US": "Reviewers score each criterion 4 to 1 against its anchor, or leave it empty when the file gives no basis to judge it. The weighted total drives the composite score."
+           }
+          }
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "label": {
+       "en-US": "Rubric and criteria"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "b-hero",
+           "title": "/name",
+           "sub": [
+            "/code",
+            "/version"
+           ],
+           "chips": [
+            "/track"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "b-det",
+           "title": {
+            "en-US": "Rubric"
+           },
+           "fields": [
+            {
+             "p": "/code"
+            },
+            {
+             "p": "/name"
+            },
+            {
+             "p": "/track"
+            },
+            {
+             "p": "/version"
+            },
+            {
+             "p": "/locked",
+             "w": "yesno"
+            },
+            {
+             "p": "/description",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Lock a rubric before the first review of a cycle so every applicant is judged on the same criteria and weights."
+           }
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "b-ai",
+           "title": {
+            "en-US": "AI disclosure"
+           },
+           "fields": [
+            {
+             "p": "/aiDisclosure",
+             "w": "area",
+             "wide": true
+            }
+           ]
+          }
+         ]
+        ],
+        "ratio": "21"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "chart",
+           "id": "b-w",
+           "title": {
+            "en-US": "Criteria by category"
+           },
+           "a": "/criteria",
+           "by": "/category",
+           "measure": {
+            "fn": "count"
+           },
+           "shape": "donut",
+           "top": 8,
+           "hideCreate": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "grid",
+           "id": "b-crit",
+           "a": "/criteria",
+           "style": "native",
+           "title": {
+            "en-US": "Criteria, weights and anchors"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": [
+       "/criteria"
+      ],
+      "id": "t-edit"
+     }
+    ]
+   }
+  },
+  {
+   "id": 105,
+   "label": "Higher Ed People 360 \u00b7 Transcript or certification",
+   "model": "urn:ebx:publication:UMassPeople360",
+   "table": "/root/Credential",
+   "active": true,
+   "layout": {
+    "format": "ebx-form-layout/1",
+    "name": "Transcript or certification",
+    "model": "urn:ebx:publication:UMassPeople360",
+    "table": "/root/Credential",
+    "locales": [
+     "en-US"
+    ],
+    "tabs": [
+     {
+      "label": {
+       "en-US": "Document"
+      },
+      "rows": [
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "hero",
+           "id": "c-hero",
+           "title": "/credentialName",
+           "sub": [
+            "/credentialId",
+            "/person",
+            "/issuer"
+           ],
+           "chips": [
+            "/documentType",
+            "/verificationStatus"
+           ],
+           "status": "/verificationStatus"
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "facts",
+           "id": "c-facts",
+           "items": [
+            "/issuedOn",
+            "/expiresOn",
+            "/verifiedOn",
+            "/retentionUntil"
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "validation",
+           "id": "c-val",
+           "title": {
+            "en-US": "To resolve"
+           },
+           "sev": {
+            "error": true,
+            "warning": true,
+            "info": false
+           },
+           "group": "severity",
+           "max": 5,
+           "links": true,
+           "hideEmpty": true
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 2,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "c-doc",
+           "title": {
+            "en-US": "Document"
+           },
+           "fields": [
+            {
+             "p": "/documentType"
+            },
+            {
+             "p": "/credentialName"
+            },
+            {
+             "p": "/issuer"
+            },
+            {
+             "p": "/issuingCampus"
+            },
+            {
+             "p": "/issuingCountry"
+            },
+            {
+             "p": "/documentLanguage"
+            },
+            {
+             "p": "/credentialNumber"
+            },
+            {
+             "p": "/issuedOn"
+            },
+            {
+             "p": "/expiresOn"
+            }
+           ],
+           "note": {
+            "en-US": "Sample records: generated for the demo, not real people or documents."
+           }
+          }
+         ],
+         [
+          {
+           "type": "panel",
+           "id": "c-ver",
+           "title": {
+            "en-US": "Verification"
+           },
+           "fields": [
+            {
+             "p": "/verificationStatus"
+            },
+            {
+             "p": "/verificationMethod"
+            },
+            {
+             "p": "/verifiedBy"
+            },
+            {
+             "p": "/verifiedOn"
+            },
+            {
+             "p": "/confidential",
+             "w": "yesno"
+            },
+            {
+             "p": "/retentionUntil"
+            },
+            {
+             "p": "/notes",
+             "w": "area",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Verified documents keep their verification date. A document past its expiry date is marked Expired automatically."
+           }
+          }
+         ]
+        ],
+        "ratio": "11"
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "c-link",
+           "title": {
+            "en-US": "Linked to"
+           },
+           "fields": [
+            {
+             "p": "/person"
+            },
+            {
+             "p": "/academicRecord"
+            },
+            {
+             "p": "/application"
+            }
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "columns": 1,
+        "blocks": [
+         [
+          {
+           "type": "panel",
+           "id": "c-files",
+           "title": {
+            "en-US": "Files"
+           },
+           "fields": [
+            {
+             "p": "/files",
+             "wide": true
+            }
+           ],
+           "note": {
+            "en-US": "Upload one or more files (PDF, image). Several files can be attached to one document."
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      "count": []
+     }
+    ]
+   }
   }
  ]
 }

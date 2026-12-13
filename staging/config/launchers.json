@@ -651,6 +651,216 @@
    "Table": "/root/Person",
    "Type": "OtherOnRecord",
    "WorkflowPublication": "UMass360AffiliationChange"
+  },
+  {
+   "Id": 100,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Review",
+   "Type": "OtherOnRecord",
+   "WorkflowPublication": "HigherEdReviewApplication"
+  },
+  {
+   "Id": 101,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Application",
+   "Type": "OtherOnRecord",
+   "WorkflowPublication": "HigherEdDecideApplication"
+  },
+  {
+   "Id": 102,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Opportunity",
+   "Type": "Creation",
+   "WorkflowPublication": "GenericCreation"
+  },
+  {
+   "Id": 103,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Opportunity",
+   "Type": "Update",
+   "WorkflowPublication": "GenericUpdate"
+  },
+  {
+   "Id": 104,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Opportunity",
+   "Type": "Duplication",
+   "WorkflowPublication": "GenericDuplication"
+  },
+  {
+   "Id": 105,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Opportunity",
+   "Type": "Deletion",
+   "WorkflowPublication": "GenericDelete"
+  },
+  {
+   "Id": 106,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Application",
+   "Type": "Creation",
+   "WorkflowPublication": "GenericCreation"
+  },
+  {
+   "Id": 107,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Application",
+   "Type": "Update",
+   "WorkflowPublication": "GenericUpdate"
+  },
+  {
+   "Id": 108,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Application",
+   "Type": "Duplication",
+   "WorkflowPublication": "GenericDuplication"
+  },
+  {
+   "Id": 109,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Application",
+   "Type": "Deletion",
+   "WorkflowPublication": "GenericDelete"
+  },
+  {
+   "Id": 110,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Review",
+   "Type": "Creation",
+   "WorkflowPublication": "GenericCreation"
+  },
+  {
+   "Id": 111,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Review",
+   "Type": "Update",
+   "WorkflowPublication": "GenericUpdate"
+  },
+  {
+   "Id": 112,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Review",
+   "Type": "Duplication",
+   "WorkflowPublication": "GenericDuplication"
+  },
+  {
+   "Id": 113,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Review",
+   "Type": "Deletion",
+   "WorkflowPublication": "GenericDelete"
+  },
+  {
+   "Id": 114,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/ReviewScore",
+   "Type": "Creation",
+   "WorkflowPublication": "GenericCreation"
+  },
+  {
+   "Id": 115,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/ReviewScore",
+   "Type": "Update",
+   "WorkflowPublication": "GenericUpdate"
+  },
+  {
+   "Id": 116,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/ReviewScore",
+   "Type": "Duplication",
+   "WorkflowPublication": "GenericDuplication"
+  },
+  {
+   "Id": 117,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/ReviewScore",
+   "Type": "Deletion",
+   "WorkflowPublication": "GenericDelete"
+  },
+  {
+   "Id": 118,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Rubric",
+   "Type": "Creation",
+   "WorkflowPublication": "GenericCreation"
+  },
+  {
+   "Id": 119,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Rubric",
+   "Type": "Update",
+   "WorkflowPublication": "GenericUpdate"
+  },
+  {
+   "Id": 120,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Rubric",
+   "Type": "Duplication",
+   "WorkflowPublication": "GenericDuplication"
+  },
+  {
+   "Id": 121,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Rubric",
+   "Type": "Deletion",
+   "WorkflowPublication": "GenericDelete"
+  },
+  {
+   "Id": 122,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/RubricCriterion",
+   "Type": "Creation",
+   "WorkflowPublication": "GenericCreation"
+  },
+  {
+   "Id": 123,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/RubricCriterion",
+   "Type": "Update",
+   "WorkflowPublication": "GenericUpdate"
+  },
+  {
+   "Id": 124,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/RubricCriterion",
+   "Type": "Duplication",
+   "WorkflowPublication": "GenericDuplication"
+  },
+  {
+   "Id": 125,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/RubricCriterion",
+   "Type": "Deletion",
+   "WorkflowPublication": "GenericDelete"
+  },
+  {
+   "Id": 126,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Credential",
+   "Type": "Creation",
+   "WorkflowPublication": "GenericCreation"
+  },
+  {
+   "Id": 127,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Credential",
+   "Type": "Update",
+   "WorkflowPublication": "GenericUpdate"
+  },
+  {
+   "Id": 128,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Credential",
+   "Type": "Duplication",
+   "WorkflowPublication": "GenericDuplication"
+  },
+  {
+   "Id": 129,
+   "Schema": "urn:ebx:publication:UMassPeople360",
+   "Table": "/root/Credential",
+   "Type": "Deletion",
+   "WorkflowPublication": "GenericDelete"
   }
  ]
 }
