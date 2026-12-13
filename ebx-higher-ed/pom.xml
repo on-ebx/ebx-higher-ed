@@ -44,6 +44,16 @@
 				<version>3.4.0</version>
 				<configuration>
 					<failOnMissingWebXml>false</failOnMissingWebXml>
+					<webResources>
+						<resource>
+							<directory>../staging/archives</directory>
+							<targetPath>WEB-INF/staging</targetPath>
+						</resource>
+						<resource>
+							<directory>../staging/config/rest</directory>
+							<targetPath>WEB-INF/staging/config/rest</targetPath>
+						</resource>
+					</webResources>
 				</configuration>
 			</plugin>
 		</plugins>
