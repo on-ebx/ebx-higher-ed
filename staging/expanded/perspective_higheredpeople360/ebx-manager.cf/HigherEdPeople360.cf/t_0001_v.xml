@@ -24,7 +24,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17aa" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CDA0A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17aa" x:creator="Uadmin" x:lastTime="1a26d708aaa" x:lastUser="Uadmin" x:state="C" x:uuid="D4CDA0A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2459</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -46,7 +46,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/leadership.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/leadership.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -66,7 +66,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ab" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CDC7B0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ab" x:creator="Uadmin" x:lastTime="1a26d708ab2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CDC7B0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2460</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -88,7 +88,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/steward-desk.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/steward-desk.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -108,7 +108,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ac" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CDEEC0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ac" x:creator="Uadmin" x:lastTime="1a26d708aba" x:lastUser="Uadmin" x:state="C" x:uuid="D4CDEEC0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2461</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -130,7 +130,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/integration.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/integration.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -174,7 +174,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17af" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CE63F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17af" x:creator="Uadmin" x:lastTime="1a26d708ac1" x:lastUser="Uadmin" x:state="C" x:uuid="D4CE63F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2463</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -196,7 +196,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/person-360.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/person-360.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -224,7 +224,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17af" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CE63F1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17af" x:creator="Uadmin" x:lastTime="1a26d708ac7" x:lastUser="Uadmin" x:state="C" x:uuid="D4CE63F1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2464</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -246,7 +246,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/people.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/people.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -274,7 +274,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17b1" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CEB210-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17b1" x:creator="Uadmin" x:lastTime="1a26d708ace" x:lastUser="Uadmin" x:state="C" x:uuid="D4CEB210-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2465</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -296,7 +296,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/students.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/students.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -324,7 +324,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17b2" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CED920-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17b2" x:creator="Uadmin" x:lastTime="1a26d708ad3" x:lastUser="Uadmin" x:state="C" x:uuid="D4CED920-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2466</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -346,7 +346,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/faculty.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/faculty.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -374,7 +374,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17b4" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CF2740-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17b4" x:creator="Uadmin" x:lastTime="1a26d708ada" x:lastUser="Uadmin" x:state="C" x:uuid="D4CF2740-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2467</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -396,7 +396,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/staff-jobs.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/staff-jobs.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -424,7 +424,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17b5" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CF4E50-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17b5" x:creator="Uadmin" x:lastTime="1a26d708ae0" x:lastUser="Uadmin" x:state="C" x:uuid="D4CF4E50-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2468</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -446,7 +446,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/alumni.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/alumni.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -474,7 +474,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17b7" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CF9C70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17b7" x:creator="Uadmin" x:lastTime="1a26d708ae5" x:lastUser="Uadmin" x:state="C" x:uuid="D4CF9C70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2469</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -496,7 +496,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/multi-role.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/multi-role.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -524,7 +524,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17b8" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CFC380-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17b8" x:creator="Uadmin" x:lastTime="1a26d708aeb" x:lastUser="Uadmin" x:state="C" x:uuid="D4CFC380-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2470</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -546,7 +546,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/ferpa.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/ferpa.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -574,7 +574,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17b9" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4CFEA90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17b9" x:creator="Uadmin" x:lastTime="1a26d708af1" x:lastUser="Uadmin" x:state="C" x:uuid="D4CFEA90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2471</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -596,12 +596,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/academic-record.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/academic-record.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17bb" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D038B0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17bb" x:creator="Uadmin" x:lastTime="1a26d708af6" x:lastUser="Uadmin" x:state="C" x:uuid="D4D038B0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2472</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -623,7 +623,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/affiliation.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/affiliation.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -651,7 +651,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17bc" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D05FC0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17bc" x:creator="Uadmin" x:lastTime="1a26d708afc" x:lastUser="Uadmin" x:state="C" x:uuid="D4D05FC0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2473</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -673,7 +673,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/lifecycle.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/lifecycle.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -701,7 +701,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17bd" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D086D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17bd" x:creator="Uadmin" x:lastTime="1a26d708b02" x:lastUser="Uadmin" x:state="C" x:uuid="D4D086D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2474</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -723,7 +723,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/academic-record.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/academic-record.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -751,7 +751,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17bf" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D0D4F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17bf" x:creator="Uadmin" x:lastTime="1a26d708b07" x:lastUser="Uadmin" x:state="C" x:uuid="D4D0D4F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2475</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -773,7 +773,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/degree.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/degree.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -801,7 +801,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c0" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D0FC00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c0" x:creator="Uadmin" x:lastTime="1a26d708b0d" x:lastUser="Uadmin" x:state="C" x:uuid="D4D0FC00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2476</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -823,7 +823,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/consent.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/consent.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -875,7 +875,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c2" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D14A20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c2" x:creator="Uadmin" x:lastTime="1a26d708b12" x:lastUser="Uadmin" x:state="C" x:uuid="D4D14A20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2478</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -897,7 +897,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/track-record.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/track-record.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -925,7 +925,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c3" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D17130-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c3" x:creator="Uadmin" x:lastTime="1a26d708b17" x:lastUser="Uadmin" x:state="C" x:uuid="D4D17130-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2479</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -947,7 +947,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/cases.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/cases.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -975,7 +975,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c5" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D1BF50-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c5" x:creator="Uadmin" x:lastTime="1a26d708b1d" x:lastUser="Uadmin" x:state="C" x:uuid="D4D1BF50-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2480</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -997,7 +997,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/open-cases.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/open-cases.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1025,7 +1025,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c6" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D1E660-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c6" x:creator="Uadmin" x:lastTime="1a26d708b22" x:lastUser="Uadmin" x:state="C" x:uuid="D4D1E660-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2481</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -1047,12 +1047,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c7" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D20D70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c7" x:creator="Uadmin" x:lastTime="1a26d708b28" x:lastUser="Uadmin" x:state="C" x:uuid="D4D20D70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2482</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1074,7 +1074,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1102,7 +1102,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c7" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D20D71-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c7" x:creator="Uadmin" x:lastTime="1a26d708b2e" x:lastUser="Uadmin" x:state="C" x:uuid="D4D20D71-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2483</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1124,7 +1124,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1152,7 +1152,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17c9" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D25B90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17c9" x:creator="Uadmin" x:lastTime="1a26d708b33" x:lastUser="Uadmin" x:state="C" x:uuid="D4D25B90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2484</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1174,7 +1174,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1202,7 +1202,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ca" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D282A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ca" x:creator="Uadmin" x:lastTime="1a26d708b38" x:lastUser="Uadmin" x:state="C" x:uuid="D4D282A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2485</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1224,7 +1224,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1252,7 +1252,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17cb" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D2A9B0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17cb" x:creator="Uadmin" x:lastTime="1a26d708b3d" x:lastUser="Uadmin" x:state="C" x:uuid="D4D2A9B0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2486</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1274,7 +1274,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1302,7 +1302,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17cc" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D2D0C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17cc" x:creator="Uadmin" x:lastTime="1a26d708b43" x:lastUser="Uadmin" x:state="C" x:uuid="D4D2D0C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2487</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1324,7 +1324,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1352,7 +1352,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17cd" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D2F7D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17cd" x:creator="Uadmin" x:lastTime="1a26d708b48" x:lastUser="Uadmin" x:state="C" x:uuid="D4D2F7D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2488</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1374,7 +1374,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1402,7 +1402,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ce" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D31EE0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ce" x:creator="Uadmin" x:lastTime="1a26d708b4d" x:lastUser="Uadmin" x:state="C" x:uuid="D4D31EE0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2489</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1424,7 +1424,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/escalated.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/escalated.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1452,7 +1452,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17cf" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D345F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17cf" x:creator="Uadmin" x:lastTime="1a26d708b51" x:lastUser="Uadmin" x:state="C" x:uuid="D4D345F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2490</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1474,7 +1474,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/priority.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/priority.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1502,7 +1502,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d0" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D36D00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d0" x:creator="Uadmin" x:lastTime="1a26d708b56" x:lastUser="Uadmin" x:state="C" x:uuid="D4D36D00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2491</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1524,7 +1524,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/waiting.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/waiting.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1552,7 +1552,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d1" x:creator="Uadmin" x:lastTime="1a2613cee7c" x:lastUser="Uadmin" x:state="C" x:uuid="D4D39410-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d1" x:creator="Uadmin" x:lastTime="1a26d708b5c" x:lastUser="Uadmin" x:state="C" x:uuid="D4D39410-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2492</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1574,7 +1574,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/search-person.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/search-person.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1602,7 +1602,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d2" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D3BB20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d2" x:creator="Uadmin" x:lastTime="1a26d708b61" x:lastUser="Uadmin" x:state="C" x:uuid="D4D3BB20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2493</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -1624,12 +1624,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/outbox.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/outbox.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d3" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D3E230-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d3" x:creator="Uadmin" x:lastTime="1a26d708b66" x:lastUser="Uadmin" x:state="C" x:uuid="D4D3E230-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2494</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1651,7 +1651,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/events.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/events.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1679,7 +1679,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d4" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D40940-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d4" x:creator="Uadmin" x:lastTime="1a26d708b6a" x:lastUser="Uadmin" x:state="C" x:uuid="D4D40940-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2495</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1701,7 +1701,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/publications.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/publications.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1729,7 +1729,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d5" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D43050-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d5" x:creator="Uadmin" x:lastTime="1a26d708b6e" x:lastUser="Uadmin" x:state="C" x:uuid="D4D43050-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2496</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1751,7 +1751,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/publication-failures.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/publication-failures.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1803,7 +1803,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d7" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D47E70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d7" x:creator="Uadmin" x:lastTime="1a26d708b72" x:lastUser="Uadmin" x:state="C" x:uuid="D4D47E70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2498</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1825,7 +1825,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/opportunities.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/opportunities.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1853,7 +1853,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d8" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D4A580-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d8" x:creator="Uadmin" x:lastTime="1a26d708b77" x:lastUser="Uadmin" x:state="C" x:uuid="D4D4A580-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2499</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1875,7 +1875,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/applicant-pool.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/applicant-pool.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1903,7 +1903,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17d9" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D4CC90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17d9" x:creator="Uadmin" x:lastTime="1a26d708b7c" x:lastUser="Uadmin" x:state="C" x:uuid="D4D4CC90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2500</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -1925,7 +1925,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/calibration.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/calibration.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -1953,7 +1953,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17da" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D4F3A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17da" x:creator="Uadmin" x:lastTime="1a26d708b82" x:lastUser="Uadmin" x:state="C" x:uuid="D4D4F3A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2501</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -1975,12 +1975,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/track-students.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/track-students.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17db" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D51AB0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17db" x:creator="Uadmin" x:lastTime="1a26d708b86" x:lastUser="Uadmin" x:state="C" x:uuid="D4D51AB0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2502</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2002,7 +2002,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/track-students.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/track-students.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2030,7 +2030,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17dc" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D541C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17dc" x:creator="Uadmin" x:lastTime="1a26d708b8b" x:lastUser="Uadmin" x:state="C" x:uuid="D4D541C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2503</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2052,7 +2052,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/track-research.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/track-research.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2080,7 +2080,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17dd" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D568D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17dd" x:creator="Uadmin" x:lastTime="1a26d708b91" x:lastUser="Uadmin" x:state="C" x:uuid="D4D568D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2504</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2102,7 +2102,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/track-faculty.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/track-faculty.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2130,7 +2130,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17de" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D58FE0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17de" x:creator="Uadmin" x:lastTime="1a26d708b99" x:lastUser="Uadmin" x:state="C" x:uuid="D4D58FE0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2505</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2152,7 +2152,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/rubrics.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/rubrics.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2180,7 +2180,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17de" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D58FE1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17de" x:creator="Uadmin" x:lastTime="1a26d708b9d" x:lastUser="Uadmin" x:state="C" x:uuid="D4D58FE1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2506</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2202,7 +2202,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/credentials.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/credentials.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2230,7 +2230,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17df" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D5B6F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17df" x:creator="Uadmin" x:lastTime="1a26d708ba2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D5B6F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2507</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -2252,12 +2252,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/data.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/data.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e0" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D5DE00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e0" x:creator="Uadmin" x:lastTime="1a26d708ba6" x:lastUser="Uadmin" x:state="C" x:uuid="D4D5DE00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2508</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2279,7 +2279,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/applications.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/applications.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2307,7 +2307,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e1" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D60510-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e1" x:creator="Uadmin" x:lastTime="1a26d708bab" x:lastUser="Uadmin" x:state="C" x:uuid="D4D60510-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2509</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2329,7 +2329,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/reviews.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/reviews.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2357,7 +2357,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e2" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D62C20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e2" x:creator="Uadmin" x:lastTime="1a26d708baf" x:lastUser="Uadmin" x:state="C" x:uuid="D4D62C20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2510</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2379,7 +2379,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/review-scores.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/review-scores.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2407,7 +2407,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e2" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D62C21-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e2" x:creator="Uadmin" x:lastTime="1a26d708bb4" x:lastUser="Uadmin" x:state="C" x:uuid="D4D62C21-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2511</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2429,7 +2429,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/table.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/table.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2457,7 +2457,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e3" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D65330-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e3" x:creator="Uadmin" x:lastTime="1a26d708bb8" x:lastUser="Uadmin" x:state="C" x:uuid="D4D65330-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2512</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2479,7 +2479,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/criteria.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/criteria.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2531,7 +2531,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e5" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6A150-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e5" x:creator="Uadmin" x:lastTime="1a26d708bbd" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6A150-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2514</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -2553,12 +2553,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/master.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/master.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e6" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6C860-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e6" x:creator="Uadmin" x:lastTime="1a26d708bc2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6C860-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2515</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2580,7 +2580,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/golden-person.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/golden-person.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2608,7 +2608,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e6" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6C861-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e6" x:creator="Uadmin" x:lastTime="1a26d708bc6" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6C861-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2516</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2630,7 +2630,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/people.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/people.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2658,7 +2658,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e7" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6EF70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e7" x:creator="Uadmin" x:lastTime="1a26d708bca" x:lastUser="Uadmin" x:state="C" x:uuid="D4D6EF70-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2517</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2680,7 +2680,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/identifiers.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/identifiers.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2708,7 +2708,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e8" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D71680-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e8" x:creator="Uadmin" x:lastTime="1a26d708bcf" x:lastUser="Uadmin" x:state="C" x:uuid="D4D71680-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2518</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2730,7 +2730,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/addresses.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/addresses.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2758,7 +2758,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e9" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D73D90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e9" x:creator="Uadmin" x:lastTime="1a26d708bd3" x:lastUser="Uadmin" x:state="C" x:uuid="D4D73D90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2519</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2780,7 +2780,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/contact-points.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/contact-points.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2808,7 +2808,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17e9" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D73D91-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17e9" x:creator="Uadmin" x:lastTime="1a26d708bd6" x:lastUser="Uadmin" x:state="C" x:uuid="D4D73D91-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2520</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -2830,12 +2830,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/staging.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/staging.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ea" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D764A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ea" x:creator="Uadmin" x:lastTime="1a26d708bda" x:lastUser="Uadmin" x:state="C" x:uuid="D4D764A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2521</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2857,7 +2857,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/staged-person.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/staged-person.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2885,7 +2885,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17eb" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D78BB0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17eb" x:creator="Uadmin" x:lastTime="1a26d708bde" x:lastUser="Uadmin" x:state="C" x:uuid="D4D78BB0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2522</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2907,7 +2907,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/cleansing-rule.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/cleansing-rule.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2935,7 +2935,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ec" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D7B2C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ec" x:creator="Uadmin" x:lastTime="1a26d708be2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D7B2C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2523</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -2957,7 +2957,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/value-mapping.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/value-mapping.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -2985,7 +2985,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ed" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D7D9D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ed" x:creator="Uadmin" x:lastTime="1a26d708be5" x:lastUser="Uadmin" x:state="C" x:uuid="D4D7D9D0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2524</id>
     <name xsi:nil="true"/>
     <type>group</type>
@@ -3007,12 +3007,12 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/landing.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/landing.svg</reference>
     </icon>
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ee" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D800E0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ee" x:creator="Uadmin" x:lastTime="1a26d708be9" x:lastUser="Uadmin" x:state="C" x:uuid="D4D800E0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2525</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3034,7 +3034,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/sis-event.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/sis-event.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3062,7 +3062,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ee" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D800E1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ee" x:creator="Uadmin" x:lastTime="1a26d708bee" x:lastUser="Uadmin" x:state="C" x:uuid="D4D800E1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2526</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3084,7 +3084,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/admissions-lead.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/admissions-lead.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3112,7 +3112,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17ef" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D827F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17ef" x:creator="Uadmin" x:lastTime="1a26d708bf2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D827F0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2527</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3134,7 +3134,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/hr-worker.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/hr-worker.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3162,7 +3162,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f0" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D84F00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f0" x:creator="Uadmin" x:lastTime="1a26d708bf6" x:lastUser="Uadmin" x:state="C" x:uuid="D4D84F00-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2528</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3184,7 +3184,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/advancement.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/advancement.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3212,7 +3212,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f1" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D87610-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f1" x:creator="Uadmin" x:lastTime="1a26d708bf9" x:lastUser="Uadmin" x:state="C" x:uuid="D4D87610-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2529</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3234,7 +3234,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/load-batch.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/load-batch.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3262,7 +3262,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f2" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D89D20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f2" x:creator="Uadmin" x:lastTime="1a26d708bfd" x:lastUser="Uadmin" x:state="C" x:uuid="D4D89D20-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2530</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3284,7 +3284,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/outbox.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/outbox.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3336,7 +3336,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f4" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D8EB40-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f4" x:creator="Uadmin" x:lastTime="1a26d708c01" x:lastUser="Uadmin" x:state="C" x:uuid="D4D8EB40-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2532</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3358,7 +3358,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/campus.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/campus.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3386,7 +3386,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f5" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D91250-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f5" x:creator="Uadmin" x:lastTime="1a26d708c06" x:lastUser="Uadmin" x:state="C" x:uuid="D4D91250-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2533</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3408,7 +3408,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/org-tree.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/org-tree.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3440,7 +3440,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f5" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D91251-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f5" x:creator="Uadmin" x:lastTime="1a26d708c0a" x:lastUser="Uadmin" x:state="C" x:uuid="D4D91251-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2534</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3462,7 +3462,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/programs-by-level.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/programs-by-level.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3494,7 +3494,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f6" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D93960-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f6" x:creator="Uadmin" x:lastTime="1a26d708c0e" x:lastUser="Uadmin" x:state="C" x:uuid="D4D93960-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2535</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3516,7 +3516,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/programs.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/programs.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3544,7 +3544,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f7" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D96070-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f7" x:creator="Uadmin" x:lastTime="1a26d708c12" x:lastUser="Uadmin" x:state="C" x:uuid="D4D96070-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2536</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3566,7 +3566,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/terms.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/terms.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3594,7 +3594,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f8" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D98780-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f8" x:creator="Uadmin" x:lastTime="1a26d708c16" x:lastUser="Uadmin" x:state="C" x:uuid="D4D98780-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2537</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3616,7 +3616,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/source-systems.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/source-systems.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3644,7 +3644,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f9" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D9AE90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f9" x:creator="Uadmin" x:lastTime="1a26d708c1a" x:lastUser="Uadmin" x:state="C" x:uuid="D4D9AE90-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2538</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3666,7 +3666,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/downstream.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/downstream.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3694,7 +3694,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17f9" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D9AE91-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17f9" x:creator="Uadmin" x:lastTime="1a26d708c1e" x:lastUser="Uadmin" x:state="C" x:uuid="D4D9AE91-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2539</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3716,7 +3716,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/affiliation-types.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/affiliation-types.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3744,7 +3744,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17fa" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4D9D5A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17fa" x:creator="Uadmin" x:lastTime="1a26d708c22" x:lastUser="Uadmin" x:state="C" x:uuid="D4D9D5A0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2540</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3766,7 +3766,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/reason-codes.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/reason-codes.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3818,7 +3818,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17fc" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA23C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17fc" x:creator="Uadmin" x:lastTime="1a26d708c26" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA23C0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2542</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3840,7 +3840,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/start-request.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/start-request.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3864,7 +3864,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17fc" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA23C1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17fc" x:creator="Uadmin" x:lastTime="1a26d708c29" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA23C1-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2543</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3886,7 +3886,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/work-items.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/work-items.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3910,7 +3910,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17fd" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA4AD0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17fd" x:creator="Uadmin" x:lastTime="1a26d708c2d" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA4AD0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2544</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3932,7 +3932,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/in-progress.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/in-progress.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -3956,7 +3956,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2610b17fe" x:creator="Uadmin" x:lastTime="1a2610b17a2" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA71E0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2610b17fe" x:creator="Uadmin" x:lastTime="1a26d708c31" x:lastUser="Uadmin" x:state="C" x:uuid="D4DA71E0-F4C0-11F1-BAEC-00D8990089E3" x:version="2.0">
     <id>2545</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -3978,7 +3978,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/completed.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/completed.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -4026,7 +4026,7 @@
     <action xsi:nil="true"/>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2671f0a9c" x:creator="Uadmin" x:lastTime="1a2679d173c" x:lastUser="Uadmin" x:state="C" x:uuid="400FADC0-F5AE-11F1-A80D-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2671f0a9c" x:creator="Uadmin" x:lastTime="1a26d708c35" x:lastUser="Uadmin" x:state="C" x:uuid="400FADC0-F5AE-11F1-A80D-00D8990089E3" x:version="2.0">
     <id>2727</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -4037,7 +4037,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/golden-person.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/golden-person.svg</reference>
     </icon>
     <action>
       <type>S</type>
@@ -4085,7 +4085,7 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
-  <menuItem x:card="16" x:creationTime="1a2671f0a9d" x:creator="Uadmin" x:lastTime="1a2679d1880" x:lastUser="Uadmin" x:state="C" x:uuid="400FD4D0-F5AE-11F1-A80D-00D8990089E3" x:version="2.0">
+  <menuItem x:card="16" x:creationTime="1a2671f0a9d" x:creator="Uadmin" x:lastTime="1a26d708c39" x:lastUser="Uadmin" x:state="C" x:uuid="400FD4D0-F5AE-11F1-A80D-00D8990089E3" x:version="2.0">
     <id>2728</id>
     <name xsi:nil="true"/>
     <type>action</type>
@@ -4096,7 +4096,7 @@
     <hasTopSeparator>false</hasTopSeparator>
     <icon>
       <type>url</type>
-      <reference>/ebx-connectors/www/common/people360/icons/credentials.svg</reference>
+      <reference>/ebx-higher-ed/www/people360/icons/credentials.svg</reference>
     </icon>
     <action>
       <type>S</type>

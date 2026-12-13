@@ -10,7 +10,7 @@ First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see
   Settings from the environment, JVM properties or `conf/ebx-higher-ed.properties` (no restart needed). Idempotent; `HIGHERED_INSTALL_FORCE` and `HIGHERED_FORCE_MATCHING` re-apply data and matching on purpose.
 - **Two university systems, three perspectives**: `HigherEdPeople360`, `HigherEdPeople360CSU`, `HigherEdPeople360All`,
   on the same data, each with its Person 360 timeline explorer and its scoped lists.
-- **Archive refreshed** (101 components): the Credential table (transcripts and certifications) with its DAM component
+- **Archive refreshed** (99 components; the obsolete "load sample tenant" workflow is gone, the sample data ships in the archive): the Credential table (transcripts and certifications) with its DAM component
   `HigherEdCredentialFiles` and sample documents, the Selection Studio tables (Rubric, RubricCriterion, Opportunity,
   Application, Review, ReviewScore), the two perspectives above, the Selection Studio workflows and profiles.
 - **Nine home pages** `HE-<UMASS|CSU|ALL>-<LEAD|STEW|INTG>` (leadership, steward desk, integration health), packaged and

@@ -372,11 +372,6 @@
   },
   {
    "typeName": "WorkflowModel",
-   "id": "UMass360LoadSampleData",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowModel",
    "id": "UMass360NewPerson",
    "context": {}
   },
@@ -388,11 +383,6 @@
   {
    "typeName": "WorkflowPublication",
    "id": "UMass360AffiliationChange",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowPublication",
-   "id": "UMass360LoadSampleData",
    "context": {}
   },
   {
