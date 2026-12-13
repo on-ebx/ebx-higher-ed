@@ -225,9 +225,27 @@ public class HigherEdAutoInstaller implements ServletContextListener
 				this.failures.add("WEB-INF/staging/ebx.higher.ed.zip is missing from the module");
 				return false;
 			}
-			final Answer a = this.call("POST", STAGING + "/archives", "application/zip", zip, "application/json");
-			this.report("staging archive import", a);
-			return a.ok();
+			// a dry run first: it lists what the archive needs and this server lacks (Reference Data Hub, add-ons...)
+			final String query = "?asyncImport=false&importDefinition=true" + (flag("HIGHERED_INSTALL_FORCE") ? "&forceUpdateOnSameHash=true" : "");
+			final Answer dry = this.call("POST", STAGING + "/archives" + query + "&dryRun=true", "application/octet-stream", zip, "application/json");
+			final List<String> missing = HigherEdAutoInstaller.blockingMessages(dry.body);
+			if (!dry.ok() || HigherEdAutoInstaller.reportFailed(dry.body))
+			{
+				this.failures.add("staging archive check: HTTP " + dry.status + (missing.isEmpty() ? " " + dry.shortBody() : ", missing on this server: " + String.join("; ", missing)));
+				if (missing.stream().anyMatch(m -> m.contains("Reference Data Hub")))
+				{
+					LOG.warning("ebx-higher-ed: install Reference Data Hub (ebx-reference-data 1.5 or later) first, then restart: Higher Ed's country, state and language fields refer to its dataset.");
+				}
+				return false;
+			}
+			final Answer a = this.call("POST", STAGING + "/archives" + query, "application/octet-stream", zip, "application/json");
+			if (!a.ok() || HigherEdAutoInstaller.reportFailed(a.body))
+			{
+				this.failures.add("staging archive import: HTTP " + a.status + " " + String.join("; ", HigherEdAutoInstaller.blockingMessages(a.body)));
+				return false;
+			}
+			LOG.info("ebx-higher-ed: staging archive imported (" + HigherEdAutoInstaller.reportStatus(a.body) + ").");
+			return true;
 		}
 
 		private void matching() throws IOException
@@ -466,6 +484,38 @@ public class HigherEdAutoInstaller implements ServletContextListener
 			}
 		}
 		return out;
+	}
+
+	/** The report's overall status ("status":"…"), or "" when absent. */
+	static String reportStatus(final String pReport)
+	{
+		final java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"status\"\\s*:\\s*\"([A-Z_]+)\"").matcher(pReport);
+		String last = "";
+		while (m.find())
+		{
+			last = m.group(1);
+		}
+		return last;
+	}
+
+	static boolean reportFailed(final String pReport)
+	{
+		final String status = HigherEdAutoInstaller.reportStatus(pReport);
+		return "FAILED".equals(status) || "ABORTED".equals(status);
+	}
+
+	/** What a staging report says is missing (error messages only, one line per missing element). */
+	static List<String> blockingMessages(final String pReport)
+	{
+		final java.util.Set<String> out = new java.util.LinkedHashSet<String>();
+		final java.util.regex.Matcher m = java.util.regex.Pattern.compile("\\{\"content\":\"((?:[^\"\\\\]|\\\\.)*)\",\"level\":\"error\"\\}").matcher(pReport);
+		while (m.find())
+		{
+			final String text = m.group(1);
+			final java.util.regex.Matcher what = java.util.regex.Pattern.compile("because '([^']+)' is missing").matcher(text);
+			out.add(what.find() ? what.group(1) : (text.length() > 160 ? text.substring(0, 160) + "…" : text));
+		}
+		return new ArrayList<String>(out);
 	}
 
 	/** Every resource path under a folder of the web application, recursively. */

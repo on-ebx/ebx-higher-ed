@@ -10,6 +10,7 @@ real campus names.
 
 ## Install (release zip)
 
+0. Install the ON EBX Reference Data Hub (1.5 or later) first: Higher Ed's countries, states and languages come from it.
 1. Download `ebx-higher-ed-<version>.zip` from the GitHub release; check it with
    `shasum -a 256 -c ebx-higher-ed-<version>.zip.sha256`; unzip.
 2. `tools/install.sh <tomcat>/webapps` (or copy `ebx-higher-ed.war` beside `ebx.war`).

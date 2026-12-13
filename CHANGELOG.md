@@ -21,7 +21,8 @@ First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see
   type, confidence, evidence).
 - Release tooling: `tools/package.sh` (no Maven), `tools/install.sh`, `tools/smoke.sh`, `tools/test.sh`; docs INSTALL and
   OPERATIONS; AGENTS.md and CLAUDE.md.
-- Requires the ON EBX Layout Designer with the timeline view, match panel, scale and trail blocks (Layout Designer PR #6).
+- The installer runs a dry run of the staging import first and stops with the list of what the server lacks; the import itself is synchronous and its report decides success.
+- Requires the ON EBX Reference Data Hub (1.5 or later) and the ON EBX Layout Designer with the timeline view, match panel, scale and trail blocks (Layout Designer PR #6).
 
 ## Unreleased (2026-12-06)
 

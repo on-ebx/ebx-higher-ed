@@ -10,6 +10,7 @@ launchers and the DAM files.
 | Needed | Why |
 |---|---|
 | EBX 6.3 on Tomcat 10+ (Jakarta), Java 11+ | the module's API level |
+| **ON EBX Reference Data Hub** (`ebx-reference-data` 1.5 or later), installed first | Higher Ed's country, state and language fields refer to its dataset `ReferenceData/ReferenceDataHub`; the staging import refuses the archive without it |
 | Match and Merge add-on (`ebx-addon-mame`) with its MCP endpoint (EBX AI Assistant enabled) | identity resolution; the installer applies the rules through the MCP tool `apply_matching_config` |
 | Digital Asset Manager add-on (`ebx-addon-dama`) | photos, transcripts and certificates |
 | ON EBX Layout Designer **with the explorer timeline, match panel, scale and trail blocks** (PR #6 of the Layout Designer, release 1.38.0 or later) | Person 360 timeline, search before create, rubric scoring, record trail, home pages. On 1.37.x those blocks show a "not set up" note and the timeline view falls back to cards |
@@ -44,7 +45,7 @@ launchers and the DAM files.
 | Step | Runs | When already there |
 |---|---|---|
 | Roles `HigherEdReviewer`, `HigherEdChair`, `HigherEdSelectionStaff` | upsert in the directory | updated |
-| Staging archive `ebx.higher.ed` | import through the staging REST service | skipped while dataspace `HigherEdMastering` exists (`HIGHERED_INSTALL_FORCE=true` imports again) |
+| Staging archive `ebx.higher.ed` | a dry run first (it lists anything this server lacks, then stops), then the synchronous import; the import report decides success | skipped while dataspace `HigherEdMastering` exists (`HIGHERED_INSTALL_FORCE=true` imports again) |
 | Match and Merge: PersonAddress, PersonContactPoint, PersonIdentifier, then Person (merge policy and duplicate search) | MCP `apply_matching_config` | kept (`HIGHERED_FORCE_MATCHING=true` replaces it and loses the recorded exclusions) |
 | Layout Designer forms (24), explorers (44), home pages (9), toolbox launchers (123) | upsert by key | updated to the packaged version |
 | Menu icons of the three perspectives | pointed at `/ebx-higher-ed/www/people360/icons` | nothing to do |

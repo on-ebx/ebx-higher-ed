@@ -23,6 +23,12 @@ public final class InstallerCheck
 		check(HigherEdAutoInstaller.Answer.success("{\"result\":{\"content\":[{\"text\":\"{\\\"success\\\":true}\"}]}}"), "MCP success inside an escaped text");
 		check(!HigherEdAutoInstaller.Answer.success("{\"result\":{\"content\":[{\"text\":\"{\\\"success\\\":false}\"}]}}"), "MCP failure");
 		check(new HigherEdAutoInstaller.Answer(204, null).ok() && !new HigherEdAutoInstaller.Answer(409, "x").ok(), "HTTP status");
+		final String report = "{\"domain\":\"ebx.higher.ed\",\"messages\":[{\"content\":\"Can't create or update 'DatamodelPublication:HigherEdStaging' because 'Dataset:Reference Data Hub' is missing (as [used dataset]) in the repository.\",\"level\":\"error\"},"
+			+ "{\"content\":\"For 'DigitalAssetComponent:X', because 'Profile:null' is missing. This will not prevent completion.\",\"level\":\"warning\"},"
+			+ "{\"content\":\"Again because 'Dataset:Reference Data Hub' is missing\",\"level\":\"error\"}],\"reportItems\":[{\"status\":\"SKIPPED\"}],\"status\":\"FAILED\"}";
+		check(HigherEdAutoInstaller.reportFailed(report), "a FAILED report is a failure (the last status is the report's)");
+		check(HigherEdAutoInstaller.blockingMessages(report).equals(java.util.Arrays.asList("Dataset:Reference Data Hub")), "missing elements: errors only, each once");
+		check(!HigherEdAutoInstaller.reportFailed("{\"messages\":[],\"status\":\"SUCCESS\"}"), "a successful report");
 		if (failed > 0)
 		{
 			System.out.println(failed + " installer check(s) failed");
