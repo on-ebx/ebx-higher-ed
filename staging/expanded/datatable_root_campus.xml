@@ -36,6 +36,12 @@
     </campusImage>
             
     <founded>1863</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Campus>
       
@@ -74,6 +80,12 @@
     </campusImage>
             
     <founded>1964</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Campus>
       
@@ -112,6 +124,202 @@
     </campusImage>
             
     <founded>1962</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Campus>
+      
+  <Campus>
+            
+    <code>CSU-FC</code>
+            
+    <name>Colorado State University (Fort Collins)</name>
+            
+    <shortName>CSU Fort Collins</shortName>
+            
+    <city>Fort Collins</city>
+            
+    <campusType>Research university</campusType>
+            
+    <studentSystem>n/a (sample)</studentSystem>
+            
+    <latitude>40.574805</latitude>
+            
+    <longitude>-105.080732</longitude>
+            
+    <websiteUrl>https://www.colostate.edu/</websiteUrl>
+            
+    <colorHex>#1E4D2B</colorHex>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <country>US</country>
+            
+    <campusImage>
+                  
+      <attachment>0906C328-E479-4443-9FA4-E3CFD6AFDDD9</attachment>
+              
+    </campusImage>
+            
+    <founded>1870</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Campus>
+      
+  <Campus>
+            
+    <code>CSU-GLB</code>
+            
+    <name>Colorado State University Global</name>
+            
+    <shortName>CSU Global</shortName>
+            
+    <city>Denver</city>
+            
+    <campusType>Online university</campusType>
+            
+    <studentSystem>n/a (sample)</studentSystem>
+            
+    <latitude>39.745405</latitude>
+            
+    <longitude>-104.989255</longitude>
+            
+    <websiteUrl>https://csuglobal.edu/</websiteUrl>
+            
+    <colorHex>#004B87</colorHex>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <country>US</country>
+            
+    <founded>2007</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Campus>
+      
+  <Campus>
+            
+    <code>CSU-PUE</code>
+            
+    <name>Colorado State University Pueblo</name>
+            
+    <shortName>CSU Pueblo</shortName>
+            
+    <city>Pueblo</city>
+            
+    <campusType>Regional university</campusType>
+            
+    <studentSystem>n/a (sample)</studentSystem>
+            
+    <latitude>38.30859</latitude>
+            
+    <longitude>-104.579033</longitude>
+            
+    <websiteUrl>https://www.csupueblo.edu/</websiteUrl>
+            
+    <colorHex>#C8102E</colorHex>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <country>US</country>
+            
+    <campusImage>
+                  
+      <attachment>38EF3297-0BED-4C33-9429-14C345015EA8</attachment>
+              
+    </campusImage>
+            
+    <founded>1933</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Campus>
+      
+  <Campus>
+            
+    <code>CSU-SPUR</code>
+            
+    <name>CSU Spur</name>
+            
+    <shortName>Spur</shortName>
+            
+    <city>Denver</city>
+            
+    <campusType>Non-degree campus</campusType>
+            
+    <studentSystem>n/a</studentSystem>
+            
+    <latitude>39.7807</latitude>
+            
+    <longitude>-104.9724</longitude>
+            
+    <websiteUrl>https://csuspur.org/</websiteUrl>
+            
+    <colorHex>#D9782D</colorHex>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <country>US</country>
+            
+    <founded>2022</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Campus>
+      
+  <Campus>
+            
+    <code>CSUS-SO</code>
+            
+    <name>CSU System Office</name>
+            
+    <shortName>CSUS Office</shortName>
+            
+    <city>Denver</city>
+            
+    <campusType>System office</campusType>
+            
+    <studentSystem>n/a</studentSystem>
+            
+    <latitude>39.7457</latitude>
+            
+    <longitude>-104.9897</longitude>
+            
+    <websiteUrl>https://csusystem.edu/</websiteUrl>
+            
+    <colorHex>#4a4a4a</colorHex>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <country>US</country>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
         
   </Campus>
       
@@ -150,6 +358,12 @@
     </campusImage>
             
     <founded>1895</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Campus>
       
@@ -188,6 +402,12 @@
     </campusImage>
             
     <founded>2010</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Campus>
       
@@ -226,6 +446,12 @@
     </campusImage>
             
     <founded>1894</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Campus>
       
@@ -264,6 +490,12 @@
     </campusImage>
             
     <founded>1964</founded>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Campus>
   

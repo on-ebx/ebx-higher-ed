@@ -880,5 +880,251 @@
     </advanced_configuration>
         
   </assistanceFunctions>
+      
+  <assistanceFunctions>
+            
+    <id>16</id>
+            
+    <tablePath>/root/Credential</tablePath>
+            
+    <localizedLabelAndDescription>
+                  
+      <localizedDocumentations>
+                        
+        <locale>en_US</locale>
+                        
+        <label>Classify this credential</label>
+                        
+        <description>Reads the title, issuer and document type, then suggests a standard credential category, the field of study (CIP family), the issuer type and a short verification note, with a confidence score and the evidence used. Suggestions only: a steward reviews before saving.</description>
+                    
+      </localizedDocumentations>
+                  
+      <localizedDocumentations>
+                        
+        <locale>fr_FR</locale>
+                    
+      </localizedDocumentations>
+                  
+      <localizedDocumentations>
+                        
+        <locale>it_IT</locale>
+                    
+      </localizedDocumentations>
+              
+    </localizedLabelAndDescription>
+            
+    <enabled>true</enabled>
+            
+    <LLM>record:2</LLM>
+            
+    <inputFields>
+                  
+      <field>/root/Credential/credentialName</field>
+                  
+      <alias>title</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Credential/issuer</field>
+                  
+      <alias>issuer</alias>
+              
+    </inputFields>
+            
+    <inputFields>
+                  
+      <field>/root/Credential/documentType</field>
+                  
+      <alias>documentType</alias>
+              
+    </inputFields>
+            
+    <outputFields>
+                  
+      <field>/root/Credential/aiCheck</field>
+              
+    </outputFields>
+            
+    <virtualOutputFields>
+                  
+      <id>category</id>
+                  
+      <dataType>xs:string</dataType>
+                  
+      <localizedLabelAndDescription>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Standard category</label>
+                              
+          <description>Degree, transcript, professional certification, license or digital badge.</description>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </localizedLabelAndDescription>
+              
+    </virtualOutputFields>
+            
+    <virtualOutputFields>
+                  
+      <id>fieldOfStudy</id>
+                  
+      <dataType>xs:string</dataType>
+                  
+      <localizedLabelAndDescription>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Field of study (CIP)</label>
+                              
+          <description>Closest CIP 2020 two-digit family.</description>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </localizedLabelAndDescription>
+              
+    </virtualOutputFields>
+            
+    <virtualOutputFields>
+                  
+      <id>issuerType</id>
+                  
+      <dataType>xs:string</dataType>
+                  
+      <localizedLabelAndDescription>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Issuer type</label>
+                              
+          <description>University, professional body, technology vendor, government agency or other.</description>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </localizedLabelAndDescription>
+              
+    </virtualOutputFields>
+            
+    <virtualOutputFields>
+                  
+      <id>confidence</id>
+                  
+      <dataType>xs:int</dataType>
+                  
+      <localizedLabelAndDescription>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Confidence score</label>
+                              
+          <description>0 to 100: how sure the model is.</description>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </localizedLabelAndDescription>
+              
+    </virtualOutputFields>
+            
+    <virtualOutputFields>
+                  
+      <id>evidence</id>
+                  
+      <dataType>xs:string</dataType>
+                  
+      <localizedLabelAndDescription>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Evidence used</label>
+                              
+          <description>The words in the title or issuer that support the suggestion.</description>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </localizedLabelAndDescription>
+              
+    </virtualOutputFields>
+            
+    <prompt>You help a university registrar enrich a credential record. Credential title: ${title}. Issuer: ${issuer}. Document type: ${documentType}. Return: category = one of Degree, Transcript, Professional certification, License, Digital badge. fieldOfStudy = the closest CIP 2020 two-digit family as 'NN - Name' (for example '11 - Computer and Information Sciences'), or 'Not applicable' for non-academic credentials. issuerType = one of University, Professional body, Technology vendor, Government agency, Other. confidence = an integer from 0 to 100 for how sure you are. evidence = one short sentence naming the words in the title or issuer that support your answer. aiCheck = one line a steward can keep, for example 'AI suggests: Degree, CIP 11 - Computer and Information Sciences, issued by a university (confidence 92).' Use only the inputs given; if they are too vague, say so and give a low confidence.</prompt>
+            
+    <advanced_configuration>
+                  
+      <temperature>0.2</temperature>
+              
+    </advanced_configuration>
+        
+  </assistanceFunctions>
   
 </root>

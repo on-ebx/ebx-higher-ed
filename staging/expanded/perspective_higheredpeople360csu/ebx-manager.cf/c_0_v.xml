@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:root xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="104" x:creationTime="18c6434b97f" x:creator="Uebx-systemUser" x:lastTime="1a1a8252fe4" x:lastUser="Uebx-systemUser" x:uuid="5F0F30F0-99DC-11EE-8144-00D8990089E3" x:version="2.0">
+  <sessionInfo>
+    <locale xsi:nil="true"/>
+    <maxInactiveInterval>1800</maxInactiveInterval>
+  </sessionInfo>
+  <interfaceConfiguration>
+    <entryConfiguration>
+      <loginURL xsi:nil="true"/>
+    </entryConfiguration>
+    <urlConfiguration>
+      <servletHttp xsi:nil="true"/>
+      <uiServletHttp xsi:nil="true"/>
+      <servletHttps xsi:nil="true"/>
+      <uiServletHttps xsi:nil="true"/>
+      <externalResourceHttp xsi:nil="true"/>
+      <externalResourceHttps xsi:nil="true"/>
+    </urlConfiguration>
+    <exitConfiguration>
+      <normalRedirection xsi:nil="true"/>
+      <errorRedirection xsi:nil="true"/>
+      <redirectionRestriction x:emptyList="true"/>
+    </exitConfiguration>
+  </interfaceConfiguration>
+  <domain>
+    <properties>
+      <activated>true</activated>
+      <perspectiveType>Advanced</perspectiveType>
+      <allowedProfiles>Badministrator</allowedProfiles>
+      <allowedProfiles>RSteward</allowedProfiles>
+      <allowedProfiles>RUser</allowedProfiles>
+      <allowedProfiles>RRequester</allowedProfiles>
+      <allowedDevices x:emptyList="true"/>
+      <defaultSelection xsi:nil="true"/>
+    </properties>
+    <toolStatus>
+      <toolStatus>true</toolStatus>
+      <toolStatusCloseMessage>Access is temporarily forbidden.</toolStatusCloseMessage>
+    </toolStatus>
+    <securityPolicy>
+      <securityPolicyIPRestriction>false</securityPolicyIPRestriction>
+      <securityPolicyIPv4Pattern>*\.*\.*\.*</securityPolicyIPv4Pattern>
+      <securityPolicyUniqueSession>false</securityPolicyUniqueSession>
+    </securityPolicy>
+    <ergonomicPolicy>
+      <welcomeMessage xsi:nil="true"/>
+      <windowName xsi:nil="true"/>
+      <bottomBarButtonLabelClose xsi:nil="true"/>
+      <bottomBarButtonLabelRevert xsi:nil="true"/>
+      <bottomBarButtonLabelSaveAndStay xsi:nil="true"/>
+      <bottomBarButtonLabelSaveAndClose xsi:nil="true"/>
+      <tableRecordColumnsMaxPolicy>10</tableRecordColumnsMaxPolicy>
+      <tableColumnsMaxAutoWidth>200</tableColumnsMaxAutoWidth>
+      <hierarchyExpandAllThreshold>2000</hierarchyExpandAllThreshold>
+      <defaultFilter>simpleSearch</defaultFilter>
+      <messageBoxAutodisplaySeverity>W</messageBoxAutodisplaySeverity>
+      <_customCSS_labelWidth>250</_customCSS_labelWidth>
+      <_customCSS_inputWidth>400</_customCSS_inputWidth>
+      <_customCSS_textareaHeight>60</_customCSS_textareaHeight>
+      <_textarea_technicalMaxLength>1000000</_textarea_technicalMaxLength>
+      <listEditor>
+        <simpleType>15</simpleType>
+        <complexType>7</complexType>
+        <complexTypeEmbedded>3</complexTypeEmbedded>
+      </listEditor>
+      <_optionsDefault_htmlSpellcheck>false</_optionsDefault_htmlSpellcheck>
+      <ajaxFacetEnumerationPageSize>10</ajaxFacetEnumerationPageSize>
+      <dataspaceTreePageSize>20</dataspaceTreePageSize>
+      <openUrlInWindow>InWindow</openUrlInWindow>
+      <recordFormNodesDisplayMode>2</recordFormNodesDisplayMode>
+      <enableDisplaySelectionAndSncInCreation>false</enableDisplaySelectionAndSncInCreation>
+      <displayDensity>COMPACT</displayDensity>
+      <avatarHeader>A</avatarHeader>
+      <avatarHistory>A</avatarHistory>
+      <avatarWorkflow>A</avatarWorkflow>
+    </ergonomicPolicy>
+  </domain>
+</x:root>

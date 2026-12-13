@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<head xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="13" x:creationTime="1a23df7f292" x:creator="Uadmin" x:lastTime="1a23df7f275" x:lastUser="Uadmin" x:uuid="B8F4A720-EF66-11F1-8B49-00D8990089E3" x:version="2.0">
+<head xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="13" x:creationTime="1a23df7f292" x:creator="Uadmin" x:lastTime="1a258abe6c8" x:lastUser="Uadmin" x:uuid="B8F4A720-EF66-11F1-8B49-00D8990089E3" x:version="2.0">
   <creator>Uadmin</creator>
   <uuid>B8F08870-EF66-11F1-8B49-00D8990089E3</uuid>
   <parentReference>ebx-manager</parentReference>
@@ -17,7 +17,7 @@
   <documentation>
     <localizedDocumentations>
       <locale>en_US</locale>
-      <label>Higher Ed People 360</label>
+      <label>Higher Ed People 360 · UMass</label>
       <description xsi:nil="true"/>
     </localizedDocumentations>
     <localizedDocumentations>

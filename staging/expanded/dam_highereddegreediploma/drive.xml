@@ -93,7 +93,9 @@
                   
       <maxUsableSpace>1024</maxUsableSpace>
                   
-      <physicalFreeSpace>1024</physicalFreeSpace>
+      <physicalUsedSpace>818993</physicalUsedSpace>
+                  
+      <physicalFreeSpace>1023</physicalFreeSpace>
                   
       <FKImageConfiguration>[ON] Default image configuration</FKImageConfiguration>
                   

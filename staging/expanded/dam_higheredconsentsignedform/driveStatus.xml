@@ -1,2 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<root/>
+<root>
+      
+  <driveGroup>
+            
+    <status>
+                  
+      <driveId>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</driveId>
+                  
+      <extension>pdf</extension>
+                  
+      <numberOfFile>7</numberOfFile>
+              
+    </status>
+            
+    <status>
+                  
+      <driveId>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</driveId>
+                  
+      <extension>png</extension>
+                  
+      <numberOfFile>8</numberOfFile>
+              
+    </status>
+        
+  </driveGroup>
+  
+</root>

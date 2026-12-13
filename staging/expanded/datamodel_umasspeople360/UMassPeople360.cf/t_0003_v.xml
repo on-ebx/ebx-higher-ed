@@ -4386,4 +4386,79 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </node>
+  <node x:card="72" x:creationTime="1a2509d119c" x:creator="Uebx-systemUser" x:lastTime="1a2509d119b" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="0B011DC0-F23F-11F1-B104-00D8990089E3" x:version="2.0">
+    <uuid>0B011DC0-F23F-11F1-B104-00D8990089E3</uuid>
+    <typeNamespace xsi:nil="true"/>
+    <typeName xsi:nil="true"/>
+    <nodeCategory>C</nodeCategory>
+    <baseType xsi:nil="true"/>
+    <externalBaseType xsi:nil="true"/>
+    <minOccurs xsi:nil="true"/>
+    <maxOccurs xsi:nil="true"/>
+    <xsDefaultValue xsi:nil="true"/>
+    <documentation xsi:nil="true"/>
+    <information xsi:nil="true"/>
+    <conversionErrorMessage xsi:nil="true"/>
+    <constraintsSimple>
+      <xsLength xsi:nil="true"/>
+      <xsMinLength xsi:nil="true"/>
+      <xsMaxLength xsi:nil="true"/>
+      <xsPattern xsi:nil="true"/>
+      <xsFractionDigit xsi:nil="true"/>
+      <xsTotalDigit xsi:nil="true"/>
+      <xsEnumeration x:emptyList="true"/>
+      <xsEnumerationValidation xsi:nil="true"/>
+      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsMinConstants xsi:nil="true"/>
+      <xsMaxConstants xsi:nil="true"/>
+    </constraintsSimple>
+    <constraintsAdvanced>
+      <osdDataspaceSetConstraint xsi:nil="true"/>
+      <osdDatasetSetConstraint xsi:nil="true"/>
+      <osdTableRef xsi:nil="true"/>
+      <osdMinDynamic xsi:nil="true"/>
+      <osdMaxDynamic xsi:nil="true"/>
+      <osdLength xsi:nil="true"/>
+      <osdMinLength xsi:nil="true"/>
+      <osdMaxLength xsi:nil="true"/>
+      <osdExcludeValues x:emptyList="true"/>
+      <osdExcludeSegment xsi:nil="true"/>
+      <osdConstraint x:emptyList="true"/>
+      <osdConstraintOnTable x:emptyList="true"/>
+      <osdConstraintEnumeration xsi:nil="true"/>
+      <osdConstraintNomenclature xsi:nil="true"/>
+      <osdConstraintEnumerationPath xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintNomenclaturePath xsi:nil="true"/>
+      <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
+      <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>
+      <osdResource xsi:nil="true"/>
+    </constraintsAdvanced>
+    <propertiesAdvanced>
+      <defaultView xsi:nil="true"/>
+      <osdTable xsi:nil="true"/>
+      <osdUiBean xsi:nil="true"/>
+      <osdAutoIncrement xsi:nil="true"/>
+      <osdCheckNullInput xsi:nil="true"/>
+      <osdClass xsi:nil="true"/>
+      <osdFunction xsi:nil="true"/>
+      <osdDisableValidation xsi:nil="true"/>
+      <osdTrigger x:emptyList="true"/>
+      <osdTrim xsi:nil="true"/>
+      <xsUnique x:emptyList="true"/>
+      <history xsi:nil="true"/>
+      <replication xsi:nil="true"/>
+      <osdApplyLastModification xsi:nil="true"/>
+      <osdTransform xsi:nil="true"/>
+      <osdComparison xsi:nil="true"/>
+      <osdCategory xsi:nil="true"/>
+      <osdUDACatalogPath xsi:nil="true"/>
+      <osdAccess xsi:nil="true"/>
+      <osdSelect xsi:nil="true"/>
+      <osdInheritanceSpec xsi:nil="true"/>
+      <osdAssociation xsi:nil="true"/>
+      <osdLinkedField xsi:nil="true"/>
+    </propertiesAdvanced>
+  </node>
 </x:table>

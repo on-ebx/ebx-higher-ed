@@ -3,6 +3,1238 @@
       
   <AcademicTerm>
             
+    <termCode>1970FA</termCode>
+            
+    <name>Fall 1970</name>
+            
+    <academicYear>1970-71</academicYear>
+            
+    <startDate>1970-09-02</startDate>
+            
+    <endDate>1970-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1970SP</termCode>
+            
+    <name>Spring 1970</name>
+            
+    <academicYear>1969-70</academicYear>
+            
+    <startDate>1970-01-20</startDate>
+            
+    <endDate>1970-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1971FA</termCode>
+            
+    <name>Fall 1971</name>
+            
+    <academicYear>1971-72</academicYear>
+            
+    <startDate>1971-09-02</startDate>
+            
+    <endDate>1971-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1971SP</termCode>
+            
+    <name>Spring 1971</name>
+            
+    <academicYear>1970-71</academicYear>
+            
+    <startDate>1971-01-20</startDate>
+            
+    <endDate>1971-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1972FA</termCode>
+            
+    <name>Fall 1972</name>
+            
+    <academicYear>1972-73</academicYear>
+            
+    <startDate>1972-09-02</startDate>
+            
+    <endDate>1972-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1972SP</termCode>
+            
+    <name>Spring 1972</name>
+            
+    <academicYear>1971-72</academicYear>
+            
+    <startDate>1972-01-20</startDate>
+            
+    <endDate>1972-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1973FA</termCode>
+            
+    <name>Fall 1973</name>
+            
+    <academicYear>1973-74</academicYear>
+            
+    <startDate>1973-09-02</startDate>
+            
+    <endDate>1973-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1973SP</termCode>
+            
+    <name>Spring 1973</name>
+            
+    <academicYear>1972-73</academicYear>
+            
+    <startDate>1973-01-20</startDate>
+            
+    <endDate>1973-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1974FA</termCode>
+            
+    <name>Fall 1974</name>
+            
+    <academicYear>1974-75</academicYear>
+            
+    <startDate>1974-09-02</startDate>
+            
+    <endDate>1974-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1974SP</termCode>
+            
+    <name>Spring 1974</name>
+            
+    <academicYear>1973-74</academicYear>
+            
+    <startDate>1974-01-20</startDate>
+            
+    <endDate>1974-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1975FA</termCode>
+            
+    <name>Fall 1975</name>
+            
+    <academicYear>1975-76</academicYear>
+            
+    <startDate>1975-09-02</startDate>
+            
+    <endDate>1975-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1975SP</termCode>
+            
+    <name>Spring 1975</name>
+            
+    <academicYear>1974-75</academicYear>
+            
+    <startDate>1975-01-20</startDate>
+            
+    <endDate>1975-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1976FA</termCode>
+            
+    <name>Fall 1976</name>
+            
+    <academicYear>1976-77</academicYear>
+            
+    <startDate>1976-09-02</startDate>
+            
+    <endDate>1976-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1976SP</termCode>
+            
+    <name>Spring 1976</name>
+            
+    <academicYear>1975-76</academicYear>
+            
+    <startDate>1976-01-20</startDate>
+            
+    <endDate>1976-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1977FA</termCode>
+            
+    <name>Fall 1977</name>
+            
+    <academicYear>1977-78</academicYear>
+            
+    <startDate>1977-09-02</startDate>
+            
+    <endDate>1977-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1977SP</termCode>
+            
+    <name>Spring 1977</name>
+            
+    <academicYear>1976-77</academicYear>
+            
+    <startDate>1977-01-20</startDate>
+            
+    <endDate>1977-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1978FA</termCode>
+            
+    <name>Fall 1978</name>
+            
+    <academicYear>1978-79</academicYear>
+            
+    <startDate>1978-09-02</startDate>
+            
+    <endDate>1978-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1978SP</termCode>
+            
+    <name>Spring 1978</name>
+            
+    <academicYear>1977-78</academicYear>
+            
+    <startDate>1978-01-20</startDate>
+            
+    <endDate>1978-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1979FA</termCode>
+            
+    <name>Fall 1979</name>
+            
+    <academicYear>1979-80</academicYear>
+            
+    <startDate>1979-09-02</startDate>
+            
+    <endDate>1979-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1979SP</termCode>
+            
+    <name>Spring 1979</name>
+            
+    <academicYear>1978-79</academicYear>
+            
+    <startDate>1979-01-20</startDate>
+            
+    <endDate>1979-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1980FA</termCode>
+            
+    <name>Fall 1980</name>
+            
+    <academicYear>1980-81</academicYear>
+            
+    <startDate>1980-09-02</startDate>
+            
+    <endDate>1980-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1980SP</termCode>
+            
+    <name>Spring 1980</name>
+            
+    <academicYear>1979-80</academicYear>
+            
+    <startDate>1980-01-20</startDate>
+            
+    <endDate>1980-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1981FA</termCode>
+            
+    <name>Fall 1981</name>
+            
+    <academicYear>1981-82</academicYear>
+            
+    <startDate>1981-09-02</startDate>
+            
+    <endDate>1981-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1981SP</termCode>
+            
+    <name>Spring 1981</name>
+            
+    <academicYear>1980-81</academicYear>
+            
+    <startDate>1981-01-20</startDate>
+            
+    <endDate>1981-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1982FA</termCode>
+            
+    <name>Fall 1982</name>
+            
+    <academicYear>1982-83</academicYear>
+            
+    <startDate>1982-09-02</startDate>
+            
+    <endDate>1982-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1982SP</termCode>
+            
+    <name>Spring 1982</name>
+            
+    <academicYear>1981-82</academicYear>
+            
+    <startDate>1982-01-20</startDate>
+            
+    <endDate>1982-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1983FA</termCode>
+            
+    <name>Fall 1983</name>
+            
+    <academicYear>1983-84</academicYear>
+            
+    <startDate>1983-09-02</startDate>
+            
+    <endDate>1983-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1983SP</termCode>
+            
+    <name>Spring 1983</name>
+            
+    <academicYear>1982-83</academicYear>
+            
+    <startDate>1983-01-20</startDate>
+            
+    <endDate>1983-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1984FA</termCode>
+            
+    <name>Fall 1984</name>
+            
+    <academicYear>1984-85</academicYear>
+            
+    <startDate>1984-09-02</startDate>
+            
+    <endDate>1984-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1984SP</termCode>
+            
+    <name>Spring 1984</name>
+            
+    <academicYear>1983-84</academicYear>
+            
+    <startDate>1984-01-20</startDate>
+            
+    <endDate>1984-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1985FA</termCode>
+            
+    <name>Fall 1985</name>
+            
+    <academicYear>1985-86</academicYear>
+            
+    <startDate>1985-09-02</startDate>
+            
+    <endDate>1985-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1985SP</termCode>
+            
+    <name>Spring 1985</name>
+            
+    <academicYear>1984-85</academicYear>
+            
+    <startDate>1985-01-20</startDate>
+            
+    <endDate>1985-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1986FA</termCode>
+            
+    <name>Fall 1986</name>
+            
+    <academicYear>1986-87</academicYear>
+            
+    <startDate>1986-09-02</startDate>
+            
+    <endDate>1986-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1986SP</termCode>
+            
+    <name>Spring 1986</name>
+            
+    <academicYear>1985-86</academicYear>
+            
+    <startDate>1986-01-20</startDate>
+            
+    <endDate>1986-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1987FA</termCode>
+            
+    <name>Fall 1987</name>
+            
+    <academicYear>1987-88</academicYear>
+            
+    <startDate>1987-09-02</startDate>
+            
+    <endDate>1987-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1987SP</termCode>
+            
+    <name>Spring 1987</name>
+            
+    <academicYear>1986-87</academicYear>
+            
+    <startDate>1987-01-20</startDate>
+            
+    <endDate>1987-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1988FA</termCode>
+            
+    <name>Fall 1988</name>
+            
+    <academicYear>1988-89</academicYear>
+            
+    <startDate>1988-09-02</startDate>
+            
+    <endDate>1988-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1988SP</termCode>
+            
+    <name>Spring 1988</name>
+            
+    <academicYear>1987-88</academicYear>
+            
+    <startDate>1988-01-20</startDate>
+            
+    <endDate>1988-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1989FA</termCode>
+            
+    <name>Fall 1989</name>
+            
+    <academicYear>1989-90</academicYear>
+            
+    <startDate>1989-09-02</startDate>
+            
+    <endDate>1989-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1989SP</termCode>
+            
+    <name>Spring 1989</name>
+            
+    <academicYear>1988-89</academicYear>
+            
+    <startDate>1989-01-20</startDate>
+            
+    <endDate>1989-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1990FA</termCode>
+            
+    <name>Fall 1990</name>
+            
+    <academicYear>1990-91</academicYear>
+            
+    <startDate>1990-09-02</startDate>
+            
+    <endDate>1990-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1990SP</termCode>
+            
+    <name>Spring 1990</name>
+            
+    <academicYear>1989-90</academicYear>
+            
+    <startDate>1990-01-20</startDate>
+            
+    <endDate>1990-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1991FA</termCode>
+            
+    <name>Fall 1991</name>
+            
+    <academicYear>1991-92</academicYear>
+            
+    <startDate>1991-09-02</startDate>
+            
+    <endDate>1991-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1991SP</termCode>
+            
+    <name>Spring 1991</name>
+            
+    <academicYear>1990-91</academicYear>
+            
+    <startDate>1991-01-20</startDate>
+            
+    <endDate>1991-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1992FA</termCode>
+            
+    <name>Fall 1992</name>
+            
+    <academicYear>1992-93</academicYear>
+            
+    <startDate>1992-09-02</startDate>
+            
+    <endDate>1992-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1992SP</termCode>
+            
+    <name>Spring 1992</name>
+            
+    <academicYear>1991-92</academicYear>
+            
+    <startDate>1992-01-20</startDate>
+            
+    <endDate>1992-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1993FA</termCode>
+            
+    <name>Fall 1993</name>
+            
+    <academicYear>1993-94</academicYear>
+            
+    <startDate>1993-09-02</startDate>
+            
+    <endDate>1993-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1993SP</termCode>
+            
+    <name>Spring 1993</name>
+            
+    <academicYear>1992-93</academicYear>
+            
+    <startDate>1993-01-20</startDate>
+            
+    <endDate>1993-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1994FA</termCode>
+            
+    <name>Fall 1994</name>
+            
+    <academicYear>1994-95</academicYear>
+            
+    <startDate>1994-09-02</startDate>
+            
+    <endDate>1994-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1994SP</termCode>
+            
+    <name>Spring 1994</name>
+            
+    <academicYear>1993-94</academicYear>
+            
+    <startDate>1994-01-20</startDate>
+            
+    <endDate>1994-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1995FA</termCode>
+            
+    <name>Fall 1995</name>
+            
+    <academicYear>1995-96</academicYear>
+            
+    <startDate>1995-09-02</startDate>
+            
+    <endDate>1995-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1995SP</termCode>
+            
+    <name>Spring 1995</name>
+            
+    <academicYear>1994-95</academicYear>
+            
+    <startDate>1995-01-20</startDate>
+            
+    <endDate>1995-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1996FA</termCode>
+            
+    <name>Fall 1996</name>
+            
+    <academicYear>1996-97</academicYear>
+            
+    <startDate>1996-09-02</startDate>
+            
+    <endDate>1996-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1996SP</termCode>
+            
+    <name>Spring 1996</name>
+            
+    <academicYear>1995-96</academicYear>
+            
+    <startDate>1996-01-20</startDate>
+            
+    <endDate>1996-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1997FA</termCode>
+            
+    <name>Fall 1997</name>
+            
+    <academicYear>1997-98</academicYear>
+            
+    <startDate>1997-09-02</startDate>
+            
+    <endDate>1997-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1997SP</termCode>
+            
+    <name>Spring 1997</name>
+            
+    <academicYear>1996-97</academicYear>
+            
+    <startDate>1997-01-20</startDate>
+            
+    <endDate>1997-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1998FA</termCode>
+            
+    <name>Fall 1998</name>
+            
+    <academicYear>1998-99</academicYear>
+            
+    <startDate>1998-09-02</startDate>
+            
+    <endDate>1998-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1998SP</termCode>
+            
+    <name>Spring 1998</name>
+            
+    <academicYear>1997-98</academicYear>
+            
+    <startDate>1998-01-20</startDate>
+            
+    <endDate>1998-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1999FA</termCode>
+            
+    <name>Fall 1999</name>
+            
+    <academicYear>1999-00</academicYear>
+            
+    <startDate>1999-09-02</startDate>
+            
+    <endDate>1999-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>1999SP</termCode>
+            
+    <name>Spring 1999</name>
+            
+    <academicYear>1998-99</academicYear>
+            
+    <startDate>1999-01-20</startDate>
+            
+    <endDate>1999-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2000FA</termCode>
+            
+    <name>Fall 2000</name>
+            
+    <academicYear>2000-01</academicYear>
+            
+    <startDate>2000-09-02</startDate>
+            
+    <endDate>2000-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2000SP</termCode>
+            
+    <name>Spring 2000</name>
+            
+    <academicYear>1999-00</academicYear>
+            
+    <startDate>2000-01-20</startDate>
+            
+    <endDate>2000-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2001FA</termCode>
+            
+    <name>Fall 2001</name>
+            
+    <academicYear>2001-02</academicYear>
+            
+    <startDate>2001-09-02</startDate>
+            
+    <endDate>2001-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2001SP</termCode>
+            
+    <name>Spring 2001</name>
+            
+    <academicYear>2000-01</academicYear>
+            
+    <startDate>2001-01-20</startDate>
+            
+    <endDate>2001-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2002FA</termCode>
+            
+    <name>Fall 2002</name>
+            
+    <academicYear>2002-03</academicYear>
+            
+    <startDate>2002-09-02</startDate>
+            
+    <endDate>2002-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2002SP</termCode>
+            
+    <name>Spring 2002</name>
+            
+    <academicYear>2001-02</academicYear>
+            
+    <startDate>2002-01-20</startDate>
+            
+    <endDate>2002-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2003FA</termCode>
+            
+    <name>Fall 2003</name>
+            
+    <academicYear>2003-04</academicYear>
+            
+    <startDate>2003-09-02</startDate>
+            
+    <endDate>2003-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2003SP</termCode>
+            
+    <name>Spring 2003</name>
+            
+    <academicYear>2002-03</academicYear>
+            
+    <startDate>2003-01-20</startDate>
+            
+    <endDate>2003-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2004FA</termCode>
+            
+    <name>Fall 2004</name>
+            
+    <academicYear>2004-05</academicYear>
+            
+    <startDate>2004-09-02</startDate>
+            
+    <endDate>2004-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2004SP</termCode>
+            
+    <name>Spring 2004</name>
+            
+    <academicYear>2003-04</academicYear>
+            
+    <startDate>2004-01-20</startDate>
+            
+    <endDate>2004-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2005FA</termCode>
+            
+    <name>Fall 2005</name>
+            
+    <academicYear>2005-06</academicYear>
+            
+    <startDate>2005-09-02</startDate>
+            
+    <endDate>2005-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2005SP</termCode>
+            
+    <name>Spring 2005</name>
+            
+    <academicYear>2004-05</academicYear>
+            
+    <startDate>2005-01-20</startDate>
+            
+    <endDate>2005-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2006FA</termCode>
+            
+    <name>Fall 2006</name>
+            
+    <academicYear>2006-07</academicYear>
+            
+    <startDate>2006-09-02</startDate>
+            
+    <endDate>2006-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2006SP</termCode>
+            
+    <name>Spring 2006</name>
+            
+    <academicYear>2005-06</academicYear>
+            
+    <startDate>2006-01-20</startDate>
+            
+    <endDate>2006-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2007FA</termCode>
+            
+    <name>Fall 2007</name>
+            
+    <academicYear>2007-08</academicYear>
+            
+    <startDate>2007-09-02</startDate>
+            
+    <endDate>2007-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2007SP</termCode>
+            
+    <name>Spring 2007</name>
+            
+    <academicYear>2006-07</academicYear>
+            
+    <startDate>2007-01-20</startDate>
+            
+    <endDate>2007-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2008FA</termCode>
+            
+    <name>Fall 2008</name>
+            
+    <academicYear>2008-09</academicYear>
+            
+    <startDate>2008-09-02</startDate>
+            
+    <endDate>2008-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2008SP</termCode>
+            
+    <name>Spring 2008</name>
+            
+    <academicYear>2007-08</academicYear>
+            
+    <startDate>2008-01-20</startDate>
+            
+    <endDate>2008-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2009FA</termCode>
+            
+    <name>Fall 2009</name>
+            
+    <academicYear>2009-10</academicYear>
+            
+    <startDate>2009-09-02</startDate>
+            
+    <endDate>2009-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2009SP</termCode>
+            
+    <name>Spring 2009</name>
+            
+    <academicYear>2008-09</academicYear>
+            
+    <startDate>2009-01-20</startDate>
+            
+    <endDate>2009-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2010FA</termCode>
+            
+    <name>Fall 2010</name>
+            
+    <academicYear>2010-11</academicYear>
+            
+    <startDate>2010-09-02</startDate>
+            
+    <endDate>2010-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2010SP</termCode>
+            
+    <name>Spring 2010</name>
+            
+    <academicYear>2009-10</academicYear>
+            
+    <startDate>2010-01-20</startDate>
+            
+    <endDate>2010-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2011FA</termCode>
+            
+    <name>Fall 2011</name>
+            
+    <academicYear>2011-12</academicYear>
+            
+    <startDate>2011-09-02</startDate>
+            
+    <endDate>2011-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2011SP</termCode>
+            
+    <name>Spring 2011</name>
+            
+    <academicYear>2010-11</academicYear>
+            
+    <startDate>2011-01-20</startDate>
+            
+    <endDate>2011-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2012FA</termCode>
+            
+    <name>Fall 2012</name>
+            
+    <academicYear>2012-13</academicYear>
+            
+    <startDate>2012-09-02</startDate>
+            
+    <endDate>2012-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2012SP</termCode>
+            
+    <name>Spring 2012</name>
+            
+    <academicYear>2011-12</academicYear>
+            
+    <startDate>2012-01-20</startDate>
+            
+    <endDate>2012-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2013FA</termCode>
+            
+    <name>Fall 2013</name>
+            
+    <academicYear>2013-14</academicYear>
+            
+    <startDate>2013-09-02</startDate>
+            
+    <endDate>2013-12-20</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
+    <termCode>2013SP</termCode>
+            
+    <name>Spring 2013</name>
+            
+    <academicYear>2012-13</academicYear>
+            
+    <startDate>2013-01-20</startDate>
+            
+    <endDate>2013-05-15</endDate>
+        
+  </AcademicTerm>
+      
+  <AcademicTerm>
+            
     <termCode>2014FA</termCode>
             
     <name>Fall 2014</name>

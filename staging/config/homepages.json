@@ -1,0 +1,2495 @@
+{
+ "table": "HomePage",
+ "rows": [
+  {
+   "code": "HE-UMASS-LEAD",
+   "label": "Leadership overview · University of Massachusetts",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "University of Massachusetts · {date}"
+      },
+      "text": {
+       "en-US": "Leadership overview"
+      },
+      "sub": {
+       "en-US": "How identity mastering is doing this week, against last week and the last 12 weeks."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Records received"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}'))",
+        "prevPred": "not(starts-with(./campus,'CSU')) and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}'))",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Handled automatically"
+        },
+        "sub": {
+         "en-US": "matched or created with no steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "percentOf": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}')) and ./outcome != 'Pending'",
+        "prevPred": "not(starts-with(./campus,'CSU')) and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "prevPercentOf": "not(starts-with(./campus,'CSU')) and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ./outcome != 'Pending'",
+        "good": "70",
+        "warn": "60",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Open cases"
+        },
+        "sub": {
+         "en-US": "waiting for a steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "not(starts-with(./owningCampus,'CSU')) and ./status != 'Resolved' and ./status != 'Closed'",
+        "good": "5",
+        "warn": "10",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Past the deadline"
+        },
+        "sub": {
+         "en-US": "open cases older than allowed"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "not(starts-with(./owningCampus,'CSU')) and ./status != 'Resolved' and ./status != 'Closed' and date-less-than(./dueAt, '{now}')",
+        "good": "0",
+        "warn": "3",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Failed deliveries"
+        },
+        "sub": {
+         "en-US": "a downstream system refused"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "not(starts-with(./person,'CSU')) and ./status = 'Failed'",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       }
+      ]
+     },
+     "b3": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records received per week"
+      },
+      "by": "week",
+      "field": "./receivedAt",
+      "weeks": 12,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "not(starts-with(./campus,'CSU'))"
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Handled automatically, per week"
+      },
+      "by": "week",
+      "field": "./receivedAt",
+      "weeks": 12,
+      "sharePred": "(./outcome = 'Auto-matched' or ./outcome = 'New identity')",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "not(starts-with(./campus,'CSU')) and ./outcome != 'Pending'"
+     },
+     "b5": {
+      "type": "map",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records received this week, by campus"
+      },
+      "lat": "./latitude",
+      "lng": "./longitude",
+      "sub": "./city",
+      "max": 50,
+      "h": 340,
+      "cTable": "/root/SourceRecord",
+      "cField": "./campus",
+      "cPred": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}'))",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Campus",
+      "pred": "not(starts-with(./code,'CSU'))"
+     },
+     "b6": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases resolved per week"
+      },
+      "by": "week",
+      "field": "./resolvedAt",
+      "weeks": 12,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "not(starts-with(./owningCampus,'CSU')) and ./status = 'Resolved'"
+     },
+     "b7": {
+      "type": "quality",
+      "frame": "panel",
+      "title": {
+       "en-US": "Golden record completeness"
+      },
+      "cfields": [
+       "./netId",
+       "./personalEmail",
+       "./mobilePhone",
+       "./homeAddress/line1",
+       "./citizenshipCountry",
+       "./preferredLanguage",
+       "./countryOfBirth"
+      ],
+      "group": "./primaryCampus",
+      "chart": "bars",
+      "validation": false,
+      "good": 90,
+      "warn": 70,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Person",
+      "pred": "not(starts-with(./primaryCampus,'CSU')) and ./Linked_Field_State = 1"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-UMASS-STEW",
+   "label": "Steward desk · University of Massachusetts",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 2,
+      "ratio": "31",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ],
+       [
+        "b8"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "University of Massachusetts · {date}"
+      },
+      "text": {
+       "en-US": "Steward desk"
+      },
+      "sub": {
+       "en-US": "What is waiting for a steward, how old it is and who holds it."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Open cases"
+        },
+        "sub": {
+         "en-US": "waiting for a steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "not(starts-with(./owningCampus,'CSU')) and ./status != 'Resolved' and ./status != 'Closed'",
+        "good": "5",
+        "warn": "10",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Past the deadline"
+        },
+        "sub": {
+         "en-US": "older than allowed for their reason"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "not(starts-with(./owningCampus,'CSU')) and ./status != 'Resolved' and ./status != 'Closed' and date-less-than(./dueAt, '{now}')",
+        "good": "0",
+        "warn": "3",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Waiting over 3 days"
+        },
+        "sub": {
+         "en-US": "opened more than 72 hours ago"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "not(starts-with(./owningCampus,'CSU')) and ./status != 'Resolved' and ./status != 'Closed' and date-less-than(./openedAt, '{now-3d}')",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Resolved this week"
+        },
+        "sub": {
+         "en-US": "cases closed in the last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "not(starts-with(./owningCampus,'CSU')) and ./status = 'Resolved' and not(date-less-than(./resolvedAt, '{now-7d}'))",
+        "prevPred": "not(starts-with(./owningCampus,'CSU')) and ./status = 'Resolved' and date-less-than(./resolvedAt, '{now-7d}') and not(date-less-than(./resolvedAt, '{now-14d}'))",
+        "better": "up"
+       }
+      ]
+     },
+     "b3": {
+      "type": "tasks",
+      "frame": "panel",
+      "title": {
+       "en-US": "My tasks"
+      },
+      "show": "all",
+      "pubs": [
+       "UMass360ResolveCase"
+      ],
+      "sort": "oldest",
+      "max": 6,
+      "summary": true
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Open cases per steward"
+      },
+      "by": "value",
+      "field": "./assignedTo",
+      "chart": "bars",
+      "groups": 8,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "not(starts-with(./owningCampus,'CSU')) and ./status != 'Resolved' and ./status != 'Closed'"
+     },
+     "b5": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases opened per day"
+      },
+      "by": "day",
+      "field": "./openedAt",
+      "days": 30,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "not(starts-with(./owningCampus,'CSU'))"
+     },
+     "b6": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases resolved per day"
+      },
+      "by": "day",
+      "field": "./resolvedAt",
+      "days": 30,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "not(starts-with(./owningCampus,'CSU')) and ./status = 'Resolved'"
+     },
+     "b7": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Open cases, oldest deadline first"
+      },
+      "cols": [
+       "./caseType",
+       "./owningCampus",
+       "./priority",
+       "./assignedTo",
+       "./dueAt"
+      ],
+      "sort": "./dueAt",
+      "desc": false,
+      "max": 10,
+      "style": "table",
+      "showTotal": true,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "not(starts-with(./owningCampus,'CSU')) and ./status != 'Resolved' and ./status != 'Closed'"
+     },
+     "b8": {
+      "type": "suspects",
+      "frame": "none",
+      "label": {
+       "en-US": "Duplicate suspects to decide"
+      },
+      "tone": "warn",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Person"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-UMASS-INTG",
+   "label": "Integration health · University of Massachusetts",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "University of Massachusetts · {date}"
+      },
+      "text": {
+       "en-US": "Integration health"
+      },
+      "sub": {
+       "en-US": "What each source system sends, how much EBX matches on its own, and what each downstream system accepts."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Records received"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}'))",
+        "prevPred": "not(starts-with(./campus,'CSU')) and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}'))",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Matched automatically"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "percentOf": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}')) and ./outcome != 'Pending'",
+        "prevPred": "not(starts-with(./campus,'CSU')) and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "prevPercentOf": "not(starts-with(./campus,'CSU')) and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ./outcome != 'Pending'",
+        "good": "70",
+        "warn": "60",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Delivered"
+        },
+        "sub": {
+         "en-US": "acknowledged by downstream systems, last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "not(starts-with(./person,'CSU')) and ./status = 'Acknowledged' and not(date-less-than(./sentAt, '{now-7d}'))",
+        "percentOf": "not(starts-with(./person,'CSU')) and not(date-less-than(./sentAt, '{now-7d}'))",
+        "good": "98",
+        "warn": "95",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Failed deliveries"
+        },
+        "sub": {
+         "en-US": "waiting for a fix"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "not(starts-with(./person,'CSU')) and ./status = 'Failed'",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       }
+      ]
+     },
+     "b3": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records per source system, last 7 days"
+      },
+      "by": "value",
+      "field": "./sourceSystem",
+      "chart": "bars",
+      "groups": 10,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-7d}'))"
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Matched automatically per source system, last 4 weeks"
+      },
+      "by": "value",
+      "field": "./sourceSystem",
+      "chart": "bars",
+      "groups": 10,
+      "sharePred": "(./outcome = 'Auto-matched' or ./outcome = 'New identity')",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "not(starts-with(./campus,'CSU')) and not(date-less-than(./receivedAt, '{now-28d}')) and ./outcome != 'Pending'"
+     },
+     "b5": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Delivered per downstream system, last 4 weeks"
+      },
+      "by": "value",
+      "field": "./downstreamSystem",
+      "chart": "bars",
+      "groups": 6,
+      "sharePred": "./status = 'Acknowledged'",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Publication",
+      "pred": "not(starts-with(./person,'CSU')) and not(date-less-than(./sentAt, '{now-28d}'))"
+     },
+     "b6": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Failed deliveries"
+      },
+      "cols": [
+       "./person",
+       "./downstreamSystem",
+       "./errorMessage",
+       "./sentAt"
+      ],
+      "sort": "./sentAt",
+      "desc": true,
+      "max": 8,
+      "style": "table",
+      "showTotal": true,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Publication",
+      "pred": "not(starts-with(./person,'CSU')) and ./status = 'Failed'"
+     },
+     "b7": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Latest processing steps"
+      },
+      "cols": [
+       "./stage",
+       "./actor",
+       "./outcome",
+       "./detail",
+       "./occurredAt"
+      ],
+      "sort": "./occurredAt",
+      "desc": true,
+      "max": 10,
+      "style": "table",
+      "showTotal": false,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ProcessingEvent",
+      "pred": "not(starts-with(./campus,'CSU'))"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-CSU-LEAD",
+   "label": "Leadership overview · Colorado State University",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "Colorado State University · {date}"
+      },
+      "text": {
+       "en-US": "Leadership overview"
+      },
+      "sub": {
+       "en-US": "How identity mastering is doing this week, against last week and the last 12 weeks."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Records received"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}'))",
+        "prevPred": "starts-with(./campus,'CSU') and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}'))",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Handled automatically"
+        },
+        "sub": {
+         "en-US": "matched or created with no steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "percentOf": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}')) and ./outcome != 'Pending'",
+        "prevPred": "starts-with(./campus,'CSU') and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "prevPercentOf": "starts-with(./campus,'CSU') and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ./outcome != 'Pending'",
+        "good": "70",
+        "warn": "60",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Open cases"
+        },
+        "sub": {
+         "en-US": "waiting for a steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "starts-with(./owningCampus,'CSU') and ./status != 'Resolved' and ./status != 'Closed'",
+        "good": "5",
+        "warn": "10",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Past the deadline"
+        },
+        "sub": {
+         "en-US": "open cases older than allowed"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "starts-with(./owningCampus,'CSU') and ./status != 'Resolved' and ./status != 'Closed' and date-less-than(./dueAt, '{now}')",
+        "good": "0",
+        "warn": "3",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Failed deliveries"
+        },
+        "sub": {
+         "en-US": "a downstream system refused"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "starts-with(./person,'CSU') and ./status = 'Failed'",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       }
+      ]
+     },
+     "b3": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records received per week"
+      },
+      "by": "week",
+      "field": "./receivedAt",
+      "weeks": 12,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "starts-with(./campus,'CSU')"
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Handled automatically, per week"
+      },
+      "by": "week",
+      "field": "./receivedAt",
+      "weeks": 12,
+      "sharePred": "(./outcome = 'Auto-matched' or ./outcome = 'New identity')",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "starts-with(./campus,'CSU') and ./outcome != 'Pending'"
+     },
+     "b5": {
+      "type": "map",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records received this week, by campus"
+      },
+      "lat": "./latitude",
+      "lng": "./longitude",
+      "sub": "./city",
+      "max": 50,
+      "h": 340,
+      "cTable": "/root/SourceRecord",
+      "cField": "./campus",
+      "cPred": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}'))",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Campus",
+      "pred": "starts-with(./code,'CSU')"
+     },
+     "b6": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases resolved per week"
+      },
+      "by": "week",
+      "field": "./resolvedAt",
+      "weeks": 12,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "starts-with(./owningCampus,'CSU') and ./status = 'Resolved'"
+     },
+     "b7": {
+      "type": "quality",
+      "frame": "panel",
+      "title": {
+       "en-US": "Golden record completeness"
+      },
+      "cfields": [
+       "./netId",
+       "./personalEmail",
+       "./mobilePhone",
+       "./homeAddress/line1",
+       "./citizenshipCountry",
+       "./preferredLanguage",
+       "./countryOfBirth"
+      ],
+      "group": "./primaryCampus",
+      "chart": "bars",
+      "validation": false,
+      "good": 90,
+      "warn": 70,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Person",
+      "pred": "starts-with(./primaryCampus,'CSU') and ./Linked_Field_State = 1"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-CSU-STEW",
+   "label": "Steward desk · Colorado State University",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 2,
+      "ratio": "31",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ],
+       [
+        "b8"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "Colorado State University · {date}"
+      },
+      "text": {
+       "en-US": "Steward desk"
+      },
+      "sub": {
+       "en-US": "What is waiting for a steward, how old it is and who holds it."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Open cases"
+        },
+        "sub": {
+         "en-US": "waiting for a steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "starts-with(./owningCampus,'CSU') and ./status != 'Resolved' and ./status != 'Closed'",
+        "good": "5",
+        "warn": "10",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Past the deadline"
+        },
+        "sub": {
+         "en-US": "older than allowed for their reason"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "starts-with(./owningCampus,'CSU') and ./status != 'Resolved' and ./status != 'Closed' and date-less-than(./dueAt, '{now}')",
+        "good": "0",
+        "warn": "3",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Waiting over 3 days"
+        },
+        "sub": {
+         "en-US": "opened more than 72 hours ago"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "starts-with(./owningCampus,'CSU') and ./status != 'Resolved' and ./status != 'Closed' and date-less-than(./openedAt, '{now-3d}')",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Resolved this week"
+        },
+        "sub": {
+         "en-US": "cases closed in the last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "starts-with(./owningCampus,'CSU') and ./status = 'Resolved' and not(date-less-than(./resolvedAt, '{now-7d}'))",
+        "prevPred": "starts-with(./owningCampus,'CSU') and ./status = 'Resolved' and date-less-than(./resolvedAt, '{now-7d}') and not(date-less-than(./resolvedAt, '{now-14d}'))",
+        "better": "up"
+       }
+      ]
+     },
+     "b3": {
+      "type": "tasks",
+      "frame": "panel",
+      "title": {
+       "en-US": "My tasks"
+      },
+      "show": "all",
+      "pubs": [
+       "UMass360ResolveCase"
+      ],
+      "sort": "oldest",
+      "max": 6,
+      "summary": true
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Open cases per steward"
+      },
+      "by": "value",
+      "field": "./assignedTo",
+      "chart": "bars",
+      "groups": 8,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "starts-with(./owningCampus,'CSU') and ./status != 'Resolved' and ./status != 'Closed'"
+     },
+     "b5": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases opened per day"
+      },
+      "by": "day",
+      "field": "./openedAt",
+      "days": 30,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "starts-with(./owningCampus,'CSU')"
+     },
+     "b6": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases resolved per day"
+      },
+      "by": "day",
+      "field": "./resolvedAt",
+      "days": 30,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "starts-with(./owningCampus,'CSU') and ./status = 'Resolved'"
+     },
+     "b7": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Open cases, oldest deadline first"
+      },
+      "cols": [
+       "./caseType",
+       "./owningCampus",
+       "./priority",
+       "./assignedTo",
+       "./dueAt"
+      ],
+      "sort": "./dueAt",
+      "desc": false,
+      "max": 10,
+      "style": "table",
+      "showTotal": true,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "starts-with(./owningCampus,'CSU') and ./status != 'Resolved' and ./status != 'Closed'"
+     },
+     "b8": {
+      "type": "suspects",
+      "frame": "none",
+      "label": {
+       "en-US": "Duplicate suspects to decide"
+      },
+      "tone": "warn",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Person"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-CSU-INTG",
+   "label": "Integration health · Colorado State University",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "Colorado State University · {date}"
+      },
+      "text": {
+       "en-US": "Integration health"
+      },
+      "sub": {
+       "en-US": "What each source system sends, how much EBX matches on its own, and what each downstream system accepts."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Records received"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}'))",
+        "prevPred": "starts-with(./campus,'CSU') and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}'))",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Matched automatically"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "percentOf": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}')) and ./outcome != 'Pending'",
+        "prevPred": "starts-with(./campus,'CSU') and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "prevPercentOf": "starts-with(./campus,'CSU') and date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ./outcome != 'Pending'",
+        "good": "70",
+        "warn": "60",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Delivered"
+        },
+        "sub": {
+         "en-US": "acknowledged by downstream systems, last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "starts-with(./person,'CSU') and ./status = 'Acknowledged' and not(date-less-than(./sentAt, '{now-7d}'))",
+        "percentOf": "starts-with(./person,'CSU') and not(date-less-than(./sentAt, '{now-7d}'))",
+        "good": "98",
+        "warn": "95",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Failed deliveries"
+        },
+        "sub": {
+         "en-US": "waiting for a fix"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "starts-with(./person,'CSU') and ./status = 'Failed'",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       }
+      ]
+     },
+     "b3": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records per source system, last 7 days"
+      },
+      "by": "value",
+      "field": "./sourceSystem",
+      "chart": "bars",
+      "groups": 10,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-7d}'))"
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Matched automatically per source system, last 4 weeks"
+      },
+      "by": "value",
+      "field": "./sourceSystem",
+      "chart": "bars",
+      "groups": 10,
+      "sharePred": "(./outcome = 'Auto-matched' or ./outcome = 'New identity')",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "starts-with(./campus,'CSU') and not(date-less-than(./receivedAt, '{now-28d}')) and ./outcome != 'Pending'"
+     },
+     "b5": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Delivered per downstream system, last 4 weeks"
+      },
+      "by": "value",
+      "field": "./downstreamSystem",
+      "chart": "bars",
+      "groups": 6,
+      "sharePred": "./status = 'Acknowledged'",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Publication",
+      "pred": "starts-with(./person,'CSU') and not(date-less-than(./sentAt, '{now-28d}'))"
+     },
+     "b6": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Failed deliveries"
+      },
+      "cols": [
+       "./person",
+       "./downstreamSystem",
+       "./errorMessage",
+       "./sentAt"
+      ],
+      "sort": "./sentAt",
+      "desc": true,
+      "max": 8,
+      "style": "table",
+      "showTotal": true,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Publication",
+      "pred": "starts-with(./person,'CSU') and ./status = 'Failed'"
+     },
+     "b7": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Latest processing steps"
+      },
+      "cols": [
+       "./stage",
+       "./actor",
+       "./outcome",
+       "./detail",
+       "./occurredAt"
+      ],
+      "sort": "./occurredAt",
+      "desc": true,
+      "max": 10,
+      "style": "table",
+      "showTotal": false,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ProcessingEvent",
+      "pred": "starts-with(./campus,'CSU')"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-ALL-LEAD",
+   "label": "Leadership overview · All universities",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "All universities · {date}"
+      },
+      "text": {
+       "en-US": "Leadership overview"
+      },
+      "sub": {
+       "en-US": "How identity mastering is doing this week, against last week and the last 12 weeks."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Records received"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(date-less-than(./receivedAt, '{now-7d}'))",
+        "prevPred": "date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}'))",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Handled automatically"
+        },
+        "sub": {
+         "en-US": "matched or created with no steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(date-less-than(./receivedAt, '{now-7d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "percentOf": "not(date-less-than(./receivedAt, '{now-7d}')) and ./outcome != 'Pending'",
+        "prevPred": "date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "prevPercentOf": "date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ./outcome != 'Pending'",
+        "good": "70",
+        "warn": "60",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Open cases"
+        },
+        "sub": {
+         "en-US": "waiting for a steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "./status != 'Resolved' and ./status != 'Closed'",
+        "good": "5",
+        "warn": "10",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Past the deadline"
+        },
+        "sub": {
+         "en-US": "open cases older than allowed"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "./status != 'Resolved' and ./status != 'Closed' and date-less-than(./dueAt, '{now}')",
+        "good": "0",
+        "warn": "3",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Failed deliveries"
+        },
+        "sub": {
+         "en-US": "a downstream system refused"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "./status = 'Failed'",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       }
+      ]
+     },
+     "b3": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records received per week"
+      },
+      "by": "week",
+      "field": "./receivedAt",
+      "weeks": 12,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": ""
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Handled automatically, per week"
+      },
+      "by": "week",
+      "field": "./receivedAt",
+      "weeks": 12,
+      "sharePred": "(./outcome = 'Auto-matched' or ./outcome = 'New identity')",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "./outcome != 'Pending'"
+     },
+     "b5": {
+      "type": "map",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records received this week, by campus"
+      },
+      "lat": "./latitude",
+      "lng": "./longitude",
+      "sub": "./city",
+      "max": 50,
+      "h": 340,
+      "cTable": "/root/SourceRecord",
+      "cField": "./campus",
+      "cPred": "not(date-less-than(./receivedAt, '{now-7d}'))",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Campus",
+      "pred": ""
+     },
+     "b6": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases resolved per week"
+      },
+      "by": "week",
+      "field": "./resolvedAt",
+      "weeks": 12,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "./status = 'Resolved'"
+     },
+     "b7": {
+      "type": "quality",
+      "frame": "panel",
+      "title": {
+       "en-US": "Golden record completeness"
+      },
+      "cfields": [
+       "./netId",
+       "./personalEmail",
+       "./mobilePhone",
+       "./homeAddress/line1",
+       "./citizenshipCountry",
+       "./preferredLanguage",
+       "./countryOfBirth"
+      ],
+      "group": "./primaryCampus",
+      "chart": "bars",
+      "validation": false,
+      "good": 90,
+      "warn": 70,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Person",
+      "pred": "./Linked_Field_State = 1"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-ALL-STEW",
+   "label": "Steward desk · All universities",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 2,
+      "ratio": "31",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ],
+       [
+        "b8"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "All universities · {date}"
+      },
+      "text": {
+       "en-US": "Steward desk"
+      },
+      "sub": {
+       "en-US": "What is waiting for a steward, how old it is and who holds it."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Open cases"
+        },
+        "sub": {
+         "en-US": "waiting for a steward"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "./status != 'Resolved' and ./status != 'Closed'",
+        "good": "5",
+        "warn": "10",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Past the deadline"
+        },
+        "sub": {
+         "en-US": "older than allowed for their reason"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "./status != 'Resolved' and ./status != 'Closed' and date-less-than(./dueAt, '{now}')",
+        "good": "0",
+        "warn": "3",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Waiting over 3 days"
+        },
+        "sub": {
+         "en-US": "opened more than 72 hours ago"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "./status != 'Resolved' and ./status != 'Closed' and date-less-than(./openedAt, '{now-3d}')",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Resolved this week"
+        },
+        "sub": {
+         "en-US": "cases closed in the last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/ReconciliationCase",
+        "pred": "./status = 'Resolved' and not(date-less-than(./resolvedAt, '{now-7d}'))",
+        "prevPred": "./status = 'Resolved' and date-less-than(./resolvedAt, '{now-7d}') and not(date-less-than(./resolvedAt, '{now-14d}'))",
+        "better": "up"
+       }
+      ]
+     },
+     "b3": {
+      "type": "tasks",
+      "frame": "panel",
+      "title": {
+       "en-US": "My tasks"
+      },
+      "show": "all",
+      "pubs": [
+       "UMass360ResolveCase"
+      ],
+      "sort": "oldest",
+      "max": 6,
+      "summary": true
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Open cases per steward"
+      },
+      "by": "value",
+      "field": "./assignedTo",
+      "chart": "bars",
+      "groups": 8,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "./status != 'Resolved' and ./status != 'Closed'"
+     },
+     "b5": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases opened per day"
+      },
+      "by": "day",
+      "field": "./openedAt",
+      "days": 30,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": ""
+     },
+     "b6": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Cases resolved per day"
+      },
+      "by": "day",
+      "field": "./resolvedAt",
+      "days": 30,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "./status = 'Resolved'"
+     },
+     "b7": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Open cases, oldest deadline first"
+      },
+      "cols": [
+       "./caseType",
+       "./owningCampus",
+       "./priority",
+       "./assignedTo",
+       "./dueAt"
+      ],
+      "sort": "./dueAt",
+      "desc": false,
+      "max": 10,
+      "style": "table",
+      "showTotal": true,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ReconciliationCase",
+      "pred": "./status != 'Resolved' and ./status != 'Closed'"
+     },
+     "b8": {
+      "type": "suspects",
+      "frame": "none",
+      "label": {
+       "en-US": "Duplicate suspects to decide"
+      },
+      "tone": "warn",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Person"
+     }
+    }
+   }
+  },
+  {
+   "code": "HE-ALL-INTG",
+   "label": "Integration health · All universities",
+   "isDefault": false,
+   "editors": "administrator",
+   "page": {
+    "v": 1,
+    "personal": true,
+    "settings": {
+     "maxW": "full",
+     "gap": "16",
+     "bg": "#F8F6FA"
+    },
+    "rows": [
+     {
+      "id": "r1",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b1"
+       ]
+      ]
+     },
+     {
+      "id": "r2",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b2"
+       ]
+      ]
+     },
+     {
+      "id": "r3",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b3"
+       ],
+       [
+        "b4"
+       ]
+      ]
+     },
+     {
+      "id": "r4",
+      "cols": 2,
+      "ratio": "11",
+      "al": "stretch",
+      "c": [
+       [
+        "b5"
+       ],
+       [
+        "b6"
+       ]
+      ]
+     },
+     {
+      "id": "r5",
+      "cols": 1,
+      "ratio": "1",
+      "al": "stretch",
+      "c": [
+       [
+        "b7"
+       ]
+      ]
+     }
+    ],
+    "blocks": {
+     "b1": {
+      "type": "heading",
+      "frame": "none",
+      "ey": {
+       "en-US": "All universities · {date}"
+      },
+      "text": {
+       "en-US": "Integration health"
+      },
+      "sub": {
+       "en-US": "What each source system sends, how much EBX matches on its own, and what each downstream system accepts."
+      },
+      "level": "2"
+     },
+     "b2": {
+      "type": "facts",
+      "frame": "none",
+      "items": [
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Records received"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(date-less-than(./receivedAt, '{now-7d}'))",
+        "prevPred": "date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}'))",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Matched automatically"
+        },
+        "sub": {
+         "en-US": "last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/SourceRecord",
+        "pred": "not(date-less-than(./receivedAt, '{now-7d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "percentOf": "not(date-less-than(./receivedAt, '{now-7d}')) and ./outcome != 'Pending'",
+        "prevPred": "date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ((./outcome = 'Auto-matched' or ./outcome = 'New identity'))",
+        "prevPercentOf": "date-less-than(./receivedAt, '{now-7d}') and not(date-less-than(./receivedAt, '{now-14d}')) and ./outcome != 'Pending'",
+        "good": "70",
+        "warn": "60",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Delivered"
+        },
+        "sub": {
+         "en-US": "acknowledged by downstream systems, last 7 days"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "./status = 'Acknowledged' and not(date-less-than(./sentAt, '{now-7d}'))",
+        "percentOf": "not(date-less-than(./sentAt, '{now-7d}'))",
+        "good": "98",
+        "warn": "95",
+        "better": "up"
+       },
+       {
+        "kind": "ebx",
+        "count": true,
+        "value": "",
+        "tone": "accent",
+        "label": {
+         "en-US": "Failed deliveries"
+        },
+        "sub": {
+         "en-US": "waiting for a fix"
+        },
+        "ds": "HigherEdMastering",
+        "dataset": "HigherEdPeople360",
+        "table": "/root/Publication",
+        "pred": "./status = 'Failed'",
+        "good": "0",
+        "warn": "2",
+        "better": "down"
+       }
+      ]
+     },
+     "b3": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Records per source system, last 7 days"
+      },
+      "by": "value",
+      "field": "./sourceSystem",
+      "chart": "bars",
+      "groups": 10,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "not(date-less-than(./receivedAt, '{now-7d}'))"
+     },
+     "b4": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Matched automatically per source system, last 4 weeks"
+      },
+      "by": "value",
+      "field": "./sourceSystem",
+      "chart": "bars",
+      "groups": 10,
+      "sharePred": "(./outcome = 'Auto-matched' or ./outcome = 'New identity')",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/SourceRecord",
+      "pred": "not(date-less-than(./receivedAt, '{now-28d}')) and ./outcome != 'Pending'"
+     },
+     "b5": {
+      "type": "chart",
+      "frame": "panel",
+      "title": {
+       "en-US": "Delivered per downstream system, last 4 weeks"
+      },
+      "by": "value",
+      "field": "./downstreamSystem",
+      "chart": "bars",
+      "groups": 6,
+      "sharePred": "./status = 'Acknowledged'",
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Publication",
+      "pred": "not(date-less-than(./sentAt, '{now-28d}'))"
+     },
+     "b6": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Failed deliveries"
+      },
+      "cols": [
+       "./person",
+       "./downstreamSystem",
+       "./errorMessage",
+       "./sentAt"
+      ],
+      "sort": "./sentAt",
+      "desc": true,
+      "max": 8,
+      "style": "table",
+      "showTotal": true,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/Publication",
+      "pred": "./status = 'Failed'"
+     },
+     "b7": {
+      "type": "records",
+      "frame": "panel",
+      "title": {
+       "en-US": "Latest processing steps"
+      },
+      "cols": [
+       "./stage",
+       "./actor",
+       "./outcome",
+       "./detail",
+       "./occurredAt"
+      ],
+      "sort": "./occurredAt",
+      "desc": true,
+      "max": 10,
+      "style": "table",
+      "showTotal": false,
+      "more": true,
+      "rowLink": true,
+      "ds": "HigherEdMastering",
+      "dataset": "HigherEdPeople360",
+      "table": "/root/ProcessingEvent",
+      "pred": ""
+     }
+    }
+   }
+  }
+ ]
+}

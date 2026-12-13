@@ -1,0 +1,13 @@
+{
+  "dataset": {
+    "context": {
+      "Dataspace": "Bebx-manager"
+    },
+    "id": "HigherEdPeople360All",
+    "typeName": "Dataset"
+  },
+  "dataspace": {
+    "id": "Bebx-manager",
+    "typeName": "Dataspace"
+  }
+}

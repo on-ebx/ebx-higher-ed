@@ -1,2 +1,884 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<root/>
+<root>
+      
+  <digitalAssetGroup>
+            
+    <digitalAsset>
+                  
+      <uuid>0512CEE3-451A-4826-B5EC-F7E1C3A19634</uuid>
+                  
+      <logicalName>CRED-0042-diploma-phd.pdf</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0042-diploma-phd.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0042-diploma-phd.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0042-diploma-phd.pdf</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.128</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.128</lastUpdateDate>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <FKMimeType>pdf</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>405382087d0750b2def37490b90035e5</md5Checksum>
+                  
+      <FKCurrentVersion>254D2338-D780-4F58-837D-7ECA0F7B201B</FKCurrentVersion>
+                  
+      <fileSize>3445</fileSize>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>102CD638-4A39-4021-BDAB-A248B015D1F2</uuid>
+                  
+      <logicalName>CRED-0042-diploma-phd.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0042-diploma-phd.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0042-diploma-phd.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0042-diploma-phd.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.110</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.110</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>870a62a6f9c59442439552c167869285</md5Checksum>
+                  
+      <FKCurrentVersion>8621339C-CAE9-4C06-A695-9A62691B7315</FKCurrentVersion>
+                  
+      <fileSize>95982</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>2151FD75-92BF-4B89-B2A7-04FD8CFD4A3E</uuid>
+                  
+      <logicalName>CRED-0056-data-literacy-badge.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0056-data-literacy-badge.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0056-data-literacy-badge.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0056-data-literacy-badge.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.238</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.238</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>389a44eb0a6303b2a9aa64c08e9a07ba</md5Checksum>
+                  
+      <FKCurrentVersion>7E6D3F3D-8CC4-4569-AB09-E1C80E83FCF8</FKCurrentVersion>
+                  
+      <fileSize>45677</fileSize>
+                  
+      <imageWidth>900</imageWidth>
+                  
+      <imageHeight>900</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>2A76BE77-3C44-4A0E-A0C8-D7A270F437D4</uuid>
+                  
+      <logicalName>CRED-0041-diploma-bs.pdf</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0041-diploma-bs.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0041-diploma-bs.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0041-diploma-bs.pdf</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.085</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.085</lastUpdateDate>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <FKMimeType>pdf</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>b8e974c09d1468206f3f7303e11cd3d2</md5Checksum>
+                  
+      <FKCurrentVersion>E9B1FD78-D3F8-4971-90A5-2229CE9C7339</FKCurrentVersion>
+                  
+      <fileSize>3442</fileSize>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>2FDDF7D5-3459-4FD8-9E96-9B93B92D95E1</uuid>
+                  
+      <logicalName>CRED-0041-diploma-bs.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0041-diploma-bs.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0041-diploma-bs.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0041-diploma-bs.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.069</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.069</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>fec01f14fd13509021dc6abec0ebf10d</md5Checksum>
+                  
+      <FKCurrentVersion>9A0D5E8D-C13B-4BA4-805B-2964FFC9A5A9</FKCurrentVersion>
+                  
+      <fileSize>95084</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>6531D4F9-27E7-4EEB-9346-84BED80A0183</uuid>
+                  
+      <logicalName>CRED-0001-transcript-lowell.pdf</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0001-transcript-lowell.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0001-transcript-lowell.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0001-transcript-lowell.pdf</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:36.972</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:36.972</lastUpdateDate>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <FKMimeType>pdf</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>cda02de50c6a4807e46bed39da60af34</md5Checksum>
+                  
+      <FKCurrentVersion>88A41EAA-431F-4CC9-8CB0-38B2FCEA087A</FKCurrentVersion>
+                  
+      <fileSize>3948</fileSize>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>69C08D05-7FDB-4E59-AEF3-BCB4A315AB3E</uuid>
+                  
+      <logicalName>CRED-0055-aws-saa.pdf</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0055-aws-saa.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0055-aws-saa.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0055-aws-saa.pdf</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:21.796</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:21.796</lastUpdateDate>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <FKMimeType>pdf</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>0330469a158b34d65c824636c946225f</md5Checksum>
+                  
+      <FKCurrentVersion>7BB84CD8-D88B-48E0-97BE-03880EA2E150</FKCurrentVersion>
+                  
+      <fileSize>3207</fileSize>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>83CEB086-69EE-4198-9BFE-4E0416DA80E7</uuid>
+                  
+      <logicalName>CRED-0002-transcript-amherst.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0002-transcript-amherst.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0002-transcript-amherst.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0002-transcript-amherst.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.008</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.008</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>24573c9e11f87206e83dab53126b29db</md5Checksum>
+                  
+      <FKCurrentVersion>C00B3CCB-9BC9-4D84-82F9-656753A76209</FKCurrentVersion>
+                  
+      <fileSize>135319</fileSize>
+                  
+      <imageWidth>935</imageWidth>
+                  
+      <imageHeight>1210</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>896FB57B-5E92-457B-81E1-E9D0E6907092</uuid>
+                  
+      <logicalName>CRED-0055-aws-saa (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0055-aws-saa (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0055-aws-saa (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0055-aws-saa (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.188</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.188</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>476bc384a3856609dbb52bd6fad4a74c</md5Checksum>
+                  
+      <FKCurrentVersion>F8804E3E-D4B5-4F37-804E-CCB51C8B43D8</FKCurrentVersion>
+                  
+      <fileSize>92480</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>A1A08DD5-251F-4E5D-991E-8DA367DCCF96</uuid>
+                  
+      <logicalName>CRED-0001-transcript-lowell.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0001-transcript-lowell.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0001-transcript-lowell.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0001-transcript-lowell.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:36.934</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:36.934</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>041d0d61f8026ae7a82b9e1a1cd84027</md5Checksum>
+                  
+      <FKCurrentVersion>F0706566-6FD3-479D-84F0-A9EBC1BF5CA4</FKCurrentVersion>
+                  
+      <fileSize>147232</fileSize>
+                  
+      <imageWidth>935</imageWidth>
+                  
+      <imageHeight>1210</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>BBC3397C-0B55-443B-8E10-18A6519374B9</uuid>
+                  
+      <logicalName>CRED-0054-pmp.pdf</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0054-pmp.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0054-pmp.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0054-pmp.pdf</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.165</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.165</lastUpdateDate>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <FKMimeType>pdf</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>d61d9174733e9e466160c3c250beb851</md5Checksum>
+                  
+      <FKCurrentVersion>401A5B6A-88B6-4026-AF2D-F735A25A5B4D</FKCurrentVersion>
+                  
+      <fileSize>3192</fileSize>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>C1F7D78A-2D7A-4747-90E6-764550796B59</uuid>
+                  
+      <logicalName>CRED-0055-aws-saa (1).pdf</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0055-aws-saa (1).pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0055-aws-saa (1).pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0055-aws-saa (1).pdf</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.212</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.212</lastUpdateDate>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <FKMimeType>pdf</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>0330469a158b34d65c824636c946225f</md5Checksum>
+                  
+      <FKCurrentVersion>5541F1C6-30E6-43B8-8FE4-EC303307344A</FKCurrentVersion>
+                  
+      <fileSize>3207</fileSize>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>D391ABFC-DD01-4CFC-BFBB-68B4AE61D643</uuid>
+                  
+      <logicalName>CRED-0054-pmp.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0054-pmp.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0054-pmp.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0054-pmp.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.150</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.150</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>0e4c11bbe31074f13b692e2c83179f7a</md5Checksum>
+                  
+      <FKCurrentVersion>908E7537-78F7-4E86-AC6C-EDC7B75A5A1D</FKCurrentVersion>
+                  
+      <fileSize>90469</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>DB5B9C1B-1D84-47F0-8781-5377813ECD8A</uuid>
+                  
+      <logicalName>CRED-0002-transcript-amherst.pdf</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0002-transcript-amherst.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0002-transcript-amherst.pdf</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0002-transcript-amherst.pdf</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:37.044</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:37.044</lastUpdateDate>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <FKMimeType>pdf</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>787911656b4d0737bf95a8f33f334096</md5Checksum>
+                  
+      <FKCurrentVersion>3842F401-4BA6-4EFB-81B0-6DD767A9DD96</FKCurrentVersion>
+                  
+      <fileSize>3829</fileSize>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>E05AC5E5-4B70-4ECE-B66D-C56AC6287D00</uuid>
+                  
+      <logicalName>CRED-0055-aws-saa.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CRED-0055-aws-saa.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CRED-0055-aws-saa.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CRED-0055-aws-saa.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T17:28:16.765</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T17:28:16.765</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000102</FKDrive>
+                  
+      <md5Checksum>476bc384a3856609dbb52bd6fad4a74c</md5Checksum>
+                  
+      <FKCurrentVersion>0A27B662-F32E-4A1C-BAE6-1B187A53994C</FKCurrentVersion>
+                  
+      <fileSize>92480</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+              
+    </digitalAsset>
+        
+  </digitalAssetGroup>
+  
+</root>

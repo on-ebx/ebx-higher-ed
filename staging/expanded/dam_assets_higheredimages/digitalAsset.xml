@@ -125,6 +125,190 @@
             
     <digitalAsset>
                   
+      <uuid>02F04A83-BD03-4D89-8AD1-EB1CC7B63DF1</uuid>
+                  
+      <logicalName>avatar-SRC-2deef593dd (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-2deef593dd (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-2deef593dd (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-2deef593dd (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:27.529</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:27.529</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>57f99605eff676ed80808c29b318c31e</md5Checksum>
+                  
+      <FKCurrentVersion>CE6C2AC5-B5B4-4BEB-93C1-8434CF60337E</FKCurrentVersion>
+                  
+      <fileSize>13862</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>031C63B0-C780-4732-87FD-A4B5A8DFE3C8</uuid>
+                  
+      <logicalName>avatar-CSU20000259.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000259.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000259.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000259.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:11.520</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:11.520</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>7f8b47f18aa11006f1ca0ababa48d53a</md5Checksum>
+                  
+      <FKCurrentVersion>28F19341-7D3A-48BB-AEBA-E93D9AEC3D73</FKCurrentVersion>
+                  
+      <fileSize>16090</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>0384A62D-9EA9-4D63-A81D-ED8F71504060</uuid>
+                  
+      <logicalName>maya-okafor-photo.jpg</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>maya-okafor-photo.jpg</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>maya-okafor-photo.jpg</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>maya-okafor-photo.jpg</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T19:13:42.012</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T19:13:42.012</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>jpg</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>28629cc695d01d758ef74ed81215f206</md5Checksum>
+                  
+      <FKCurrentVersion>5F6AE096-A93F-43B6-896F-54283FE5EBC8</FKCurrentVersion>
+                  
+      <fileSize>76024</fileSize>
+                  
+      <imageWidth>512</imageWidth>
+                  
+      <imageHeight>512</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>03B1C3E6-72E1-4DEF-8832-D0282C2F6CFB</uuid>
                   
       <logicalName>avatar-UM10000248.png</logicalName>
@@ -176,6 +360,66 @@
       <FKCurrentVersion>0E320789-4A70-44D7-8561-38BDEEA33631</FKCurrentVersion>
                   
       <fileSize>15353</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>03E27EAC-E34E-46F0-BD79-6122449870B4</uuid>
+                  
+      <logicalName>avatar-CSU20000111.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000111.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000111.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000111.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:10.656</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:10.656</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>8224a914ececdd16f75f86f1b8eb8eae</md5Checksum>
+                  
+      <FKCurrentVersion>0595B2AD-544D-46B4-A1BF-658BF73824EC</FKCurrentVersion>
+                  
+      <fileSize>19760</fileSize>
                   
       <imageWidth>256</imageWidth>
                   
@@ -545,6 +789,128 @@
             
     <digitalAsset>
                   
+      <uuid>0906C328-E479-4443-9FA4-E3CFD6AFDDD9</uuid>
+                  
+      <logicalName>CSU-FC-campus.jpg</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CSU-FC-campus.jpg</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CSU-FC-campus.jpg</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CSU-FC-campus.jpg</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-07T15:16:17.056</creationDate>
+                  
+      <lastUpdateDate>2026-12-07T15:16:17.056</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>jpg</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>407cc339978c53863f5f47b34df7d059</md5Checksum>
+                  
+      <FKCurrentVersion>DBD2A4E5-7144-4837-A11A-9CECD35B1A46</FKCurrentVersion>
+                  
+      <fileSize>432071</fileSize>
+                  
+      <imageWidth>1920</imageWidth>
+                  
+      <imageHeight>1440</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>0913B94D-A8CF-4FD1-AFEF-91CB33C7DAB1</uuid>
+                  
+      <logicalName>avatar-SRC-15cf469011 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-15cf469011 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-15cf469011 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-15cf469011 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:26.939</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:26.939</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>2e8576cc7cafb85d29e81772c32b7bd1</md5Checksum>
+                  
+      <FKCurrentVersion>B04B530E-1706-4358-950C-FFD22FAEF1D2</FKCurrentVersion>
+                  
+      <fileSize>12031</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>0A6EFC63-AB2D-45BF-A8B1-FC4AC4AA309E</uuid>
                   
       <logicalName>avatar-UM10000174.png</logicalName>
@@ -845,6 +1211,66 @@
             
     <digitalAsset>
                   
+      <uuid>10733E67-620E-4D4E-BDA8-5BCB552D5D79</uuid>
+                  
+      <logicalName>avatar-CSU20001008.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001008.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001008.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001008.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:25.480</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:25.480</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>0a34c2f3f1982dc0385afe0dc6318605</md5Checksum>
+                  
+      <FKCurrentVersion>DDF47D50-E19C-47D4-9D6B-40C1C4A9D705</FKCurrentVersion>
+                  
+      <fileSize>13915</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>11240047-6626-429D-9238-3B97235405E4</uuid>
                   
       <logicalName>avatar-SRC-262da2db0e.png</logicalName>
@@ -1080,6 +1506,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>1443DD6F-95F0-451C-BE76-208882C73790</uuid>
+                  
+      <logicalName>avatar-CSU20001012.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001012.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001012.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001012.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:26.303</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:26.303</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>71057696945ceff1d33d8aeee52f3af9</md5Checksum>
+                  
+      <FKCurrentVersion>7AFA587F-1B04-4CD2-B6F4-AB6338D9D93E</FKCurrentVersion>
+                  
+      <fileSize>13659</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -1445,6 +1931,66 @@
             
     <digitalAsset>
                   
+      <uuid>1B4B8B2A-34CC-4354-954F-E6DE64C08D95</uuid>
+                  
+      <logicalName>avatar-CSU20001005.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001005.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001005.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001005.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:24.778</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:24.778</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>cdde43b4fcae144e02bb5cf549e1519b</md5Checksum>
+                  
+      <FKCurrentVersion>0443CD63-4DC2-4D94-8D16-33AE0A03FC02</FKCurrentVersion>
+                  
+      <fileSize>15801</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>1B70E9D2-4243-46D1-A9BB-AE6F513D24E2</uuid>
                   
       <logicalName>avatar-UM10001617.png</logicalName>
@@ -1496,6 +2042,66 @@
       <FKCurrentVersion>33FDE1C8-9D9C-465D-8E56-B720414096FD</FKCurrentVersion>
                   
       <fileSize>23051</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>1D7A7589-4FA2-473C-AF1C-1A6D8843998E</uuid>
+                  
+      <logicalName>avatar-CSU20000777.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000777.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000777.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000777.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:14.230</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:14.230</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>1f538eb37eb333ee628655c32cce324c</md5Checksum>
+                  
+      <FKCurrentVersion>3BFC3CE0-DD0D-4C39-AED3-98CE41D0DA50</FKCurrentVersion>
+                  
+      <fileSize>15950</fileSize>
                   
       <imageWidth>256</imageWidth>
                   
@@ -1985,6 +2591,126 @@
             
     <digitalAsset>
                   
+      <uuid>2D95A193-3FF1-4C23-A6FF-EF8ADD35BA08</uuid>
+                  
+      <logicalName>avatar-CSU20000740.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000740.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000740.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000740.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:14.003</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:14.003</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>588c5365175670084770bf93ca986fae</md5Checksum>
+                  
+      <FKCurrentVersion>DD0978F6-3AC0-46FC-BDF2-3F5541A3E928</FKCurrentVersion>
+                  
+      <fileSize>13564</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>2E6062A7-9FDB-434E-A1B7-34DF21FBB7ED</uuid>
+                  
+      <logicalName>avatar-CSU20000592.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000592.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000592.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000592.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:13.199</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:13.199</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>92f777603c30a17a1a1bd38dbafd0b50</md5Checksum>
+                  
+      <FKCurrentVersion>39D40BBA-F58B-4309-A450-9A32A891AEB0</FKCurrentVersion>
+                  
+      <fileSize>13010</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>2EB46F20-BA51-42AF-B496-FA32BA42855F</uuid>
                   
       <logicalName>avatar-UM10001025.png</logicalName>
@@ -2225,6 +2951,68 @@
             
     <digitalAsset>
                   
+      <uuid>3525C50B-CCCA-4694-8B9D-07615B45E9B9</uuid>
+                  
+      <logicalName>avatar-SRC-f6e934f49a (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-f6e934f49a (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-f6e934f49a (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-f6e934f49a (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:29.135</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:29.135</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>d5af873bbe03702bb2c5ba848a445ad4</md5Checksum>
+                  
+      <FKCurrentVersion>ED2042DA-AD58-49C1-88F6-69AB88F76F9B</FKCurrentVersion>
+                  
+      <fileSize>15784</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>359F0495-4346-4898-A7AF-42ECC4EFB213</uuid>
                   
       <logicalName>photo-UM10000507.jpg</logicalName>
@@ -2400,6 +3188,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>38EF3297-0BED-4C33-9429-14C345015EA8</uuid>
+                  
+      <logicalName>CSU-PUE-campus.jpg</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>CSU-PUE-campus.jpg</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>CSU-PUE-campus.jpg</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>CSU-PUE-campus.jpg</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-07T15:16:17.313</creationDate>
+                  
+      <lastUpdateDate>2026-12-07T15:16:17.313</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>jpg</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>273bddbbd34bf389b7050f97c0468d3f</md5Checksum>
+                  
+      <FKCurrentVersion>E3F21837-08A8-4BD7-8BED-29B4ADA2EE1C</FKCurrentVersion>
+                  
+      <fileSize>1070813</fileSize>
+                  
+      <imageWidth>1920</imageWidth>
+                  
+      <imageHeight>1258</imageHeight>
               
     </digitalAsset>
             
@@ -2585,6 +3433,66 @@
             
     <digitalAsset>
                   
+      <uuid>3C6E13D5-1BC1-4DCC-90D8-04C08F5F8011</uuid>
+                  
+      <logicalName>avatar-CSU20001003.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001003.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001003.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001003.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:15.489</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:15.489</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>1efa30b53e600b10f43cffffd119d8b9</md5Checksum>
+                  
+      <FKCurrentVersion>2E549E85-B04B-418E-AF3F-563D885148BD</FKCurrentVersion>
+                  
+      <fileSize>14268</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>3EE52C20-F549-4E46-80FB-2CADAD614D45</uuid>
                   
       <logicalName>person-SRC-eb79f61489.jpg</logicalName>
@@ -2700,6 +3608,68 @@
       <imageWidth>256</imageWidth>
                   
       <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>3FAE23FC-B346-4B0C-B087-6C83463DF8BB</uuid>
+                  
+      <logicalName>avatar-SRC-be06c132b0 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-be06c132b0 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-be06c132b0 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-be06c132b0 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:28.382</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:28.382</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>374a04692673fde07e0bdb844ac09ac9</md5Checksum>
+                  
+      <FKCurrentVersion>32D4BA66-83BC-453E-8A60-C99FDBB5CC58</FKCurrentVersion>
+                  
+      <fileSize>12714</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
               
     </digitalAsset>
             
@@ -3425,6 +4395,66 @@
             
     <digitalAsset>
                   
+      <uuid>4D45C07E-43EB-4A3B-8F1D-A45B2C3DFEB8</uuid>
+                  
+      <logicalName>avatar-CSU20000370.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000370.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000370.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000370.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:12.130</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:12.130</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>f26e36f97e9d8d7dcfcef706a8aa24df</md5Checksum>
+                  
+      <FKCurrentVersion>EAC68A32-283F-4482-A56C-ACDA9337DB17</FKCurrentVersion>
+                  
+      <fileSize>12612</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>4EC7A6FB-35AA-49B2-B793-934420CFB8A7</uuid>
                   
       <logicalName>photo-UM10001099.jpg</logicalName>
@@ -3540,6 +4570,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>4EEBAB29-F44A-4092-8E65-3A0EB9F3D083</uuid>
+                  
+      <logicalName>avatar-CSU20000407.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000407.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000407.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000407.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:12.299</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:12.299</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>4f72a69e795ad28f4a8dfa5b19262f0a</md5Checksum>
+                  
+      <FKCurrentVersion>0E412B96-739E-4DE0-ADA0-776CAE1EA39C</FKCurrentVersion>
+                  
+      <fileSize>15967</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -4205,6 +5295,126 @@
             
     <digitalAsset>
                   
+      <uuid>5B6B3747-8B1A-47E3-9170-5FAD899EFD06</uuid>
+                  
+      <logicalName>avatar-CSU20001004.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001004.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001004.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001004.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:24.505</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:24.505</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>c02a87b300dd1462d54dd85bd1f75fd0</md5Checksum>
+                  
+      <FKCurrentVersion>A4CFEAE4-3F48-4CAE-BCC5-766C3FFB7EE5</FKCurrentVersion>
+                  
+      <fileSize>11400</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>5C9F1CE3-C7E4-490F-B77E-BA3EC61D64EE</uuid>
+                  
+      <logicalName>avatar-CSU20000481.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000481.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000481.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000481.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:12.661</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:12.661</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>a633cd2e737d9b56906124181224fc2e</md5Checksum>
+                  
+      <FKCurrentVersion>D9603A9A-E56B-428B-92EE-13656A66E8DB</FKCurrentVersion>
+                  
+      <fileSize>12721</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>5D2E6E3B-0B80-4FCB-A092-7E8F75F77130</uuid>
                   
       <logicalName>photo-SRC-99a7a2f48b.jpg</logicalName>
@@ -4625,6 +5835,66 @@
             
     <digitalAsset>
                   
+      <uuid>65477931-E6C6-408A-A0A5-D86C3B66263A</uuid>
+                  
+      <logicalName>avatar-CSU20001006.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001006.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001006.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001006.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:24.948</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:24.948</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>1cedb6ebb3a3e5fec09c0fc1b8c7774e</md5Checksum>
+                  
+      <FKCurrentVersion>513963A0-7A90-4FE5-8505-F01CEC9D7048</FKCurrentVersion>
+                  
+      <fileSize>14128</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>66FD288D-64B0-424C-B6B7-225A3B71B5F0</uuid>
                   
       <logicalName>avatar-UM10000285.png</logicalName>
@@ -4796,6 +6066,126 @@
       <FKCurrentVersion>B0921225-B14F-4AB4-9804-78B666839CDE</FKCurrentVersion>
                   
       <fileSize>12761</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>6D6DEEAD-EBDD-46A4-AF82-625D2AD44D32</uuid>
+                  
+      <logicalName>avatar-CSU20000888.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000888.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000888.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000888.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:14.888</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:14.888</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>077250af1e71f60925f16a2c55ec962a</md5Checksum>
+                  
+      <FKCurrentVersion>52A1C0A6-9125-4822-AED4-2CBBF6742D61</FKCurrentVersion>
+                  
+      <fileSize>16592</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>6DCB5597-AAD8-44C5-B415-1930A8D57A9B</uuid>
+                  
+      <logicalName>avatar-CSU20001007.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001007.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001007.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001007.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:25.129</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:25.129</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>a202545a50b1efa6c50e9ad8bdc4fab9</md5Checksum>
+                  
+      <FKCurrentVersion>85F8852D-329E-4B83-A7B4-E3296D2017D8</FKCurrentVersion>
+                  
+      <fileSize>16459</fileSize>
                   
       <imageWidth>256</imageWidth>
                   
@@ -5040,6 +6430,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>7052FC27-BAD5-44D2-989B-0C106970C858</uuid>
+                  
+      <logicalName>avatar-CSU20000703.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000703.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000703.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000703.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:13.827</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:13.827</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>d3f900128ebb02ab59512eb41de5d02e</md5Checksum>
+                  
+      <FKCurrentVersion>1CB81E88-8A6B-4CAB-9DAD-A12AFC6CB847</FKCurrentVersion>
+                  
+      <fileSize>12333</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -5465,6 +6915,68 @@
             
     <digitalAsset>
                   
+      <uuid>75B27F5B-F923-4DEE-BFE7-99B9CEF3ED4A</uuid>
+                  
+      <logicalName>avatar-SRC-f39453fee2 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-f39453fee2 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-f39453fee2 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-f39453fee2 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:28.943</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:28.943</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>c35b0a3d96ad082925f4b6b77ed17c22</md5Checksum>
+                  
+      <FKCurrentVersion>EEEB4882-DC83-4664-878C-AC2FD060BD03</FKCurrentVersion>
+                  
+      <fileSize>17684</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>7923F574-EF85-4B34-AF16-5319CB59AC2F</uuid>
                   
       <logicalName>person-UM10001876.jpg</logicalName>
@@ -5645,6 +7157,68 @@
             
     <digitalAsset>
                   
+      <uuid>7E26DFC7-B1BC-425A-B9CD-40A6D59A0EA9</uuid>
+                  
+      <logicalName>avatar-SRC-2db8eb6a61 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-2db8eb6a61 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-2db8eb6a61 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-2db8eb6a61 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:27.337</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:27.337</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>1baa3c6099134eee71206afe6452e6ce</md5Checksum>
+                  
+      <FKCurrentVersion>A019F151-7A51-44EB-A35B-D3C77A42627C</FKCurrentVersion>
+                  
+      <fileSize>15875</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>7F3616F9-76AF-4DB8-8931-3A4F999E1592</uuid>
                   
       <logicalName>photo-SRC-262da2db0e.jpg</logicalName>
@@ -5705,6 +7279,66 @@
             
     <digitalAsset>
                   
+      <uuid>7F507F81-A7F0-4968-AF0E-0EA4AF776026</uuid>
+                  
+      <logicalName>avatar-CSU20000074.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000074.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000074.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000074.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:10.392</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:10.392</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>9c12969ab89ad13c29d36f30b5190eeb</md5Checksum>
+                  
+      <FKCurrentVersion>9B1FBF35-C319-4E56-BBB8-F351CE152DC2</FKCurrentVersion>
+                  
+      <fileSize>11475</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>807C845A-CD5B-48B2-9CB2-A6B0FEB5FE33</uuid>
                   
       <logicalName>avatar-UM10001099.png</logicalName>
@@ -5760,6 +7394,68 @@
       <imageWidth>256</imageWidth>
                   
       <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>813ED25F-5B04-49F2-82DE-D3276732B6D3</uuid>
+                  
+      <logicalName>avatar-SRC-c73c678747 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-c73c678747 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-c73c678747 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-c73c678747 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:28.784</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:28.784</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>7e95b804c03a3ac16672825372938750</md5Checksum>
+                  
+      <FKCurrentVersion>CF46CEAA-0AFD-454C-BC6D-13B6039845DA</FKCurrentVersion>
+                  
+      <fileSize>11967</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
               
     </digitalAsset>
             
@@ -5945,6 +7641,66 @@
             
     <digitalAsset>
                   
+      <uuid>8547AE59-26D9-47B8-B1BC-7713959B48E1</uuid>
+                  
+      <logicalName>avatar-CSU20001011.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001011.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001011.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001011.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:26.117</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:26.117</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>666ed64906457bd29a618363624a5b3d</md5Checksum>
+                  
+      <FKCurrentVersion>7A6A40AD-E3B7-448B-9C72-B8BAB8AD539C</FKCurrentVersion>
+                  
+      <fileSize>12922</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>879B597B-CBEA-4867-AD75-C8367ED614E2</uuid>
                   
       <logicalName>photo-UM10000396.jpg</logicalName>
@@ -6120,6 +7876,68 @@
       <imageWidth>256</imageWidth>
                   
       <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>8AE44D6A-9489-41B3-82ED-AD1406EB98DF</uuid>
+                  
+      <logicalName>avatar-SRC-975cd25982 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-975cd25982 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-975cd25982 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-975cd25982 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:27.863</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:27.863</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>50e7635ea1ddb69e6c42785c15d52f68</md5Checksum>
+                  
+      <FKCurrentVersion>215E15A7-4A34-4F0E-88E3-678E11C127AF</FKCurrentVersion>
+                  
+      <fileSize>11416</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
               
     </digitalAsset>
             
@@ -6545,6 +8363,68 @@
             
     <digitalAsset>
                   
+      <uuid>9AA74D2D-E1FD-4A3B-8B9B-44F1AC717D25</uuid>
+                  
+      <logicalName>maya-okafor (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>maya-okafor (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>maya-okafor (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>maya-okafor (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T15:18:55.677</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T15:18:55.677</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>3482ad0b54d6581bcc08f42de6a1aaa4</md5Checksum>
+                  
+      <FKCurrentVersion>AB013956-8893-40B8-8D10-8281DCA84052</FKCurrentVersion>
+                  
+      <fileSize>20669</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>9B2DEF08-3180-4486-BB0D-B65836E2EC10</uuid>
                   
       <logicalName>avatar-SRC-5badc0fc45.png</logicalName>
@@ -6720,6 +8600,68 @@
       <imageWidth>256</imageWidth>
                   
       <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>A176E51A-B995-4812-A277-62E8CA16428B</uuid>
+                  
+      <logicalName>avatar-SRC-08515b63d9 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-08515b63d9 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-08515b63d9 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-08515b63d9 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:26.486</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:26.486</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>ae31cef446000a808280d7ff6ea1c52b</md5Checksum>
+                  
+      <FKCurrentVersion>B1537D6F-D031-4A10-A873-53B471E2C872</FKCurrentVersion>
+                  
+      <fileSize>13591</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
               
     </digitalAsset>
             
@@ -7025,6 +8967,66 @@
             
     <digitalAsset>
                   
+      <uuid>A838C46E-AB09-4130-A252-F9A4F2ECEC78</uuid>
+                  
+      <logicalName>avatar-CSU20000851.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000851.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000851.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000851.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:14.598</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:14.598</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>1ad893866479f2649a3fe77d38cb1245</md5Checksum>
+                  
+      <FKCurrentVersion>C32AAFC8-8DE1-4014-B4B0-916DC029886C</FKCurrentVersion>
+                  
+      <fileSize>11381</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>A8B737B5-2430-4090-942F-749916E37D0F</uuid>
                   
       <logicalName>photo-UM10001062.jpg</logicalName>
@@ -7205,6 +9207,186 @@
             
     <digitalAsset>
                   
+      <uuid>AE668594-5573-4B64-84E1-EE4B326402F7</uuid>
+                  
+      <logicalName>avatar-CSU20001009.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001009.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001009.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001009.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:25.671</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:25.671</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>44c15a79a5a75dd95cacc2adca5103d1</md5Checksum>
+                  
+      <FKCurrentVersion>12C8722B-06E8-423D-A263-D3566AFEAAF3</FKCurrentVersion>
+                  
+      <fileSize>21718</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>AEB84918-657F-44E9-878B-5E3D9B25CB31</uuid>
+                  
+      <logicalName>avatar-CSU20000555.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000555.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000555.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000555.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:13.014</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:13.014</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>bffa5ba6e13624e51b10fe10b89d55f4</md5Checksum>
+                  
+      <FKCurrentVersion>27C8BE49-2CB7-40C5-8416-2E4C759589E9</FKCurrentVersion>
+                  
+      <fileSize>10759</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>B0826A7E-6E26-42BF-A7C0-78700B3EA4E3</uuid>
+                  
+      <logicalName>avatar-CSU20000333.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000333.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000333.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000333.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:11.908</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:11.908</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>f84b26f5c05b21dbc084ef45f0fae122</md5Checksum>
+                  
+      <FKCurrentVersion>FFF0DE6D-560B-4B30-83CE-0796DD12BE69</FKCurrentVersion>
+                  
+      <fileSize>13417</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>B2C34C38-6C72-4568-A0CD-CFC4F655EBE0</uuid>
                   
       <logicalName>avatar-SRC-99a7a2f48b.png</logicalName>
@@ -7380,6 +9562,128 @@
       <imageWidth>1920</imageWidth>
                   
       <imageHeight>650</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>B5C2F364-B7BC-4DE7-9821-436255F67633</uuid>
+                  
+      <logicalName>avatar-SRC-21b13cd21a (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-21b13cd21a (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-21b13cd21a (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-21b13cd21a (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:27.119</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:27.119</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>541b14e2c159af9e3970669735d63f56</md5Checksum>
+                  
+      <FKCurrentVersion>279EDA6A-F6CB-4DC6-95A5-535ADD1ADCE8</FKCurrentVersion>
+                  
+      <fileSize>12143</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>B6951BCF-F5BB-4B42-AA5F-8C81048397B0</uuid>
+                  
+      <logicalName>avatar-CSU20000296.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000296.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000296.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000296.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:11.737</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:11.737</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>4e840501d274a8bd3d5d9d814031863b</md5Checksum>
+                  
+      <FKCurrentVersion>D8286195-B5E7-4A9A-B323-EC4D9607B767</FKCurrentVersion>
+                  
+      <fileSize>10363</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -7685,6 +9989,126 @@
             
     <digitalAsset>
                   
+      <uuid>BE00FB10-657B-4EC3-971F-5EA73DC73843</uuid>
+                  
+      <logicalName>avatar-CSU20001010.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001010.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001010.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001010.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:25.887</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:25.887</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>93380cb0b608ff542b4ec79e70353504</md5Checksum>
+                  
+      <FKCurrentVersion>0322F5B6-3EE8-4E3C-B447-8EE9D4E37BB0</FKCurrentVersion>
+                  
+      <fileSize>11676</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>BFA576B4-4907-405F-99AE-875A20B9CC21</uuid>
+                  
+      <logicalName>avatar-CSU20000037.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000037.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000037.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000037.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:55:58.748</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:55:58.748</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>77cd3f66f76b82bdccfc6497098aa062</md5Checksum>
+                  
+      <FKCurrentVersion>B036AC01-C83D-4F1E-8EF8-88E387814A78</FKCurrentVersion>
+                  
+      <fileSize>12938</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>BFBF6D1B-ED57-41E7-99A0-782F7A8AB19D</uuid>
                   
       <logicalName>person-UM10002024.jpg</logicalName>
@@ -7740,6 +10164,68 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>C09B13D9-EE63-458C-BD4F-41DF836F8DD9</uuid>
+                  
+      <logicalName>avatar-SRC-c176397306 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-c176397306 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-c176397306 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-c176397306 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:28.565</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:28.565</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>1af405c25b3e842f45f91f14a36f7021</md5Checksum>
+                  
+      <FKCurrentVersion>0258CCF1-0266-4A35-BE99-88E9A2C3134F</FKCurrentVersion>
+                  
+      <fileSize>19792</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
               
     </digitalAsset>
             
@@ -7920,6 +10406,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>C2CE0A47-698B-4233-A756-7EB8D6121893</uuid>
+                  
+      <logicalName>avatar-CSU20000518.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000518.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000518.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000518.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:12.836</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:12.836</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>f59f2b730c022e8f57219ccf20fd9baf</md5Checksum>
+                  
+      <FKCurrentVersion>D4F2A1F7-C786-4C3C-B474-615CC458CCAE</FKCurrentVersion>
+                  
+      <fileSize>14229</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -8405,6 +10951,190 @@
             
     <digitalAsset>
                   
+      <uuid>CEC41C4D-4B9D-4E8A-82A9-775AC73B0F51</uuid>
+                  
+      <logicalName>avatar-CSU20000629.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000629.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000629.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000629.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:13.401</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:13.401</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>8374e9f3bc94dba121e295b8a0d5f876</md5Checksum>
+                  
+      <FKCurrentVersion>68B0373D-8B5E-4EDE-A0B8-C60CFBEA52B6</FKCurrentVersion>
+                  
+      <fileSize>11823</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>CEE229DA-DABC-4AF5-B53E-DCA3B78BF8E2</uuid>
+                  
+      <logicalName>avatar-SRC-b72f016e5a (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-b72f016e5a (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-b72f016e5a (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-b72f016e5a (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:28.216</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:28.216</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>3bedbafed651155f4cdcdd06a2bbd30e</md5Checksum>
+                  
+      <FKCurrentVersion>3375DBA2-4C99-4E81-A5EB-5B5762CB2904</FKCurrentVersion>
+                  
+      <fileSize>14407</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>CF443106-A2BA-454D-BB9F-DEB5DC860C8E</uuid>
+                  
+      <logicalName>avatar-SRC-3b60bac41f (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-3b60bac41f (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-3b60bac41f (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-3b60bac41f (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:27.713</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:27.713</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>a81a2f8e5b65b66e181792346ff9baa5</md5Checksum>
+                  
+      <FKCurrentVersion>5C4489A8-D18D-4EF0-A699-DC51F4DF8A64</FKCurrentVersion>
+                  
+      <fileSize>14859</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>CFA9FDAB-95E7-41C1-860B-A3777D47B519</uuid>
                   
       <logicalName>avatar-UM10001284.png</logicalName>
@@ -8456,6 +11186,66 @@
       <FKCurrentVersion>33D02C82-CEE9-478F-9AB9-144DA2392AB1</FKCurrentVersion>
                   
       <fileSize>13310</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>CFC1C758-C66B-4D3C-A6AD-5FAA161B35A2</uuid>
+                  
+      <logicalName>avatar-CSU20000185.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000185.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000185.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000185.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:11.085</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:11.085</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>f208294a93459182639926358eb5b550</md5Checksum>
+                  
+      <FKCurrentVersion>5401A02D-DCAA-4C99-B660-4D9D7369AA7B</FKCurrentVersion>
+                  
+      <fileSize>14961</fileSize>
                   
       <imageWidth>256</imageWidth>
                   
@@ -8580,6 +11370,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>D38E1958-E402-4AD0-B55B-52C5329FC8B6</uuid>
+                  
+      <logicalName>maya-okafor.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>maya-okafor.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>maya-okafor.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>maya-okafor.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-11T15:18:48.765</creationDate>
+                  
+      <lastUpdateDate>2026-12-11T15:18:48.765</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>3482ad0b54d6581bcc08f42de6a1aaa4</md5Checksum>
+                  
+      <FKCurrentVersion>67C19F9B-F165-4154-B639-DAB37B7A857E</FKCurrentVersion>
+                  
+      <fileSize>20669</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -9125,6 +11975,68 @@
             
     <digitalAsset>
                   
+      <uuid>DC52470B-4C8D-4C8D-B877-A9166DCC15DE</uuid>
+                  
+      <logicalName>avatar-SRC-9cc2f78064 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-9cc2f78064 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-9cc2f78064 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-9cc2f78064 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:28.037</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:28.037</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>b395fe06bd1c10b495ad55907ca9cc30</md5Checksum>
+                  
+      <FKCurrentVersion>E9EFDEF7-13D8-4DC9-A1CC-DC22A8ABD4CD</FKCurrentVersion>
+                  
+      <fileSize>15962</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>DC8C55C2-EE10-4B88-91D5-6B4D74CF8DA7</uuid>
                   
       <logicalName>person-UM10000951.jpg</logicalName>
@@ -9180,6 +12092,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>DE7DCEF3-0F5E-47DE-B284-EA7B76587A7F</uuid>
+                  
+      <logicalName>avatar-CSU20000222.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000222.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000222.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000222.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:11.263</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:11.263</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>dc3d22d26807d51ca34df2b85675d4e2</md5Checksum>
+                  
+      <FKCurrentVersion>CAEF2E28-32AB-4F2B-BC0D-394340A1C46E</FKCurrentVersion>
+                  
+      <fileSize>13966</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -9367,6 +12339,66 @@
             
     <digitalAsset>
                   
+      <uuid>E2AAD04F-5BEE-469C-B2F6-7A2054977523</uuid>
+                  
+      <logicalName>avatar-CSU20000148.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000148.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000148.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000148.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:10.837</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:10.837</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>eaeb5869c01a1adad66480cfac74dcfd</md5Checksum>
+                  
+      <FKCurrentVersion>765A7406-A414-4384-91F3-BA9CAAE72F03</FKCurrentVersion>
+                  
+      <fileSize>10988</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>E4C67B39-170C-408F-B33E-025D70536833</uuid>
                   
       <logicalName>photo-SRC-e2a6895b6c.jpg</logicalName>
@@ -9487,6 +12519,128 @@
             
     <digitalAsset>
                   
+      <uuid>E56D8553-E449-4AC6-87A7-11F620F8A50E</uuid>
+                  
+      <logicalName>avatar-CSU20000444.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000444.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000444.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000444.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:12.459</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:12.459</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>c7ab7fbfc5d84e581ea623606b13709a</md5Checksum>
+                  
+      <FKCurrentVersion>CB76CD3B-F826-4576-A2CC-E52DAC393545</FKCurrentVersion>
+                  
+      <fileSize>15549</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>E7833E09-032A-4F58-A332-FBCC0EC780F6</uuid>
+                  
+      <logicalName>avatar-SRC-1310612089 (1).png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-SRC-1310612089 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-SRC-1310612089 (1).png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-SRC-1310612089 (1).png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:26.726</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:26.726</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>0e9bc4fba973ae7ce62d64b0f023c112</md5Checksum>
+                  
+      <FKCurrentVersion>7020FCD1-F81D-4AB4-BF99-16842A44060B</FKCurrentVersion>
+                  
+      <fileSize>10857</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+                  
+      <duplicated>true</duplicated>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>E7F68BB7-0FE8-4545-BCE1-61B334099FE4</uuid>
                   
       <logicalName>avatar-SRC-5436efcad9.png</logicalName>
@@ -9598,6 +12752,66 @@
       <FKCurrentVersion>952BBC17-71BC-44AC-B809-6D042D93A559</FKCurrentVersion>
                   
       <fileSize>15784</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>ECD71C97-D646-474F-9E3B-1E7203DEEA20</uuid>
+                  
+      <logicalName>avatar-CSU20001002.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001002.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001002.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001002.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:15.283</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:15.283</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>b427430c92be39819831f8f4374279fe</md5Checksum>
+                  
+      <FKCurrentVersion>7873C5D8-9940-4202-BE2A-ED45EA8CB621</FKCurrentVersion>
+                  
+      <fileSize>10701</fileSize>
                   
       <imageWidth>256</imageWidth>
                   
@@ -10207,6 +13421,66 @@
             
     <digitalAsset>
                   
+      <uuid>F61B0C45-5F3E-42A7-B4F9-2BBE65A049D1</uuid>
+                  
+      <logicalName>avatar-CSU20000814.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000814.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000814.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000814.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:14.417</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:14.417</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>c406f5705a7409de46207a53d2cbc14e</md5Checksum>
+                  
+      <FKCurrentVersion>D4138A9A-B8EB-4DDD-A5EE-E519A45E123A</FKCurrentVersion>
+                  
+      <fileSize>13808</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
       <uuid>F65E0FCE-217F-4AC3-9491-2D7ADCA50630</uuid>
                   
       <logicalName>campus-bos.jpg</logicalName>
@@ -10442,6 +13716,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>FA66D2BA-1A62-4F8A-9233-F5FF9D1C513E</uuid>
+                  
+      <logicalName>avatar-CSU20001001.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20001001.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20001001.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20001001.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:15.073</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:15.073</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>7f201a1cab2f185a5f1a8e27a315a713</md5Checksum>
+                  
+      <FKCurrentVersion>B8E2DC46-6933-49C4-B9C5-A726CD4EB3CE</FKCurrentVersion>
+                  
+      <fileSize>14141</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             
@@ -10742,6 +14076,66 @@
       <imageWidth>512</imageWidth>
                   
       <imageHeight>512</imageHeight>
+              
+    </digitalAsset>
+            
+    <digitalAsset>
+                  
+      <uuid>FFB26D74-877F-4E1E-AD6E-4E57FF5568A8</uuid>
+                  
+      <logicalName>avatar-CSU20000666.png</logicalName>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>avatar-CSU20000666.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>avatar-CSU20000666.png</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>avatar-CSU20000666.png</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <creator>admin</creator>
+                  
+      <creationDate>2026-12-10T18:56:13.590</creationDate>
+                  
+      <lastUpdateDate>2026-12-10T18:56:13.590</lastUpdateDate>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <FKMimeType>png</FKMimeType>
+                  
+      <FKState>[ON] Activated</FKState>
+                  
+      <FKDrive>5E1D0A11-7C3B-4D2E-9F10-AB0000000101</FKDrive>
+                  
+      <md5Checksum>87e5b07823b178d2c9dcc192d97477b4</md5Checksum>
+                  
+      <FKCurrentVersion>1799B4C1-6B5B-43A5-903C-D949B1F19282</FKCurrentVersion>
+                  
+      <fileSize>10559</fileSize>
+                  
+      <imageWidth>256</imageWidth>
+                  
+      <imageHeight>256</imageHeight>
               
     </digitalAsset>
             

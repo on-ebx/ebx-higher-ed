@@ -381,6 +381,245 @@
    "showMatchType": false,
    "workflowOnCreate": null,
    "workflowOnUpdate": null
+  },
+  {
+   "active": true,
+   "decisionTree": {
+    "falseNode": {
+     "falseNode": {
+      "falseNode": null,
+      "fields": [],
+      "function": null,
+      "name": "Not Match",
+      "params": [],
+      "trueNode": null
+     },
+     "fields": [
+      {
+       "algorithm": "ebx-addon-mame@jarowinkler",
+       "bothNullValueHandling": "NOT_MATCH",
+       "field": "/legalLastName",
+       "oneNullValueHandling": "NOT_MATCH",
+       "params": [
+        {
+         "name": "weight",
+         "value": "3"
+        },
+        {
+         "name": "jaroWinklerThreshold",
+         "value": "0.7"
+        }
+       ]
+      },
+      {
+       "algorithm": "ebx-addon-mame@jarowinkler",
+       "bothNullValueHandling": "NOT_MATCH",
+       "field": "/legalFirstName",
+       "oneNullValueHandling": "NOT_MATCH",
+       "params": [
+        {
+         "name": "weight",
+         "value": "2"
+        },
+        {
+         "name": "jaroWinklerThreshold",
+         "value": "0.7"
+        }
+       ]
+      },
+      {
+       "algorithm": "ebx-addon-mame@exact",
+       "bothNullValueHandling": "NOT_MATCH",
+       "field": "/dateOfBirth",
+       "oneNullValueHandling": "NOT_MATCH",
+       "params": [
+        {
+         "name": "weight",
+         "value": "3"
+        }
+       ]
+      }
+     ],
+     "function": "Average",
+     "name": "Close enough to show (60 or more)?",
+     "params": [
+      {
+       "name": "minimumScore",
+       "value": "60"
+      }
+     ],
+     "trueNode": {
+      "falseNode": null,
+      "fields": [],
+      "function": null,
+      "name": "Suspect",
+      "params": [],
+      "trueNode": null
+     }
+    },
+    "fields": [
+     {
+      "algorithm": "ebx-addon-mame@jarowinkler",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/legalLastName",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "weight",
+        "value": "3"
+       },
+       {
+        "name": "jaroWinklerThreshold",
+        "value": "0.7"
+       }
+      ]
+     },
+     {
+      "algorithm": "ebx-addon-mame@jarowinkler",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/legalFirstName",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "weight",
+        "value": "2"
+       },
+       {
+        "name": "jaroWinklerThreshold",
+        "value": "0.7"
+       }
+      ]
+     },
+     {
+      "algorithm": "ebx-addon-mame@exact",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/dateOfBirth",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "weight",
+        "value": "3"
+       }
+      ]
+     },
+     {
+      "algorithm": "ebx-addon-mame@exact",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/universityEmail",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "weight",
+        "value": "2"
+       }
+      ]
+     },
+     {
+      "algorithm": "ebx-addon-mame@exact",
+      "bothNullValueHandling": "NOT_MATCH",
+      "field": "/personalEmail",
+      "oneNullValueHandling": "NOT_MATCH",
+      "params": [
+       {
+        "name": "weight",
+        "value": "2"
+       }
+      ]
+     }
+    ],
+    "function": "Average",
+    "name": "Same name and date of birth, or same email?",
+    "params": [
+     {
+      "name": "minimumScore",
+      "value": "85"
+     }
+    ],
+    "trueNode": {
+     "falseNode": null,
+     "fields": [],
+     "function": null,
+     "name": "Match",
+     "params": [],
+     "trueNode": null
+    }
+   },
+   "executePurge": "MANUAL",
+   "fields": [
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/legalLastName",
+     "label": "Legal last name",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 3
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/legalFirstName",
+     "label": "Legal first name",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 2
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/dateOfBirth",
+     "label": "Date of birth",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 3
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/universityEmail",
+     "label": "University email",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 3
+    },
+    {
+     "bothNullValueHandling": "NOT_MATCH",
+     "businessObjectField": null,
+     "excludeRecords": [],
+     "excludeRelatedRecords": [],
+     "field": "/personalEmail",
+     "label": "Personal email",
+     "location": null,
+     "oneNullValueHandling": "NOT_MATCH",
+     "searchStrategy": "@default",
+     "useRelationships": "NO",
+     "weight": 3
+    }
+   ],
+   "matchAgainstMergedRecords": false,
+   "matchingOnCreation": 0,
+   "matchingOnUpdate": 0,
+   "mergePolicyCode": null,
+   "processCode": "HigherEdPersonSearch",
+   "showMatchType": false,
+   "workflowOnCreate": null,
+   "workflowOnUpdate": null
   }
  ],
  "mergePolicies": [

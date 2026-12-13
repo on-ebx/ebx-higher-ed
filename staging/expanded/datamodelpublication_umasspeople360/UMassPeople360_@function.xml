@@ -269,6 +269,105 @@ end
       
   <trigger>
             
+    <tablePath>/root/Credential</tablePath>
+            
+    <name>expireOnCreate</name>
+            
+    <revisionId>1839768412787712</revisionId>
+            
+    <revisionDate>2026-12-07T08:07:20.613</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.date as date;
+uses core.complex as cp;
+references model "UMassPeople360" as m;
+
+/**
+ * Same rules as expireOnModify, for a new document: expired on arrival, or Verified without a date.
+ */
+export procedure onAfterCreate()
+begin
+  const st := _ebx.record.verificationStatus;
+  const today := date.now();
+  var newStatus := st;
+  var stampVerified := false;
+  if isNotNull(_ebx.record.expiresOn) then
+  begin
+    if _ebx.record.expiresOn &lt; today and st &lt;&gt; 'Expired' and st &lt;&gt; 'Rejected' and st &lt;&gt; 'Superseded' then newStatus := 'Expired';
+  end
+  if newStatus = 'Verified' and isNull(_ebx.record.verifiedOn) then stampVerified := true;
+  if newStatus &lt;&gt; st or stampVerified then
+  begin
+    const docs := db.findTable&lt;m.Credential&gt;(_ebx.dataset);
+    const pk := cp.parsePrimaryKey&lt;primarykeyof m.Credential&gt;(_ebx.record.credentialId);
+    var rec := db.lookupRecordForUpdate(_ebx.transaction, docs, pk);
+    if isNotNull(rec) then
+    begin
+      rec.verificationStatus := newStatus;
+      if stampVerified then rec.verifiedOn := today;
+      db.saveRecord(rec);
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
+    <tablePath>/root/Credential</tablePath>
+            
+    <name>expireOnModify</name>
+            
+    <revisionId>1839768411877376</revisionId>
+            
+    <revisionDate>2026-12-07T08:07:19.724</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <script>uses core.data as db;
+uses core.date as date;
+uses core.complex as cp;
+references model "UMassPeople360" as m;
+
+/**
+ * Keeps a document's verification status honest:
+ * - a document past its expiry date becomes Expired (unless already Rejected or Superseded);
+ * - a document marked Verified without a date gets today's date.
+ * Writes only when something changes, so it never loops.
+ */
+export procedure onAfterModify()
+begin
+  const st := _ebx.record.verificationStatus;
+  const today := date.now();
+  var newStatus := st;
+  var stampVerified := false;
+  if isNotNull(_ebx.record.expiresOn) then
+  begin
+    if _ebx.record.expiresOn &lt; today and st &lt;&gt; 'Expired' and st &lt;&gt; 'Rejected' and st &lt;&gt; 'Superseded' then newStatus := 'Expired';
+  end
+  if newStatus = 'Verified' and isNull(_ebx.record.verifiedOn) then stampVerified := true;
+  if newStatus &lt;&gt; st or stampVerified then
+  begin
+    const docs := db.findTable&lt;m.Credential&gt;(_ebx.dataset);
+    const pk := cp.parsePrimaryKey&lt;primarykeyof m.Credential&gt;(_ebx.record.credentialId);
+    var rec := db.lookupRecordForUpdate(_ebx.transaction, docs, pk);
+    if isNotNull(rec) then
+    begin
+      rec.verificationStatus := newStatus;
+      if stampVerified then rec.verifiedOn := today;
+      db.saveRecord(rec);
+    end
+  end
+end
+</script>
+        
+  </trigger>
+      
+  <trigger>
+            
     <tablePath>/root/Review</tablePath>
             
     <name>recalcApplicationOnCreate</name>

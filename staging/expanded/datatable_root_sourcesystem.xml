@@ -71,6 +71,50 @@
       
   <SourceSystem>
             
+    <code>CSUG_SIS</code>
+            
+    <name>CSU Global student system (sample)</name>
+            
+    <systemType>Student information system</systemType>
+            
+    <vendor>Sample</vendor>
+            
+    <campus>CSU-GLB</campus>
+            
+    <integrationChannel>API</integrationChannel>
+        
+  </SourceSystem>
+      
+  <SourceSystem>
+            
+    <code>CSU_HR</code>
+            
+    <name>CSU HR system (sample)</name>
+            
+    <systemType>Human resources</systemType>
+            
+    <vendor>Sample</vendor>
+            
+    <integrationChannel>Batch file</integrationChannel>
+        
+  </SourceSystem>
+      
+  <SourceSystem>
+            
+    <code>CSU_SIS</code>
+            
+    <name>CSU student system (sample)</name>
+            
+    <systemType>Student information system</systemType>
+            
+    <vendor>Sample</vendor>
+            
+    <integrationChannel>API</integrationChannel>
+        
+  </SourceSystem>
+      
+  <SourceSystem>
+            
     <code>HR_DIRECT</code>
             
     <name>HR Direct (central PeopleSoft HR)</name>

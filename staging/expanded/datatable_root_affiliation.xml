@@ -28,6 +28,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -52,6 +54,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -82,6 +86,8 @@
     <sourceSystem>SPIRE</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -110,6 +116,8 @@
     <sourceSystem>HR_DIRECT</sourceSystem>
             
     <endReason>Contract ended</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -134,6 +142,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -162,6 +172,8 @@
     <sourceSystem>HR_DIRECT</sourceSystem>
             
     <endReason>Converted</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -186,6 +198,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -216,6 +230,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Transferred</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -242,6 +258,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -266,6 +284,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -290,6 +310,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -316,6 +338,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -340,6 +364,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -368,6 +394,8 @@
     <sourceSystem>HR_DIRECT</sourceSystem>
             
     <endReason>Retired</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -392,6 +420,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -416,6 +446,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -446,6 +478,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -472,6 +506,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>CHAN_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -500,6 +536,8 @@
     <sourceSystem>SALESFORCE</sourceSystem>
             
     <endReason>Converted</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -524,6 +562,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SALESFORCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -550,6 +590,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -574,6 +616,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -604,6 +648,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -628,6 +674,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -652,6 +700,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -680,6 +730,8 @@
     <sourceSystem>HR_DIRECT</sourceSystem>
             
     <endReason>Retired</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -706,6 +758,8 @@
     <sourceSystem>HR_DIRECT</sourceSystem>
             
     <endReason>Deceased</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -732,6 +786,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -756,6 +812,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -780,6 +838,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -804,6 +864,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -834,6 +896,8 @@
     <sourceSystem>CHAN_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -858,6 +922,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -882,6 +948,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -908,6 +976,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -934,6 +1004,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -958,6 +1030,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -984,6 +1058,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1008,6 +1084,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1032,6 +1110,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1056,6 +1136,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1086,6 +1168,8 @@
     <sourceSystem>CHAN_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1110,6 +1194,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1136,6 +1222,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1160,6 +1248,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1184,6 +1274,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1210,6 +1302,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1240,6 +1334,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1264,6 +1360,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1290,6 +1388,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1316,6 +1416,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1340,6 +1442,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1366,6 +1470,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1390,6 +1496,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1414,6 +1522,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1444,6 +1554,8 @@
     <sourceSystem>CHAN_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1468,6 +1580,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1494,6 +1608,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1518,6 +1634,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1542,6 +1660,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1568,6 +1688,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1598,6 +1720,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1622,6 +1746,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1648,6 +1774,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1674,6 +1802,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1698,6 +1828,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1724,6 +1856,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1748,6 +1882,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1772,6 +1908,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1796,6 +1934,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1826,6 +1966,8 @@
     <sourceSystem>CHAN_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1850,6 +1992,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1876,6 +2020,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1900,6 +2046,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1924,6 +2072,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1948,6 +2098,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -1974,6 +2126,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2004,6 +2158,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2028,6 +2184,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2054,6 +2212,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2080,6 +2240,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2104,6 +2266,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2130,6 +2294,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2154,6 +2320,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2178,6 +2346,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2202,6 +2372,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2232,6 +2404,8 @@
     <sourceSystem>CHAN_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2256,6 +2430,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2282,6 +2458,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>BDL_STUDENT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2306,6 +2484,8 @@
     <isPrimary>false</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2330,6 +2510,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>HR_DIRECT</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2356,6 +2538,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2386,6 +2570,8 @@
     <sourceSystem>BDL_STUDENT</sourceSystem>
             
     <endReason>Graduated</endReason>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2410,6 +2596,8 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>ADVANCE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
         
   </Affiliation>
       
@@ -2436,6 +2624,658 @@
     <isPrimary>true</isPrimary>
             
     <sourceSystem>SPIRE</sourceSystem>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-10S</affiliationId>
+            
+    <person>CSU20000370</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-GLB</campus>
+            
+    <program>CSU-GLB-BACH-1101</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-08-23</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSUG_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-11S</affiliationId>
+            
+    <person>CSU20000407</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CSU-GLB</campus>
+            
+    <program>CSU-GLB-MAST-5202</program>
+            
+    <title>Graduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-08-24</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSUG_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-12S</affiliationId>
+            
+    <person>CSU20000444</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-GLB</campus>
+            
+    <program>CSU-GLB-BACH-5202</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-08-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSUG_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-13E</affiliationId>
+            
+    <person>CSU20000481</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-ATS</orgUnit>
+            
+    <title>Professor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-06-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-14E</affiliationId>
+            
+    <person>CSU20000518</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-ME</orgUnit>
+            
+    <title>Associate Professor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2010-07-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-15E</affiliationId>
+            
+    <person>CSU20000555</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-CS</orgUnit>
+            
+    <title>Assistant Professor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2011-08-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-16E</affiliationId>
+            
+    <person>CSU20000592</person>
+            
+    <affiliationType>POSTDOC</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-BMS</orgUnit>
+            
+    <title>Postdoctoral fellow</title>
+            
+    <status>Active</status>
+            
+    <startDate>2012-01-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-17E</affiliationId>
+            
+    <person>CSU20000629</person>
+            
+    <affiliationType>FACULTY</affiliationType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <orgUnit>CSU-PUE-NURS</orgUnit>
+            
+    <title>Associate Professor</title>
+            
+    <status>Active</status>
+            
+    <startDate>2013-02-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-18E</affiliationId>
+            
+    <person>CSU20000666</person>
+            
+    <affiliationType>ADJUNCT</affiliationType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <orgUnit>CSU-PUE-HSB</orgUnit>
+            
+    <title>Lecturer</title>
+            
+    <status>Active</status>
+            
+    <startDate>2014-03-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-19E</affiliationId>
+            
+    <person>CSU20000703</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-REG</orgUnit>
+            
+    <title>Associate Registrar</title>
+            
+    <status>Active</status>
+            
+    <startDate>2015-04-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-1S</affiliationId>
+            
+    <person>CSU20000037</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <program>CSU-FC-BACH-1419</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-08-21</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-20E</affiliationId>
+            
+    <person>CSU20000740</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-IT</orgUnit>
+            
+    <title>Identity and access engineer</title>
+            
+    <status>Active</status>
+            
+    <startDate>2016-05-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-21E</affiliationId>
+            
+    <person>CSU20000777</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <orgUnit>CSU-SPUR-HYDRO</orgUnit>
+            
+    <title>Program manager</title>
+            
+    <status>Active</status>
+            
+    <startDate>2017-06-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-22E</affiliationId>
+            
+    <person>CSU20000814</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>CSUS-SO</campus>
+            
+    <orgUnit>CSUS-SO-IT</orgUnit>
+            
+    <title>Enterprise data steward</title>
+            
+    <status>Active</status>
+            
+    <startDate>2018-07-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-23E</affiliationId>
+            
+    <person>CSU20000851</person>
+            
+    <affiliationType>STAFF</affiliationType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <orgUnit>CSU-PUE-REG</orgUnit>
+            
+    <title>Registrar specialist</title>
+            
+    <status>Active</status>
+            
+    <startDate>2019-08-01</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-24E</affiliationId>
+            
+    <person>CSU20000888</person>
+            
+    <affiliationType>STUDENT_EMP</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-ADM</orgUnit>
+            
+    <title>Student assistant</title>
+            
+    <status>Active</status>
+            
+    <startDate>2020-01-01</startDate>
+            
+    <isPrimary>false</isPrimary>
+            
+    <sourceSystem>CSU_HR</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-24S</affiliationId>
+            
+    <person>CSU20000888</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <program>CSU-FC-BACH-5202</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-08-23</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-2S</affiliationId>
+            
+    <person>CSU20000074</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <program>CSU-FC-BACH-0109</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-08-22</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-3S</affiliationId>
+            
+    <person>CSU20000111</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <program>CSU-FC-BACH-4201</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-08-23</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-4S</affiliationId>
+            
+    <person>CSU20000148</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <program>CSU-FC-BACH-5202</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-08-24</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-5S</affiliationId>
+            
+    <person>CSU20000185</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <program>CSU-FC-DOC_RES-4004</program>
+            
+    <title>Graduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-08-25</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-6S</affiliationId>
+            
+    <person>CSU20000222</person>
+            
+    <affiliationType>GRAD</affiliationType>
+            
+    <campus>CSU-FC</campus>
+            
+    <program>CSU-FC-DOC_RES-4004</program>
+            
+    <title>Graduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-08-26</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-7S</affiliationId>
+            
+    <person>CSU20000259</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <program>CSU-PUE-BACH-5138</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2024-08-20</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-8S</affiliationId>
+            
+    <person>CSU20000296</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <program>CSU-PUE-BACH-5203</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2025-08-21</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Affiliation>
+      
+  <Affiliation>
+            
+    <affiliationId>AFF-CSU-9S</affiliationId>
+            
+    <person>CSU20000333</person>
+            
+    <affiliationType>UGRAD</affiliationType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <program>CSU-PUE-BACH-2601</program>
+            
+    <title>Undergraduate student</title>
+            
+    <status>Active</status>
+            
+    <startDate>2023-08-22</startDate>
+            
+    <isPrimary>true</isPrimary>
+            
+    <sourceSystem>CSU_SIS</sourceSystem>
+            
+    <universitySystem>Colorado State University System</universitySystem>
         
   </Affiliation>
   
