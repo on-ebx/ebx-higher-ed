@@ -36,8 +36,27 @@ def call(method, path, body=None, accept="application/json"):
         return e.code, e.read().decode()[:400]
 
 
+MCP_SERVERS = [os.environ["EBX_MATCH_MCP"]] if os.environ.get("EBX_MATCH_MCP") else ["match-merge-admin", "match-merge"]
+_mcp_server = None
+
+
+def mcp_server():
+    """The Match and Merge MCP server name differs between EBX builds: the first one that answers tools/list wins."""
+    global _mcp_server
+    if _mcp_server is None:
+        for name in MCP_SERVERS:
+            st, out = call("POST", f"/ebx-assistant/mcp/v1/{name}", {"jsonrpc": "2.0", "id": 1, "method": "tools/list"},
+                           accept="application/json, text/event-stream")
+            if st == 200 and isinstance(out, dict) and "result" in out:
+                _mcp_server = name
+                break
+        else:
+            sys.exit("HE-APPLY-1: no Match and Merge MCP server found (tried " + ", ".join(MCP_SERVERS) + "); set EBX_MATCH_MCP")
+    return _mcp_server
+
+
 def mcp(tool, args):
-    st, out = call("POST", "/ebx-assistant/mcp/v1/match-merge-admin",
+    st, out = call("POST", f"/ebx-assistant/mcp/v1/{mcp_server()}",
                    {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": tool, "arguments": args}},
                    accept="application/json, text/event-stream")
     if st != 200 or not isinstance(out, dict):
@@ -106,9 +125,21 @@ def assets():
     return True
 
 
+def roles():
+    """Selection Studio workflow roles (the directory is not part of the staging archive)."""
+    names = ["HigherEdReviewer", "HigherEdChair", "HigherEdSelectionStaff"]
+    if DRY:
+        print(f"  roles: {len(names)} would be upserted"); return True
+    st, out = call("POST", "/ebx-dataservices/rest/data/v1/Bebx-directory/ebx-directory/directory/roles?updateOrInsert=true",
+                   {"rows": [{"content": {"name": {"content": n}}} for n in names]})
+    ok = st in (200, 201, 204)
+    print(f"  roles: {', '.join(names)} {'upserted' if ok else 'FAILED ' + str(out)[:200]}")
+    return ok
+
+
 if __name__ == "__main__" and "--no-run" not in sys.argv:
     print(f"Applying the Higher Ed configuration to {URL}{' (dry run)' if DRY else ''}")
-    results = [matching(),
+    results = [roles(), matching(),
                rows("LayoutDesigner", "LayoutDesigner", "FormLayout", "forms.json", "id"),
                rows("LayoutDesigner", "LayoutDesigner", "ExplorerLayout", "explorers.json", "id"),
                rows("TechnicalConfiguration", "TechnicalConfiguration", "WorkflowLauncher", "launchers.json", "Id"),

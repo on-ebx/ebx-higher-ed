@@ -13,3 +13,4 @@ rm -rf "$REPO_DIR/staging/expanded" && mkdir -p "$REPO_DIR/staging/expanded"
 echo "Exported $DOMAIN -> ${ARCHIVE#$REPO_DIR/} ($(wc -c < "$ARCHIVE") bytes)"
 # What staging does not carry: matching, layouts, launchers.
 (cd "$REPO_DIR/tools" && EBX_URL="$EBX_URL" EBX_USER="$EBX_USER" EBX_PASSWORD="$EBX_PASSWORD" python3 export_config.py)
+python3 "$(dirname "$0")/build_rest_rows.py"
