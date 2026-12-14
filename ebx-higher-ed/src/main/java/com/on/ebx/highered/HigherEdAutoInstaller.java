@@ -307,7 +307,9 @@ public class HigherEdAutoInstaller implements ServletContextListener
 			if (this.configured(target + "}") && !flag("HIGHERED_FORCE_MATCHING"))
 			{
 				LOG.info("ebx-higher-ed: matching /root/Person: already configured, kept.");
-				return true;
+				// Activation is idempotent and creates any missing companion metadataset (e.g. after a member table was
+				// configured again), so it runs every time.
+				return this.toolReport("Person business object activation", this.tool("activate_business_object_matching", "{" + bo + "}"));
 			}
 			final byte[] raw = this.read("/WEB-INF/staging/matching/Person.json");
 			if (raw == null)

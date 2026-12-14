@@ -96,7 +96,10 @@ def person():
     target = {"dataModel": MODEL, "businessObject": "/root/Person", "table": "/root/Person"}
     existing = mcp("get_matching_config", target) if not DRY else {}
     if existing.get("success") and not FORCE_MATCHING:
-        print("  matching /root/Person: already configured, kept (use --force-matching to replace)"); return True
+        print("  matching /root/Person: already configured, kept (use --force-matching to replace)")
+        res = mcp("activate_business_object_matching", {"dataModel": MODEL, "businessObject": "/root/Person"})
+        print(f"  matching /root/Person, business object activation: {'done' if res.get('success') is True else 'FAILED ' + json.dumps(res)[:300]}")
+        return res.get("success") is True
     if DRY:
         print("  matching /root/Person: would build the business object"); return True
     steps = [("merge policy " + m["code"], "generate_merge_policy", {**target, "mergePolicy": m}) for m in cfg.get("mergePolicies", [])]
