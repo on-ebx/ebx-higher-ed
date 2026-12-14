@@ -17,6 +17,10 @@ First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see
 - **Org chart.** "Reporting lines (org chart)" in the UMass and All perspectives: a DMDV org chart of the university
   leadership (19 fictional leaders with photos, reporting lines through Employment supervisors), installed with the
   module.
+- **Known limits in 1.0.0.** The seven saved table views (organisation tree, programs by degree level, ...) are not
+  shipped: EBX creates views only in its UI, so "Organization tree" and "Programs by degree level" open the plain tables.
+  Home pages need the Layout Designer with home pages (PR #6); with an older one that step reports HTTP 404 and the rest
+  installs.
 - **AI Assistant functions** (nine) are packaged in `staging/config/ai_functions.json` and added by hand with the
   server's own language model (docs/INSTALL.md).
 
@@ -26,7 +30,7 @@ First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see
   Settings from the environment, JVM properties or `conf/ebx-higher-ed.properties` (no restart needed). Idempotent; `HIGHERED_INSTALL_FORCE` and `HIGHERED_FORCE_MATCHING` re-apply data and matching on purpose.
 - **Two university systems, three perspectives**: `HigherEdPeople360`, `HigherEdPeople360CSU`, `HigherEdPeople360All`,
   on the same data, each with its Person 360 timeline explorer and its scoped lists.
-- **Archive refreshed** (99 components; the obsolete "load sample tenant" workflow is gone, the sample data ships in the archive): the Credential table (transcripts and certifications) with its DAM component
+- **Archives refreshed** (core 53 and app 40 components; the obsolete "load sample tenant" workflow is gone, the sample data ships in the archive): the Credential table (transcripts and certifications) with its DAM component
   `HigherEdCredentialFiles` and sample documents, the Selection Studio tables (Rubric, RubricCriterion, Opportunity,
   Application, Review, ReviewScore), the two perspectives above, the Selection Studio workflows and profiles.
 - **Nine home pages** `HE-<UMASS|CSU|ALL>-<LEAD|STEW|INTG>` (leadership, steward desk, integration health), packaged and
@@ -37,7 +41,6 @@ First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see
   type, confidence, evidence).
 - Release tooling: `tools/package.sh` (no Maven), `tools/install.sh`, `tools/smoke.sh`, `tools/test.sh`; docs INSTALL and
   OPERATIONS; AGENTS.md and CLAUDE.md.
-- The installer runs a dry run of the staging import first and stops with the list of what the server lacks; the import itself is synchronous and its report decides success.
 - Requires the ON EBX Reference Data Hub (1.5 or later) and the ON EBX Layout Designer with the timeline view, match panel, scale and trail blocks (Layout Designer PR #6).
 
 ## Unreleased (2026-12-06)
