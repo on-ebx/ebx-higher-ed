@@ -39,7 +39,7 @@
   },
   {
    "typeName": "Datamodel",
-   "id": "UMassPeople360",
+   "id": "HigherEdPeople360",
    "context": {}
   },
   {
@@ -54,7 +54,7 @@
   },
   {
    "typeName": "DatamodelPublication",
-   "id": "UMassPeople360",
+   "id": "HigherEdPeople360",
    "context": {}
   },
   {
@@ -367,32 +367,32 @@
   },
   {
    "typeName": "WorkflowModel",
-   "id": "UMass360AffiliationChange",
+   "id": "HigherEd360AffiliationChange",
    "context": {}
   },
   {
    "typeName": "WorkflowModel",
-   "id": "UMass360NewPerson",
+   "id": "HigherEd360NewPerson",
    "context": {}
   },
   {
    "typeName": "WorkflowModel",
-   "id": "UMass360ResolveCase",
+   "id": "HigherEd360ResolveCase",
    "context": {}
   },
   {
    "typeName": "WorkflowPublication",
-   "id": "UMass360AffiliationChange",
+   "id": "HigherEd360AffiliationChange",
    "context": {}
   },
   {
    "typeName": "WorkflowPublication",
-   "id": "UMass360NewPerson",
+   "id": "HigherEd360NewPerson",
    "context": {}
   },
   {
    "typeName": "WorkflowPublication",
-   "id": "UMass360ResolveCase",
+   "id": "HigherEd360ResolveCase",
    "context": {}
   },
   {

@@ -7,7 +7,7 @@ governed People 360 identity. AI prepares; faculty score; committees decide.
 
 | Part | EBX element | Notes |
 | --- | --- | --- |
-| Rubrics, criteria, opportunities, applications, reviews, scores | Data model `UMassPeople360` | 6 tables; associations Application/reviews, Review/scores, Opportunity/applications, Rubric/criteria, Person/applications |
+| Rubrics, criteria, opportunities, applications, reviews, scores | Data model `HigherEdPeople360` | 6 tables; associations Application/reviews, Review/scores, Opportunity/applications, Rubric/criteria, Person/applications |
 | Composite per review | EBX-Script triggers on ReviewScore (`recalcReview*`) | sum(weight x score) / sum(weight of scored criteria) / 4 x 100, one decimal; unscored criteria excluded |
 | Score, spread, calibration, band, rank | EBX-Script triggers on Review (`recalcApplication*`) | mean of submitted composites; calibration at a spread of 2+ levels; band needs 2 submitted reviews (85 Exceptional, 75 Strong, 65 Viable); rank among banded applications of the opportunity |
 | Identity resolution of applicants | EBX-Script triggers on Application (`resolveIdentity*`) | `identityStatus` (resolved known / new, or unresolved merged / possible duplicate) and `knownAs` (every role on every campus, newest first) |

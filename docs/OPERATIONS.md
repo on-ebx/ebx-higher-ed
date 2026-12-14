@@ -5,7 +5,7 @@
 | Element | Names |
 |---|---|
 | Dataspaces | `HigherEdLanding` (raw source events), `HigherEdStaging` (cleansed, match keys), `HigherEdMastering` (golden records) |
-| Data models | `UMassPeople360` (mastering: 30 tables), `HigherEdLanding`, `HigherEdStaging` |
+| Data models | `HigherEdPeople360` (mastering: 30 tables), `HigherEdLanding`, `HigherEdStaging` |
 | Perspectives | `HigherEdPeople360` (first university system), `HigherEdPeople360CSU` (second), `HigherEdPeople360All` (both) |
 | Workflows | resolve a reconciliation case, change an affiliation or status, onboard a new person, load the sample tenant, review an application, decide an application |
 | Roles | `HigherEdReviewer`, `HigherEdChair`, `HigherEdSelectionStaff` |
@@ -14,8 +14,9 @@
 | Layout Designer | 24 forms, 44 explorers (Person 360 timeline per university, People, Incoming records, Reconciliation cases, Campuses, Applicant pool…), 9 home pages `HE-<UMASS|CSU|ALL>-<LEAD|STEW|INTG>` |
 | REST | EBX-Script service `highered.people.lookup` (FERPA-aware person lookup, OpenAPI in `scripts/`) |
 
-The technical names keep the `UMass` prefix of the first build (`UMassPeople360`, workflow publications `UMass360…`);
-labels say "Higher Ed People 360".
+Technical names are neutral: data model and publication `HigherEdPeople360`, workflows `HigherEd360ResolveCase`,
+`HigherEd360NewPerson`, `HigherEd360AffiliationChange`, `HigherEdReviewApplication`, `HigherEdDecideApplication`. The
+sample tenant (UMass campuses, `HE-UMASS-*` home pages) is data and can be replaced.
 
 ## Day to day
 

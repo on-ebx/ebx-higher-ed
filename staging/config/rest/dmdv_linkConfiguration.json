@@ -1,0 +1,155 @@
+{
+ "rows": [
+  {
+   "content": {
+    "uuid": {
+     "content": "7a1c2e10-4b6d-4f3a-9e21-0d5f8c3b7a03"
+    },
+    "fkConfiguration": {
+     "content": "7a1c2e10-4b6d-4f3a-9e21-0d5f8c3b7a01"
+    },
+    "relationshipType": {
+     "content": "line"
+    },
+    "linkOrientation": {
+     "content": "OneWayRight"
+    },
+    "targetTable": {
+     "content": "7a1c2e10-4b6d-4f3a-9e21-0d5f8c3b7a02"
+    },
+    "sourceTable": {
+     "content": "7a1c2e10-4b6d-4f3a-9e21-0d5f8c3b7a02"
+    },
+    "automaticDisplay": {
+     "content": false
+    },
+    "contextMenuLabel": {
+     "content": null
+    },
+    "label": {
+     "content": null
+    },
+    "filter": {
+     "content": null
+    },
+    "defaultLabel": {
+     "content": {
+      "label": {
+       "content": ""
+      }
+     }
+    },
+    "localizedLabel": {
+     "content": [
+      {
+       "content": {
+        "locale": {
+         "content": "en-US"
+        },
+        "label": {
+         "content": null
+        }
+       }
+      },
+      {
+       "content": {
+        "locale": {
+         "content": "fr-FR"
+        },
+        "label": {
+         "content": null
+        }
+       }
+      }
+     ]
+    },
+    "programmaticLabel": {
+     "content": null
+    },
+    "linkStyleTab": {
+     "content": {
+      "linkStyle": {
+       "content": [
+        {
+         "content": {
+          "condition": {
+           "content": {
+            "label": {
+             "content": ""
+            }
+           }
+          },
+          "color": {
+           "content": "#8FB4EC"
+          },
+          "lineStyle": {
+           "content": "straight"
+          },
+          "style": {
+           "content": "solid"
+          },
+          "width": {
+           "content": 1
+          },
+          "labelMaximumlength": {
+           "content": 70
+          }
+         }
+        }
+       ]
+      },
+      "programmaticStyle": {
+       "content": null
+      }
+     }
+    },
+    "path": {
+     "content": [
+      {
+       "content": {
+        "foreignKey": {
+         "content": {
+          "label": {
+           "content": "/root/Employment/supervisor"
+          }
+         }
+        },
+        "isReverseDirection": {
+         "content": false
+        },
+        "conditionalFilter": {
+         "content": {
+          "label": {
+           "content": ""
+          }
+         }
+        }
+       }
+      },
+      {
+       "content": {
+        "foreignKey": {
+         "content": {
+          "label": {
+           "content": "/root/Employment/person"
+          }
+         }
+        },
+        "isReverseDirection": {
+         "content": true
+        },
+        "conditionalFilter": {
+         "content": {
+          "label": {
+           "content": ""
+          }
+         }
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

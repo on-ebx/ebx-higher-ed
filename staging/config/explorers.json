@@ -1,10 +1,10 @@
 {
- "model": "urn:ebx:publication:UMassPeople360",
+ "model": "urn:ebx:publication:HigherEdPeople360",
  "rows": [
   {
    "id": 32,
    "label": "Higher Ed People 360 campuses",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Campus",
    "active": true,
    "layout": {
@@ -376,7 +376,7 @@
   {
    "id": 33,
    "label": "Higher Ed People 360 people",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -887,7 +887,7 @@
   {
    "id": 34,
    "label": "Higher Ed People 360 cases",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/ReconciliationCase",
    "active": true,
    "layout": {
@@ -1313,7 +1313,7 @@
   {
    "id": 35,
    "label": "Higher Ed People 360 track a record (UMass)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/SourceRecord",
    "active": true,
    "layout": {
@@ -1701,7 +1701,7 @@
   {
    "id": 36,
    "label": "Higher Ed People 360 students",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -2184,7 +2184,7 @@
   {
    "id": 37,
    "label": "Higher Ed People 360 programs",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/AcademicProgram",
    "active": true,
    "layout": {
@@ -2457,7 +2457,7 @@
   {
    "id": 38,
    "label": "Higher Ed Selection Studio applicant pool",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -2866,7 +2866,7 @@
   {
    "id": 39,
    "label": "Higher Ed Selection Studio opportunities",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Opportunity",
    "active": true,
    "layout": {
@@ -3114,7 +3114,7 @@
   {
    "id": 40,
    "label": "Higher Ed People 360 transcripts and certifications",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Credential",
    "active": true,
    "version": null,
@@ -3399,7 +3399,7 @@
   {
    "id": 41,
    "label": "Higher Ed People 360 Colorado State campuses",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Campus",
    "active": true,
    "layout": {
@@ -3763,7 +3763,7 @@
   {
    "id": 42,
    "label": "Higher Ed People 360 Colorado State people",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -4266,7 +4266,7 @@
   {
    "id": 43,
    "label": "Higher Ed People 360 Colorado State students",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -4741,7 +4741,7 @@
   {
    "id": 44,
    "label": "Higher Ed People 360 Colorado State programs",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/AcademicProgram",
    "active": true,
    "layout": {
@@ -5006,7 +5006,7 @@
   {
    "id": 45,
    "label": "Higher Ed People 360 (all universities) campuses",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Campus",
    "active": true,
    "layout": {
@@ -5343,7 +5343,7 @@
   {
    "id": 46,
    "label": "Higher Ed People 360 (all universities) people",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -5870,7 +5870,7 @@
   {
    "id": 47,
    "label": "Higher Ed People 360 (all universities) students",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -6369,7 +6369,7 @@
   {
    "id": 48,
    "label": "Higher Ed People 360 (all universities) programs",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/AcademicProgram",
    "active": true,
    "layout": {
@@ -6658,7 +6658,7 @@
   {
    "id": 49,
    "label": "Higher Ed Selection Studio (all universities) opportunities",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Opportunity",
    "active": true,
    "layout": {
@@ -6922,7 +6922,7 @@
   {
    "id": 50,
    "label": "Higher Ed People 360 track a record (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/SourceRecord",
    "active": true,
    "layout": {
@@ -7302,7 +7302,7 @@
   {
    "id": 51,
    "label": "Higher Ed People 360 track a record (all universities)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/SourceRecord",
    "active": true,
    "layout": {
@@ -7706,7 +7706,7 @@
   {
    "id": 52,
    "label": "Higher Ed People 360 person 360 (UMass)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -8217,7 +8217,7 @@
   {
    "id": 53,
    "label": "Higher Ed People 360 person 360 (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -8720,7 +8720,7 @@
   {
    "id": 54,
    "label": "Higher Ed People 360 person 360 (all universities)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -9247,7 +9247,7 @@
   {
    "id": 55,
    "label": "Higher Ed Selection Studio applicant pool (all universities)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -9668,7 +9668,7 @@
   {
    "id": 56,
    "label": "Higher Ed Selection Studio applicant pool (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -10077,7 +10077,7 @@
   {
    "id": 57,
    "label": "Higher Ed Selection Studio opportunities (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Opportunity",
    "active": true,
    "layout": {
@@ -10317,7 +10317,7 @@
   {
    "id": 58,
    "label": "Higher Ed Selection Studio rubrics",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Rubric",
    "active": true,
    "layout": {
@@ -10458,7 +10458,7 @@
   {
    "id": 59,
    "label": "Higher Ed People 360 reconciliation cases (UMass)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/ReconciliationCase",
    "active": true,
    "layout": {
@@ -10868,7 +10868,7 @@
   {
    "id": 60,
    "label": "Higher Ed People 360 reconciliation cases (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/ReconciliationCase",
    "active": true,
    "layout": {
@@ -11270,7 +11270,7 @@
   {
    "id": 61,
    "label": "Higher Ed Selection Studio needs calibration (UMass)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -11703,7 +11703,7 @@
   {
    "id": 62,
    "label": "Higher Ed Selection Studio student admissions (UMass)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -12136,7 +12136,7 @@
   {
    "id": 63,
    "label": "Higher Ed Selection Studio research degrees and scholars (UMass)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -12569,7 +12569,7 @@
   {
    "id": 64,
    "label": "Higher Ed Selection Studio faculty searches (UMass)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -13001,7 +13001,7 @@
   {
    "id": 65,
    "label": "Higher Ed Selection Studio needs calibration (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -13434,7 +13434,7 @@
   {
    "id": 66,
    "label": "Higher Ed Selection Studio student admissions (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -13867,7 +13867,7 @@
   {
    "id": 67,
    "label": "Higher Ed Selection Studio research degrees and scholars (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -14300,7 +14300,7 @@
   {
    "id": 68,
    "label": "Higher Ed Selection Studio faculty searches (Colorado State)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -14732,7 +14732,7 @@
   {
    "id": 69,
    "label": "Higher Ed Selection Studio needs calibration (All universities)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -15177,7 +15177,7 @@
   {
    "id": 70,
    "label": "Higher Ed Selection Studio student admissions (All universities)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -15622,7 +15622,7 @@
   {
    "id": 71,
    "label": "Higher Ed Selection Studio research degrees and scholars (All universities)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -16067,7 +16067,7 @@
   {
    "id": 72,
    "label": "Higher Ed Selection Studio faculty searches (All universities)",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
@@ -16511,7 +16511,7 @@
   {
    "id": 73,
    "label": "Higher Ed People 360 \u00b7 Search before creating \u00b7 UMass",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -17106,7 +17106,7 @@
   {
    "id": 74,
    "label": "Higher Ed People 360 \u00b7 Search before creating \u00b7 Colorado State",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
@@ -17693,7 +17693,7 @@
   {
    "id": 75,
    "label": "Higher Ed People 360 \u00b7 Search before creating \u00b7 All universities",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {

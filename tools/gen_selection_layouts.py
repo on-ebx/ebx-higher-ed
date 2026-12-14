@@ -1,7 +1,7 @@
 """Generates the Selection Studio form and explorer layouts (ids 101-104, 38-39)
 and merges them into staging/config/forms.json and explorers.json."""
 import json, os
-M = "urn:ebx:publication:UMassPeople360"
+M = "urn:ebx:publication:HigherEdPeople360"
 E = lambda s: {"en-US": s}
 def row(*cols, ratio=None):
     r = {"columns": len(cols), "blocks": [list(c) if isinstance(c, (list, tuple)) else [c] for c in cols]}

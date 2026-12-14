@@ -1,8 +1,24 @@
 # Changelog
 
-## 1.0.0 (2026-12-13)
+## 1.0.0 (2026-12-14)
 
 First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see docs/INSTALL.md).
+
+- **Neutral technical names.** The mastering data model and publication are `HigherEdPeople360` (was `UMassPeople360`),
+  the workflows `HigherEd360ResolveCase`, `HigherEd360NewPerson`, `HigherEd360AffiliationChange` (were `UMass360…`).
+  The obsolete "load sample tenant" workflow is gone. Layouts, launchers, matching, perspectives, home pages and the
+  Selection Studio pages use the new names.
+- **Install proven on a fresh server.** Two staging archives (`ebx.higher.ed.core`, `ebx.higher.ed.app`) replace the
+  single one; the mastering model ships without its trigger scripts compiled and is republished after Match and Merge,
+  because its scripts name the model and read the Person matching fields. The installer no longer relies on the staging
+  dry run (EBX ignores it and imports for real) and logs the import report's failed items.
+- **Person matching installs.** Person is a business object's main table, which `apply_matching_config` refuses; the
+  installer builds it with the business-object tools and activates the business object. Survivorship stays disabled.
+- **Org chart.** "Reporting lines (org chart)" in the UMass and All perspectives: a DMDV org chart of the university
+  leadership (19 fictional leaders with photos, reporting lines through Employment supervisors), installed with the
+  module.
+- **AI Assistant functions** (nine) are packaged in `staging/config/ai_functions.json` and added by hand with the
+  server's own language model (docs/INSTALL.md).
 
 - **One-step install.** On first start, with `HIGHERED_INSTALL_URL/USER/PASSWORD` set, the module imports the staging
   archive and applies the roles, the Match and Merge rules (through the Match and Merge MCP endpoint), the Layout Designer

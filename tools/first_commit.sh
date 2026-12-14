@@ -14,7 +14,7 @@ rm -rf "$REPO_DIR/_to_delete"
 # 2. Rebuild the readable copy of the archive from scratch, so no stale file stays in it.
 rm -rf "$REPO_DIR/staging/expanded"
 mkdir -p "$REPO_DIR/staging/expanded"
-(cd "$REPO_DIR/staging/expanded" && unzip -q "$REPO_DIR/staging/archives/ebx.higher.ed.zip")
+for p in core app; do mkdir -p "$REPO_DIR/staging/expanded/$p" && (cd "$REPO_DIR/staging/expanded/$p" && unzip -q "$REPO_DIR/staging/archives/ebx.higher.ed.$p.zip"); done
 echo "staging/expanded rebuilt: $(find "$REPO_DIR/staging/expanded" -type f | wc -l | tr -d ' ') files"
 
 # 3. Git repository and first commit.

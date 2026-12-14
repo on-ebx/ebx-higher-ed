@@ -1,16 +1,16 @@
 {
- "model": "urn:ebx:publication:UMassPeople360",
+ "model": "urn:ebx:publication:HigherEdPeople360",
  "rows": [
   {
    "id": 82,
    "label": "Higher Ed People 360 \u00b7 Person 360",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Person",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Person 360",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Person",
     "locales": [
      "en-US"
@@ -1175,13 +1175,13 @@
   {
    "id": 83,
    "label": "Higher Ed People 360 \u00b7 Reconciliation case",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/ReconciliationCase",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Reconciliation case",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/ReconciliationCase",
     "locales": [
      "en-US"
@@ -1512,13 +1512,13 @@
   {
    "id": 84,
    "label": "Higher Ed People 360 \u00b7 Incoming source record",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/SourceRecord",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Incoming source record",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/SourceRecord",
     "locales": [
      "en-US"
@@ -2024,13 +2024,13 @@
   {
    "id": 85,
    "label": "Higher Ed People 360 \u00b7 Affiliation",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Affiliation",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Affiliation",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Affiliation",
     "locales": [
      "en-US"
@@ -2178,13 +2178,13 @@
   {
    "id": 86,
    "label": "Higher Ed People 360 \u00b7 Lifecycle event",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/LifecycleEvent",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Lifecycle event",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/LifecycleEvent",
     "locales": [
      "en-US"
@@ -2325,13 +2325,13 @@
   {
    "id": 87,
    "label": "Higher Ed People 360 \u00b7 Academic record",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/AcademicRecord",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Academic record",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/AcademicRecord",
     "locales": [
      "en-US"
@@ -2479,13 +2479,13 @@
   {
    "id": 88,
    "label": "Higher Ed People 360 \u00b7 Employment and appointment",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Employment",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Employment and appointment",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Employment",
     "locales": [
      "en-US"
@@ -2651,13 +2651,13 @@
   {
    "id": 89,
    "label": "Higher Ed People 360 \u00b7 Degree",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Degree",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Degree",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Degree",
     "locales": [
      "en-US"
@@ -2751,13 +2751,13 @@
   {
    "id": 90,
    "label": "Higher Ed People 360 \u00b7 Consent and privacy",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Consent",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Consent and privacy",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Consent",
     "locales": [
      "en-US"
@@ -2853,13 +2853,13 @@
   {
    "id": 91,
    "label": "Higher Ed People 360 \u00b7 Processing event",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/ProcessingEvent",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Processing event",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/ProcessingEvent",
     "locales": [
      "en-US"
@@ -2973,13 +2973,13 @@
   {
    "id": 92,
    "label": "Higher Ed People 360 \u00b7 Publication",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Publication",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Publication",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Publication",
     "locales": [
      "en-US"
@@ -3120,13 +3120,13 @@
   {
    "id": 93,
    "label": "Higher Ed People 360 \u00b7 Campus",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Campus",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Campus",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Campus",
     "locales": [
      "en-US"
@@ -3497,13 +3497,13 @@
   {
    "id": 94,
    "label": "Higher Ed People 360 \u00b7 Organizational unit",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/OrgUnit",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Organizational unit",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/OrgUnit",
     "locales": [
      "en-US"
@@ -3613,13 +3613,13 @@
   {
    "id": 95,
    "label": "Higher Ed People 360 \u00b7 Academic program",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/AcademicProgram",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Academic program",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/AcademicProgram",
     "locales": [
      "en-US"
@@ -3721,13 +3721,13 @@
   {
    "id": 96,
    "label": "Higher Ed People 360 \u00b7 Academic term",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/AcademicTerm",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Academic term",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/AcademicTerm",
     "locales": [
      "en-US"
@@ -3797,13 +3797,13 @@
   {
    "id": 97,
    "label": "Higher Ed People 360 \u00b7 Source system",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/SourceSystem",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Source system",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/SourceSystem",
     "locales": [
      "en-US"
@@ -3940,13 +3940,13 @@
   {
    "id": 98,
    "label": "Higher Ed People 360 \u00b7 Downstream system",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/DownstreamSystem",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Downstream system",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/DownstreamSystem",
     "locales": [
      "en-US"
@@ -4067,13 +4067,13 @@
   {
    "id": 99,
    "label": "Higher Ed People 360 \u00b7 Affiliation type",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/AffiliationType",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Affiliation type",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/AffiliationType",
     "locales": [
      "en-US"
@@ -4150,13 +4150,13 @@
   {
    "id": 100,
    "label": "Higher Ed People 360 \u00b7 Reason code",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/ReasonCode",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Reason code",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/ReasonCode",
     "locales": [
      "en-US"
@@ -4278,13 +4278,13 @@
   {
    "id": 101,
    "label": "Higher Ed Selection Studio \u00b7 Application 360",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Application",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Application 360",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Application",
     "locales": [
      "en-US"
@@ -4789,13 +4789,13 @@
   {
    "id": 102,
    "label": "Higher Ed Selection Studio \u00b7 Review",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Review",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Review",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Review",
     "locales": [
      "en-US"
@@ -5004,13 +5004,13 @@
   {
    "id": 103,
    "label": "Higher Ed Selection Studio \u00b7 Opportunity",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Opportunity",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Opportunity",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Opportunity",
     "locales": [
      "en-US"
@@ -5239,13 +5239,13 @@
   {
    "id": 104,
    "label": "Higher Ed Selection Studio \u00b7 Rubric",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Rubric",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Rubric",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Rubric",
     "locales": [
      "en-US"
@@ -5522,13 +5522,13 @@
   {
    "id": 105,
    "label": "Higher Ed People 360 \u00b7 Transcript or certification",
-   "model": "urn:ebx:publication:UMassPeople360",
+   "model": "urn:ebx:publication:HigherEdPeople360",
    "table": "/root/Credential",
    "active": true,
    "layout": {
     "format": "ebx-form-layout/1",
     "name": "Transcript or certification",
-    "model": "urn:ebx:publication:UMassPeople360",
+    "model": "urn:ebx:publication:HigherEdPeople360",
     "table": "/root/Credential",
     "locales": [
      "en-US"

@@ -29,22 +29,32 @@ import jakarta.servlet.annotation.WebListener;
  * <p>It is off unless three settings are given (environment variables, JVM system properties, or the file
  * {@code <catalina.base>/conf/ebx-higher-ed.properties}):
  * {@code HIGHERED_INSTALL_URL} (the server's own address, e.g. {@code http://localhost:8080}), {@code HIGHERED_INSTALL_USER}
- * and {@code HIGHERED_INSTALL_PASSWORD} (an administrator). It then waits for EBX to answer and runs, in order:</p>
+ * and {@code HIGHERED_INSTALL_PASSWORD} (an administrator). It then waits for EBX to answer and runs, in order (each step
+ * needs the previous one; see AGENTS.md, "Install order on a fresh server"):</p>
  * <ol>
  * <li>the Selection Studio workflow roles in the directory (upsert);</li>
- * <li>the packaged staging archive {@code WEB-INF/staging/ebx.higher.ed.zip}, when the {@code HigherEdMastering} dataspace
- * does not exist yet: dataspaces, data models and publications, datasets with their data, workflow models and publications,
- * the three perspectives and their permissions, views, DAM components and drives;</li>
- * <li>Match and Merge: {@code WEB-INF/staging/matching/<Table>.json} through EBX's Match and Merge MCP endpoint, Person last;
- * a table that already has a configuration is left alone;</li>
- * <li>the Layout Designer forms, explorers and home pages and the toolbox workflow launchers (upsert by key);</li>
- * <li>the DAM files of the two drives, copied from {@code WEB-INF/assets} into {@code HIGHERED_ASSETS_DIR} (the folder that
- * holds the drive folders, e.g. {@code <ebx home>/../ebx-ps-fasttrack-data/assets}); skipped when it is not set.</li>
+ * <li>when the {@code HigherEdMastering} dataspace does not exist yet, the two packaged staging archives
+ * {@code WEB-INF/staging/ebx.higher.ed.core.zip} (dataspaces, data models, publications, datasets with their data, profiles
+ * and permissions) then {@code ebx.higher.ed.app.zip} (staging model, workflows, perspectives, views, DAM). The mastering
+ * model's publication ships without its trigger scripts: they name the model itself and cannot compile before it exists;
+ * the scripts are declared in the model and are published in step 4;</li>
+ * <li>Match and Merge: {@code WEB-INF/staging/matching/<Table>.json} through EBX's Match and Merge MCP endpoint. The three
+ * member tables take apply_matching_config; Person, the business object's main table, is built with the business-object
+ * tools (merge policy, then policies, trusted sources, settings) and the business object is activated. A table that already
+ * has a configuration is left alone. Survivorship ships disabled;</li>
+ * <li>the mastering model is published again through the data-model MCP endpoint, which compiles its trigger scripts;</li>
+ * <li>the Layout Designer forms, explorers and home pages, the toolbox workflow launchers and the org chart (DMDV)
+ * configuration (upsert by key);</li>
+ * <li>menu icons, and the DAM files of the two drives, copied from {@code WEB-INF/assets} into {@code HIGHERED_ASSETS_DIR}
+ * (the folder that holds the drive folders); skipped when it is not set.</li>
  * </ol>
+ * <p>The AI Assistant functions are not installed: each server names its own language models. They are packaged in
+ * {@code WEB-INF/staging/config/ai_functions.json} and described in docs/INSTALL.md.</p>
  * <p>Every step is idempotent: a restart re-applies the configuration rows and leaves data and matching alone. Optional:
- * {@code HIGHERED_INSTALL_FORCE=true} imports the archive over an existing installation; {@code HIGHERED_FORCE_MATCHING=true}
+ * {@code HIGHERED_INSTALL_FORCE=true} imports the archives over an existing installation; {@code HIGHERED_FORCE_MATCHING=true}
  * replaces existing Match and Merge configurations (their exclusion decisions are lost); {@code HIGHERED_MATCH_MCP} names the
- * Match and Merge MCP server when it is neither {@code match-merge-admin} nor {@code match-merge}.</p>
+ * Match and Merge MCP server when it is neither {@code match-merge-admin} nor {@code match-merge}; {@code HIGHERED_MODEL_MCP}
+ * names the data-model MCP server when it is not {@code data-model}.</p>
  * <p>Each step logs a line starting with {@code ebx-higher-ed:}; the last one says whether everything succeeded.</p>
  */
 @WebListener
@@ -54,8 +64,12 @@ public class HigherEdAutoInstaller implements ServletContextListener
 	private static final String STAGING = "/ebx-dataservices/rest/staging/v1";
 	private static final String DATA = "/ebx-dataservices/rest/data/v1";
 	private static final String MCP = "/ebx-assistant/mcp/v1/";
-	private static final String MODEL = "urn:ebx:publication:UMassPeople360";
-	private static final String[] MATCH_TABLES = { "PersonAddress", "PersonContactPoint", "PersonIdentifier", "Person" };
+	private static final String MODEL = "urn:ebx:publication:HigherEdPeople360";
+	private static final String PUBLICATION = "HigherEdPeople360";
+	/** Member tables of the Person business object, configured with apply_matching_config. */
+	private static final String[] MEMBER_TABLES = { "PersonAddress", "PersonContactPoint", "PersonIdentifier" };
+	private static final String[] ARCHIVES = { "ebx.higher.ed.core", "ebx.higher.ed.app" };
+	private static final String DMDV = "Bebx-addon-dmdv-configuration/ebx-addon-dmdv-configuration/root/dataConfiguration/";
 	private static final String[] PERSPECTIVES = { "HigherEdPeople360", "HigherEdPeople360CSU", "HigherEdPeople360All" };
 	private static final String[] ROLES = { "HigherEdReviewer", "HigherEdChair", "HigherEdSelectionStaff" };
 
@@ -155,11 +169,22 @@ public class HigherEdAutoInstaller implements ServletContextListener
 					LOG.warning("ebx-higher-ed: install stopped: the staging archive was not imported (see above).");
 					return;
 				}
-				this.matching();
+				final boolean matched = this.matching();
+				if (matched)
+				{
+					this.republish();
+				}
+				else
+				{
+					this.failures.add("mastering model not republished: Match and Merge is incomplete, so the trigger scripts that read its fields cannot compile yet");
+				}
 				this.rows("forms.json", "BLayoutDesigner/LayoutDesigner/root/FormLayout");
 				this.rows("explorers.json", "BLayoutDesigner/LayoutDesigner/root/ExplorerLayout");
 				this.rows("homepages.json", "BLayoutDesigner/LayoutDesigner/root/HomePage");
 				this.rows("launchers.json", "BTechnicalConfiguration/TechnicalConfiguration/root/WorkflowLauncher");
+				this.rows("dmdv_configuration.json", DMDV + "configuration");
+				this.rows("dmdv_tableConfiguration.json", DMDV + "tableConfiguration");
+				this.rows("dmdv_linkConfiguration.json", DMDV + "linkConfiguration");
 				this.icons();
 				this.assets();
 				if (this.failures.isEmpty())
@@ -216,41 +241,41 @@ public class HigherEdAutoInstaller implements ServletContextListener
 			final boolean present = this.call("GET", DATA + "/BHigherEdMastering", null, null, "application/json").status == 200;
 			if (present && !flag("HIGHERED_INSTALL_FORCE"))
 			{
-				LOG.info("ebx-higher-ed: staging archive: already installed (HigherEdMastering exists), not imported again.");
+				LOG.info("ebx-higher-ed: staging archives: already installed (HigherEdMastering exists), not imported again.");
 				return true;
 			}
-			final byte[] zip = this.read("/WEB-INF/staging/ebx.higher.ed.zip");
-			if (zip == null)
+			// Prerequisite checked up front: the staging import has no dry run (dryRun=true imports for real).
+			if (this.call("GET", DATA + "/BReferenceData/ReferenceDataHub", null, null, "application/json").status == 404)
 			{
-				this.failures.add("WEB-INF/staging/ebx.higher.ed.zip is missing from the module");
-				return false;
+				LOG.warning("ebx-higher-ed: the Reference Data Hub dataset (ReferenceData/ReferenceDataHub) is missing: install ebx-reference-data 1.5 or later first, then restart. Higher Ed's country, state and language fields refer to it.");
 			}
-			// a dry run first: it lists what the archive needs and this server lacks (Reference Data Hub, add-ons...)
 			final String query = "?asyncImport=false&importDefinition=true" + (flag("HIGHERED_INSTALL_FORCE") ? "&forceUpdateOnSameHash=true" : "");
-			final Answer dry = this.call("POST", STAGING + "/archives" + query + "&dryRun=true", "application/octet-stream", zip, "application/json");
-			final List<String> missing = HigherEdAutoInstaller.blockingMessages(dry.body);
-			if (!dry.ok() || HigherEdAutoInstaller.reportFailed(dry.body))
+			for (final String archive : ARCHIVES)
 			{
-				this.failures.add("staging archive check: HTTP " + dry.status + (missing.isEmpty() ? " " + dry.shortBody() : ", missing on this server: " + String.join("; ", missing)));
-				if (missing.stream().anyMatch(m -> m.contains("Reference Data Hub")))
+				final byte[] zip = this.read("/WEB-INF/staging/" + archive + ".zip");
+				if (zip == null)
 				{
-					LOG.warning("ebx-higher-ed: install Reference Data Hub (ebx-reference-data 1.5 or later) first, then restart: Higher Ed's country, state and language fields refer to its dataset.");
+					this.failures.add("WEB-INF/staging/" + archive + ".zip is missing from the module");
+					return false;
 				}
-				return false;
+				final Answer a = this.call("POST", STAGING + "/archives" + query, "application/octet-stream", zip, "application/json");
+				final List<String> blocking = HigherEdAutoInstaller.blockingMessages(a.body);
+				if (!a.ok() || HigherEdAutoInstaller.reportFailed(a.body))
+				{
+					this.failures.add("staging archive " + archive + ": HTTP " + a.status + " " + HigherEdAutoInstaller.reportStatus(a.body)
+						+ (blocking.isEmpty() ? " " + a.shortBody() : ", failed items: " + String.join("; ", blocking)));
+					return false;
+				}
+				LOG.info("ebx-higher-ed: staging archive " + archive + " imported (" + HigherEdAutoInstaller.reportStatus(a.body) + ")"
+					+ (blocking.isEmpty() ? "." : "; items not imported: " + String.join("; ", blocking)));
 			}
-			final Answer a = this.call("POST", STAGING + "/archives" + query, "application/octet-stream", zip, "application/json");
-			if (!a.ok() || HigherEdAutoInstaller.reportFailed(a.body))
-			{
-				this.failures.add("staging archive import: HTTP " + a.status + " " + String.join("; ", HigherEdAutoInstaller.blockingMessages(a.body)));
-				return false;
-			}
-			LOG.info("ebx-higher-ed: staging archive imported (" + HigherEdAutoInstaller.reportStatus(a.body) + ").");
 			return true;
 		}
 
-		private void matching() throws IOException
+		/** True when Person's business object is configured (now or before). */
+		private boolean matching() throws IOException
 		{
-			for (final String table : MATCH_TABLES)
+			for (final String table : MEMBER_TABLES)
 			{
 				final byte[] config = this.read("/WEB-INF/staging/matching/" + table + ".json");
 				if (config == null)
@@ -258,21 +283,100 @@ public class HigherEdAutoInstaller implements ServletContextListener
 					continue;
 				}
 				final String args = "{\"table\":\"/root/" + table + "\",\"dataModel\":\"" + MODEL + "\"";
-				final Answer existing = this.tool("get_matching_config", args + "}");
-				if (existing != null && existing.ok() && Answer.success(existing.body) && !flag("HIGHERED_FORCE_MATCHING"))
+				if (this.configured(args) && !flag("HIGHERED_FORCE_MATCHING"))
 				{
 					LOG.info("ebx-higher-ed: matching /root/" + table + ": already configured, kept.");
 					continue;
 				}
 				final Answer applied = this.tool("apply_matching_config", args + ",\"config\":" + new String(config, StandardCharsets.UTF_8) + "}");
-				if (applied != null && applied.ok() && Answer.success(applied.body))
+				this.toolReport("matching /root/" + table, applied);
+			}
+			return this.person();
+		}
+
+		/**
+		 * Person is the main table of the Person business object: apply_matching_config refuses it. Its configuration is
+		 * rebuilt from Person.json with the business-object tools, in the order they need: the merge policy, the policies
+		 * without a merge policy, the policies that name one, trusted sources, table settings; then the business object is
+		 * activated.
+		 */
+		private boolean person() throws IOException
+		{
+			final String bo = "\"dataModel\":\"" + MODEL + "\",\"businessObject\":\"/root/Person\"";
+			final String target = "{" + bo + ",\"table\":\"/root/Person\"";
+			if (this.configured(target + "}") && !flag("HIGHERED_FORCE_MATCHING"))
+			{
+				LOG.info("ebx-higher-ed: matching /root/Person: already configured, kept.");
+				return true;
+			}
+			final byte[] raw = this.read("/WEB-INF/staging/matching/Person.json");
+			if (raw == null)
+			{
+				this.failures.add("WEB-INF/staging/matching/Person.json is missing from the module");
+				return false;
+			}
+			final String config = new String(raw, StandardCharsets.UTF_8);
+			boolean ok = true;
+			for (final String merge : HigherEdAutoInstaller.arrayItems(config, "mergePolicies"))
+			{
+				ok &= this.toolReport("Person merge policy", this.tool("generate_merge_policy", target + ",\"mergePolicy\":" + merge + "}"));
+			}
+			final List<String> policies = HigherEdAutoInstaller.arrayItems(config, "matchingPolicies");
+			for (final boolean withMerge : new boolean[] { false, true })
+			{
+				for (final String policy : policies)
 				{
-					LOG.info("ebx-higher-ed: matching /root/" + table + ": applied.");
+					if (HigherEdAutoInstaller.namesMergePolicy(policy) == withMerge)
+					{
+						ok &= this.toolReport("Person matching policy", this.tool("generate_matching_policy", target + ",\"matchingPolicy\":" + policy + "}"));
+					}
 				}
-				else
-				{
-					this.failures.add("matching /root/" + table + (applied == null ? ": no Match and Merge MCP server" : ": " + applied.shortBody()));
-				}
+			}
+			final String trusted = HigherEdAutoInstaller.objectItem(config, "trustedSources");
+			if (trusted != null)
+			{
+				ok &= this.toolReport("Person trusted sources", this.tool("set_trusted_sources", "{\"dataModel\":\"" + MODEL + "\",\"table\":\"/root/Person\",\"trustedSources\":" + trusted + "}"));
+			}
+			final String settings = HigherEdAutoInstaller.objectItem(config, "tableSettings");
+			if (settings != null)
+			{
+				ok &= this.toolReport("Person table settings", this.tool("set_table_settings", "{\"dataModel\":\"" + MODEL + "\",\"table\":\"/root/Person\",\"settings\":" + settings + "}"));
+			}
+			ok &= this.toolReport("Person business object activation", this.tool("activate_business_object_matching", "{" + bo + "}"));
+			return ok;
+		}
+
+		private boolean configured(final String args) throws IOException
+		{
+			final Answer existing = this.tool("get_matching_config", args);
+			return existing != null && existing.ok() && Answer.success(existing.body);
+		}
+
+		private boolean toolReport(final String what, final Answer a)
+		{
+			if (a != null && a.ok() && Answer.success(a.body))
+			{
+				LOG.info("ebx-higher-ed: " + what + ": applied.");
+				return true;
+			}
+			this.failures.add(what + (a == null ? ": no Match and Merge MCP server" : ": " + a.shortBody()));
+			return false;
+		}
+
+		/** Publishes the mastering model again, which compiles the trigger scripts declared in it. */
+		private void republish() throws IOException
+		{
+			final String server = setting("HIGHERED_MODEL_MCP") != null ? setting("HIGHERED_MODEL_MCP") : "data-model";
+			final String body = "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"publish_data_model\",\"arguments\":{\"data_model_name\":\""
+				+ PUBLICATION + "\",\"publication_name\":\"" + PUBLICATION + "\"}}}";
+			final Answer a = this.call("POST", MCP + server, "application/json", body.getBytes(StandardCharsets.UTF_8), "application/json, text/event-stream");
+			if (a.ok() && (a.body.contains("\\\"published\\\":true") || a.body.contains("\"published\":true")))
+			{
+				LOG.info("ebx-higher-ed: mastering model " + PUBLICATION + " republished with its trigger scripts.");
+			}
+			else
+			{
+				this.failures.add("republish of " + PUBLICATION + " (trigger scripts): " + a.shortBody());
 			}
 		}
 
@@ -484,6 +588,94 @@ public class HigherEdAutoInstaller implements ServletContextListener
 			}
 		}
 		return out;
+	}
+
+	/** The JSON values of the array {@code "key": [...]} at any depth of the first match, each as text. No JSON library. */
+	static List<String> arrayItems(final String pJson, final String pKey)
+	{
+		final List<String> out = new ArrayList<String>();
+		final int k = pJson.indexOf("\"" + pKey + "\"");
+		if (k < 0)
+		{
+			return out;
+		}
+		int i = pJson.indexOf('[', k);
+		if (i < 0)
+		{
+			return out;
+		}
+		int depth = 0;
+		int start = -1;
+		boolean inString = false;
+		for (i = i + 1; i < pJson.length(); i++)
+		{
+			final char c = pJson.charAt(i);
+			if (inString)
+			{
+				if (c == '\\')
+				{
+					i++;
+				}
+				else if (c == '"')
+				{
+					inString = false;
+				}
+				continue;
+			}
+			if (c == '"')
+			{
+				inString = true;
+			}
+			else if (c == '{' || c == '[')
+			{
+				if (depth == 0)
+				{
+					start = i;
+				}
+				depth++;
+			}
+			else if (c == '}' || c == ']')
+			{
+				if (depth == 0)
+				{
+					break;
+				}
+				depth--;
+				if (depth == 0)
+				{
+					out.add(pJson.substring(start, i + 1));
+				}
+			}
+		}
+		return out;
+	}
+
+	/** The JSON object {@code "key": {...}} (first match) as text, or null. */
+	static String objectItem(final String pJson, final String pKey)
+	{
+		final int k = pJson.indexOf("\"" + pKey + "\"");
+		if (k < 0)
+		{
+			return null;
+		}
+		final int colon = pJson.indexOf(':', k);
+		int i = colon + 1;
+		while (i < pJson.length() && Character.isWhitespace(pJson.charAt(i)))
+		{
+			i++;
+		}
+		if (i >= pJson.length() || pJson.charAt(i) != '{')
+		{
+			return null;
+		}
+		final List<String> one = HigherEdAutoInstaller.arrayItems("{\"x\":[" + pJson.substring(i) , "x");
+		return one.isEmpty() ? null : one.get(0);
+	}
+
+	/** Whether a matching policy names a merge policy ({@code "mergePolicyCode"} not null). */
+	static boolean namesMergePolicy(final String pPolicy)
+	{
+		return java.util.regex.Pattern.compile("\"mergePolicyCode\"\\s*:\\s*\"").matcher(pPolicy).find();
 	}
 
 	/** The report's overall status ("status":"…"), or "" when absent. */

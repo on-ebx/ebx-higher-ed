@@ -290,7 +290,7 @@ async function act(btn,fn,ok){btn&&(btn.disabled=true);try{await fn();toast(ok);
 async function loadLive(){
  const T=['Campus','SourceSystem','DownstreamSystem','AffiliationType','ReasonCode','OrgUnit','AcademicProgram','Person','Affiliation','LifecycleEvent','SourceRecord','ReconciliationCase','ProcessingEvent','Publication','PersonIdentifier','PersonAddress','PersonContactPoint'];
  const R=Object.fromEntries(await Promise.all(T.map(async t=>[t,await rest(t)])));
- let WFL=[];try{WFL=(await fetch('/ebx-dataservices/rest/workflow/v1/publications/UMass360ResolveCase/workflows?pageSize=1000',{credentials:'same-origin',headers:H}).then(r=>r.ok?r.json():{rows:[]})).rows||[]}catch(e){console.warn(e)}
+ let WFL=[];try{WFL=(await fetch('/ebx-dataservices/rest/workflow/v1/publications/HigherEd360ResolveCase/workflows?pageSize=1000',{credentials:'same-origin',headers:H}).then(r=>r.ok?r.json():{rows:[]})).rows||[]}catch(e){console.warn(e)}
  const Z={};await Promise.all([['SisPersonEvent',LAND,LAND],['AdmissionsLead',LAND,LAND],['HrWorker',LAND,LAND],['AdvancementConstituent',LAND,LAND],['StagedPerson',STAGE,STAGE]].map(async([t,d,s])=>{try{Z[t]=await rest(t,d,s)}catch(e){Z[t]=[];console.warn(e)}}));
  const cases=R.ReconciliationCase.map(c=>({id:c.caseId,src:c.sourceRecord,cand:c.candidatePerson,type:c.caseType,reason:c.reasonCode,prio:c.priority,campus:c.owningCampus,tier:c.tier,status:c.status,who:c.assignedTo,opened:c.openedAt,due:c.dueAt,resolvedAt:c.resolvedAt,score:str(c.matchScore),evidence:c.evidence,resolution:c.resolution,resolvedPerson:c.resolvedPerson,note:c.resolutionNote}));
  const caseBySrc={};for(const c of cases)caseBySrc[c.src]??=c.id;
@@ -344,12 +344,12 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href*="/ebx-ui
  const t=a.textContent.trim();const ctx=a.closest('[id]');const u=decodeURIComponent(a.href),tb=(/root\/(\w+)/.exec(u)||[])[1]||'',k=(/='([^']+)'/.exec(u)||[])[1]||'';openDrawer(a.href,a.dataset.title||(({ReconciliationCase:'Case',Person:'Person',SourceRecord:'Incoming record'}[tb]||tb)+' '+k+' in EBX'))},true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
 
-/* ---- governed review: every case runs the EBX workflow UMass360ResolveCase; the inbox is where people act ---- */
+/* ---- governed review: every case runs the EBX workflow HigherEd360ResolveCase; the inbox is where people act ---- */
 const WFAPI='/ebx-dataservices/rest/workflow/v1';
 const STEPS=[['Decide','Campus steward decides in the inbox'],['Quality check','EBX validates the change'],['Approve','Enterprise steward compares and approves'],['Published','Change reaches the golden record and IAM']];
 async function launchWF(c){const sr=S.srmap[c.src]||{};const who=((sr.first||'')+' '+(sr.last||'')).trim();const cp=S.cmap[c.campus]?.short||c.campus;const rs=S.rmap[c.reason]?.name||c.type;
  const body={documentation:[{locale:'en-US',label:`Case ${c.id} · ${who}`,description:`${cp} · ${rs}`}],dataContext:{entries:[{name:'caseId',value:c.id},{name:'caseSummary',value:`${who} · ${cp} · ${rs}`}]}};
- const r=await fetch(WFAPI+'/publications/UMass360ResolveCase/workflows',{method:'POST',credentials:'same-origin',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error('HTTP '+r.status)}
+ const r=await fetch(WFAPI+'/publications/HigherEd360ResolveCase/workflows',{method:'POST',credentials:'same-origin',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error('HTTP '+r.status)}
 async function fillWorkflow(c){const box=$('#wfstate');if(!box)return;const w=S.wf?.[c.id];
  if(!w||w.done){box.innerHTML=`<p style="margin:6px 0">No review workflow is running for this case yet.</p><button class="btn" id="wfgo">Start the review workflow</button>`;
   $('#wfgo').onclick=e=>act(e.target,()=>launchWF(c),`Review workflow started for ${c.id}. It is now in the stewards' inbox.`);return}

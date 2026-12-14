@@ -7,23 +7,37 @@ work="$(mktemp -d)"; trap 'rm -rf "$work"' EXIT
 find "$root/ebx-higher-ed/src/main/java" -name '*.java' > "$work/src.txt"
 echo "$root/tools/test/InstallerCheck.java" >> "$work/src.txt"
 javac --release 11 -encoding UTF-8 -nowarn -cp "$lib/*" -d "$work/classes" @"$work/src.txt"
-java -cp "$work/classes:$lib/*" com.on.ebx.highered.InstallerCheck
+java -Dhighered.root="$root" -cp "$work/classes:$lib/*" com.on.ebx.highered.InstallerCheck
 python3 - "$root" <<'PY'
 import json, os, sys, zipfile
 root = sys.argv[1]; bad = 0
 def check(ok, what):
     global bad
     print(("ok   " if ok else "FAIL ") + what); bad += 0 if ok else 1
-z = zipfile.ZipFile(os.path.join(root, "staging/archives/ebx.higher.ed.zip"))
-check(z.testzip() is None, "staging archive reads back")
+class Both:
+    """The two release archives read as one: core (models, data) then app (workflows, perspectives, views, DAM)."""
+    def __init__(self, paths): self.z = [zipfile.ZipFile(p) for p in paths]
+    def namelist(self): return [n for z in self.z for n in z.namelist()]
+    def read(self, name):
+        for z in self.z:
+            if name in z.namelist(): return z.read(name)
+        raise KeyError(name)
+zs = [os.path.join(root, f"staging/archives/ebx.higher.ed.{p}.zip") for p in ("core", "app")]
+for p in zs:
+    check(zipfile.ZipFile(p).testzip() is None, os.path.basename(p) + " reads back")
+z = Both(zs)
 names = {n.split("/")[0] for n in z.namelist()}
+check(not any("umass" in n.lower() and ("datamodel" in n.lower() or "workflow" in n.lower()) for n in names), "no UMass technical name in the archives")
+check(any(n.startswith("datamodelpublication_higheredpeople360") for n in names), "archive holds the HigherEdPeople360 publication")
 for need in ["perspective_higheredpeople360", "perspective_higheredpeople360csu", "perspective_higheredpeople360all",
              "datatable_root_credential.xml", "datatable_root_application.xml", "workflowpublication_higheredreviewapplication",
              "dam_higheredcredentialfiles", "profile_rhigheredreviewer"]:
     check(need in names, "archive holds " + need)
-for f in ["forms", "explorers", "launchers", "homepages"]:
+for f in ["forms", "explorers", "launchers", "homepages", "dmdv_configuration", "dmdv_tableConfiguration", "dmdv_linkConfiguration"]:
     d = json.load(open(os.path.join(root, "staging/config/rest", f + ".json")))
     check(len(d["rows"]) > 0, f"rows packaged: {f} ({len(d['rows'])})")
+ai = json.load(open(os.path.join(root, "staging/config/ai_functions.json")))
+check(len(ai) == 9 and all("llm" not in f for f in ai), "AI functions packaged without a server-specific LLM id (9)")
 m = json.load(open(os.path.join(root, "staging/matching/Person.json")))
 codes = [p["processCode"] for p in m["matchingPolicies"]]
 check(codes == ["HigherEdPersonBO", "HigherEdPersonSearch"], "Person matching: the merge policy and the duplicate search")

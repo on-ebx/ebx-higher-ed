@@ -56,7 +56,7 @@ def page(view, scope):
             fig('Waiting over 3 days', 'opened more than 72 hours ago', 'ReconciliationCase', AND(rc, OPEN, "date-less-than(./openedAt, '{now-3d}')"), good='0', warn='2', better='down'),
             fig('Resolved this week', 'cases closed in the last 7 days', 'ReconciliationCase', AND(rc, "./status = 'Resolved'", "not(date-less-than(./resolvedAt, '{now-7d}'))"),
                 prevPred=AND(rc, "./status = 'Resolved'", "date-less-than(./resolvedAt, '{now-7d}')", "not(date-less-than(./resolvedAt, '{now-14d}'))"), better='up')]))
-        row(dict(type='tasks', frame='panel', title=L('My tasks'), show='all', pubs=['UMass360ResolveCase'], sort='oldest', max=6, summary=True),
+        row(dict(type='tasks', frame='panel', title=L('My tasks'), show='all', pubs=['HigherEd360ResolveCase'], sort='oldest', max=6, summary=True),
             dict(type='chart', frame='panel', title=L('Open cases per steward'), by='value', field='./assignedTo', chart='bars', groups=8, **src('ReconciliationCase', AND(rc, OPEN))),
             ratio='11')
         row(dict(type='chart', frame='panel', title=L('Cases opened per day'), by='day', field='./openedAt', days=30, **src('ReconciliationCase', rc)),

@@ -31,7 +31,8 @@ javac --release "${JAVA_RELEASE:-11}" -encoding UTF-8 -nowarn -cp "$lib/*" -d "$
 echo "== war"
 cp -R "$root/ebx-higher-ed/src/main/webapp/." "$war/"
 mkdir -p "$war/WEB-INF/staging/config/rest" "$war/WEB-INF/staging/matching" "$war/WEB-INF/assets"
-cp "$root/staging/archives/ebx.higher.ed.zip" "$war/WEB-INF/staging/"
+cp "$root/staging/archives/ebx.higher.ed.core.zip" "$root/staging/archives/ebx.higher.ed.app.zip" "$war/WEB-INF/staging/"
+cp "$root/staging/config/ai_functions.json" "$war/WEB-INF/staging/config/"
 cp "$root/staging/config/rest/"*.json "$war/WEB-INF/staging/config/rest/"
 cp "$root/staging/matching/"*.json "$war/WEB-INF/staging/matching/"
 for d in HigherEdImages HigherEdDocuments; do cp -R "$root/assets/$d" "$war/WEB-INF/assets/"; done
