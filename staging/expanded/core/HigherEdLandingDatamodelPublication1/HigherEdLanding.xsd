@@ -1,0 +1,3851 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--XML schema generated from EBX(R) DMA instance [reference=HigherEdLanding] on Thu Dec 03 18:05:01 EST 2026 by user [admin].--><xs:schema xmlns:ebxbnd="urn:ebx-schemas:binding_1.0" xmlns:ebxs="urn:ebx-schemas:session_1.0" xmlns:fmt="urn:ebx-schemas:format_1.0" xmlns:osd="urn:ebx-schemas:common_1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+        
+  
+  <xs:import namespace="urn:ebx-schemas:common_1.0" schemaLocation="http://schema.orchestranetworks.com/common_1.0.xsd"/>
+        
+  
+  <xs:import namespace="urn:ebx-schemas:session_1.0" schemaLocation="http://schema.orchestranetworks.com/session_1.0.xsd"/>
+        
+  
+  <xs:annotation>
+                
+    
+    <xs:appinfo>
+                        
+      
+      <osd:validation/>
+                    
+    
+    </xs:appinfo>
+            
+  
+  </xs:annotation>
+        
+  
+  <xs:element name="root" osd:access="--">
+                
+    
+    <xs:complexType>
+                        
+      
+      <xs:sequence>
+                                
+        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="SisEventOutbox">
+                                        
+          
+          <xs:annotation>
+                                                
+            
+            <xs:documentation xml:lang="en-US">
+                                                        
+              
+              <osd:label>Campus SIS outbox (sample tenant simulator)</osd:label>
+                                                        
+              
+              <osd:description>Stands in for the campus student systems of the sample tenant: its rows are published to Kafka topic highered.sis.person by a connector mapping.</osd:description>
+                                                    
+            
+            </xs:documentation>
+                                                
+            
+            <xs:appinfo>
+                                                        
+              
+              <osd:table>
+                                                                
+                
+                <primaryKeys>/eventId </primaryKeys>
+                                                            
+              
+              </osd:table>
+                                                    
+            
+            </xs:appinfo>
+                                            
+          
+          </xs:annotation>
+                                        
+          
+          <xs:complexType>
+                                                
+            
+            <xs:sequence>
+                                                        
+              
+              <xs:element maxOccurs="1" minOccurs="1" name="eventId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Event ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="eventType" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Event type</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="eventTimestamp" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Event timestamp</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="sourceSystem" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Source system</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="campusCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Campus code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="localStudentId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Campus student ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="firstName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>First name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="middleName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Middle name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="lastName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Last name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="preferredName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Preferred name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="birthDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Birth date (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="email" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="personalEmail" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Personal email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="phone" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Phone</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="addressLine1" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Address line 1</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="addressLine2" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Address line 2</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="city" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>City</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="state" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>State (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="postalCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Postal code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="country" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Country (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="citizenship" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Citizenship (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="programCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Program code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="career" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Career</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="classLevel" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Class level</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="enrollmentStatus" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Enrollment status</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="termCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Term</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="load">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Load metadata</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                                
+                
+                <xs:complexType>
+                                                                        
+                  
+                  <xs:sequence>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="batchId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Batch</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="connector" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="mappingId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector mapping</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="loadedAt" type="xs:dateTime">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Loaded at</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingStatus">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing status</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                        
+                      
+                      <xs:simpleType>
+                                                                                                
+                        
+                        <xs:restriction base="xs:string">
+                                                                                                        
+                          
+                          <xs:enumeration value="New"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Staged"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Rejected"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Ignored"/>
+                                                                                                    
+                        
+                        </xs:restriction>
+                                                                                            
+                      
+                      </xs:simpleType>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingMessage" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing message</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="rawPayload" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Raw payload</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                            
+                  
+                  </xs:sequence>
+                                                                    
+                
+                </xs:complexType>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="published" type="xs:boolean">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Published to Kafka</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                    
+            
+            </xs:sequence>
+                                            
+          
+          </xs:complexType>
+                                    
+        
+        </xs:element>
+                                
+        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="SisPersonEvent">
+                                        
+          
+          <xs:annotation>
+                                                
+            
+            <xs:documentation xml:lang="en-US">
+                                                        
+              
+              <osd:label>Campus SIS person event (Kafka)</osd:label>
+                                                        
+              
+              <osd:description>Person events published by campus student systems on topic highered.sis.person, consumed by the connector accelerator.</osd:description>
+                                                    
+            
+            </xs:documentation>
+                                                
+            
+            <xs:appinfo>
+                                                        
+              
+              <osd:table>
+                                                                
+                
+                <primaryKeys>/eventId </primaryKeys>
+                                                            
+              
+              </osd:table>
+                                                    
+            
+            </xs:appinfo>
+                                            
+          
+          </xs:annotation>
+                                        
+          
+          <xs:complexType>
+                                                
+            
+            <xs:sequence>
+                                                        
+              
+              <xs:element maxOccurs="1" minOccurs="1" name="eventId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Event ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="eventType" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Event type</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="eventTimestamp" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Event timestamp</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="sourceSystem" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Source system</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="campusCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Campus code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="localStudentId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Campus student ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="firstName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>First name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="middleName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Middle name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="lastName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Last name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="preferredName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Preferred name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="birthDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Birth date (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="email" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="personalEmail" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Personal email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="phone" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Phone</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="addressLine1" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Address line 1</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="addressLine2" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Address line 2</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="city" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>City</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="state" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>State (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="postalCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Postal code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="country" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Country (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="citizenship" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Citizenship (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="programCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Program code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="career" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Career</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="classLevel" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Class level</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="enrollmentStatus" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Enrollment status</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="termCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Term</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="load">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Load metadata</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                                
+                
+                <xs:complexType>
+                                                                        
+                  
+                  <xs:sequence>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="batchId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Batch</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="connector" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="mappingId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector mapping</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="loadedAt" type="xs:dateTime">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Loaded at</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingStatus">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing status</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                        
+                      
+                      <xs:simpleType>
+                                                                                                
+                        
+                        <xs:restriction base="xs:string">
+                                                                                                        
+                          
+                          <xs:enumeration value="New"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Staged"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Rejected"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Ignored"/>
+                                                                                                    
+                        
+                        </xs:restriction>
+                                                                                            
+                      
+                      </xs:simpleType>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingMessage" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing message</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="rawPayload" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Raw payload</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                            
+                  
+                  </xs:sequence>
+                                                                    
+                
+                </xs:complexType>
+                                                            
+              
+              </xs:element>
+                                                    
+            
+            </xs:sequence>
+                                            
+          
+          </xs:complexType>
+                                    
+        
+        </xs:element>
+                                
+        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="AdmissionsLead">
+                                        
+          
+          <xs:annotation>
+                                                
+            
+            <xs:documentation xml:lang="en-US">
+                                                        
+              
+              <osd:label>Admissions inquiry (Salesforce Lead)</osd:label>
+                                                        
+              
+              <osd:description>Prospects and applicants read from the admissions CRM (Salesforce Lead) by SOQL.</osd:description>
+                                                    
+            
+            </xs:documentation>
+                                                
+            
+            <xs:appinfo>
+                                                        
+              
+              <osd:table>
+                                                                
+                
+                <primaryKeys>/sfId </primaryKeys>
+                                                            
+              
+              </osd:table>
+                                                    
+            
+            </xs:appinfo>
+                                            
+          
+          </xs:annotation>
+                                        
+          
+          <xs:complexType>
+                                                
+            
+            <xs:sequence>
+                                                        
+              
+              <xs:element maxOccurs="1" minOccurs="1" name="sfId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Salesforce ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="firstName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>First name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="lastName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Last name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="email" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="phone" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Phone</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="addressLine1" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Address line 1</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="city" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>City</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="state" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>State (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="postalCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Postal code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="country" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Country (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="leadStatus" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Lead status</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="leadSource" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Lead source</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="company" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>School or company</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="createdDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Created</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="load">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Load metadata</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                                
+                
+                <xs:complexType>
+                                                                        
+                  
+                  <xs:sequence>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="batchId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Batch</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="connector" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="mappingId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector mapping</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="loadedAt" type="xs:dateTime">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Loaded at</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingStatus">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing status</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                        
+                      
+                      <xs:simpleType>
+                                                                                                
+                        
+                        <xs:restriction base="xs:string">
+                                                                                                        
+                          
+                          <xs:enumeration value="New"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Staged"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Rejected"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Ignored"/>
+                                                                                                    
+                        
+                        </xs:restriction>
+                                                                                            
+                      
+                      </xs:simpleType>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingMessage" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing message</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="rawPayload" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Raw payload</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                            
+                  
+                  </xs:sequence>
+                                                                    
+                
+                </xs:complexType>
+                                                            
+              
+              </xs:element>
+                                                    
+            
+            </xs:sequence>
+                                            
+          
+          </xs:complexType>
+                                    
+        
+        </xs:element>
+                                
+        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="HrWorker">
+                                        
+          
+          <xs:annotation>
+                                                
+            
+            <xs:documentation xml:lang="en-US">
+                                                        
+              
+              <osd:label>HR worker (Snowflake extract)</osd:label>
+                                                        
+              
+              <osd:description>Employees and appointments from the central HR extract in Snowflake.</osd:description>
+                                                    
+            
+            </xs:documentation>
+                                                
+            
+            <xs:appinfo>
+                                                        
+              
+              <osd:table>
+                                                                
+                
+                <primaryKeys>/rowId </primaryKeys>
+                                                            
+              
+              </osd:table>
+                                                    
+            
+            </xs:appinfo>
+                                            
+          
+          </xs:annotation>
+                                        
+          
+          <xs:complexType>
+                                                
+            
+            <xs:sequence>
+                                                        
+              
+              <xs:element maxOccurs="1" minOccurs="1" name="rowId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Row ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="emplId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>EmplID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="jobId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Job ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="firstName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>First name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="lastName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Last name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="birthDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Birth date (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="email" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="personalEmail" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Personal email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="phone" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Phone</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="addressLine1" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Address line 1</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="city" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>City</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="state" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>State (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="postalCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Postal code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="country" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Country (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="deptId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>HR department</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="jobTitle" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Job title</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="employeeClass" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Employee class</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="facultyRank" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Faculty rank</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="fte" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>FTE</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="unionCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Union</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="hireDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Hire date</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="terminationDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Termination date</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="jobStatus" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Job status</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="campusCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Campus code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="load">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Load metadata</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                                
+                
+                <xs:complexType>
+                                                                        
+                  
+                  <xs:sequence>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="batchId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Batch</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="connector" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="mappingId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector mapping</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="loadedAt" type="xs:dateTime">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Loaded at</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingStatus">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing status</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                        
+                      
+                      <xs:simpleType>
+                                                                                                
+                        
+                        <xs:restriction base="xs:string">
+                                                                                                        
+                          
+                          <xs:enumeration value="New"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Staged"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Rejected"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Ignored"/>
+                                                                                                    
+                        
+                        </xs:restriction>
+                                                                                            
+                      
+                      </xs:simpleType>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingMessage" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing message</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="rawPayload" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Raw payload</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                            
+                  
+                  </xs:sequence>
+                                                                    
+                
+                </xs:complexType>
+                                                            
+              
+              </xs:element>
+                                                    
+            
+            </xs:sequence>
+                                            
+          
+          </xs:complexType>
+                                    
+        
+        </xs:element>
+                                
+        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="AdvancementConstituent">
+                                        
+          
+          <xs:annotation>
+                                                
+            
+            <xs:documentation xml:lang="en-US">
+                                                        
+              
+              <osd:label>Advancement constituent (Databricks)</osd:label>
+                                                        
+              
+              <osd:description>Alumni and donors from the advancement lakehouse table in Databricks.</osd:description>
+                                                    
+            
+            </xs:documentation>
+                                                
+            
+            <xs:appinfo>
+                                                        
+              
+              <osd:table>
+                                                                
+                
+                <primaryKeys>/constituentId </primaryKeys>
+                                                            
+              
+              </osd:table>
+                                                    
+            
+            </xs:appinfo>
+                                            
+          
+          </xs:annotation>
+                                        
+          
+          <xs:complexType>
+                                                
+            
+            <xs:sequence>
+                                                        
+              
+              <xs:element maxOccurs="1" minOccurs="1" name="constituentId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Constituent ID</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="firstName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>First name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="lastName" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Last name</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="birthDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Birth date (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="email" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Email</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="phone" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Phone</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="addressLine1" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Address line 1</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="city" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>City</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="state" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>State (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="postalCode" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Postal code</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="country" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Country (as sent)</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="classYear" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Class year</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="degreeCampus" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Degree campus</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="degreeProgram" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Degree program</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="alumniStatus" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Alumni status</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="donorTier" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Donor tier</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="lastGiftDate" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Last gift date</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="load">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Load metadata</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                                
+                
+                <xs:complexType>
+                                                                        
+                  
+                  <xs:sequence>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="batchId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Batch</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="connector" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="mappingId" type="xs:string">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Connector mapping</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="loadedAt" type="xs:dateTime">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Loaded at</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingStatus">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing status</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                        
+                      
+                      <xs:simpleType>
+                                                                                                
+                        
+                        <xs:restriction base="xs:string">
+                                                                                                        
+                          
+                          <xs:enumeration value="New"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Staged"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Rejected"/>
+                                                                                                        
+                          
+                          <xs:enumeration value="Ignored"/>
+                                                                                                    
+                        
+                        </xs:restriction>
+                                                                                            
+                      
+                      </xs:simpleType>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="processingMessage" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Processing message</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                                
+                    
+                    <xs:element minOccurs="0" name="rawPayload" type="osd:text">
+                                                                                        
+                      
+                      <xs:annotation>
+                                                                                                
+                        
+                        <xs:documentation xml:lang="en-US">
+                                                                                                        
+                          
+                          <osd:label>Raw payload</osd:label>
+                                                                                                    
+                        
+                        </xs:documentation>
+                                                                                            
+                      
+                      </xs:annotation>
+                                                                                    
+                    
+                    </xs:element>
+                                                                            
+                  
+                  </xs:sequence>
+                                                                    
+                
+                </xs:complexType>
+                                                            
+              
+              </xs:element>
+                                                    
+            
+            </xs:sequence>
+                                            
+          
+          </xs:complexType>
+                                    
+        
+        </xs:element>
+                                
+        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="LoadBatch">
+                                        
+          
+          <xs:annotation>
+                                                
+            
+            <xs:documentation xml:lang="en-US">
+                                                        
+              
+              <osd:label>Load batch</osd:label>
+                                                        
+              
+              <osd:description>One connector run into the landing zone: source, counts and outcome.</osd:description>
+                                                    
+            
+            </xs:documentation>
+                                                
+            
+            <xs:appinfo>
+                                                        
+              
+              <osd:table>
+                                                                
+                
+                <primaryKeys>/batchId </primaryKeys>
+                                                            
+              
+              </osd:table>
+                                                    
+            
+            </xs:appinfo>
+                                            
+          
+          </xs:annotation>
+                                        
+          
+          <xs:complexType>
+                                                
+            
+            <xs:sequence>
+                                                        
+              
+              <xs:element maxOccurs="1" minOccurs="1" name="batchId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Batch</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="source" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Source</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="mappingId" type="xs:string">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Connector mapping</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="startedAt" type="xs:dateTime">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Started</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="finishedAt" type="xs:dateTime">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Finished</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="received" type="xs:int">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Received</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="rejected" type="xs:int">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Rejected</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="status">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Status</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                                
+                
+                <xs:simpleType>
+                                                                        
+                  
+                  <xs:restriction base="xs:string">
+                                                                                
+                    
+                    <xs:enumeration value="Running"/>
+                                                                                
+                    
+                    <xs:enumeration value="Completed"/>
+                                                                                
+                    
+                    <xs:enumeration value="Completed with rejects"/>
+                                                                                
+                    
+                    <xs:enumeration value="Failed"/>
+                                                                            
+                  
+                  </xs:restriction>
+                                                                    
+                
+                </xs:simpleType>
+                                                            
+              
+              </xs:element>
+                                                        
+              
+              <xs:element minOccurs="0" name="message" type="osd:text">
+                                                                
+                
+                <xs:annotation>
+                                                                        
+                  
+                  <xs:documentation xml:lang="en-US">
+                                                                                
+                    
+                    <osd:label>Message</osd:label>
+                                                                            
+                  
+                  </xs:documentation>
+                                                                    
+                
+                </xs:annotation>
+                                                            
+              
+              </xs:element>
+                                                    
+            
+            </xs:sequence>
+                                            
+          
+          </xs:complexType>
+                                    
+        
+        </xs:element>
+                            
+      
+      </xs:sequence>
+                    
+    
+    </xs:complexType>
+            
+  
+  </xs:element>
+    
+
+</xs:schema>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="18" x:creationTime="1a275fff26c" x:creator="Uadmin" x:lastTime="1a275fff23d" x:lastUser="Uadmin" x:uuid="716EDAC0-F7F3-11F1-BDCA-00D8990089E3" x:version="2.0">
+  <definition>
+    <process>
+      <moduleName xsi:nil="true"/>
+      <dataContext>
+        <variable>
+          <name>workDataspace</name>
+          <defaultValue xsi:nil="true"/>
+          <inputParameter>true</inputParameter>
+          <outputParameter>true</outputParameter>
+        </variable>
+        <variable>
+          <name>caseId</name>
+          <defaultValue>none</defaultValue>
+          <inputParameter>true</inputParameter>
+          <outputParameter>false</outputParameter>
+        </variable>
+        <variable>
+          <name>caseSummary</name>
+          <defaultValue>Reconciliation case</defaultValue>
+          <inputParameter>true</inputParameter>
+          <outputParameter>false</outputParameter>
+        </variable>
+      </dataContext>
+      <viewsCustomization>
+        <workItems>
+          <slot01>${caseId}</slot01>
+          <slot02>${caseSummary}</slot02>
+          <slot03 xsi:nil="true"/>
+          <slot04 xsi:nil="true"/>
+          <slot05 xsi:nil="true"/>
+          <slot06 xsi:nil="true"/>
+          <slot07 xsi:nil="true"/>
+          <slot08 xsi:nil="true"/>
+          <slot09 xsi:nil="true"/>
+          <slot10 xsi:nil="true"/>
+        </workItems>
+      </viewsCustomization>
+      <notificationProcessCreation xsi:nil="true"/>
+      <notificationProcessTermination xsi:nil="true"/>
+      <notificationProcessInError xsi:nil="true"/>
+      <priority xsi:nil="true"/>
+      <quickLaunching>true</quickLaunching>
+      <modelOrientation>0</modelOrientation>
+      <synchronousLaunching>true</synchronousLaunching>
+      <workflowTrigger xsi:nil="true"/>
+      <permissionsOnInstances>
+        <administrate xsi:nil="true"/>
+        <disable xsi:nil="true"/>
+        <unpublish xsi:nil="true"/>
+        <terminateProcess>Badministrator</terminateProcess>
+        <restartToken>Badministrator</restartToken>
+        <resumeProcess>Badministrator</resumeProcess>
+        <create>Beveryone</create>
+        <allocate xsi:nil="true"/>
+        <allocateOnly xsi:nil="true"/>
+        <deallocate xsi:nil="true"/>
+        <reallocate xsi:nil="true"/>
+        <view>Beveryone</view>
+        <viewCompletedWorkflow>Beveryone</viewCompletedWorkflow>
+        <agentAccessForAdmin>Badministrator</agentAccessForAdmin>
+        <agentAccessForInbox>Badministrator</agentAccessForInbox>
+        <creatorIsViewer>true</creatorIsViewer>
+      </permissionsOnInstances>
+      <actionPermissions xsi:nil="true"/>
+    </process>
+  </definition>
+</root>

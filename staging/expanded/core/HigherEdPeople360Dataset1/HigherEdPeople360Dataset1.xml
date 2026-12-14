@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<head>
+      
+  <creator>Uadmin</creator>
+      
+  <uuid>D1D7DD00-F7F1-11F1-BDCA-00D8990089E3</uuid>
+      
+  <reference>HigherEdPeople360</reference>
+      
+  <owner>Badministrator</owner>
+      
+  <schema>
+            
+    <module>ebx-root-1.0</module>
+            
+    <publicationName>HigherEdPeople360</publicationName>
+        
+  </schema>
+      
+  <documentation>
+            
+    <localizedDocumentations>
+                  
+      <locale>en_US</locale>
+                  
+      <label>Higher Ed People 360</label>
+                  
+      <description>Mastering zone: golden person records, identifiers, addresses, contact points, roles, lifecycle, reconciliation and publications. Sample tenant: UMass system.</description>
+              
+    </localizedDocumentations>
+            
+    <localizedDocumentations>
+                  
+      <locale>fr_FR</locale>
+              
+    </localizedDocumentations>
+            
+    <localizedDocumentations>
+                  
+      <locale>it_IT</locale>
+              
+    </localizedDocumentations>
+        
+  </documentation>
+      
+  <activated>true</activated>
+      
+  <lastUser>Uadmin</lastUser>
+  
+</head>

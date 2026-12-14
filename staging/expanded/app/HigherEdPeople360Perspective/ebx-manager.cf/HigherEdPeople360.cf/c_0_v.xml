@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:root xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="8" x:creationTime="1a23df7f277" x:creator="Uadmin" x:lastTime="3ffffffffffc" x:lastUser="Uadmin" x:uuid="B8F08870-EF66-11F1-8B49-00D8990089E3" x:version="2.0">
+  <domain>
+    <properties>
+      <activated>true</activated>
+      <perspectiveType>Simplified</perspectiveType>
+    </properties>
+  </domain>
+</x:root>

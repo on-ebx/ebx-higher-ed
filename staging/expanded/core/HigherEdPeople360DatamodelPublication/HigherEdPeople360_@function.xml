@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <function>
+            
+    <fieldPath>/root/Application/identityStatus</fieldPath>
+            
+    <revisionId>1840425384512512</revisionId>
+            
+    <revisionDate>2026-12-14T18:20:14.563</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <indexed>true</indexed>
+            
+    <script>uses core.data as db;
+uses core.complex as cp;
+references model "HigherEdPeople360" as m;
+
+/**
+ * Identity resolution status of the applicant against the governed person record:
+ * merged duplicate, possible duplicate, known to the university, or new to it.
+ * Reviewers see this before the first read; nothing here judges the applicant.
+ */
+export function getValue(): string
+begin
+  const fk := _ebx.record.applicant;
+  if isNull(fk) then return 'Unresolved: not linked to a person';
+  const guid := cp.formatPrimaryKey(fk);
+  var q := sql `select p."Linked_Field_State" as lfs, p.stewardship.matchStatus as ms, (select count(*) from m."Affiliation" f where f.person.enterpriseGuid = p.enterpriseGuid) as nf from m."Person" p where p.enterpriseGuid = ?`;
+  db.addDataset(q, 'm', _ebx.dataset);
+  db.setParameter(q, 0i, guid);
+  const t := db.fetchFirst(q);
+  if isNull(t) then return 'Unresolved: person not found';
+  if isNotNull(t.lfs) then
+  begin
+    if ('' | t.lfs) = '2' then return 'Unresolved: merged into another person record';
+  end
+  if isNotNull(t.ms) then
+  begin
+    if t.ms = 'Has suspects' then return 'Unresolved: possible duplicate person';
+  end
+  if t.nf &gt; 0 then return 'Resolved: known to the university';
+  return 'Resolved: new to the university';
+end
+</script>
+        
+  </function>
+      
+  <function>
+            
+    <fieldPath>/root/Application/knownAs</fieldPath>
+            
+    <revisionId>1840425385287680</revisionId>
+            
+    <revisionDate>2026-12-14T18:20:15.320</revisionDate>
+            
+    <revisionUser>admin</revisionUser>
+            
+    <indexed>true</indexed>
+            
+    <script>uses core.data as db;
+uses core.complex as cp;
+references model "HigherEdPeople360" as m;
+
+/**
+ * How the university already knows this applicant, from the golden person's roles
+ * on every campus (newest first): role, title, campus and years. Recomputed on read,
+ * so it always reflects the current enterprise record.
+ */
+export function getValue(): string
+begin
+  const fk := _ebx.record.applicant;
+  if isNull(fk) then return null;
+  var q := sql `select t.name as tn, c.shortName as cn, f.title as ti, f.status as st, year(f.startDate) as ys, year(f.endDate) as ye from m."Affiliation" f join m."AffiliationType" t on f.affiliationType.code = t.code join m."Campus" c on f.campus.code = c.code where f.person.enterpriseGuid = ? order by f.startDate desc`;
+  db.addDataset(q, 'm', _ebx.dataset);
+  db.setParameter(q, 0i, cp.formatPrimaryKey(fk));
+  var rs := db.executeQuery(q);
+  var out := '';
+  for t in rs do
+  begin
+    var line := '' | t.tn;
+    if isNotNull(t.ti) then line := line | ' (' | t.ti | ')';
+    line := line | ', ' | t.cn;
+    if isNotNull(t.ye) then line := line | ', ' | t.ys | '-' | t.ye;
+    else if isNotNull(t.ys) then line := line | ', since ' | t.ys;
+    if out = '' then out := line; else out := out | '; ' | line;
+  end
+  db.close(rs);
+  if out = '' then return 'No current or past role at the university';
+  return out;
+end
+</script>
+        
+  </function>
+  
+</root>

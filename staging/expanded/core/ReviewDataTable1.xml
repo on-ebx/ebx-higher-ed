@@ -1,0 +1,4092 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-001-R1</reviewId>
+            
+    <application>APP-CSU-FAC-001</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-001-R2</reviewId>
+            
+    <application>APP-CSU-FAC-001</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-28</submittedOn>
+            
+    <composite>83.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-001-R3</reviewId>
+            
+    <application>APP-CSU-FAC-001</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-09</submittedOn>
+            
+    <composite>85</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-001-R4</reviewId>
+            
+    <application>APP-CSU-FAC-001</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>78.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-002-R1</reviewId>
+            
+    <application>APP-CSU-FAC-002</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>60</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-002-R2</reviewId>
+            
+    <application>APP-CSU-FAC-002</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-002-R3</reviewId>
+            
+    <application>APP-CSU-FAC-002</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-002-R4</reviewId>
+            
+    <application>APP-CSU-FAC-002</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-23</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-003-R1</reviewId>
+            
+    <application>APP-CSU-FAC-003</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>31.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-003-R2</reviewId>
+            
+    <application>APP-CSU-FAC-003</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-26</submittedOn>
+            
+    <composite>41.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-003-R3</reviewId>
+            
+    <application>APP-CSU-FAC-003</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-28</submittedOn>
+            
+    <composite>35</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-003-R4</reviewId>
+            
+    <application>APP-CSU-FAC-003</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-004-R1</reviewId>
+            
+    <application>APP-CSU-FAC-004</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-06</submittedOn>
+            
+    <composite>97.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-004-R2</reviewId>
+            
+    <application>APP-CSU-FAC-004</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-004-R3</reviewId>
+            
+    <application>APP-CSU-FAC-004</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-004-R4</reviewId>
+            
+    <application>APP-CSU-FAC-004</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-005-R1</reviewId>
+            
+    <application>APP-CSU-FAC-005</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>27.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-005-R2</reviewId>
+            
+    <application>APP-CSU-FAC-005</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>45</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-005-R3</reviewId>
+            
+    <application>APP-CSU-FAC-005</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>48.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-FAC-005-R4</reviewId>
+            
+    <application>APP-CSU-FAC-005</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-23</submittedOn>
+            
+    <composite>53.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-001-R1</reviewId>
+            
+    <application>APP-CSU-RD-001</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-17</submittedOn>
+            
+    <composite>55</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-001-R2</reviewId>
+            
+    <application>APP-CSU-RD-001</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-18</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-001-R3</reviewId>
+            
+    <application>APP-CSU-RD-001</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-19</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-002-R1</reviewId>
+            
+    <application>APP-CSU-RD-002</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>83.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-002-R2</reviewId>
+            
+    <application>APP-CSU-RD-002</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-17</submittedOn>
+            
+    <composite>91.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-002-R3</reviewId>
+            
+    <application>APP-CSU-RD-002</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-003-R1</reviewId>
+            
+    <application>APP-CSU-RD-003</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-16</submittedOn>
+            
+    <composite>55</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-003-R2</reviewId>
+            
+    <application>APP-CSU-RD-003</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>58.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-003-R3</reviewId>
+            
+    <application>APP-CSU-RD-003</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-004-R1</reviewId>
+            
+    <application>APP-CSU-RD-004</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>46.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-004-R2</reviewId>
+            
+    <application>APP-CSU-RD-004</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-20</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-004-R3</reviewId>
+            
+    <application>APP-CSU-RD-004</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-27</submittedOn>
+            
+    <composite>55</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-005-R1</reviewId>
+            
+    <application>APP-CSU-RD-005</application>
+            
+    <reviewer>CSU20000629</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>82.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-005-R2</reviewId>
+            
+    <application>APP-CSU-RD-005</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>77.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-RD-005-R3</reviewId>
+            
+    <application>APP-CSU-RD-005</application>
+            
+    <reviewer>CSU20000703</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-08</submittedOn>
+            
+    <composite>91.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-001-R1</reviewId>
+            
+    <application>APP-CSU-UG-001</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-25</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-001-R2</reviewId>
+            
+    <application>APP-CSU-UG-001</application>
+            
+    <reviewer>CSU20000555</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-001-R3</reviewId>
+            
+    <application>APP-CSU-UG-001</application>
+            
+    <reviewer>CSU20000518</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-21</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-002-R1</reviewId>
+            
+    <application>APP-CSU-UG-002</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-07</submittedOn>
+            
+    <composite>42.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-002-R2</reviewId>
+            
+    <application>APP-CSU-UG-002</application>
+            
+    <reviewer>CSU20000555</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>36.1</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-002-R3</reviewId>
+            
+    <application>APP-CSU-UG-002</application>
+            
+    <reviewer>CSU20000518</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>34.7</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-003-R1</reviewId>
+            
+    <application>APP-CSU-UG-003</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-19</submittedOn>
+            
+    <composite>47.2</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-003-R2</reviewId>
+            
+    <application>APP-CSU-UG-003</application>
+            
+    <reviewer>CSU20000555</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>55.6</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-003-R3</reviewId>
+            
+    <application>APP-CSU-UG-003</application>
+            
+    <reviewer>CSU20000518</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-004-R1</reviewId>
+            
+    <application>APP-CSU-UG-004</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-21</submittedOn>
+            
+    <composite>61.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-004-R2</reviewId>
+            
+    <application>APP-CSU-UG-004</application>
+            
+    <reviewer>CSU20000555</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-21</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-004-R3</reviewId>
+            
+    <application>APP-CSU-UG-004</application>
+            
+    <reviewer>CSU20000518</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>63.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-005-R1</reviewId>
+            
+    <application>APP-CSU-UG-005</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>57.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-005-R2</reviewId>
+            
+    <application>APP-CSU-UG-005</application>
+            
+    <reviewer>CSU20000555</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>66.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-005-R3</reviewId>
+            
+    <application>APP-CSU-UG-005</application>
+            
+    <reviewer>CSU20000518</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>66.7</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-006-R1</reviewId>
+            
+    <application>APP-CSU-UG-006</application>
+            
+    <reviewer>CSU20000481</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-08</submittedOn>
+            
+    <composite>61.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-006-R2</reviewId>
+            
+    <application>APP-CSU-UG-006</application>
+            
+    <reviewer>CSU20000555</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>66.7</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-CSU-UG-006-R3</reviewId>
+            
+    <application>APP-CSU-UG-006</application>
+            
+    <reviewer>CSU20000518</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-001-R1</reviewId>
+            
+    <application>APP-FAC-001</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-001-R2</reviewId>
+            
+    <application>APP-FAC-001</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-28</submittedOn>
+            
+    <composite>83.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-001-R3</reviewId>
+            
+    <application>APP-FAC-001</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-09</submittedOn>
+            
+    <composite>85</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-001-R4</reviewId>
+            
+    <application>APP-FAC-001</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>78.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-002-R1</reviewId>
+            
+    <application>APP-FAC-002</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>60</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-002-R2</reviewId>
+            
+    <application>APP-FAC-002</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-002-R3</reviewId>
+            
+    <application>APP-FAC-002</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-002-R4</reviewId>
+            
+    <application>APP-FAC-002</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-23</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-003-R1</reviewId>
+            
+    <application>APP-FAC-003</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>31.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-003-R2</reviewId>
+            
+    <application>APP-FAC-003</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-26</submittedOn>
+            
+    <composite>41.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-003-R3</reviewId>
+            
+    <application>APP-FAC-003</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-28</submittedOn>
+            
+    <composite>35</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-003-R4</reviewId>
+            
+    <application>APP-FAC-003</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-004-R1</reviewId>
+            
+    <application>APP-FAC-004</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-06</submittedOn>
+            
+    <composite>97.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-004-R2</reviewId>
+            
+    <application>APP-FAC-004</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-004-R3</reviewId>
+            
+    <application>APP-FAC-004</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-004-R4</reviewId>
+            
+    <application>APP-FAC-004</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-005-R1</reviewId>
+            
+    <application>APP-FAC-005</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>27.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-005-R2</reviewId>
+            
+    <application>APP-FAC-005</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>45</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-005-R3</reviewId>
+            
+    <application>APP-FAC-005</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>48.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-005-R4</reviewId>
+            
+    <application>APP-FAC-005</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-23</submittedOn>
+            
+    <composite>53.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-006-R1</reviewId>
+            
+    <application>APP-FAC-006</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-06</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-006-R2</reviewId>
+            
+    <application>APP-FAC-006</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-22</submittedOn>
+            
+    <composite>90</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-006-R3</reviewId>
+            
+    <application>APP-FAC-006</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-17</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-006-R4</reviewId>
+            
+    <application>APP-FAC-006</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-007-R1</reviewId>
+            
+    <application>APP-FAC-007</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-25</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-007-R2</reviewId>
+            
+    <application>APP-FAC-007</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>66.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-007-R3</reviewId>
+            
+    <application>APP-FAC-007</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-23</submittedOn>
+            
+    <composite>65</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-007-R4</reviewId>
+            
+    <application>APP-FAC-007</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>71.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-008-R1</reviewId>
+            
+    <application>APP-FAC-008</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Assigned</status>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-008-R2</reviewId>
+            
+    <application>APP-FAC-008</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-008-R3</reviewId>
+            
+    <application>APP-FAC-008</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-008-R4</reviewId>
+            
+    <application>APP-FAC-008</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>85.4</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-009-R1</reviewId>
+            
+    <application>APP-FAC-009</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong research fit and a clear teaching record at the university.</comments>
+            
+    <submittedOn>2026-11-27</submittedOn>
+            
+    <composite>93.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-009-R2</reviewId>
+            
+    <application>APP-FAC-009</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong research fit and a clear teaching record at the university.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>90</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-FAC-009-R3</reviewId>
+            
+    <application>APP-FAC-009</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Finalist</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong research fit and a clear teaching record at the university.</comments>
+            
+    <submittedOn>2026-12-02</submittedOn>
+            
+    <composite>91.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-001-R1</reviewId>
+            
+    <application>APP-GR-001</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-26</submittedOn>
+            
+    <composite>45</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-001-R2</reviewId>
+            
+    <application>APP-GR-001</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>52.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-001-R3</reviewId>
+            
+    <application>APP-GR-001</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>46.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-002-R1</reviewId>
+            
+    <application>APP-GR-002</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-08</submittedOn>
+            
+    <composite>56.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-002-R2</reviewId>
+            
+    <application>APP-GR-002</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>57.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-002-R3</reviewId>
+            
+    <application>APP-GR-002</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-07</submittedOn>
+            
+    <composite>62.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-003-R1</reviewId>
+            
+    <application>APP-GR-003</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-25</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-003-R2</reviewId>
+            
+    <application>APP-GR-003</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>38.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-003-R3</reviewId>
+            
+    <application>APP-GR-003</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>36.4</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-004-R1</reviewId>
+            
+    <application>APP-GR-004</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-20</submittedOn>
+            
+    <composite>88.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-004-R2</reviewId>
+            
+    <application>APP-GR-004</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-12</submittedOn>
+            
+    <composite>90</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-004-R3</reviewId>
+            
+    <application>APP-GR-004</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>97.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-005-R1</reviewId>
+            
+    <application>APP-GR-005</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>67.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-005-R2</reviewId>
+            
+    <application>APP-GR-005</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>57.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-005-R3</reviewId>
+            
+    <application>APP-GR-005</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-26</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-006-R1</reviewId>
+            
+    <application>APP-GR-006</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-25</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-006-R2</reviewId>
+            
+    <application>APP-GR-006</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-26</submittedOn>
+            
+    <composite>93.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-006-R3</reviewId>
+            
+    <application>APP-GR-006</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-007-R1</reviewId>
+            
+    <application>APP-GR-007</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-28</submittedOn>
+            
+    <composite>82.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-007-R2</reviewId>
+            
+    <application>APP-GR-007</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-007-R3</reviewId>
+            
+    <application>APP-GR-007</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>82.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-008-R1</reviewId>
+            
+    <application>APP-GR-008</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Assigned</status>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-008-R2</reviewId>
+            
+    <application>APP-GR-008</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-GR-008-R3</reviewId>
+            
+    <application>APP-GR-008</application>
+            
+    <reviewer>SRC-de32544718</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-001-R1</reviewId>
+            
+    <application>APP-RD-001</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-17</submittedOn>
+            
+    <composite>55</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-001-R2</reviewId>
+            
+    <application>APP-RD-001</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-18</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-001-R3</reviewId>
+            
+    <application>APP-RD-001</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-19</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-002-R1</reviewId>
+            
+    <application>APP-RD-002</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>83.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-002-R2</reviewId>
+            
+    <application>APP-RD-002</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-17</submittedOn>
+            
+    <composite>91.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-002-R3</reviewId>
+            
+    <application>APP-RD-002</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-003-R1</reviewId>
+            
+    <application>APP-RD-003</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-16</submittedOn>
+            
+    <composite>55</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-003-R2</reviewId>
+            
+    <application>APP-RD-003</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>58.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-003-R3</reviewId>
+            
+    <application>APP-RD-003</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-004-R1</reviewId>
+            
+    <application>APP-RD-004</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>46.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-004-R2</reviewId>
+            
+    <application>APP-RD-004</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-20</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-004-R3</reviewId>
+            
+    <application>APP-RD-004</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-27</submittedOn>
+            
+    <composite>55</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-005-R1</reviewId>
+            
+    <application>APP-RD-005</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>82.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-005-R2</reviewId>
+            
+    <application>APP-RD-005</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>77.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-005-R3</reviewId>
+            
+    <application>APP-RD-005</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-08</submittedOn>
+            
+    <composite>91.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-006-R1</reviewId>
+            
+    <application>APP-RD-006</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>65</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-006-R2</reviewId>
+            
+    <application>APP-RD-006</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>91.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-006-R3</reviewId>
+            
+    <application>APP-RD-006</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-007-R1</reviewId>
+            
+    <application>APP-RD-007</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-007-R2</reviewId>
+            
+    <application>APP-RD-007</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>96.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-007-R3</reviewId>
+            
+    <application>APP-RD-007</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-27</submittedOn>
+            
+    <composite>87.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-008-R1</reviewId>
+            
+    <application>APP-RD-008</application>
+            
+    <reviewer>UM10000137</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Assigned</status>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-008-R2</reviewId>
+            
+    <application>APP-RD-008</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>65</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RD-008-R3</reviewId>
+            
+    <application>APP-RD-008</application>
+            
+    <reviewer>UM10000396</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-001-R1</reviewId>
+            
+    <application>APP-RS-001</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-13</submittedOn>
+            
+    <composite>72.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-001-R2</reviewId>
+            
+    <application>APP-RS-001</application>
+            
+    <reviewer>UM10000544</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>66.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-001-R3</reviewId>
+            
+    <application>APP-RS-001</application>
+            
+    <reviewer>UM10000248</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-19</submittedOn>
+            
+    <composite>66.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-002-R1</reviewId>
+            
+    <application>APP-RS-002</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-18</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-002-R2</reviewId>
+            
+    <application>APP-RS-002</application>
+            
+    <reviewer>UM10000544</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-27</submittedOn>
+            
+    <composite>41.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-002-R3</reviewId>
+            
+    <application>APP-RS-002</application>
+            
+    <reviewer>UM10000248</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>46.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-003-R1</reviewId>
+            
+    <application>APP-RS-003</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>56.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-003-R2</reviewId>
+            
+    <application>APP-RS-003</application>
+            
+    <reviewer>UM10000544</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>66.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-003-R3</reviewId>
+            
+    <application>APP-RS-003</application>
+            
+    <reviewer>UM10000248</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>64.6</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-004-R1</reviewId>
+            
+    <application>APP-RS-004</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>86.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-004-R2</reviewId>
+            
+    <application>APP-RS-004</application>
+            
+    <reviewer>UM10000544</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-19</submittedOn>
+            
+    <composite>86.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-004-R3</reviewId>
+            
+    <application>APP-RS-004</application>
+            
+    <reviewer>UM10000248</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-27</submittedOn>
+            
+    <composite>86.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-005-R1</reviewId>
+            
+    <application>APP-RS-005</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-06</submittedOn>
+            
+    <composite>85</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-005-R2</reviewId>
+            
+    <application>APP-RS-005</application>
+            
+    <reviewer>UM10000544</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Strongly advance</recommendation>
+            
+    <comments>Exceptional file; evidence is consistent across materials.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>85</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-005-R3</reviewId>
+            
+    <application>APP-RS-005</application>
+            
+    <reviewer>UM10000248</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-16</submittedOn>
+            
+    <composite>83.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-006-R1</reviewId>
+            
+    <application>APP-RS-006</application>
+            
+    <reviewer>UM10001099</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Assigned</status>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-006-R2</reviewId>
+            
+    <application>APP-RS-006</application>
+            
+    <reviewer>UM10000544</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-RS-006-R3</reviewId>
+            
+    <application>APP-RS-006</application>
+            
+    <reviewer>UM10000248</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>100</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-001-R1</reviewId>
+            
+    <application>APP-UG-001</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-25</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-001-R2</reviewId>
+            
+    <application>APP-UG-001</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>70</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-001-R3</reviewId>
+            
+    <application>APP-UG-001</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-21</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-002-R1</reviewId>
+            
+    <application>APP-UG-002</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-07</submittedOn>
+            
+    <composite>42.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-002-R2</reviewId>
+            
+    <application>APP-UG-002</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-14</submittedOn>
+            
+    <composite>36.1</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-002-R3</reviewId>
+            
+    <application>APP-UG-002</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>34.7</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-003-R1</reviewId>
+            
+    <application>APP-UG-003</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-19</submittedOn>
+            
+    <composite>47.2</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-003-R2</reviewId>
+            
+    <application>APP-UG-003</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>55.6</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-003-R3</reviewId>
+            
+    <application>APP-UG-003</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-004-R1</reviewId>
+            
+    <application>APP-UG-004</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-21</submittedOn>
+            
+    <composite>61.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-004-R2</reviewId>
+            
+    <application>APP-UG-004</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Advance</recommendation>
+            
+    <comments>Strong candidate; see criterion notes.</comments>
+            
+    <submittedOn>2026-11-21</submittedOn>
+            
+    <composite>75</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-004-R3</reviewId>
+            
+    <application>APP-UG-004</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-29</submittedOn>
+            
+    <composite>63.8</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-005-R1</reviewId>
+            
+    <application>APP-UG-005</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>57.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-005-R2</reviewId>
+            
+    <application>APP-UG-005</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-15</submittedOn>
+            
+    <composite>66.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-005-R3</reviewId>
+            
+    <application>APP-UG-005</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-10</submittedOn>
+            
+    <composite>66.7</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-006-R1</reviewId>
+            
+    <application>APP-UG-006</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-08</submittedOn>
+            
+    <composite>61.3</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-006-R2</reviewId>
+            
+    <application>APP-UG-006</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Hold</recommendation>
+            
+    <comments>Mixed evidence; would discuss at committee.</comments>
+            
+    <submittedOn>2026-11-30</submittedOn>
+            
+    <composite>66.7</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-006-R3</reviewId>
+            
+    <application>APP-UG-006</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-007-R1</reviewId>
+            
+    <application>APP-UG-007</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-11</submittedOn>
+            
+    <composite>34.7</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-007-R2</reviewId>
+            
+    <application>APP-UG-007</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-24</submittedOn>
+            
+    <composite>42.5</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-007-R3</reviewId>
+            
+    <application>APP-UG-007</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Submitted</status>
+            
+    <recommendation>Do not advance</recommendation>
+            
+    <comments>Does not meet the program's core criteria at this stage.</comments>
+            
+    <submittedOn>2026-11-21</submittedOn>
+            
+    <composite>50</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-008-R1</reviewId>
+            
+    <application>APP-UG-008</application>
+            
+    <reviewer>UM10001469</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>Assigned</status>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-008-R2</reviewId>
+            
+    <application>APP-UG-008</application>
+            
+    <reviewer>UM10000729</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>35</composite>
+        
+  </Review>
+      
+  <Review>
+            
+    <reviewId>APP-UG-008-R3</reviewId>
+            
+    <application>APP-UG-008</application>
+            
+    <reviewer>UM10001839</reviewer>
+            
+    <stage>Screening</stage>
+            
+    <noConflict>true</noConflict>
+            
+    <status>In progress</status>
+            
+    <composite>25</composite>
+        
+  </Review>
+  
+</root>

@@ -28,11 +28,15 @@ for p in zs:
 z = Both(zs)
 names = {n.split("/")[0] for n in z.namelist()}
 check(not any("umass" in n.lower() and ("datamodel" in n.lower() or "workflow" in n.lower()) for n in names), "no UMass technical name in the archives")
-check(any(n.startswith("datamodelpublication_higheredpeople360") for n in names), "archive holds the HigherEdPeople360 publication")
-for need in ["perspective_higheredpeople360", "perspective_higheredpeople360csu", "perspective_higheredpeople360all",
-             "datatable_root_credential.xml", "datatable_root_application.xml", "workflowpublication_higheredreviewapplication",
-             "dam_higheredcredentialfiles", "profile_rhigheredreviewer"]:
-    check(need in names, "archive holds " + need)
+low = {n.lower() for n in names}
+for need in ["higheredpeople360datamodelpublication", "higheredpeople360perspective", "higheredpeople360csuperspective1",
+             "higheredpeople360allperspective1", "credentialdatatable1.xml", "applicationdatatable1.xml", "personDataTable1.xml",
+             "higheredreviewapplicationworkflowpublication1", "highered360resolvecaseworkflowpublication",
+             "higheredcredentialfilesdigitalassetcomponent1", "rhigheredreviewerprofile1"]:
+    check(need.lower() in low, "archive holds " + need)
+pub = [n for n in z.namelist() if n.startswith("HigherEdPeople360DatamodelPublication/") and n.endswith(".xsd")]
+check(len(pub) == 1 and "osd:trigger" not in z.read(pub[0]).decode("utf-8", "ignore"),
+      "the mastering publication ships without trigger scripts (they compile at install, after matching)")
 for f in ["forms", "explorers", "launchers", "homepages", "dmdv_configuration", "dmdv_tableConfiguration", "dmdv_linkConfiguration"]:
     d = json.load(open(os.path.join(root, "staging/config/rest", f + ".json")))
     check(len(d["rows"]) > 0, f"rows packaged: {f} ({len(d['rows'])})")
@@ -44,13 +48,14 @@ check(codes == ["HigherEdPersonBO", "HigherEdPersonSearch"], "Person matching: t
 check(all(mp["mode"] == "DISABLED" for mp in m["mergePolicies"]), "survivorship ships disabled (merge on demand)")
 import re, glob
 for drive in ["HigherEdImages", "HigherEdDocuments"]:
-    xml = z.read(f"dam_assets_{drive.lower()}/0_digitalAssetVersion.xml").decode()
+    folder = {"HigherEdImages": "5E1D0A11-7C3B-4D2E-9F10-AB0000000101DigitalAsset1", "HigherEdDocuments": "5E1D0A11-7C3B-4D2E-9F10-AB0000000102DigitalAsset1"}[drive]
+    xml = z.read(f"{folder}/0_digitalAssetVersion.xml").decode()
     vers = re.findall(r"<uuidVersion>([^<]+)</uuidVersion>.*?<FKDigitalAsset>([^<]+)</FKDigitalAsset>", xml, re.S)
     files = {os.path.basename(p).rsplit(".", 1)[0] for p in glob.glob(os.path.join(root, "assets", drive, "**", "*"), recursive=True) if os.path.isfile(p)}
     check(all(f"{a}_{v}" in files for v, a in vers), f"every {drive} file the archive refers to is in assets/ ({len(vers)})")
 icons = glob.glob(os.path.join(root, "ebx-higher-ed/src/main/webapp/www/people360/icons/*.svg"))
 used = set()
-for p in ["perspective_higheredpeople360", "perspective_higheredpeople360csu", "perspective_higheredpeople360all"]:
+for p in ["HigherEdPeople360Perspective", "HigherEdPeople360CSUPerspective1", "HigherEdPeople360AllPerspective1"]:
     for n in z.namelist():
         if n.startswith(p + "/"):
             used |= set(re.findall(r"people360/icons/([A-Za-z0-9_.-]+\.svg)", z.read(n).decode("utf-8", "ignore")))
