@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <Rubric>
+            
+    <code>RUB-FAC</code>
+            
+    <name>Tenure-track faculty search</name>
+            
+    <track>Faculty position</track>
+            
+    <description>Search committee rubric agreed before the ad was posted. Score at each stage (screening, interview, finalist). Use scores as the basis for discussion; do not re-score candidates relative to each other.</description>
+            
+    <version>1</version>
+            
+    <locked>true</locked>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+        
+  </Rubric>
+      
+  <Rubric>
+            
+    <code>RUB-GR</code>
+            
+    <name>Professional master's review</name>
+            
+    <track>Graduate admission</track>
+            
+    <description>For professional master's programs. Weigh preparation for the quantitative core and the applicant's goals; work experience counts as much as coursework.</description>
+            
+    <version>1</version>
+            
+    <locked>true</locked>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+        
+  </Rubric>
+      
+  <Rubric>
+            
+    <code>RUB-RD</code>
+            
+    <name>Doctoral (PhD) holistic review</name>
+            
+    <track>Research degree</track>
+            
+    <description>Rubric-based holistic review for PhD admission. Research potential matters most; GRE is not used. Note the faculty member(s) who could advise the applicant.</description>
+            
+    <version>1</version>
+            
+    <locked>true</locked>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+        
+  </Rubric>
+      
+  <Rubric>
+            
+    <code>RUB-RS</code>
+            
+    <name>Postdoctoral and research scholar review</name>
+            
+    <track>Research scholar</track>
+            
+    <description>Modelled on fellowship reviews (e.g. Banting-style): track record judged on quality, not counts. Field-normalised citation percentiles inform but never replace reading the work (DORA).</description>
+            
+    <version>1</version>
+            
+    <locked>true</locked>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+        
+  </Rubric>
+      
+  <Rubric>
+            
+    <code>RUB-UG</code>
+            
+    <name>First-year holistic review</name>
+            
+    <track>Undergraduate admission</track>
+            
+    <description>Read the whole file before scoring. Judge achievement in the context of the opportunities available to the applicant. Score each criterion 0-4 against its anchors; leave a criterion empty when the file gives no basis to judge it.</description>
+            
+    <version>1</version>
+            
+    <locked>true</locked>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+        
+  </Rubric>
+  
+</root>

@@ -1,521 +1,622 @@
 {
- "domain": "ebx.higher.ed",
- "label": "EBX Higher Ed accelerator (People 360)",
- "description": "Everything the Higher Ed accelerator needs: dataspaces, data models, datasets and data, workflow models and publications, perspective, views, DAM components. Match and Merge configuration is applied separately (staging/matching).",
  "notes": [
-  "Order matters: dependencies first (dataspace, model, publication, dataset, tables), as EBX's dependency check wants.",
-  "Not carried by staging here: Match and Merge configuration (staging/matching/*.json), layout designer rows and workflow launcher rows (staging/config/*.json), DAM files (assets/)."
+  "Two staging domains: import ebx.higher.ed.core first (dataspaces, models, publications, datasets with data, profiles, permissions), then ebx.higher.ed.app (staging model, workflows, perspectives, DAM).",
+  "The mastering model's publication ships without its trigger scripts; the installer republishes it after Match and Merge (see AGENTS.md)."
  ],
- "components": [
-  {
-   "typeName": "Dataspace",
-   "id": "BHigherEdMastering",
-   "context": {}
-  },
-  {
-   "typeName": "DataspacePermissions",
-   "id": "BHigherEdMastering",
-   "context": {}
-  },
-  {
-   "typeName": "Dataspace",
-   "id": "BHigherEdLanding",
-   "context": {}
-  },
-  {
-   "typeName": "DataspacePermissions",
-   "id": "BHigherEdLanding",
-   "context": {}
-  },
-  {
-   "typeName": "Dataspace",
-   "id": "BHigherEdStaging",
-   "context": {}
-  },
-  {
-   "typeName": "DataspacePermissions",
-   "id": "BHigherEdStaging",
-   "context": {}
-  },
-  {
-   "typeName": "Datamodel",
-   "id": "UMassPeople360",
-   "context": {}
-  },
-  {
-   "typeName": "Datamodel",
-   "id": "HigherEdLanding",
-   "context": {}
-  },
-  {
-   "typeName": "Datamodel",
-   "id": "HigherEdStaging",
-   "context": {}
-  },
-  {
-   "typeName": "DatamodelPublication",
-   "id": "UMassPeople360",
-   "context": {}
-  },
-  {
-   "typeName": "DatamodelPublication",
-   "id": "HigherEdLanding",
-   "context": {}
-  },
-  {
-   "typeName": "DatamodelPublication",
-   "id": "HigherEdStaging",
-   "context": {}
-  },
-  {
-   "typeName": "Dataset",
-   "id": "HigherEdPeople360",
-   "context": {
-    "Dataspace": "BHigherEdMastering"
-   }
-  },
-  {
-   "typeName": "DatasetPermissions",
-   "id": "HigherEdPeople360",
-   "context": {
-    "Dataspace": "BHigherEdMastering"
-   }
-  },
-  {
-   "typeName": "Dataset",
-   "id": "HigherEdLanding",
-   "context": {
-    "Dataspace": "BHigherEdLanding"
-   }
-  },
-  {
-   "typeName": "DatasetPermissions",
-   "id": "HigherEdLanding",
-   "context": {
-    "Dataspace": "BHigherEdLanding"
-   }
-  },
-  {
-   "typeName": "Dataset",
-   "id": "HigherEdStaging",
-   "context": {
-    "Dataspace": "BHigherEdStaging"
-   }
-  },
-  {
-   "typeName": "DatasetPermissions",
-   "id": "HigherEdStaging",
-   "context": {
-    "Dataspace": "BHigherEdStaging"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/Campus",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/SourceSystem",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/DownstreamSystem",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/AffiliationType",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/ReasonCode",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/OrgUnit",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/DegreeLevel",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/AcademicProgram",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/AcademicTerm",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/Person",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/Affiliation",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/LifecycleEvent",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/AcademicRecord",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/Employment",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/Degree",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/Consent",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/SourceRecord",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/ReconciliationCase",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/ProcessingEvent",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/Publication",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/PersonIdentifier",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/PersonAddress",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/PersonContactPoint",
-   "context": {
-    "Dataspace": "BHigherEdMastering",
-    "Dataset": "HigherEdPeople360"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/SisEventOutbox",
-   "context": {
-    "Dataspace": "BHigherEdLanding",
-    "Dataset": "HigherEdLanding"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/SisPersonEvent",
-   "context": {
-    "Dataspace": "BHigherEdLanding",
-    "Dataset": "HigherEdLanding"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/AdmissionsLead",
-   "context": {
-    "Dataspace": "BHigherEdLanding",
-    "Dataset": "HigherEdLanding"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/HrWorker",
-   "context": {
-    "Dataspace": "BHigherEdLanding",
-    "Dataset": "HigherEdLanding"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/AdvancementConstituent",
-   "context": {
-    "Dataspace": "BHigherEdLanding",
-    "Dataset": "HigherEdLanding"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/LoadBatch",
-   "context": {
-    "Dataspace": "BHigherEdLanding",
-    "Dataset": "HigherEdLanding"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/StagedPerson",
-   "context": {
-    "Dataspace": "BHigherEdStaging",
-    "Dataset": "HigherEdStaging"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/CleansingRule",
-   "context": {
-    "Dataspace": "BHigherEdStaging",
-    "Dataset": "HigherEdStaging"
-   }
-  },
-  {
-   "typeName": "DataTable",
-   "id": "/root/ValueMapping",
-   "context": {
-    "Dataspace": "BHigherEdStaging",
-    "Dataset": "HigherEdStaging"
-   }
-  },
-  {
-   "typeName": "WorkflowModel",
-   "id": "UMass360AffiliationChange",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowModel",
-   "id": "UMass360LoadSampleData",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowModel",
-   "id": "UMass360NewPerson",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowModel",
-   "id": "UMass360ResolveCase",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowPublication",
-   "id": "UMass360AffiliationChange",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowPublication",
-   "id": "UMass360LoadSampleData",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowPublication",
-   "id": "UMass360NewPerson",
-   "context": {}
-  },
-  {
-   "typeName": "WorkflowPublication",
-   "id": "UMass360ResolveCase",
-   "context": {}
-  },
-  {
-   "typeName": "Perspective",
-   "id": "HigherEdPeople360",
-   "context": {}
-  },
-  {
-   "typeName": "PerspectivesPermissions",
-   "id": "HigherEdPeople360",
-   "context": {
-    "Dataspace": "Bebx-manager"
-   }
-  },
-  {
-   "typeName": "ViewPublication",
-   "id": "A61A6380-F03B-11F1-8B49-00015C00D712",
-   "context": {}
-  },
-  {
-   "typeName": "ViewPublication",
-   "id": "CD57F9B0-EF6B-11F1-8B49-00EAED6DED38",
-   "context": {}
-  },
-  {
-   "typeName": "ViewPublication",
-   "id": "1983A3C0-EF6C-11F1-8B49-009467D8E71E",
-   "context": {}
-  },
-  {
-   "typeName": "ViewPublication",
-   "id": "F81C9D40-EF6B-11F1-8B49-00EC06DC8E39",
-   "context": {}
-  },
-  {
-   "typeName": "ViewPublication",
-   "id": "F9D0EEE0-EF69-11F1-8B49-00075161E1D6",
-   "context": {}
-  },
-  {
-   "typeName": "ViewPublication",
-   "id": "1E7211C0-EF6A-11F1-8B49-00B583F869C3",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdAcademicRecordAdmissionDocuments",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdAcademicRecordTranscripts",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdCampusCampusImage",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdCampusLogo",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdConsentSignedForm",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdDegreeCertificates",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdDegreeDiploma",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdDownstreamSystemLogo",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdEmploymentEmploymentDocuments",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdPersonIdentifierDocumentImage",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdPersonIdentityDocuments",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdPersonPhoto",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdReconciliationCaseAttachments",
-   "context": {}
-  },
-  {
-   "typeName": "DigitalAssetComponent",
-   "id": "HigherEdSourceSystemLogo",
-   "context": {}
+ "domains": [
+  {
+   "domain": "ebx.higher.ed.core",
+   "label": "Higher Ed People 360 - core",
+   "description": "Dataspaces, data models and publications, datasets with their data, profiles and permissions. Import first.",
+   "components": [
+    {
+     "typeName": "Dataspace",
+     "id": "BHigherEdMastering",
+     "context": {}
+    },
+    {
+     "typeName": "Dataspace",
+     "id": "BHigherEdLanding",
+     "context": {}
+    },
+    {
+     "typeName": "Dataspace",
+     "id": "BHigherEdStaging",
+     "context": {}
+    },
+    {
+     "typeName": "Datamodel",
+     "id": "HigherEdLanding",
+     "context": {}
+    },
+    {
+     "typeName": "DatamodelPublication",
+     "id": "HigherEdLanding",
+     "context": {}
+    },
+    {
+     "typeName": "Profile",
+     "id": "RHigherEdReviewer",
+     "context": {}
+    },
+    {
+     "typeName": "Profile",
+     "id": "RHigherEdChair",
+     "context": {}
+    },
+    {
+     "typeName": "Profile",
+     "id": "RHigherEdSelectionStaff",
+     "context": {}
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/AcademicProgram",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/AcademicRecord",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/AcademicTerm",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/AdmissionsLead",
+     "context": {
+      "Dataspace": "BHigherEdLanding",
+      "Dataset": "HigherEdLanding"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/AdvancementConstituent",
+     "context": {
+      "Dataspace": "BHigherEdLanding",
+      "Dataset": "HigherEdLanding"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Affiliation",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/AffiliationType",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Application",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Campus",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Consent",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Credential",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Degree",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/DegreeLevel",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/DownstreamSystem",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Employment",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/HrWorker",
+     "context": {
+      "Dataspace": "BHigherEdLanding",
+      "Dataset": "HigherEdLanding"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/LifecycleEvent",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/LoadBatch",
+     "context": {
+      "Dataspace": "BHigherEdLanding",
+      "Dataset": "HigherEdLanding"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Opportunity",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/OrgUnit",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Person",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/PersonAddress",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/PersonContactPoint",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/PersonIdentifier",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ProcessingEvent",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Publication",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ReasonCode",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ReconciliationCase",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Review",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ReviewScore",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/Rubric",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/RubricCriterion",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/SisEventOutbox",
+     "context": {
+      "Dataspace": "BHigherEdLanding",
+      "Dataset": "HigherEdLanding"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/SisPersonEvent",
+     "context": {
+      "Dataspace": "BHigherEdLanding",
+      "Dataset": "HigherEdLanding"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/SourceRecord",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/SourceSystem",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "Dataset",
+     "id": "HigherEdLanding",
+     "context": {
+      "Dataspace": "BHigherEdLanding"
+     }
+    },
+    {
+     "typeName": "Dataset",
+     "id": "HigherEdPeople360",
+     "context": {
+      "Dataspace": "BHigherEdMastering"
+     }
+    },
+    {
+     "typeName": "DatasetPermissions",
+     "id": "HigherEdLanding",
+     "context": {
+      "Dataspace": "BHigherEdLanding"
+     }
+    },
+    {
+     "typeName": "DatasetPermissions",
+     "id": "HigherEdPeople360",
+     "context": {
+      "Dataspace": "BHigherEdMastering"
+     }
+    },
+    {
+     "typeName": "DataspacePermissions",
+     "id": "BHigherEdLanding",
+     "context": {}
+    },
+    {
+     "typeName": "DataspacePermissions",
+     "id": "BHigherEdMastering",
+     "context": {}
+    },
+    {
+     "typeName": "DataspacePermissions",
+     "id": "BHigherEdStaging",
+     "context": {}
+    },
+    {
+     "typeName": "Datamodel",
+     "id": "HigherEdPeople360",
+     "context": {}
+    },
+    {
+     "typeName": "DatamodelPublication",
+     "id": "HigherEdPeople360",
+     "context": {}
+    }
+   ]
+  },
+  {
+   "domain": "ebx.higher.ed.app",
+   "label": "Higher Ed People 360 - app",
+   "description": "Staging model and dataset, workflows, perspectives and their permissions, DAM components and drives. Import after core.",
+   "components": [
+    {
+     "typeName": "Datamodel",
+     "id": "HigherEdStaging",
+     "context": {}
+    },
+    {
+     "typeName": "DatamodelPublication",
+     "id": "HigherEdStaging",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowPublication",
+     "id": "HigherEdReviewApplication",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowPublication",
+     "id": "HigherEdDecideApplication",
+     "context": {}
+    },
+    {
+     "typeName": "Perspective",
+     "id": "HigherEdPeople360CSU",
+     "context": {}
+    },
+    {
+     "typeName": "Perspective",
+     "id": "HigherEdPeople360All",
+     "context": {}
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/CleansingRule",
+     "context": {
+      "Dataspace": "BHigherEdStaging",
+      "Dataset": "HigherEdStaging"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/StagedPerson",
+     "context": {
+      "Dataspace": "BHigherEdStaging",
+      "Dataset": "HigherEdStaging"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ValueMapping",
+     "context": {
+      "Dataspace": "BHigherEdStaging",
+      "Dataset": "HigherEdStaging"
+     }
+    },
+    {
+     "typeName": "Dataset",
+     "id": "HigherEdStaging",
+     "context": {
+      "Dataspace": "BHigherEdStaging"
+     }
+    },
+    {
+     "typeName": "DatasetPermissions",
+     "id": "HigherEdStaging",
+     "context": {
+      "Dataspace": "BHigherEdStaging"
+     }
+    },
+    {
+     "typeName": "DigitalAsset",
+     "id": "5E1D0A11-7C3B-4D2E-9F10-AB0000000102",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAsset",
+     "id": "5E1D0A11-7C3B-4D2E-9F10-AB0000000101",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdAcademicRecordAdmissionDocuments",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdAcademicRecordTranscripts",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdCampusCampusImage",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdCampusLogo",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdConsentSignedForm",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdCredentialFiles",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdDegreeCertificates",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdDegreeDiploma",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdDownstreamSystemLogo",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdEmploymentEmploymentDocuments",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdPersonIdentifierDocumentImage",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdPersonIdentityDocuments",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdPersonPhoto",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdReconciliationCaseAttachments",
+     "context": {}
+    },
+    {
+     "typeName": "DigitalAssetComponent",
+     "id": "HigherEdSourceSystemLogo",
+     "context": {}
+    },
+    {
+     "typeName": "PerspectivesPermissions",
+     "id": "HigherEdPeople360All",
+     "context": {
+      "Dataspace": "Bebx-manager"
+     }
+    },
+    {
+     "typeName": "PerspectivesPermissions",
+     "id": "HigherEdPeople360CSU",
+     "context": {
+      "Dataspace": "Bebx-manager"
+     }
+    },
+    {
+     "typeName": "WorkflowModel",
+     "id": "HigherEdDecideApplication",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowModel",
+     "id": "HigherEdReviewApplication",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowPublication",
+     "id": "HigherEd360AffiliationChange",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowPublication",
+     "id": "HigherEd360NewPerson",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowPublication",
+     "id": "HigherEd360ResolveCase",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowModel",
+     "id": "HigherEd360AffiliationChange",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowModel",
+     "id": "HigherEd360NewPerson",
+     "context": {}
+    },
+    {
+     "typeName": "WorkflowModel",
+     "id": "HigherEd360ResolveCase",
+     "context": {}
+    },
+    {
+     "typeName": "Perspective",
+     "id": "HigherEdPeople360",
+     "context": {}
+    },
+    {
+     "typeName": "PerspectivesPermissions",
+     "id": "HigherEdPeople360",
+     "context": {
+      "Dataspace": "Bebx-manager"
+     }
+    }
+   ]
   }
  ]
 }

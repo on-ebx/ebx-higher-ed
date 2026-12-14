@@ -1,57 +1,58 @@
-# EBX Higher Ed accelerator
+# EBX Higher Ed accelerator: People 360
 
-Master data for colleges and universities on EBX. The first domain is **People 360**: one governed identity for every
-student, applicant, employee, faculty member and alum, consolidated from the student information system, HR,
-admissions CRM and advancement, with match and merge, golden records, governed change workflows and a steward home page.
+Master data for colleges and universities on EBX 6.3. **People 360** gives every student, applicant, employee, faculty
+member and alum one governed identity across every campus: records from the student systems, HR, admissions CRM and
+advancement are landed, cleansed, matched and mastered into one golden record per person, with stewardship, FERPA
+and consent controls, multi-campus dashboards, AI Assistant functions and a faculty and admissions Selection Studio.
 
-Status: 0.1.0-SNAPSHOT, packaging in progress. The sample tenant is still the UMass system; a fictional university
-replaces it before the first release.
+Version **1.0.0** (see [CHANGELOG](CHANGELOG.md)). The sample tenant is two fictional-people university systems on
+real campus names.
 
-## Layout
+## Install (release zip)
+
+0. Install the ON EBX Reference Data Hub (1.5 or later) first: Higher Ed's countries, states and languages come from it.
+1. Download `ebx-higher-ed-<version>.zip` from the GitHub release; check it with
+   `shasum -a 256 -c ebx-higher-ed-<version>.zip.sha256`; unzip.
+2. `tools/install.sh <tomcat>/webapps` (or copy `ebx-higher-ed.war` beside `ebx.war`).
+3. Set `HIGHERED_INSTALL_URL`, `HIGHERED_INSTALL_USER`, `HIGHERED_INSTALL_PASSWORD` (and `HIGHERED_ASSETS_DIR`) and
+   restart EBX: the module installs everything on first start.
+4. `EBX_AUTH=user:password tools/smoke.sh https://<your-ebx>` checks the installation.
+5. Open the **Higher Ed People 360** perspective (or its Colorado State and All universities variants).
+
+Requirements, the settings and what each step does: [docs/INSTALL.md](docs/INSTALL.md). Running it:
+[docs/OPERATIONS.md](docs/OPERATIONS.md). Selection Studio: [docs/selection-studio.md](docs/selection-studio.md).
+
+## Quick start from source
+
+You need an EBX 6.3 server project (its `lib` folder with `ebx-lib.jar` and `servlet-api.jar`), a JDK 11+, git, python3, zip.
+
+```bash
+git clone https://github.com/on-ebx/ebx-higher-ed.git && cd ebx-higher-ed
+export EBX_LIB_DIR=/path/to/ebx/server/lib
+bash tools/test.sh                  # server-less checks
+bash tools/package.sh               # dist/ebx-higher-ed-<version>.war and .zip (+ .sha256)
+bash tools/install.sh /path/to/tomcat/webapps dist/ebx-higher-ed-<version>.war
+```
+
+## What is in the module
+
+| Piece | Where it comes from |
+|---|---|
+| People 360 pages, Selection Studio pages, menu icons, sample photos | `ebx-higher-ed/src/main/webapp/www/people360` (served at `/ebx-higher-ed/www/people360`) |
+| Installer | `HigherEdAutoInstaller` (runs on start when configured) |
+| Staging archive: dataspaces, models, datasets and data, workflows, roles, perspectives, views, DAM components | `staging/archives/ebx.higher.ed.zip` (readable copy in `staging/expanded/`) |
+| Match and Merge configuration | `staging/matching/` |
+| Layout Designer forms, explorers, home pages; toolbox launchers | `staging/config/` (REST rows in `staging/config/rest/`) |
+| DAM files | `assets/HigherEdImages`, `assets/HigherEdDocuments` |
+
+## Repository layout
 
 | Path | What it holds |
 |---|---|
-| `ebx-higher-ed/` | The EBX module (WAR): module registration, the People 360 home page (`www/people360`), later the lookup API and MCP tools. |
-| `staging/domain.json` | The staging domain `ebx.higher.ed`: every EBX element the accelerator owns, in dependency order. |
-| `staging/archives/ebx.higher.ed.zip` | The staging archive exported from the reference server. This is what gets installed. |
-| `staging/expanded/` | The same archive unpacked, so git shows what changed between exports. Never edited by hand. |
-| `staging/matching/` | Match and Merge configuration of Person and its three related tables, plus the business object (JSON, as `get_matching_config` returns it). |
-| `staging/config/` | Layout designer forms (19) and explorers (6), toolbox workflow launcher rows (93). |
-| `assets/` | DAM files: campus photos and illustrated avatars (drive `HigherEdImages`). |
-| `tools/` | Export, import and domain scripts. |
-| `docs/` | Architecture, data dictionary, operations. |
-
-## What the staging archive installs
-
-Dataspaces `HigherEdMastering`, `HigherEdLanding`, `HigherEdStaging` with their permissions; the three data models and
-publications; the datasets and all 32 tables of data; four workflow models **and their publications** (resolve a
-reconciliation case, change an affiliation or status, onboard a new person, load the sample tenant); the
-**Higher Ed People 360 perspective** and its permissions; six published views (organization tree and hierarchy,
-programs by degree level, affiliations, consents, status lineage); 14 DAM components and the two drives.
-
-The DAM drives travel with their asset records (file names, checksums, links to records); the files themselves are in
-`assets/`. Not in the archive, applied by `tools/apply_config.py` after the import: Match and Merge configuration,
-layout designer forms and explorers, toolbox workflow launcher rows, and the copy of the DAM files into the drive folder.
-A table that already has a Match and Merge configuration is left alone unless `--force-matching` (replacing it drops
-the exclusion decisions recorded against the old policy keys).
-
-## Developer loop
-
-1. Change the accelerator in EBX (local FastTrack server).
-2. `tools/staging_export.sh` writes `staging/archives/ebx.higher.ed.zip` and refreshes `staging/expanded/`.
-3. Review the diff of `staging/expanded/`, commit.
-
-A new element (a table, a view, a workflow) goes into `staging/domain.json` first; `tools/staging_define_domain.sh`
-recreates the domain on a development server from that file.
-
-## Install (target)
-
-Deploying the WAR is the whole install: on repository startup the module checks whether the accelerator is present
-and, when it is not, imports the bundled staging archive through the server's own staging REST service, then applies
-the matching and layout configuration. The workflows arrive published and the perspective active. Until that
-step ships, run `tools/staging_import.sh` against the server.
-
-## Requirements
-
-EBX 6.3 with the Match and Merge add-on and the Digital Asset Manager add-on. FastTrack toolbox (generic
-create / edit / delete workflows), layout designer.
+| `ebx-higher-ed/` | the EBX module (WAR sources) |
+| `staging/` | archive, readable copy, matching, Layout Designer and launcher rows, domain manifest |
+| `assets/` | DAM drive files |
+| `scripts/` | EBX-Script REST service `highered.people.lookup` and its OpenAPI |
+| `tools/` | package, install, smoke, test, export and generator scripts |
+| `docs/` | install, operations, Selection Studio |
+| `AGENTS.md`, `CLAUDE.md` | guide for coding agents and reviewers |

@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--XML generated from EBX DMA instance [reference=HigherEdPeople360] on Mon Dec 14 18:20:24 EST 2026 by user [admin].--><root>
+      
+  <toolbarNode>
+            
+    <id>737</id>
+            
+    <type>TOOLBAR</type>
+            
+    <toolbar>
+                  
+      <name>HigherEdTableToolbar</name>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Higher Ed table toolbar</label>
+                              
+          <description>Governed create (workflow) and the standard actions menu.</description>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <location>TABLE_VIEW_TOP</location>
+              
+    </toolbar>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>738</id>
+            
+    <parent>737</parent>
+            
+    <type>ACTION_BUTTON</type>
+            
+    <ordering>1</ordering>
+            
+    <actionButton>
+                  
+      <service>
+                        
+        <serviceKey>ebx-ps-toolbox@CreationWorkflowLauncher</serviceKey>
+                        
+        <target>c</target>
+                        
+        <modalSize>l</modalSize>
+                        
+        <resizable>false</resizable>
+                    
+      </service>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Create</label>
+                              
+          <description>Starts the governed creation workflow and opens the new record for editing.</description>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <display>
+                        
+        <layout>TEXT_AND_ICON_LEFT</layout>
+                        
+        <icon>
+                              
+          <type>css</type>
+                              
+          <reference>fa-plus</reference>
+                          
+        </icon>
+                        
+        <highlightedButton>true</highlightedButton>
+                    
+      </display>
+              
+    </actionButton>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>739</id>
+            
+    <parent>737</parent>
+            
+    <type>MENU_BUTTON</type>
+            
+    <ordering>2</ordering>
+            
+    <menuButton>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Actions</label>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <display>
+                        
+        <layout>TEXT_ONLY</layout>
+                        
+        <highlightedButton>false</highlightedButton>
+                    
+      </display>
+              
+    </menuButton>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>740</id>
+            
+    <type>TOOLBAR</type>
+            
+    <toolbar>
+                  
+      <name>HigherEdRecordToolbar</name>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Higher Ed record toolbar</label>
+                              
+          <description>Governed edit, duplicate and delete (workflows) and the standard actions menu.</description>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <location>RECORD_VIEW_TOP</location>
+              
+    </toolbar>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>741</id>
+            
+    <parent>739</parent>
+            
+    <type>GROUP_MENU_ITEM</type>
+            
+    <ordering>1</ordering>
+            
+    <menuGroup>
+                  
+      <type>MENU_BUILDER</type>
+                  
+      <menuBuilder>
+                        
+        <menuBuilderKey>@actions_menu_with_separator</menuBuilderKey>
+                        
+        <filteringPolicy>DEFAULT_FILTERING</filteringPolicy>
+                    
+      </menuBuilder>
+              
+    </menuGroup>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>742</id>
+            
+    <parent>740</parent>
+            
+    <type>ACTION_BUTTON</type>
+            
+    <ordering>1</ordering>
+            
+    <actionButton>
+                  
+      <service>
+                        
+        <serviceKey>ebx-ps-toolbox@UpdateWorkflowLauncher</serviceKey>
+                        
+        <target>c</target>
+                        
+        <modalSize>l</modalSize>
+                        
+        <resizable>false</resizable>
+                    
+      </service>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Edit</label>
+                              
+          <description>Starts the governed update workflow on this record and opens it for editing.</description>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <display>
+                        
+        <layout>TEXT_AND_ICON_LEFT</layout>
+                        
+        <icon>
+                              
+          <type>css</type>
+                              
+          <reference>fa-pencil</reference>
+                          
+        </icon>
+                        
+        <highlightedButton>true</highlightedButton>
+                    
+      </display>
+              
+    </actionButton>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>743</id>
+            
+    <parent>740</parent>
+            
+    <type>ACTION_BUTTON</type>
+            
+    <ordering>2</ordering>
+            
+    <actionButton>
+                  
+      <service>
+                        
+        <serviceKey>ebx-ps-toolbox@DuplicationWorkflowLauncher</serviceKey>
+                        
+        <target>c</target>
+                        
+        <modalSize>l</modalSize>
+                        
+        <resizable>false</resizable>
+                    
+      </service>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Duplicate</label>
+                              
+          <description>Starts the governed duplication workflow from this record.</description>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <display>
+                        
+        <layout>TEXT_AND_ICON_LEFT</layout>
+                        
+        <icon>
+                              
+          <type>css</type>
+                              
+          <reference>fa-clone</reference>
+                          
+        </icon>
+                        
+        <highlightedButton>false</highlightedButton>
+                    
+      </display>
+              
+    </actionButton>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>744</id>
+            
+    <parent>740</parent>
+            
+    <type>ACTION_BUTTON</type>
+            
+    <ordering>3</ordering>
+            
+    <actionButton>
+                  
+      <service>
+                        
+        <serviceKey>ebx-ps-toolbox@DeletionWorkflowLauncher</serviceKey>
+                        
+        <target>c</target>
+                        
+        <modalSize>l</modalSize>
+                        
+        <resizable>false</resizable>
+                    
+      </service>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Delete</label>
+                              
+          <description>Starts the governed deletion workflow for this record (approval before it is removed).</description>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <display>
+                        
+        <layout>TEXT_AND_ICON_LEFT</layout>
+                        
+        <icon>
+                              
+          <type>css</type>
+                              
+          <reference>fa-trash-o</reference>
+                          
+        </icon>
+                        
+        <highlightedButton>false</highlightedButton>
+                    
+      </display>
+              
+    </actionButton>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>745</id>
+            
+    <parent>740</parent>
+            
+    <type>MENU_BUTTON</type>
+            
+    <ordering>5</ordering>
+            
+    <menuButton>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Actions</label>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <display>
+                        
+        <layout>TEXT_ONLY</layout>
+                        
+        <highlightedButton>false</highlightedButton>
+                    
+      </display>
+              
+    </menuButton>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>746</id>
+            
+    <parent>745</parent>
+            
+    <type>GROUP_MENU_ITEM</type>
+            
+    <ordering>1</ordering>
+            
+    <menuGroup>
+                  
+      <type>MENU_BUILDER</type>
+                  
+      <menuBuilder>
+                        
+        <menuBuilderKey>@actions_menu_with_separator</menuBuilderKey>
+                        
+        <filteringPolicy>DEFAULT_FILTERING</filteringPolicy>
+                    
+      </menuBuilder>
+              
+    </menuGroup>
+        
+  </toolbarNode>
+      
+  <toolbarNode>
+            
+    <id>747</id>
+            
+    <parent>740</parent>
+            
+    <type>ACTION_BUTTON</type>
+            
+    <ordering>4</ordering>
+            
+    <actionButton>
+                  
+      <service>
+                        
+        <serviceKey>ebx-ps-toolbox@OtherOnRecordWorkflowLauncher</serviceKey>
+                        
+        <target>c</target>
+                        
+        <modalSize>l</modalSize>
+                        
+        <resizable>false</resizable>
+                    
+      </service>
+                  
+      <documentation>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Request a status change</label>
+                              
+          <description>Starts the governed status-change workflow on this record and opens it for editing.</description>
+                          
+        </localizedDocumentations>
+                    
+      </documentation>
+                  
+      <display>
+                        
+        <layout>TEXT_AND_ICON_LEFT</layout>
+                        
+        <icon>
+                              
+          <type>css</type>
+                              
+          <reference>fa-exchange</reference>
+                          
+        </icon>
+                        
+        <highlightedButton>false</highlightedButton>
+                    
+      </display>
+              
+    </actionButton>
+        
+  </toolbarNode>
+  
+</root>

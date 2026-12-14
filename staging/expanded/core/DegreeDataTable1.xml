@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <Degree>
+            
+    <degreeId>DG-00001</degreeId>
+            
+    <person>UM10000137</person>
+            
+    <campus>LOW</campus>
+            
+    <program>LOW-BS-CS</program>
+            
+    <degreeName>Computer Science BS</degreeName>
+            
+    <degreeLevel>Bachelor</degreeLevel>
+            
+    <conferredDate>2019-05-18</conferredDate>
+            
+    <honors>Magna cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00003</degreeId>
+            
+    <person>UM10000137</person>
+            
+    <campus>AMH</campus>
+            
+    <program>AMH-PHD-CS</program>
+            
+    <degreeName>Computer Science PhD</degreeName>
+            
+    <degreeLevel>Doctoral</degreeLevel>
+            
+    <conferredDate>2024-05-10</conferredDate>
+            
+    <honors>None</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00017</degreeId>
+            
+    <person>UM10000285</person>
+            
+    <campus>BOS</campus>
+            
+    <program>BOS-BSN</program>
+            
+    <degreeName>Nursing BSN</degreeName>
+            
+    <degreeLevel>Bachelor</degreeLevel>
+            
+    <conferredDate>2021-05-28</conferredDate>
+            
+    <honors>Cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00023</degreeId>
+            
+    <person>UM10000396</person>
+            
+    <campus>BOS</campus>
+            
+    <program>BOS-BA-PSY</program>
+            
+    <degreeName>Psychology BA</degreeName>
+            
+    <degreeLevel>Bachelor</degreeLevel>
+            
+    <conferredDate>2010-05-30</conferredDate>
+            
+    <honors>None</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00032</degreeId>
+            
+    <person>UM10000544</person>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-PHD-BMS</program>
+            
+    <degreeName>Biomedical Sciences PhD</degreeName>
+            
+    <degreeLevel>Doctoral</degreeLevel>
+            
+    <conferredDate>2016-05-29</conferredDate>
+            
+    <honors>None</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00042</degreeId>
+            
+    <person>UM10000766</person>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-DNP</program>
+            
+    <degreeName>Nursing Practice Professional</degreeName>
+            
+    <degreeLevel>Master</degreeLevel>
+            
+    <conferredDate>2010-05-25</conferredDate>
+            
+    <honors>Cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00048</degreeId>
+            
+    <person>UM10000914</person>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-BS-EE</program>
+            
+    <degreeName>Electrical Engineering Bachelor</degreeName>
+            
+    <degreeLevel>Bachelor</degreeLevel>
+            
+    <conferredDate>1993-05-25</conferredDate>
+            
+    <honors>Cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00056</degreeId>
+            
+    <person>UM10001136</person>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-MD</program>
+            
+    <degreeName>Medicine MD</degreeName>
+            
+    <degreeLevel>Master</degreeLevel>
+            
+    <conferredDate>1990-05-25</conferredDate>
+            
+    <honors>Magna cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00062</degreeId>
+            
+    <person>UM10001284</person>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-MBA</program>
+            
+    <degreeName>Business Administration Master</degreeName>
+            
+    <degreeLevel>Master</degreeLevel>
+            
+    <conferredDate>2018-05-25</conferredDate>
+            
+    <honors>Magna cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00071</degreeId>
+            
+    <person>UM10001506</person>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-PHD-BMS</program>
+            
+    <degreeName>Biomedical Sciences Doctoral</degreeName>
+            
+    <degreeLevel>Master</degreeLevel>
+            
+    <conferredDate>2015-05-25</conferredDate>
+            
+    <honors>Cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00078</degreeId>
+            
+    <person>UM10001654</person>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-PHD-MAR</program>
+            
+    <degreeName>Marine Science and Technology Doctoral</degreeName>
+            
+    <degreeLevel>Master</degreeLevel>
+            
+    <conferredDate>1998-05-25</conferredDate>
+            
+    <honors>Cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00087</degreeId>
+            
+    <person>UM10001876</person>
+            
+    <campus>CHAN</campus>
+            
+    <program>CHAN-DNP</program>
+            
+    <degreeName>Nursing Practice Professional</degreeName>
+            
+    <degreeLevel>Master</degreeLevel>
+            
+    <conferredDate>1995-05-25</conferredDate>
+            
+    <honors>Magna cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+      
+  <Degree>
+            
+    <degreeId>DG-00093</degreeId>
+            
+    <person>UM10002024</person>
+            
+    <campus>DAR</campus>
+            
+    <program>DAR-BS-EE</program>
+            
+    <degreeName>Electrical Engineering Bachelor</degreeName>
+            
+    <degreeLevel>Bachelor</degreeLevel>
+            
+    <conferredDate>1978-05-25</conferredDate>
+            
+    <honors>Magna cum laude</honors>
+            
+    <diploma/>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Degree>
+  
+</root>

@@ -1,0 +1,4202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A00710</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ACCT</orgUnitId>
+            
+    <name>Department of Accounting</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ISB</parentUnit>
+            
+    <hrDeptId>A00940</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ADM</orgUnitId>
+            
+    <name>Undergraduate Admissions</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-SA</parentUnit>
+            
+    <hrDeptId>A00970</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-AF</orgUnitId>
+            
+    <name>Administration and Finance</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A00730</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-BIO</orgUnitId>
+            
+    <name>Department of Biology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-CNS</parentUnit>
+            
+    <hrDeptId>A00850</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CHC</orgUnitId>
+            
+    <name>Commonwealth Honors College</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00810</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CHE</orgUnitId>
+            
+    <name>Department of Chemical Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ENG</parentUnit>
+            
+    <hrDeptId>A00890</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CHEM</orgUnitId>
+            
+    <name>Department of Chemistry</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-CNS</parentUnit>
+            
+    <hrDeptId>A20310</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CICS</orgUnitId>
+            
+    <name>Manning College of Information and Computer Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A10100</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-CNS</orgUnitId>
+            
+    <name>College of Natural Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A20000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ECE</orgUnitId>
+            
+    <name>Department of Electrical and Computer Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ENG</parentUnit>
+            
+    <hrDeptId>A00870</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ECON</orgUnitId>
+            
+    <name>Department of Economics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-SBS</parentUnit>
+            
+    <hrDeptId>A00920</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-EDU</orgUnitId>
+            
+    <name>College of Education</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00780</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ENG</orgUnitId>
+            
+    <name>College of Engineering</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00750</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ENGL</orgUnitId>
+            
+    <name>Department of English</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-HFA</parentUnit>
+            
+    <hrDeptId>A00900</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-FIN</orgUnitId>
+            
+    <name>Department of Finance</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ISB</parentUnit>
+            
+    <hrDeptId>A00950</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-FINAID</orgUnitId>
+            
+    <name>Financial Aid Services</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-SA</parentUnit>
+            
+    <hrDeptId>A00980</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-GRAD</orgUnitId>
+            
+    <name>Graduate School</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00820</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-HFA</orgUnitId>
+            
+    <name>College of Humanities and Fine Arts</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00760</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-HIST</orgUnitId>
+            
+    <name>Department of History</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-HFA</parentUnit>
+            
+    <hrDeptId>A00910</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-HR</orgUnitId>
+            
+    <name>Human Resources</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AF</parentUnit>
+            
+    <hrDeptId>A00990</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-IALS</orgUnitId>
+            
+    <name>Institute for Applied Life Sciences</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-RES</parentUnit>
+            
+    <hrDeptId>A01000</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ISB</orgUnitId>
+            
+    <name>Isenberg School of Management</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A30000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-IT</orgUnitId>
+            
+    <name>Information Technology</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AF</parentUnit>
+            
+    <hrDeptId>A90500</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chief Information Officer</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-LIB</orgUnitId>
+            
+    <name>UMass Amherst Libraries</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A90100</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean of Libraries</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-MATH</orgUnitId>
+            
+    <name>Department of Mathematics and Statistics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-CNS</parentUnit>
+            
+    <hrDeptId>A00840</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-MIE</orgUnitId>
+            
+    <name>Department of Mechanical and Industrial Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ENG</parentUnit>
+            
+    <hrDeptId>A00880</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-NUR</orgUnitId>
+            
+    <name>Elaine Marieb College of Nursing</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00800</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-PBS</orgUnitId>
+            
+    <name>Department of Psychological and Brain Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-SBS</parentUnit>
+            
+    <hrDeptId>A00930</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-PHYS</orgUnitId>
+            
+    <name>Department of Physics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-CNS</parentUnit>
+            
+    <hrDeptId>A00830</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-SA</parentUnit>
+            
+    <hrDeptId>A00960</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-RES</orgUnitId>
+            
+    <name>Research and Engagement</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A00740</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-ROOT</orgUnitId>
+            
+    <name>UMass Amherst</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>A00000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-SA</orgUnitId>
+            
+    <name>Student Affairs and Campus Life</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-ROOT</parentUnit>
+            
+    <hrDeptId>A00720</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-SBS</orgUnitId>
+            
+    <name>College of Social and Behavioral Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00770</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-SPH</orgUnitId>
+            
+    <name>School of Public Health and Health Sciences</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-AA</parentUnit>
+            
+    <hrDeptId>A00790</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>AMH-STK</orgUnitId>
+            
+    <name>Stockbridge School of Agriculture</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>AMH</campus>
+            
+    <parentUnit>AMH-CNS</parentUnit>
+            
+    <hrDeptId>A00860</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-ROOT</parentUnit>
+            
+    <hrDeptId>B01010</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-ADM</orgUnitId>
+            
+    <name>Undergraduate Admissions</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-SA</parentUnit>
+            
+    <hrDeptId>B01190</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-AF</orgUnitId>
+            
+    <name>Administration and Finance</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-ROOT</parentUnit>
+            
+    <hrDeptId>B01030</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-AFIN</orgUnitId>
+            
+    <name>Department of Accounting and Finance</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CM</parentUnit>
+            
+    <hrDeptId>B01140</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-BIO</orgUnitId>
+            
+    <name>Department of Biology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CSM</parentUnit>
+            
+    <hrDeptId>B20110</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CEHD</orgUnitId>
+            
+    <name>College of Education and Human Development</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B01040</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CHEM</orgUnitId>
+            
+    <name>Department of Chemistry</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CSM</parentUnit>
+            
+    <hrDeptId>B01080</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CLA</orgUnitId>
+            
+    <name>College of Liberal Arts</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B10000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CM</orgUnitId>
+            
+    <name>College of Management</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B40000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CS</orgUnitId>
+            
+    <name>Department of Computer Science</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CSM</parentUnit>
+            
+    <hrDeptId>B01090</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-CSM</orgUnitId>
+            
+    <name>College of Science and Mathematics</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B20000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-EHS</orgUnitId>
+            
+    <name>Department of Exercise and Health Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-NUR</parentUnit>
+            
+    <hrDeptId>B01170</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-ENGL</orgUnitId>
+            
+    <name>Department of English</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CLA</parentUnit>
+            
+    <hrDeptId>B01110</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-HIST</orgUnitId>
+            
+    <name>Department of History</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CLA</parentUnit>
+            
+    <hrDeptId>B01130</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-HON</orgUnitId>
+            
+    <name>Honors College</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B01070</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-IT</orgUnitId>
+            
+    <name>Information Technology Services</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AF</parentUnit>
+            
+    <hrDeptId>B01200</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chief Information Officer</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-MATH</orgUnitId>
+            
+    <name>Department of Mathematics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CSM</parentUnit>
+            
+    <hrDeptId>B01100</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-MGS</orgUnitId>
+            
+    <name>McCormack Graduate School of Policy and Global Studies</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B01050</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-MSIS</orgUnitId>
+            
+    <name>Department of Management Science and Information Systems</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CM</parentUnit>
+            
+    <hrDeptId>B01150</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-NUR</orgUnitId>
+            
+    <name>Manning College of Nursing and Health Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B30000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-NURS</orgUnitId>
+            
+    <name>Department of Nursing</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-NUR</parentUnit>
+            
+    <hrDeptId>B01160</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-PSY</orgUnitId>
+            
+    <name>Department of Psychology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-CLA</parentUnit>
+            
+    <hrDeptId>B01120</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-SA</parentUnit>
+            
+    <hrDeptId>B01180</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-ROOT</orgUnitId>
+            
+    <name>UMass Boston</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>B00000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-SA</orgUnitId>
+            
+    <name>Student Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-ROOT</parentUnit>
+            
+    <hrDeptId>B01020</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>BOS-SFE</orgUnitId>
+            
+    <name>School for the Environment</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>BOS</campus>
+            
+    <parentUnit>BOS-AA</parentUnit>
+            
+    <hrDeptId>B01060</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-ROOT</parentUnit>
+            
+    <hrDeptId>C01210</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-GSBS</orgUnitId>
+            
+    <name>Morningside Graduate School of Biomedical Sciences</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-AA</parentUnit>
+            
+    <hrDeptId>C20000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-HGTC</orgUnitId>
+            
+    <name>Horae Gene Therapy Center</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-RSH</parentUnit>
+            
+    <hrDeptId>C01270</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-MCCB</orgUnitId>
+            
+    <name>Department of Molecular, Cell and Cancer Biology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-SOM</parentUnit>
+            
+    <hrDeptId>C01260</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-MED</orgUnitId>
+            
+    <name>Department of Medicine</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-SOM</parentUnit>
+            
+    <hrDeptId>C01230</hrDeptId>
+            
+    <unitCategory>Health care</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-PED</orgUnitId>
+            
+    <name>Department of Pediatrics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-SOM</parentUnit>
+            
+    <hrDeptId>C01240</hrDeptId>
+            
+    <unitCategory>Health care</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-PSY</orgUnitId>
+            
+    <name>Department of Psychiatry</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-SOM</parentUnit>
+            
+    <hrDeptId>C01250</hrDeptId>
+            
+    <unitCategory>Health care</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-AA</parentUnit>
+            
+    <hrDeptId>C01280</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-ROOT</orgUnitId>
+            
+    <name>UMass Chan Medical School</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>C00000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-RSH</orgUnitId>
+            
+    <name>Research</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-ROOT</parentUnit>
+            
+    <hrDeptId>C01220</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Vice Provost</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-RTI</orgUnitId>
+            
+    <name>RNA Therapeutics Institute</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-RSH</parentUnit>
+            
+    <hrDeptId>C10900</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-SOM</orgUnitId>
+            
+    <name>T.H. Chan School of Medicine</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-AA</parentUnit>
+            
+    <hrDeptId>C10000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CHAN-TSN</orgUnitId>
+            
+    <name>Tan Chingfen Graduate School of Nursing</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CHAN</campus>
+            
+    <parentUnit>CHAN-AA</parentUnit>
+            
+    <hrDeptId>C30000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ROOT</parentUnit>
+            
+    <hrDeptId>C01070</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ACCT</orgUnitId>
+            
+    <name>Department of Accounting</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-BUS</parentUnit>
+            
+    <hrDeptId>C01220</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ADM</orgUnitId>
+            
+    <name>Office of Admissions</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-SA</parentUnit>
+            
+    <hrDeptId>C01420</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-AG</orgUnitId>
+            
+    <name>College of Agricultural Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01110</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ANEQ</orgUnitId>
+            
+    <name>Department of Animal Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AG</parentUnit>
+            
+    <hrDeptId>C01200</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ATS</orgUnitId>
+            
+    <name>Department of Atmospheric Science</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ENG</parentUnit>
+            
+    <hrDeptId>C01240</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-BMS</orgUnitId>
+            
+    <name>Department of Biomedical Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-CVMBS</parentUnit>
+            
+    <hrDeptId>C01390</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-BUS</orgUnitId>
+            
+    <name>College of Business</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01120</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-CHEM</orgUnitId>
+            
+    <name>Department of Chemistry</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-CNS</parentUnit>
+            
+    <hrDeptId>C01360</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-CIS</orgUnitId>
+            
+    <name>Department of Computer Information Systems</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-BUS</parentUnit>
+            
+    <hrDeptId>C01230</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-CIVE</orgUnitId>
+            
+    <name>Department of Civil and Environmental Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ENG</parentUnit>
+            
+    <hrDeptId>C01250</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-CLSC</orgUnitId>
+            
+    <name>Department of Clinical Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-CVMBS</parentUnit>
+            
+    <hrDeptId>C01400</hrDeptId>
+            
+    <unitCategory>Health care</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-CNS</orgUnitId>
+            
+    <name>College of Natural Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01170</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-CS</orgUnitId>
+            
+    <name>Department of Computer Science</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-CNS</parentUnit>
+            
+    <hrDeptId>C01350</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-CVMBS</orgUnitId>
+            
+    <name>College of Veterinary Medicine and Biomedical Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01180</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ECE</orgUnitId>
+            
+    <name>Department of Electrical and Computer Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ENG</parentUnit>
+            
+    <hrDeptId>C01260</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ECON</orgUnitId>
+            
+    <name>Department of Economics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-LA</parentUnit>
+            
+    <hrDeptId>C01300</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ENG</orgUnitId>
+            
+    <name>Walter Scott, Jr. College of Engineering</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01130</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-FRS</orgUnitId>
+            
+    <name>Department of Forest and Rangeland Stewardship</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-WCNR</parentUnit>
+            
+    <hrDeptId>C01340</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-FWCB</orgUnitId>
+            
+    <name>Department of Fish, Wildlife, and Conservation Biology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-WCNR</parentUnit>
+            
+    <hrDeptId>C01330</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-GRAD</orgUnitId>
+            
+    <name>Graduate School</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01190</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-HHS</orgUnitId>
+            
+    <name>College of Health and Human Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01140</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-HIST</orgUnitId>
+            
+    <name>Department of History</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-LA</parentUnit>
+            
+    <hrDeptId>C01310</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-HR</orgUnitId>
+            
+    <name>Human Resources</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-OPS</parentUnit>
+            
+    <hrDeptId>C01430</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-IT</orgUnitId>
+            
+    <name>Division of IT</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-OPS</parentUnit>
+            
+    <hrDeptId>C01440</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chief Information Officer</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-LA</orgUnitId>
+            
+    <name>College of Liberal Arts</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01150</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-MATH</orgUnitId>
+            
+    <name>Department of Mathematics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-CNS</parentUnit>
+            
+    <hrDeptId>C01370</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ME</orgUnitId>
+            
+    <name>Department of Mechanical Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ENG</parentUnit>
+            
+    <hrDeptId>C01270</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-OPS</orgUnitId>
+            
+    <name>University Operations</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ROOT</parentUnit>
+            
+    <hrDeptId>C01100</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Vice President</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-PSY</orgUnitId>
+            
+    <name>Department of Psychology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-CNS</parentUnit>
+            
+    <hrDeptId>C01380</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-SA</parentUnit>
+            
+    <hrDeptId>C01410</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-RES</orgUnitId>
+            
+    <name>Office of the Vice President for Research</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ROOT</parentUnit>
+            
+    <hrDeptId>C01090</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Vice President</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-ROOT</orgUnitId>
+            
+    <name>Colorado State University (Fort Collins)</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSUS</parentUnit>
+            
+    <hrDeptId>C01020</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>President</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-SA</orgUnitId>
+            
+    <name>Division of Student Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-ROOT</parentUnit>
+            
+    <hrDeptId>C01080</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Vice President</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-SMTD</orgUnitId>
+            
+    <name>School of Music, Theatre and Dance</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-LA</parentUnit>
+            
+    <hrDeptId>C01320</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-SOE</orgUnitId>
+            
+    <name>School of Education</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-HHS</parentUnit>
+            
+    <hrDeptId>C01280</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-SOIL</orgUnitId>
+            
+    <name>Department of Soil and Crop Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AG</parentUnit>
+            
+    <hrDeptId>C01210</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Head</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-SSW</orgUnitId>
+            
+    <name>School of Social Work</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-HHS</parentUnit>
+            
+    <hrDeptId>C01290</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-FC-WCNR</orgUnitId>
+            
+    <name>Warner College of Natural Resources</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-FC</campus>
+            
+    <parentUnit>CSU-FC-AA</parentUnit>
+            
+    <hrDeptId>C01160</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-GLB-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CSU-GLB</campus>
+            
+    <parentUnit>CSU-GLB-ROOT</parentUnit>
+            
+    <hrDeptId>C01540</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-GLB-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSU-GLB</campus>
+            
+    <parentUnit>CSU-GLB-ROOT</parentUnit>
+            
+    <hrDeptId>C01550</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-GLB-ROOT</orgUnitId>
+            
+    <name>Colorado State University Global</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>CSU-GLB</campus>
+            
+    <parentUnit>CSUS</parentUnit>
+            
+    <hrDeptId>C01040</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>President</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-ROOT</parentUnit>
+            
+    <hrDeptId>C01450</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-CHASS</orgUnitId>
+            
+    <name>College of Humanities, Arts and Social Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-AA</parentUnit>
+            
+    <hrDeptId>C01510</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-CHE</orgUnitId>
+            
+    <name>College of Health and Education</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-AA</parentUnit>
+            
+    <hrDeptId>C01470</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-ENG</orgUnitId>
+            
+    <name>School of Engineering</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-STEM</parentUnit>
+            
+    <hrDeptId>C01500</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-GRAD</orgUnitId>
+            
+    <name>Graduate School</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-AA</parentUnit>
+            
+    <hrDeptId>C01520</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-HSB</orgUnitId>
+            
+    <name>Hasan School of Business</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-AA</parentUnit>
+            
+    <hrDeptId>C01460</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-NURS</orgUnitId>
+            
+    <name>School of Nursing</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-AA</parentUnit>
+            
+    <hrDeptId>C01480</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-ROOT</parentUnit>
+            
+    <hrDeptId>C01530</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-ROOT</orgUnitId>
+            
+    <name>Colorado State University Pueblo</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSUS</parentUnit>
+            
+    <hrDeptId>C01030</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>President</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-PUE-STEM</orgUnitId>
+            
+    <name>College of Science, Technology, Engineering and Mathematics</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <parentUnit>CSU-PUE-AA</parentUnit>
+            
+    <hrDeptId>C01490</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-SPUR-HYDRO</orgUnitId>
+            
+    <name>Spur Hydro (water)</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <parentUnit>CSU-SPUR-ROOT</parentUnit>
+            
+    <hrDeptId>C01580</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-SPUR-ROOT</orgUnitId>
+            
+    <name>CSU Spur</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <parentUnit>CSUS</parentUnit>
+            
+    <hrDeptId>C01050</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-SPUR-TERRA</orgUnitId>
+            
+    <name>Spur Terra (food and agriculture)</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <parentUnit>CSU-SPUR-ROOT</parentUnit>
+            
+    <hrDeptId>C01570</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSU-SPUR-VIDA</orgUnitId>
+            
+    <name>Spur Vida (animal and human health)</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <parentUnit>CSU-SPUR-ROOT</parentUnit>
+            
+    <hrDeptId>C01560</hrDeptId>
+            
+    <unitCategory>Research</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSUS</orgUnitId>
+            
+    <name>Colorado State University System (sample tenant)</name>
+            
+    <unitType>University system</unitType>
+            
+    <campus>CSUS-SO</campus>
+            
+    <hrDeptId>C01010</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chancellor</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSUS-SO-BOG</orgUnitId>
+            
+    <name>Office of the Board of Governors</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSUS-SO</campus>
+            
+    <parentUnit>CSUS-SO-ROOT</parentUnit>
+            
+    <hrDeptId>C01590</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Secretary</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSUS-SO-GC</orgUnitId>
+            
+    <name>Office of General Counsel</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSUS-SO</campus>
+            
+    <parentUnit>CSUS-SO-ROOT</parentUnit>
+            
+    <hrDeptId>C01610</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>General Counsel</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSUS-SO-IT</orgUnitId>
+            
+    <name>System Information Technology</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>CSUS-SO</campus>
+            
+    <parentUnit>CSUS-SO-ROOT</parentUnit>
+            
+    <hrDeptId>C01600</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chief Information Officer</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>CSUS-SO-ROOT</orgUnitId>
+            
+    <name>CSU System Office</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>CSUS-SO</campus>
+            
+    <parentUnit>CSUS</parentUnit>
+            
+    <hrDeptId>C01060</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chancellor</leaderTitle>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-ROOT</parentUnit>
+            
+    <hrDeptId>D01290</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-AFIN</orgUnitId>
+            
+    <name>Department of Accounting and Finance</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-CCB</parentUnit>
+            
+    <hrDeptId>D01370</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-BIOE</orgUnitId>
+            
+    <name>Department of Bioengineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-COE</parentUnit>
+            
+    <hrDeptId>D01360</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-CAS</orgUnitId>
+            
+    <name>College of Arts and Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-AA</parentUnit>
+            
+    <hrDeptId>D01310</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-CCB</orgUnitId>
+            
+    <name>Charlton College of Business</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-AA</parentUnit>
+            
+    <hrDeptId>D20000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-CEE</orgUnitId>
+            
+    <name>Department of Civil and Environmental Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-COE</parentUnit>
+            
+    <hrDeptId>D01350</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-CNHS</orgUnitId>
+            
+    <name>College of Nursing and Health Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-AA</parentUnit>
+            
+    <hrDeptId>D01330</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-COE</orgUnitId>
+            
+    <name>College of Engineering</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-AA</parentUnit>
+            
+    <hrDeptId>D10000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-CVPA</orgUnitId>
+            
+    <name>College of Visual and Performing Arts</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-AA</parentUnit>
+            
+    <hrDeptId>D01320</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-ECE</orgUnitId>
+            
+    <name>Department of Electrical and Computer Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-COE</parentUnit>
+            
+    <hrDeptId>D10210</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-EOS</orgUnitId>
+            
+    <name>Department of Estuarine and Ocean Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-SMAST</parentUnit>
+            
+    <hrDeptId>D01410</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-FO</orgUnitId>
+            
+    <name>Department of Fisheries Oceanography</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-SMAST</parentUnit>
+            
+    <hrDeptId>D01420</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-MATH</orgUnitId>
+            
+    <name>Department of Mathematics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-CAS</parentUnit>
+            
+    <hrDeptId>D01390</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-ME</orgUnitId>
+            
+    <name>Department of Mechanical Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-COE</parentUnit>
+            
+    <hrDeptId>D01340</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-MM</orgUnitId>
+            
+    <name>Department of Management and Marketing</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-CCB</parentUnit>
+            
+    <hrDeptId>D01380</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-PSY</orgUnitId>
+            
+    <name>Department of Psychology</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-CAS</parentUnit>
+            
+    <hrDeptId>D01400</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-SA</parentUnit>
+            
+    <hrDeptId>D01430</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-ROOT</orgUnitId>
+            
+    <name>UMass Dartmouth</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>D00000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-SA</orgUnitId>
+            
+    <name>Student Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-ROOT</parentUnit>
+            
+    <hrDeptId>D01300</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>DAR-SMAST</orgUnitId>
+            
+    <name>School for Marine Science and Technology</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>DAR</campus>
+            
+    <parentUnit>DAR-AA</parentUnit>
+            
+    <hrDeptId>D30000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LAW-CLIN</orgUnitId>
+            
+    <name>Clinical Programs</name>
+            
+    <unitType>Center</unitType>
+            
+    <campus>LAW</campus>
+            
+    <parentUnit>LAW-SOL</parentUnit>
+            
+    <hrDeptId>L01600</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LAW-LIB</orgUnitId>
+            
+    <name>Law Library</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>LAW</campus>
+            
+    <parentUnit>LAW-SOL</parentUnit>
+            
+    <hrDeptId>L01590</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LAW-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>LAW</campus>
+            
+    <parentUnit>LAW-ROOT</parentUnit>
+            
+    <hrDeptId>L01610</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LAW-ROOT</orgUnitId>
+            
+    <name>UMass School of Law</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>LAW</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>L00000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LAW-SOL</orgUnitId>
+            
+    <name>UMass School of Law</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>LAW</campus>
+            
+    <parentUnit>LAW-ROOT</parentUnit>
+            
+    <hrDeptId>W10000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-AA</orgUnitId>
+            
+    <name>Academic Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ROOT</parentUnit>
+            
+    <hrDeptId>L01440</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Provost</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-ACCT</orgUnitId>
+            
+    <name>Department of Accounting</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-MSB</parentUnit>
+            
+    <hrDeptId>L01570</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-CHEM</orgUnitId>
+            
+    <name>Department of Chemistry</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-KCS</parentUnit>
+            
+    <hrDeptId>L01510</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-CS</orgUnitId>
+            
+    <name>Miner School of Computer and Information Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-KCS</parentUnit>
+            
+    <hrDeptId>L10300</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-ECE</orgUnitId>
+            
+    <name>Department of Electrical and Computer Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-FCE</parentUnit>
+            
+    <hrDeptId>L01540</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-FAHSS</orgUnitId>
+            
+    <name>College of Fine Arts, Humanities and Social Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-AA</parentUnit>
+            
+    <hrDeptId>L01460</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-FCE</orgUnitId>
+            
+    <name>Francis College of Engineering</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-AA</parentUnit>
+            
+    <hrDeptId>L20000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-HON</orgUnitId>
+            
+    <name>Honors College</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-AA</parentUnit>
+            
+    <hrDeptId>L01480</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-KCS</orgUnitId>
+            
+    <name>Kennedy College of Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-AA</parentUnit>
+            
+    <hrDeptId>L10000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-MATH</orgUnitId>
+            
+    <name>Department of Mathematical Sciences</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-KCS</parentUnit>
+            
+    <hrDeptId>L01490</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-MIE</orgUnitId>
+            
+    <name>Department of Mechanical and Industrial Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-FCE</parentUnit>
+            
+    <hrDeptId>L01520</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-MSB</orgUnitId>
+            
+    <name>Manning School of Business</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-AA</parentUnit>
+            
+    <hrDeptId>L40000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-NURS</orgUnitId>
+            
+    <name>Solomont School of Nursing</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ZCH</parentUnit>
+            
+    <hrDeptId>L01550</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-PH</orgUnitId>
+            
+    <name>Department of Public Health</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ZCH</parentUnit>
+            
+    <hrDeptId>L01560</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-PHYS</orgUnitId>
+            
+    <name>Department of Physics and Applied Physics</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-KCS</parentUnit>
+            
+    <hrDeptId>L01500</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-PLAS</orgUnitId>
+            
+    <name>Department of Plastics Engineering</name>
+            
+    <unitType>Department</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-FCE</parentUnit>
+            
+    <hrDeptId>L01530</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chair</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-REG</orgUnitId>
+            
+    <name>Office of the Registrar</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-SA</parentUnit>
+            
+    <hrDeptId>L01580</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Registrar</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-ROOT</orgUnitId>
+            
+    <name>UMass Lowell</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>L00000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-SA</orgUnitId>
+            
+    <name>Student Affairs</name>
+            
+    <unitType>Division</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-ROOT</parentUnit>
+            
+    <hrDeptId>L01450</hrDeptId>
+            
+    <unitCategory>Student services</unitCategory>
+            
+    <leaderTitle>Vice Chancellor</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-SOE</orgUnitId>
+            
+    <name>School of Education</name>
+            
+    <unitType>School</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-AA</parentUnit>
+            
+    <hrDeptId>L01470</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>LOW-ZCH</orgUnitId>
+            
+    <name>Zuckerberg College of Health Sciences</name>
+            
+    <unitType>College</unitType>
+            
+    <campus>LOW</campus>
+            
+    <parentUnit>LOW-AA</parentUnit>
+            
+    <hrDeptId>L30000</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Dean</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>SYSTEM</orgUnitId>
+            
+    <name>UMass System (sample tenant)</name>
+            
+    <unitType>University system</unitType>
+            
+    <campus>UMP</campus>
+            
+    <hrDeptId>S00000</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>President</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-CTRL</orgUnitId>
+            
+    <name>Office of the Controller</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>U01630</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Controller</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-HR</orgUnitId>
+            
+    <name>University Human Resources</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>P20000</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chief Human Resources Officer</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-OGC</orgUnitId>
+            
+    <name>Office of the General Counsel</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>U01620</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>General Counsel</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-OIR</orgUnitId>
+            
+    <name>Office of Institutional Research</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>P30000</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-ONL</orgUnitId>
+            
+    <name>UMass Online</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>U01640</hrDeptId>
+            
+    <unitCategory>Academic</unitCategory>
+            
+    <leaderTitle>Executive Director</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-ROOT</orgUnitId>
+            
+    <name>UMass President's Office</name>
+            
+    <unitType>Campus</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>SYSTEM</parentUnit>
+            
+    <hrDeptId>U00000</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>President</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+      
+  <OrgUnit>
+            
+    <orgUnitId>UMP-UITS</orgUnitId>
+            
+    <name>University Information Technology Services</name>
+            
+    <unitType>Administrative office</unitType>
+            
+    <campus>UMP</campus>
+            
+    <parentUnit>UMP-ROOT</parentUnit>
+            
+    <hrDeptId>P10000</hrDeptId>
+            
+    <unitCategory>Administrative</unitCategory>
+            
+    <leaderTitle>Chief Information Officer</leaderTitle>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </OrgUnit>
+  
+</root>

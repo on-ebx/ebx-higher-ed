@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <notificationMessage x:card="10" x:creationTime="1a04867bc85" x:creator="Uebx-systemUser" x:lastTime="1a04867bb72" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="67B54B50-A2DE-11F1-ABD7-0054CEE0161D" x:version="2.0">
+    <id>1</id>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>[OfferedTo] Work item notification</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>[Proposé] Notification de bon de travail</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <message>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>[OfferedTo] New work item</label>
+        <description>Today at ${system.time}, a new work item has been offered to you. You may accept it.</description>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>[Proposé] Nouveau bon de travail</label>
+        <description>Aujourd'hui à ${system.time}, un nouveau bon de travail vous a été proposé. Vous pouvez le prendre en charge.</description>
+      </localizedDocumentations>
+    </message>
+    <type xsi:nil="true"/>
+  </notificationMessage>
+  <notificationMessage x:card="10" x:creationTime="1a04867bc87" x:creator="Uebx-systemUser" x:lastTime="1a04867bb72" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="67B59970-A2DE-11F1-ABD7-0054CEE0161D" x:version="2.0">
+    <id>2</id>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>[AllocatedTo] Work item notification</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>[Alloué] Notification de bon de travail</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </documentation>
+    <message>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>[AllocatedTo] New work item</label>
+        <description>Today at ${system.time}, a new work item has been allocated to you.</description>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label>[Alloué] Nouveau bon de travail</label>
+        <description>Aujourd'hui à ${system.time}, un nouveau bon de travail vous a été alloué.</description>
+      </localizedDocumentations>
+    </message>
+    <type xsi:nil="true"/>
+  </notificationMessage>
+</x:table>

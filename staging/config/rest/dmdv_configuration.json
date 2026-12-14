@@ -1,0 +1,71 @@
+{
+ "rows": [
+  {
+   "content": {
+    "uuid": {
+     "content": "7a1c2e10-4b6d-4f3a-9e21-0d5f8c3b7a01"
+    },
+    "name": {
+     "content": "HigherEdReportingLines"
+    },
+    "graphType": {
+     "content": 2
+    },
+    "graphOrientation": {
+     "content": 2
+    },
+    "linkRouting": {
+     "content": true
+    },
+    "highlightColor": {
+     "content": "#FF0000"
+    },
+    "maxNumberNode": {
+     "content": 10
+    },
+    "version": {
+     "content": "6.2.0"
+    },
+    "updatedDateTime": {
+     "content": "2026-12-13T11:10:56.415"
+    },
+    "viewMode": {
+     "content": 1
+    },
+    "owner": {
+     "content": "Badministrator"
+    },
+    "permissions": {
+     "content": [
+      {
+       "content": {
+        "profile": {
+         "content": "Beveryone"
+        },
+        "restriction": {
+         "content": false
+        },
+        "actions": {
+         "content": {
+          "useConfiguration": {
+           "content": true
+          },
+          "updateConfiguration": {
+           "content": true
+          },
+          "deleteConfiguration": {
+           "content": false
+          },
+          "exportService": {
+           "content": true
+          }
+         }
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

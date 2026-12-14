@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<head xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="15" x:creationTime="1a0d8959d8b" x:creator="Uebx-systemUser" x:lastTime="1a185d2b2ed" x:lastUser="Uebx-systemUser" x:uuid="67DB45B0-B8DE-11F1-B6A3-00D8990089E3" x:version="2.0">
+  <creator>Uebx-systemUser</creator>
+  <uuid>67DB45B0-B8DE-11F1-B6A3-00D8990089E3</uuid>
+  <parentReference xsi:nil="true"/>
+  <persistenceInfo xsi:nil="true"/>
+  <owner>Beveryone</owner>
+  <schema>
+    <uri xsi:nil="true"/>
+    <module>ebx-root-1.0</module>
+    <pathInModule>/WEB-INF/ebx/schemas/workflow/workflow_configuration_1.1.xsd</pathInModule>
+    <className xsi:nil="true"/>
+    <fileName xsi:nil="true"/>
+    <publicationName xsi:nil="true"/>
+    <variant xsi:nil="true"/>
+    <datasetExtensionBuilder xsi:nil="true"/>
+  </schema>
+  <documentation>
+    <localizedDocumentations>
+      <locale>en_US</locale>
+      <label>Configuration</label>
+      <description xsi:nil="true"/>
+    </localizedDocumentations>
+    <localizedDocumentations>
+      <locale>fr_FR</locale>
+      <label>Configuration</label>
+      <description xsi:nil="true"/>
+    </localizedDocumentations>
+  </documentation>
+  <activated>true</activated>
+  <lastUser>Uebx-systemUser</lastUser>
+</head>

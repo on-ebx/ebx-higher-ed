@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:root xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" x:card="28" x:creationTime="19f5a3d6df2" x:creator="Uebx-systemUser" x:lastTime="1a276543d0a" x:lastUser="Uebx-systemUser" x:uuid="1317FD20-7E87-11F1-9337-0006427823CE" x:version="2.0">
+  <sessionInfo>
+    <locale xsi:nil="true"/>
+    <maxInactiveInterval>1800</maxInactiveInterval>
+  </sessionInfo>
+  <interfaceConfiguration>
+    <entryConfiguration>
+      <loginURL xsi:nil="true"/>
+    </entryConfiguration>
+    <urlConfiguration>
+      <servletHttp xsi:nil="true"/>
+      <uiServletHttp xsi:nil="true"/>
+      <servletHttps xsi:nil="true"/>
+      <uiServletHttps xsi:nil="true"/>
+      <externalResourceHttp xsi:nil="true"/>
+      <externalResourceHttps xsi:nil="true"/>
+    </urlConfiguration>
+    <exitConfiguration>
+      <normalRedirection>
+        <url xsi:nil="true"/>
+        <target xsi:nil="true"/>
+      </normalRedirection>
+      <errorRedirection>
+        <url xsi:nil="true"/>
+        <target xsi:nil="true"/>
+      </errorRedirection>
+      <redirectionRestriction x:emptyList="true"/>
+    </exitConfiguration>
+  </interfaceConfiguration>
+  <domain>
+    <properties>
+      <activated>true</activated>
+      <perspectiveType>Advanced</perspectiveType>
+      <allowedProfiles>Badministrator</allowedProfiles>
+      <allowedDevices x:emptyList="true"/>
+      <defaultSelection xsi:nil="true"/>
+    </properties>
+    <toolStatus>
+      <toolStatus>true</toolStatus>
+      <toolStatusCloseMessage>Access is temporarily forbidden.</toolStatusCloseMessage>
+    </toolStatus>
+    <securityPolicy>
+      <securityPolicyIPRestriction>false</securityPolicyIPRestriction>
+      <securityPolicyIPv4Pattern>*\.*\.*\.*</securityPolicyIPv4Pattern>
+      <securityPolicyUniqueSession>false</securityPolicyUniqueSession>
+    </securityPolicy>
+  </domain>
+</x:root>

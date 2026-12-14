@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-FAC-01</criterionId>
+            
+    <rubric>RUB-FAC</rubric>
+            
+    <sortOrder>1</sortOrder>
+            
+    <category>Research excellence</category>
+            
+    <name>Research quality and impact</name>
+            
+    <weight>35</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Recognised leader of an important line of work for career stage</anchor4>
+            
+    <anchor3>Strong, independent research record</anchor3>
+            
+    <anchor2>Promising but early</anchor2>
+            
+    <anchor1>Limited evidence</anchor1>
+            
+    <evidenceFaculty>Selected works read by the committee; funding; field-normalised indicators as context only (DORA)</evidenceFaculty>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-FAC-02</criterionId>
+            
+    <rubric>RUB-FAC</rubric>
+            
+    <sortOrder>2</sortOrder>
+            
+    <category>Teaching and mentoring</category>
+            
+    <name>Teaching and mentoring</name>
+            
+    <weight>25</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Evidence of excellent, inclusive teaching and mentoring</anchor4>
+            
+    <anchor3>Solid teaching record</anchor3>
+            
+    <anchor2>Some teaching experience</anchor2>
+            
+    <anchor1>Little or none</anchor1>
+            
+    <evidenceFaculty>Teaching statement, evaluations, teaching demo</evidenceFaculty>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-FAC-03</criterionId>
+            
+    <rubric>RUB-FAC</rubric>
+            
+    <sortOrder>3</sortOrder>
+            
+    <category>Feasibility and plan</category>
+            
+    <name>Research agenda and funding plan</name>
+            
+    <weight>10</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Ambitious, fundable 5-year agenda</anchor4>
+            
+    <anchor3>Clear agenda</anchor3>
+            
+    <anchor2>General agenda</anchor2>
+            
+    <anchor1>Unclear</anchor1>
+            
+    <evidenceFaculty>Research statement, job talk</evidenceFaculty>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-FAC-04</criterionId>
+            
+    <rubric>RUB-FAC</rubric>
+            
+    <sortOrder>4</sortOrder>
+            
+    <category>Program fit and goals</category>
+            
+    <name>Fit with department needs</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Fills a stated need and connects to several colleagues</anchor4>
+            
+    <anchor3>Good fit</anchor3>
+            
+    <anchor2>Partial fit</anchor2>
+            
+    <anchor1>Poor fit</anchor1>
+            
+    <evidenceFaculty>Search priorities, research statement</evidenceFaculty>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-FAC-05</criterionId>
+            
+    <rubric>RUB-FAC</rubric>
+            
+    <sortOrder>5</sortOrder>
+            
+    <category>Service and leadership</category>
+            
+    <name>Service and collegiality</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Leadership in service to the field and institution</anchor4>
+            
+    <anchor3>Regular service</anchor3>
+            
+    <anchor2>Some service</anchor2>
+            
+    <anchor1>None</anchor1>
+            
+    <evidenceFaculty>CV, letters</evidenceFaculty>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-GR-01</criterionId>
+            
+    <rubric>RUB-GR</rubric>
+            
+    <sortOrder>1</sortOrder>
+            
+    <category>Academic preparation</category>
+            
+    <name>Quantitative and computing preparation</name>
+            
+    <weight>30</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Strong grades in statistics, linear algebra and programming, or equivalent work</anchor4>
+            
+    <anchor3>Good preparation with minor gaps</anchor3>
+            
+    <anchor2>Prerequisites met, some weaker areas</anchor2>
+            
+    <anchor1>Missing prerequisites</anchor1>
+            
+    <evidenceStudent>Transcript, prerequisite courses, certifications</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-GR-02</criterionId>
+            
+    <rubric>RUB-GR</rubric>
+            
+    <sortOrder>2</sortOrder>
+            
+    <category>Program fit and goals</category>
+            
+    <name>Goals and program fit</name>
+            
+    <weight>25</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Specific career goals the program clearly serves</anchor4>
+            
+    <anchor3>Clear goals, good fit</anchor3>
+            
+    <anchor2>Generic goals</anchor2>
+            
+    <anchor1>Goals unclear or misaligned</anchor1>
+            
+    <evidenceStudent>Statement of purpose</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-GR-03</criterionId>
+            
+    <rubric>RUB-GR</rubric>
+            
+    <sortOrder>3</sortOrder>
+            
+    <category>Research excellence</category>
+            
+    <name>Applied projects and work experience</name>
+            
+    <weight>20</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Led data projects with measurable impact</anchor4>
+            
+    <anchor3>Hands-on project or work experience</anchor3>
+            
+    <anchor2>Coursework projects</anchor2>
+            
+    <anchor1>None</anchor1>
+            
+    <evidenceStudent>CV, portfolio</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-GR-04</criterionId>
+            
+    <rubric>RUB-GR</rubric>
+            
+    <sortOrder>4</sortOrder>
+            
+    <category>Recommendations</category>
+            
+    <name>Recommendations</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Detailed evidence of top-tier ability</anchor4>
+            
+    <anchor3>Positive and specific</anchor3>
+            
+    <anchor2>Positive but generic</anchor2>
+            
+    <anchor1>Weak or missing</anchor1>
+            
+    <evidenceStudent>Two letters</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-GR-05</criterionId>
+            
+    <rubric>RUB-GR</rubric>
+            
+    <sortOrder>5</sortOrder>
+            
+    <category>Context and resilience</category>
+            
+    <name>Context and trajectory</name>
+            
+    <weight>10</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Strong upward trajectory against real constraints</anchor4>
+            
+    <anchor3>Clear growth</anchor3>
+            
+    <anchor2>Some context</anchor2>
+            
+    <anchor1>No context</anchor1>
+            
+    <evidenceStudent>Statement, CV</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RD-01</criterionId>
+            
+    <rubric>RUB-RD</rubric>
+            
+    <sortOrder>1</sortOrder>
+            
+    <category>Research excellence</category>
+            
+    <name>Research experience and potential</name>
+            
+    <weight>30</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Independent contribution to research, ideally a paper or presentation</anchor4>
+            
+    <anchor3>Substantial research experience with clear understanding</anchor3>
+            
+    <anchor2>Some research exposure</anchor2>
+            
+    <anchor1>Little or none</anchor1>
+            
+    <evidenceScholar>Research statement, CV, publications, posters</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RD-02</criterionId>
+            
+    <rubric>RUB-RD</rubric>
+            
+    <sortOrder>2</sortOrder>
+            
+    <category>Academic preparation</category>
+            
+    <name>Academic preparation</name>
+            
+    <weight>20</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Excellent record in core subjects</anchor4>
+            
+    <anchor3>Strong record</anchor3>
+            
+    <anchor2>Meets expectations</anchor2>
+            
+    <anchor1>Gaps in core preparation</anchor1>
+            
+    <evidenceScholar>Transcript</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RD-03</criterionId>
+            
+    <rubric>RUB-RD</rubric>
+            
+    <sortOrder>3</sortOrder>
+            
+    <category>Program fit and goals</category>
+            
+    <name>Fit with faculty and program</name>
+            
+    <weight>20</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Named advisors with active, matching research</anchor4>
+            
+    <anchor3>Clear match to a research area</anchor3>
+            
+    <anchor2>General match</anchor2>
+            
+    <anchor1>Unclear match</anchor1>
+            
+    <evidenceScholar>Statement, research tags</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RD-04</criterionId>
+            
+    <rubric>RUB-RD</rubric>
+            
+    <sortOrder>4</sortOrder>
+            
+    <category>Recommendations</category>
+            
+    <name>Recommendations</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Research mentors describe independence and creativity</anchor4>
+            
+    <anchor3>Positive research letters</anchor3>
+            
+    <anchor2>Positive but generic</anchor2>
+            
+    <anchor1>Weak or missing</anchor1>
+            
+    <evidenceScholar>Three letters</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RD-05</criterionId>
+            
+    <rubric>RUB-RD</rubric>
+            
+    <sortOrder>5</sortOrder>
+            
+    <category>Context and resilience</category>
+            
+    <name>Persistence and context</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Sustained progress against significant obstacles</anchor4>
+            
+    <anchor3>Clear persistence</anchor3>
+            
+    <anchor2>Some context</anchor2>
+            
+    <anchor1>No context</anchor1>
+            
+    <evidenceScholar>Statement</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RS-01</criterionId>
+            
+    <rubric>RUB-RS</rubric>
+            
+    <sortOrder>1</sortOrder>
+            
+    <category>Research excellence</category>
+            
+    <name>Research track record (quality)</name>
+            
+    <weight>35</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Field-changing contributions, independence evident</anchor4>
+            
+    <anchor3>Strong, recognised contributions</anchor3>
+            
+    <anchor2>Solid output for career stage</anchor2>
+            
+    <anchor1>Limited output</anchor1>
+            
+    <evidenceScholar>Selected publications read by reviewers; field-normalised citation percentile as context only; career breaks taken into account</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RS-02</criterionId>
+            
+    <rubric>RUB-RS</rubric>
+            
+    <sortOrder>2</sortOrder>
+            
+    <category>Feasibility and plan</category>
+            
+    <name>Proposed research program</name>
+            
+    <weight>25</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Original, feasible plan with clear milestones</anchor4>
+            
+    <anchor3>Strong plan</anchor3>
+            
+    <anchor2>Reasonable plan, some gaps</anchor2>
+            
+    <anchor1>Unclear or infeasible</anchor1>
+            
+    <evidenceScholar>Research proposal</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RS-03</criterionId>
+            
+    <rubric>RUB-RS</rubric>
+            
+    <sortOrder>3</sortOrder>
+            
+    <category>Program fit and goals</category>
+            
+    <name>Fit with host lab and mentor</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Complements and extends the host's program</anchor4>
+            
+    <anchor3>Good fit</anchor3>
+            
+    <anchor2>Partial fit</anchor2>
+            
+    <anchor1>Weak fit</anchor1>
+            
+    <evidenceScholar>Mentor statement</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RS-04</criterionId>
+            
+    <rubric>RUB-RS</rubric>
+            
+    <sortOrder>4</sortOrder>
+            
+    <category>Service and leadership</category>
+            
+    <name>Mentoring, outreach and leadership</name>
+            
+    <weight>10</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Leads mentoring or community programs</anchor4>
+            
+    <anchor3>Regular contribution</anchor3>
+            
+    <anchor2>Occasional</anchor2>
+            
+    <anchor1>None</anchor1>
+            
+    <evidenceScholar>CV</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-RS-05</criterionId>
+            
+    <rubric>RUB-RS</rubric>
+            
+    <sortOrder>5</sortOrder>
+            
+    <category>Recommendations</category>
+            
+    <name>Recommendations</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Exceptional, comparative endorsement</anchor4>
+            
+    <anchor3>Strong</anchor3>
+            
+    <anchor2>Positive</anchor2>
+            
+    <anchor1>Weak</anchor1>
+            
+    <evidenceScholar>Letters</evidenceScholar>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-UG-01</criterionId>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <sortOrder>1</sortOrder>
+            
+    <category>Academic preparation</category>
+            
+    <name>Academic preparation in context</name>
+            
+    <weight>30</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Most rigorous curriculum available, top grades, strong upward trend</anchor4>
+            
+    <anchor3>Rigorous curriculum with strong grades</anchor3>
+            
+    <anchor2>Solid curriculum, grades meet program expectations</anchor2>
+            
+    <anchor1>Limited rigor or grades below program expectations</anchor1>
+            
+    <evidenceStudent>Transcript, school profile, course rigor relative to what the school offers; test scores only if submitted</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-UG-02</criterionId>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <sortOrder>2</sortOrder>
+            
+    <category>Program fit and goals</category>
+            
+    <name>Curiosity and interest in computing</name>
+            
+    <weight>20</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Sustained self-driven exploration (projects, clubs, courses) with clear goals</anchor4>
+            
+    <anchor3>Clear, specific interest backed by activities</anchor3>
+            
+    <anchor2>General interest with some evidence</anchor2>
+            
+    <anchor1>Interest stated but not shown</anchor1>
+            
+    <evidenceStudent>Essay, activities list, projects</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-UG-03</criterionId>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <sortOrder>3</sortOrder>
+            
+    <category>Research excellence</category>
+            
+    <name>Projects and creative work</name>
+            
+    <weight>10</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Original project with visible results or recognition</anchor4>
+            
+    <anchor3>Completed projects beyond class work</anchor3>
+            
+    <anchor2>Class projects only</anchor2>
+            
+    <anchor1>None described</anchor1>
+            
+    <evidenceStudent>Portfolio links, activities</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-UG-04</criterionId>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <sortOrder>4</sortOrder>
+            
+    <category>Service and leadership</category>
+            
+    <name>Contribution to others</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Leads sustained work that benefits others</anchor4>
+            
+    <anchor3>Meaningful, ongoing contribution</anchor3>
+            
+    <anchor2>Occasional participation</anchor2>
+            
+    <anchor1>Little evidence</anchor1>
+            
+    <evidenceStudent>Activities, work and family responsibilities count</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-UG-05</criterionId>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <sortOrder>5</sortOrder>
+            
+    <category>Context and resilience</category>
+            
+    <name>Context and resilience</name>
+            
+    <weight>15</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Exceptional achievement relative to obstacles faced</anchor4>
+            
+    <anchor3>Clear growth through challenges</anchor3>
+            
+    <anchor2>Some context described</anchor2>
+            
+    <anchor1>No context available</anchor1>
+            
+    <evidenceStudent>Essay, counselor letter, school profile</evidenceStudent>
+        
+  </RubricCriterion>
+      
+  <RubricCriterion>
+            
+    <criterionId>RUB-UG-06</criterionId>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <sortOrder>6</sortOrder>
+            
+    <category>Recommendations</category>
+            
+    <name>Recommendations</name>
+            
+    <weight>10</weight>
+            
+    <mustHave>false</mustHave>
+            
+    <anchor4>Specific, enthusiastic, 'best in years'</anchor4>
+            
+    <anchor3>Specific and positive</anchor3>
+            
+    <anchor2>Generic but positive</anchor2>
+            
+    <anchor1>Lukewarm or missing</anchor1>
+            
+    <evidenceStudent>Counselor and teacher letters</evidenceStudent>
+        
+  </RubricCriterion>
+  
+</root>
