@@ -65,6 +65,11 @@ items when a step fails.
 - **Table views** (`ebx-views`): REST cannot insert a view and cannot change a view's `schemaKey`. Views are created in
   the EBX UI, then completed over REST (PUT), or shipped in the app archive.
 - **AI functions** on a model that already has matching: add them in the DMA UI.
+- **Enumeration labels**: the data-model tools cannot write them. Enter them in the DMA screen (field › Simple controls ›
+  Enumeration); `tools/compliance/model.py` (`ENUM_LABELS`) keeps the compliance ones, and `tools/test.sh` checks they
+  are in the core archive.
+- **Publishing a model imported from another server** can be refused by `publish_data_model`
+  (`PUBLICATION_OWNED_BY_ANOTHER_MODEL`, seen on ebx-privacy upgraded over an old install); the DMA Publish screen works.
 
 ## Build, test, package
 

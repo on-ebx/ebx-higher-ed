@@ -27,6 +27,23 @@ OFFENSE_GROUPS = ('CRIMINAL_OFFENSE', 'HATE_CRIME_ONLY', 'VAWA_OFFENSE', 'ARREST
 CSA_CATEGORIES = ('CAMPUS_POLICE_OR_SECURITY', 'SECURITY_RESPONSIBILITY', 'DESIGNATED_REPORTING_OFFICIAL', 'SIGNIFICANT_RESPONSIBILITY')
 STAFF_GROUPS = ('COMMAND', 'COMMAND_STAFF', 'GENERAL_STAFF')
 
+# Labels of the enumeration values (en-US). The data-model tools cannot write them: they were entered in the DMA screen
+# (field > Simple controls > Enumeration) and travel with the model in the core archive. Keep them in step.
+ENUM_LABELS = {
+    'FEDERAL': 'Federal', 'STATE': 'State', 'CAMPUS_SAFETY': 'Campus safety', 'CIVIL_RIGHTS': 'Civil rights',
+    'EMERGENCY_MANAGEMENT': 'Emergency management', 'PRIVACY': 'Privacy', 'CAMPUS': 'Campus',
+    'ON_CAMPUS_STUDENT_HOUSING': 'On-campus student housing', 'NONCAMPUS': 'Noncampus building or property',
+    'PUBLIC_PROPERTY': 'Public property', 'INSTITUTION': 'The institution',
+    'RECOGNIZED_STUDENT_ORGANIZATION': 'A recognized student organization', 'CRIMINAL_OFFENSE': 'Criminal offense',
+    'HATE_CRIME_ONLY': 'Counted only as a hate crime', 'VAWA_OFFENSE': 'VAWA offense',
+    'ARREST_OR_REFERRAL': 'Arrest or disciplinary referral', 'HAZING': 'Hazing',
+    'CAMPUS_POLICE_OR_SECURITY': 'Campus police or security department',
+    'SECURITY_RESPONSIBILITY': 'Has campus security responsibilities',
+    'DESIGNATED_REPORTING_OFFICIAL': 'Designated to receive crime reports',
+    'SIGNIFICANT_RESPONSIBILITY': 'Significant responsibility for students and campus activities',
+    'COMMAND': 'Command', 'COMMAND_STAFF': 'Command Staff', 'GENERAL_STAFF': 'General Staff',
+}
+
 TABLES = [
     ('ComplianceRegulation', 'Regulations', 'The laws and standards the campuses answer to, one register', [
         ('code', pk_str(30), 'Code'),

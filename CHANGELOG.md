@@ -21,7 +21,7 @@ Campus compliance, and Higher Ed as a domain of the ebx-privacy module (docs/com
 - **Tools.** `tools/compliance/model.py` (the model patch and table settings as data), `tools/compliance/load.py` (the
   reference rows, for an instance installed from 1.0.0). `tools/test.sh` checks the names, the reference rows against
   their enumerations, the sample rows, and that the packaged privacy description matches the tool.
-- **Archives refreshed** from the test server: core 63 components (the ten compliance tables added), app 40 (the
+- **Archives refreshed** from the test server: core 63 components (the ten compliance tables added, their value labels), app 40 (the
   "Campus compliance" menus of the three perspectives, 11 new menu icons in the module).
 - **Not in 1.1.0, on purpose.** State campus-safety and emergency-management acts (they differ by state: an institution
   adds its own). Review comments stay with the application's admission record (ebx-privacy registers a table through a

@@ -80,6 +80,9 @@ check(all(r["regulation"] in regs for r in ref["ComplianceRoleType"]), "every co
 enum_of = {f[0]: f[1][2] for t in model.TABLES for f in t[3] if f[1][0] == "enum"}
 check(all(r["level"] in enum_of["level"] and r["area"] in enum_of["area"] for r in ref["ComplianceRegulation"]), "regulation levels and areas are in their enumerations")
 check(all(o["offenseGroup"] in enum_of["offenseGroup"] for o in ref["CleryOffense"]), "offense groups are in their enumeration")
+check(all(v in model.ENUM_LABELS for vals in enum_of.values() for v in vals), "every enumeration value of the compliance tables has a label")
+model_xml = " ".join(z.read(n).decode("utf-8", "ignore") for n in z.namelist() if n.startswith("HigherEdPeople360Datamodel/"))
+check(all(l in model_xml for l in model.ENUM_LABELS.values()), "the enumeration labels travel in the core archive")
 sample = json.load(open(os.path.join(root, "staging/compliance/sample.json")))
 roles = {r["code"] for r in ref["ComplianceRoleType"]}; courses = {c["code"] for c in ref["ComplianceCourse"]}
 check(all(a["roleType"] in roles for a in sample["ComplianceAssignment"]) and all(t["course"] in courses for t in sample["ComplianceTraining"]), "sample rows name loaded roles and courses")

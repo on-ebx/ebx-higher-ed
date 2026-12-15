@@ -38164,7 +38164,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a24d75ee03" x:creator="Uebx-systemUser" x:lastTime="1a277292aed" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="E2229531-F1C3-11F1-B104-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a24d75ee03" x:creator="Uebx-systemUser" x:lastTime="1a2772e058d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="E2229531-F1C3-11F1-B104-00D8990089E3" x:version="2.0">
     <uuid>E2229531-F1C3-11F1-B104-00D8990089E3</uuid>
     <elementName>Application</elementName>
     <container>6830A281-EF61-11F1-8B49-00D8990089E3</container>
@@ -41862,7 +41862,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a24d75eef7" x:creator="Uebx-systemUser" x:lastTime="1a2772934af" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="E247D071-F1C3-11F1-B104-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a24d75eef7" x:creator="Uebx-systemUser" x:lastTime="1a2772e0fe0" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="E247D071-F1C3-11F1-B104-00D8990089E3" x:version="2.0">
     <uuid>E247D071-F1C3-11F1-B104-00D8990089E3</uuid>
     <elementName>Review</elementName>
     <container>6830A281-EF61-11F1-8B49-00D8990089E3</container>
@@ -43097,7 +43097,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a24d75ef33" x:creator="Uebx-systemUser" x:lastTime="1a277293ac6" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="E250F830-F1C3-11F1-B104-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a24d75ef33" x:creator="Uebx-systemUser" x:lastTime="1a2772e15e2" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="E250F830-F1C3-11F1-B104-00D8990089E3" x:version="2.0">
     <uuid>E250F830-F1C3-11F1-B104-00D8990089E3</uuid>
     <elementName>ReviewScore</elementName>
     <container>6830A281-EF61-11F1-8B49-00D8990089E3</container>
@@ -44305,7 +44305,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a2509d119d" x:creator="Uebx-systemUser" x:lastTime="1a277292e94" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="0B0144D0-F23F-11F1-B104-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a2509d119d" x:creator="Uebx-systemUser" x:lastTime="1a2772e09a9" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="0B0144D0-F23F-11F1-B104-00D8990089E3" x:version="2.0">
     <uuid>0B0144D0-F23F-11F1-B104-00D8990089E3</uuid>
     <elementName>Credential</elementName>
     <container>6830A281-EF61-11F1-8B49-00D8990089E3</container>
@@ -50212,7 +50212,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a27715f1b0" x:creator="Uebx-systemUser" x:lastTime="1a27715f17d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="DCB22B00-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a27715f1b0" x:creator="Uebx-systemUser" x:lastTime="1a2772bbde6" x:lastUser="Uadmin" x:state="C" x:uuid="DCB22B00-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
     <uuid>DCB22B00-F81D-11F1-9F20-00D8990089E3</uuid>
     <elementName>level</elementName>
     <container>DCAA89E0-F81D-11F1-9F20-00D8990089E3</container>
@@ -50225,11 +50225,26 @@
         <label>Level</label>
         <description xsi:nil="true"/>
       </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
     </documentation>
     <information xsi:nil="true"/>
     <minOccurs>
       <value>1</value>
-      <errorMessage xsi:nil="true"/>
+      <errorMessage>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </errorMessage>
     </minOccurs>
     <maxOccurs xsi:nil="true"/>
     <xsDefaultValue xsi:nil="true"/>
@@ -50242,24 +50257,64 @@
       <xsMinLength xsi:nil="true"/>
       <xsMaxLength>
         <value>20</value>
-        <validation xsi:nil="true"/>
-        <errorMessage xsi:nil="true"/>
+        <validation>
+          <blocksCommit xsi:nil="true"/>
+        </validation>
+        <errorMessage>
+          <severity>error</severity>
+          <defaultMessage>true</defaultMessage>
+          <messageNotLocalized xsi:nil="true"/>
+          <message xsi:nil="true"/>
+        </errorMessage>
       </xsMaxLength>
       <xsPattern xsi:nil="true"/>
       <xsFractionDigit xsi:nil="true"/>
       <xsTotalDigit xsi:nil="true"/>
       <xsEnumeration>
         <value>FEDERAL</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Federal</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Federal</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>STATE</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>State</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>State</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
-      <xsEnumerationValidation xsi:nil="true"/>
-      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsEnumerationValidation>
+        <blocksCommit xsi:nil="true"/>
+      </xsEnumerationValidation>
+      <xsEnumerationValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </xsEnumerationValidationMessages>
       <xsMinConstants xsi:nil="true"/>
       <xsMaxConstants xsi:nil="true"/>
     </constraintsSimple>
@@ -50279,8 +50334,15 @@
       <osdConstraintEnumeration xsi:nil="true"/>
       <osdConstraintNomenclature xsi:nil="true"/>
       <osdConstraintEnumerationPath xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation>
+        <blocksCommit xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidation>
+      <osdConstraintEnumerationPathValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidationMessages>
       <osdConstraintNomenclaturePath xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>
@@ -50312,7 +50374,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a27715f1c4" x:creator="Uebx-systemUser" x:lastTime="1a27715f17d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="DCB53840-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a27715f1c4" x:creator="Uebx-systemUser" x:lastTime="1a2772bdf45" x:lastUser="Uadmin" x:state="C" x:uuid="DCB53840-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
     <uuid>DCB53840-F81D-11F1-9F20-00D8990089E3</uuid>
     <elementName>area</elementName>
     <container>DCAA89E0-F81D-11F1-9F20-00D8990089E3</container>
@@ -50325,11 +50387,26 @@
         <label>Area</label>
         <description xsi:nil="true"/>
       </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
     </documentation>
     <information xsi:nil="true"/>
     <minOccurs>
       <value>1</value>
-      <errorMessage xsi:nil="true"/>
+      <errorMessage>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </errorMessage>
     </minOccurs>
     <maxOccurs xsi:nil="true"/>
     <xsDefaultValue xsi:nil="true"/>
@@ -50342,34 +50419,100 @@
       <xsMinLength xsi:nil="true"/>
       <xsMaxLength>
         <value>30</value>
-        <validation xsi:nil="true"/>
-        <errorMessage xsi:nil="true"/>
+        <validation>
+          <blocksCommit xsi:nil="true"/>
+        </validation>
+        <errorMessage>
+          <severity>error</severity>
+          <defaultMessage>true</defaultMessage>
+          <messageNotLocalized xsi:nil="true"/>
+          <message xsi:nil="true"/>
+        </errorMessage>
       </xsMaxLength>
       <xsPattern xsi:nil="true"/>
       <xsFractionDigit xsi:nil="true"/>
       <xsTotalDigit xsi:nil="true"/>
       <xsEnumeration>
         <value>CAMPUS_SAFETY</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Campus safety</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Campus safety</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>CIVIL_RIGHTS</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Civil rights</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Civil rights</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>EMERGENCY_MANAGEMENT</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Emergency management</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Emergency management</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>PRIVACY</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Privacy</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Privacy</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
-      <xsEnumerationValidation xsi:nil="true"/>
-      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsEnumerationValidation>
+        <blocksCommit xsi:nil="true"/>
+      </xsEnumerationValidation>
+      <xsEnumerationValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </xsEnumerationValidationMessages>
       <xsMinConstants xsi:nil="true"/>
       <xsMaxConstants xsi:nil="true"/>
     </constraintsSimple>
@@ -50389,8 +50532,15 @@
       <osdConstraintEnumeration xsi:nil="true"/>
       <osdConstraintNomenclature xsi:nil="true"/>
       <osdConstraintEnumerationPath xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation>
+        <blocksCommit xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidation>
+      <osdConstraintEnumerationPathValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidationMessages>
       <osdConstraintNomenclaturePath xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>
@@ -51802,7 +51952,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a27715f27a" x:creator="Uebx-systemUser" x:lastTime="1a27715f17d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="DCD0FDA0-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a27715f27a" x:creator="Uebx-systemUser" x:lastTime="1a2772c0069" x:lastUser="Uadmin" x:state="C" x:uuid="DCD0FDA0-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
     <uuid>DCD0FDA0-F81D-11F1-9F20-00D8990089E3</uuid>
     <elementName>geographyType</elementName>
     <container>DCC8C040-F81D-11F1-9F20-00D8990089E3</container>
@@ -51815,11 +51965,26 @@
         <label>Clery geography type</label>
         <description xsi:nil="true"/>
       </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
     </documentation>
     <information xsi:nil="true"/>
     <minOccurs>
       <value>1</value>
-      <errorMessage xsi:nil="true"/>
+      <errorMessage>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </errorMessage>
     </minOccurs>
     <maxOccurs xsi:nil="true"/>
     <xsDefaultValue xsi:nil="true"/>
@@ -51832,34 +51997,100 @@
       <xsMinLength xsi:nil="true"/>
       <xsMaxLength>
         <value>30</value>
-        <validation xsi:nil="true"/>
-        <errorMessage xsi:nil="true"/>
+        <validation>
+          <blocksCommit xsi:nil="true"/>
+        </validation>
+        <errorMessage>
+          <severity>error</severity>
+          <defaultMessage>true</defaultMessage>
+          <messageNotLocalized xsi:nil="true"/>
+          <message xsi:nil="true"/>
+        </errorMessage>
       </xsMaxLength>
       <xsPattern xsi:nil="true"/>
       <xsFractionDigit xsi:nil="true"/>
       <xsTotalDigit xsi:nil="true"/>
       <xsEnumeration>
         <value>CAMPUS</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Campus</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Campus</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>ON_CAMPUS_STUDENT_HOUSING</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>On-campus student housing</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>On-campus student housing</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>NONCAMPUS</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Noncampus building or property</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Noncampus building or property</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>PUBLIC_PROPERTY</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Public property</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Public property</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
-      <xsEnumerationValidation xsi:nil="true"/>
-      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsEnumerationValidation>
+        <blocksCommit xsi:nil="true"/>
+      </xsEnumerationValidation>
+      <xsEnumerationValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </xsEnumerationValidationMessages>
       <xsMinConstants xsi:nil="true"/>
       <xsMaxConstants xsi:nil="true"/>
     </constraintsSimple>
@@ -51879,8 +52110,15 @@
       <osdConstraintEnumeration xsi:nil="true"/>
       <osdConstraintNomenclature xsi:nil="true"/>
       <osdConstraintEnumerationPath xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation>
+        <blocksCommit xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidation>
+      <osdConstraintEnumerationPathValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidationMessages>
       <osdConstraintNomenclaturePath xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>
@@ -52450,7 +52688,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a27715f2be" x:creator="Uebx-systemUser" x:lastTime="1a27715f17d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="DCDB5DE0-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a27715f2be" x:creator="Uebx-systemUser" x:lastTime="1a2772d06b4" x:lastUser="Uadmin" x:state="C" x:uuid="DCDB5DE0-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
     <uuid>DCDB5DE0-F81D-11F1-9F20-00D8990089E3</uuid>
     <elementName>controlledBy</elementName>
     <container>DCC8C040-F81D-11F1-9F20-00D8990089E3</container>
@@ -52463,11 +52701,26 @@
         <label>Owned or controlled by</label>
         <description xsi:nil="true"/>
       </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
     </documentation>
     <information xsi:nil="true"/>
     <minOccurs>
       <value>0</value>
-      <errorMessage xsi:nil="true"/>
+      <errorMessage>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </errorMessage>
     </minOccurs>
     <maxOccurs xsi:nil="true"/>
     <xsDefaultValue xsi:nil="true"/>
@@ -52480,24 +52733,64 @@
       <xsMinLength xsi:nil="true"/>
       <xsMaxLength>
         <value>40</value>
-        <validation xsi:nil="true"/>
-        <errorMessage xsi:nil="true"/>
+        <validation>
+          <blocksCommit xsi:nil="true"/>
+        </validation>
+        <errorMessage>
+          <severity>error</severity>
+          <defaultMessage>true</defaultMessage>
+          <messageNotLocalized xsi:nil="true"/>
+          <message xsi:nil="true"/>
+        </errorMessage>
       </xsMaxLength>
       <xsPattern xsi:nil="true"/>
       <xsFractionDigit xsi:nil="true"/>
       <xsTotalDigit xsi:nil="true"/>
       <xsEnumeration>
         <value>INSTITUTION</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>The institution</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>The institution</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>RECOGNIZED_STUDENT_ORGANIZATION</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>A recognized student organization</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>A recognized student organization</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
-      <xsEnumerationValidation xsi:nil="true"/>
-      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsEnumerationValidation>
+        <blocksCommit xsi:nil="true"/>
+      </xsEnumerationValidation>
+      <xsEnumerationValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </xsEnumerationValidationMessages>
       <xsMinConstants xsi:nil="true"/>
       <xsMaxConstants xsi:nil="true"/>
     </constraintsSimple>
@@ -52517,8 +52810,15 @@
       <osdConstraintEnumeration xsi:nil="true"/>
       <osdConstraintNomenclature xsi:nil="true"/>
       <osdConstraintEnumerationPath xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation>
+        <blocksCommit xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidation>
+      <osdConstraintEnumerationPathValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidationMessages>
       <osdConstraintNomenclaturePath xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>
@@ -53028,7 +53328,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a27715f2ff" x:creator="Uebx-systemUser" x:lastTime="1a27715f17d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="DCE548F0-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a27715f2ff" x:creator="Uebx-systemUser" x:lastTime="1a2772cb78a" x:lastUser="Uadmin" x:state="C" x:uuid="DCE548F0-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
     <uuid>DCE548F0-F81D-11F1-9F20-00D8990089E3</uuid>
     <elementName>offenseGroup</elementName>
     <container>DCDEE050-F81D-11F1-9F20-00D8990089E3</container>
@@ -53041,11 +53341,26 @@
         <label>Group</label>
         <description xsi:nil="true"/>
       </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
     </documentation>
     <information xsi:nil="true"/>
     <minOccurs>
       <value>1</value>
-      <errorMessage xsi:nil="true"/>
+      <errorMessage>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </errorMessage>
     </minOccurs>
     <maxOccurs xsi:nil="true"/>
     <xsDefaultValue xsi:nil="true"/>
@@ -53058,39 +53373,118 @@
       <xsMinLength xsi:nil="true"/>
       <xsMaxLength>
         <value>30</value>
-        <validation xsi:nil="true"/>
-        <errorMessage xsi:nil="true"/>
+        <validation>
+          <blocksCommit xsi:nil="true"/>
+        </validation>
+        <errorMessage>
+          <severity>error</severity>
+          <defaultMessage>true</defaultMessage>
+          <messageNotLocalized xsi:nil="true"/>
+          <message xsi:nil="true"/>
+        </errorMessage>
       </xsMaxLength>
       <xsPattern xsi:nil="true"/>
       <xsFractionDigit xsi:nil="true"/>
       <xsTotalDigit xsi:nil="true"/>
       <xsEnumeration>
         <value>CRIMINAL_OFFENSE</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Criminal offense</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Criminal offense</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>HATE_CRIME_ONLY</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Counted only as a hate crime</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Counted only as a hate crime</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>VAWA_OFFENSE</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>VAWA offense</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>VAWA offense</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>ARREST_OR_REFERRAL</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Arrest or disciplinary referral</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Arrest or disciplinary referral</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>HAZING</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Hazing</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Hazing</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
-      <xsEnumerationValidation xsi:nil="true"/>
-      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsEnumerationValidation>
+        <blocksCommit xsi:nil="true"/>
+      </xsEnumerationValidation>
+      <xsEnumerationValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </xsEnumerationValidationMessages>
       <xsMinConstants xsi:nil="true"/>
       <xsMaxConstants xsi:nil="true"/>
     </constraintsSimple>
@@ -53110,8 +53504,15 @@
       <osdConstraintEnumeration xsi:nil="true"/>
       <osdConstraintNomenclature xsi:nil="true"/>
       <osdConstraintEnumerationPath xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation>
+        <blocksCommit xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidation>
+      <osdConstraintEnumerationPathValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidationMessages>
       <osdConstraintNomenclaturePath xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>
@@ -54431,7 +54832,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a27715f3a2" x:creator="Uebx-systemUser" x:lastTime="1a27715f17d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="DCFE2820-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a27715f3a2" x:creator="Uebx-systemUser" x:lastTime="1a2772d378a" x:lastUser="Uadmin" x:state="C" x:uuid="DCFE2820-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
     <uuid>DCFE2820-F81D-11F1-9F20-00D8990089E3</uuid>
     <elementName>staffGroup</elementName>
     <container>DCF8A9E0-F81D-11F1-9F20-00D8990089E3</container>
@@ -54444,11 +54845,26 @@
         <label>Staff group</label>
         <description xsi:nil="true"/>
       </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
     </documentation>
     <information xsi:nil="true"/>
     <minOccurs>
       <value>1</value>
-      <errorMessage xsi:nil="true"/>
+      <errorMessage>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </errorMessage>
     </minOccurs>
     <maxOccurs xsi:nil="true"/>
     <xsDefaultValue xsi:nil="true"/>
@@ -54461,29 +54877,82 @@
       <xsMinLength xsi:nil="true"/>
       <xsMaxLength>
         <value>20</value>
-        <validation xsi:nil="true"/>
-        <errorMessage xsi:nil="true"/>
+        <validation>
+          <blocksCommit xsi:nil="true"/>
+        </validation>
+        <errorMessage>
+          <severity>error</severity>
+          <defaultMessage>true</defaultMessage>
+          <messageNotLocalized xsi:nil="true"/>
+          <message xsi:nil="true"/>
+        </errorMessage>
       </xsMaxLength>
       <xsPattern xsi:nil="true"/>
       <xsFractionDigit xsi:nil="true"/>
       <xsTotalDigit xsi:nil="true"/>
       <xsEnumeration>
         <value>COMMAND</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Command</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Command</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>COMMAND_STAFF</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Command Staff</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Command Staff</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>GENERAL_STAFF</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>General Staff</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>General Staff</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
-      <xsEnumerationValidation xsi:nil="true"/>
-      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsEnumerationValidation>
+        <blocksCommit xsi:nil="true"/>
+      </xsEnumerationValidation>
+      <xsEnumerationValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </xsEnumerationValidationMessages>
       <xsMinConstants xsi:nil="true"/>
       <xsMaxConstants xsi:nil="true"/>
     </constraintsSimple>
@@ -54503,8 +54972,15 @@
       <osdConstraintEnumeration xsi:nil="true"/>
       <osdConstraintNomenclature xsi:nil="true"/>
       <osdConstraintEnumerationPath xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation>
+        <blocksCommit xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidation>
+      <osdConstraintEnumerationPathValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidationMessages>
       <osdConstraintNomenclaturePath xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>
@@ -55643,7 +56119,7 @@
       <osdLinkedField xsi:nil="true"/>
     </propertiesAdvanced>
   </nodeRef>
-  <nodeRef x:card="75" x:creationTime="1a27715f418" x:creator="Uebx-systemUser" x:lastTime="1a27715f17d" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="DD102980-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
+  <nodeRef x:card="75" x:creationTime="1a27715f418" x:creator="Uebx-systemUser" x:lastTime="1a2772b4a71" x:lastUser="Uadmin" x:state="C" x:uuid="DD102980-F81D-11F1-9F20-00D8990089E3" x:version="2.0">
     <uuid>DD102980-F81D-11F1-9F20-00D8990089E3</uuid>
     <elementName>csaCategory</elementName>
     <container>DD0972C0-F81D-11F1-9F20-00D8990089E3</container>
@@ -55656,11 +56132,26 @@
         <label>Campus security authority category</label>
         <description>For the role CAMPUS_SECURITY_AUTHORITY: which of the four kinds of 34 CFR 668.46(a).</description>
       </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>fr_FR</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+      <localizedDocumentations>
+        <locale>it_IT</locale>
+        <label xsi:nil="true"/>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
     </documentation>
     <information xsi:nil="true"/>
     <minOccurs>
       <value>0</value>
-      <errorMessage xsi:nil="true"/>
+      <errorMessage>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </errorMessage>
     </minOccurs>
     <maxOccurs xsi:nil="true"/>
     <xsDefaultValue xsi:nil="true"/>
@@ -55673,34 +56164,100 @@
       <xsMinLength xsi:nil="true"/>
       <xsMaxLength>
         <value>40</value>
-        <validation xsi:nil="true"/>
-        <errorMessage xsi:nil="true"/>
+        <validation>
+          <blocksCommit xsi:nil="true"/>
+        </validation>
+        <errorMessage>
+          <severity>error</severity>
+          <defaultMessage>true</defaultMessage>
+          <messageNotLocalized xsi:nil="true"/>
+          <message xsi:nil="true"/>
+        </errorMessage>
       </xsMaxLength>
       <xsPattern xsi:nil="true"/>
       <xsFractionDigit xsi:nil="true"/>
       <xsTotalDigit xsi:nil="true"/>
       <xsEnumeration>
         <value>CAMPUS_POLICE_OR_SECURITY</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Campus police or security department</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Campus police or security department</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>SECURITY_RESPONSIBILITY</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Has campus security responsibilities</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Has campus security responsibilities</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>DESIGNATED_REPORTING_OFFICIAL</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Designated to receive crime reports</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Designated to receive crime reports</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
       <xsEnumeration>
         <value>SIGNIFICANT_RESPONSIBILITY</value>
-        <osdLabel xsi:nil="true"/>
-        <localizedLabel xsi:nil="true"/>
+        <osdLabel>Significant responsibility for students and campus activities</osdLabel>
+        <localizedLabel>
+          <localizedDocumentations>
+            <locale>en_US</locale>
+            <label>Significant responsibility for students and campus activities</label>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>fr_FR</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+          <localizedDocumentations>
+            <locale>it_IT</locale>
+            <label xsi:nil="true"/>
+          </localizedDocumentations>
+        </localizedLabel>
       </xsEnumeration>
-      <xsEnumerationValidation xsi:nil="true"/>
-      <xsEnumerationValidationMessages xsi:nil="true"/>
+      <xsEnumerationValidation>
+        <blocksCommit xsi:nil="true"/>
+      </xsEnumerationValidation>
+      <xsEnumerationValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </xsEnumerationValidationMessages>
       <xsMinConstants xsi:nil="true"/>
       <xsMaxConstants xsi:nil="true"/>
     </constraintsSimple>
@@ -55720,8 +56277,15 @@
       <osdConstraintEnumeration xsi:nil="true"/>
       <osdConstraintNomenclature xsi:nil="true"/>
       <osdConstraintEnumerationPath xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidation xsi:nil="true"/>
-      <osdConstraintEnumerationPathValidationMessages xsi:nil="true"/>
+      <osdConstraintEnumerationPathValidation>
+        <blocksCommit xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidation>
+      <osdConstraintEnumerationPathValidationMessages>
+        <severity>error</severity>
+        <defaultMessage>true</defaultMessage>
+        <messageNotLocalized xsi:nil="true"/>
+        <message xsi:nil="true"/>
+      </osdConstraintEnumerationPathValidationMessages>
       <osdConstraintNomenclaturePath xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidation xsi:nil="true"/>
       <osdConstraintNomenclaturePathValidationMessages xsi:nil="true"/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--XML schema generated from EBX(R) DMA instance [reference=HigherEdPeople360] on Mon Dec 14 19:45:12 EST 2026 by user [admin].--><xs:schema xmlns:ebxbnd="urn:ebx-schemas:binding_1.0" xmlns:ebxs="urn:ebx-schemas:session_1.0" xmlns:fmt="urn:ebx-schemas:format_1.0" xmlns:osd="urn:ebx-schemas:common_1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+<!--XML schema generated from EBX(R) DMA instance [reference=HigherEdPeople360] on Mon Dec 14 19:50:10 EST 2026 by user [admin].--><xs:schema xmlns:ebxbnd="urn:ebx-schemas:binding_1.0" xmlns:ebxs="urn:ebx-schemas:session_1.0" xmlns:fmt="urn:ebx-schemas:format_1.0" xmlns:osd="urn:ebx-schemas:common_1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
       
   <xs:import namespace="urn:ebx-schemas:common_1.0" schemaLocation="http://schema.orchestranetworks.com/common_1.0.xsd"/>
       
@@ -14793,9 +14793,25 @@
                                                             
                     <xs:maxLength value="20"/>
                                                             
-                    <xs:enumeration value="FEDERAL"/>
+                    <xs:enumeration value="FEDERAL" osd:label="Federal">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Federal</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="STATE"/>
+                    <xs:enumeration value="STATE" osd:label="State">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">State</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                         
                   </xs:restriction>
                                                   
@@ -14821,13 +14837,45 @@
                                                             
                     <xs:maxLength value="30"/>
                                                             
-                    <xs:enumeration value="CAMPUS_SAFETY"/>
+                    <xs:enumeration value="CAMPUS_SAFETY" osd:label="Campus safety">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Campus safety</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="CIVIL_RIGHTS"/>
+                    <xs:enumeration value="CIVIL_RIGHTS" osd:label="Civil rights">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Civil rights</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="EMERGENCY_MANAGEMENT"/>
+                    <xs:enumeration value="EMERGENCY_MANAGEMENT" osd:label="Emergency management">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Emergency management</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="PRIVACY"/>
+                    <xs:enumeration value="PRIVACY" osd:label="Privacy">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Privacy</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                         
                   </xs:restriction>
                                                   
@@ -15297,13 +15345,45 @@
                                                             
                     <xs:maxLength value="30"/>
                                                             
-                    <xs:enumeration value="CAMPUS"/>
+                    <xs:enumeration value="CAMPUS" osd:label="Campus">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Campus</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="ON_CAMPUS_STUDENT_HOUSING"/>
+                    <xs:enumeration value="ON_CAMPUS_STUDENT_HOUSING" osd:label="On-campus student housing">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">On-campus student housing</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="NONCAMPUS"/>
+                    <xs:enumeration value="NONCAMPUS" osd:label="Noncampus building or property">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Noncampus building or property</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="PUBLIC_PROPERTY"/>
+                    <xs:enumeration value="PUBLIC_PROPERTY" osd:label="Public property">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Public property</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                         
                   </xs:restriction>
                                                   
@@ -15453,9 +15533,25 @@
                                                             
                     <xs:maxLength value="40"/>
                                                             
-                    <xs:enumeration value="INSTITUTION"/>
+                    <xs:enumeration value="INSTITUTION" osd:label="The institution">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">The institution</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="RECOGNIZED_STUDENT_ORGANIZATION"/>
+                    <xs:enumeration value="RECOGNIZED_STUDENT_ORGANIZATION" osd:label="A recognized student organization">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">A recognized student organization</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                         
                   </xs:restriction>
                                                   
@@ -15607,15 +15703,55 @@
                                                             
                     <xs:maxLength value="30"/>
                                                             
-                    <xs:enumeration value="CRIMINAL_OFFENSE"/>
+                    <xs:enumeration value="CRIMINAL_OFFENSE" osd:label="Criminal offense">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Criminal offense</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="HATE_CRIME_ONLY"/>
+                    <xs:enumeration value="HATE_CRIME_ONLY" osd:label="Counted only as a hate crime">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Counted only as a hate crime</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="VAWA_OFFENSE"/>
+                    <xs:enumeration value="VAWA_OFFENSE" osd:label="VAWA offense">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">VAWA offense</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="ARREST_OR_REFERRAL"/>
+                    <xs:enumeration value="ARREST_OR_REFERRAL" osd:label="Arrest or disciplinary referral">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Arrest or disciplinary referral</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="HAZING"/>
+                    <xs:enumeration value="HAZING" osd:label="Hazing">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Hazing</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                         
                   </xs:restriction>
                                                   
@@ -16035,11 +16171,35 @@
                                                             
                     <xs:maxLength value="20"/>
                                                             
-                    <xs:enumeration value="COMMAND"/>
+                    <xs:enumeration value="COMMAND" osd:label="Command">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Command</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="COMMAND_STAFF"/>
+                    <xs:enumeration value="COMMAND_STAFF" osd:label="Command Staff">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Command Staff</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="GENERAL_STAFF"/>
+                    <xs:enumeration value="GENERAL_STAFF" osd:label="General Staff">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">General Staff</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                         
                   </xs:restriction>
                                                   
@@ -16413,13 +16573,45 @@
                                                             
                     <xs:maxLength value="40"/>
                                                             
-                    <xs:enumeration value="CAMPUS_POLICE_OR_SECURITY"/>
+                    <xs:enumeration value="CAMPUS_POLICE_OR_SECURITY" osd:label="Campus police or security department">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Campus police or security department</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="SECURITY_RESPONSIBILITY"/>
+                    <xs:enumeration value="SECURITY_RESPONSIBILITY" osd:label="Has campus security responsibilities">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Has campus security responsibilities</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="DESIGNATED_REPORTING_OFFICIAL"/>
+                    <xs:enumeration value="DESIGNATED_REPORTING_OFFICIAL" osd:label="Designated to receive crime reports">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Designated to receive crime reports</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                             
-                    <xs:enumeration value="SIGNIFICANT_RESPONSIBILITY"/>
+                    <xs:enumeration value="SIGNIFICANT_RESPONSIBILITY" osd:label="Significant responsibility for students and campus activities">
+                                                                  
+                      <xs:annotation>
+                                                                        
+                        <xs:documentation xml:lang="en-US">Significant responsibility for students and campus activities</xs:documentation>
+                                                                    
+                      </xs:annotation>
+                                                              
+                    </xs:enumeration>
                                                         
                   </xs:restriction>
                                                   
