@@ -1,0 +1,650 @@
+{
+ "domain": {
+  "code": "HIGHER_ED_PEOPLE",
+  "label": "Personnes de l'enseignement supérieur (Higher Ed People 360)",
+  "labelEn": "Higher education people (Higher Ed People 360)",
+  "dataspace": "HigherEdMastering",
+  "dataset": "HigherEdPeople360",
+  "dataModel": "urn:ebx:publication:HigherEdPeople360",
+  "subjectTable": "/root/Person",
+  "residenceCountryPath": null,
+  "relationEndPath": null,
+  "lastContactPath": null,
+  "defaultCategory": "STUDENT",
+  "active": true,
+  "regulations": [
+   "FERPA",
+   "GLBA_SR"
+  ]
+ },
+ "activity": {
+  "name": "Informations d'annuaire des étudiants (FERPA)",
+  "nameEn": "Student directory information (FERPA)",
+  "description": "Publication des informations d'annuaire (nom, adresse électronique, programme, diplômes) ; l'étudiant peut s'y opposer (34 CFR 99.37).",
+  "descriptionEn": "Disclosure of directory information (name, e-mail address, program, degrees); a student may opt out (34 CFR 99.37).",
+  "controllerRole": "CONTROLLER",
+  "domain": "HIGHER_ED_PEOPLE",
+  "subjectCategories": [
+   "STUDENT",
+   "ALUMNUS"
+  ],
+  "dataCategories": [
+   "IDENTITY",
+   "CONTACT",
+   "EDUCATION"
+  ],
+  "status": "ACTIVE"
+ },
+ "purpose": {
+  "label": "Communication des informations d'annuaire",
+  "labelEn": "Disclosure of directory information",
+  "consentRequired": false
+ },
+ "tables": [
+  {
+   "tablePath": "/root/Person",
+   "pathToSubject": null,
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./enterpriseGuid",
+     "category": "IDENTITY",
+     "anonymizationRule": "KEEP",
+     "identifierRole": "CUSTOMER_ID"
+    },
+    {
+     "fieldPath": "./legalFirstName",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": "FIRST_NAME"
+    },
+    {
+     "fieldPath": "./legalMiddleName",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./legalLastName",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": "LAST_NAME"
+    },
+    {
+     "fieldPath": "./preferredFirstName",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./nameSuffix",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./pronouns",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./dateOfBirth",
+     "category": "IDENTITY",
+     "anonymizationRule": "YEAR_ONLY",
+     "identifierRole": "BIRTH_DATE"
+    },
+    {
+     "fieldPath": "./countryOfBirth",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./citizenshipCountry",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./languagesSpoken",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./deceasedDate",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./universityEmail",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": "EMAIL"
+    },
+    {
+     "fieldPath": "./personalEmail",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": "EMAIL"
+    },
+    {
+     "fieldPath": "./mobilePhone",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": "PHONE"
+    },
+    {
+     "fieldPath": "./homeAddress/line1",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./homeAddress/line2",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./homeAddress/city",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./homeAddress/postalCode",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./homeAddress/state",
+     "category": "LOCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./homeAddress/country",
+     "category": "LOCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": "COUNTRY"
+    },
+    {
+     "fieldPath": "./residency",
+     "category": "LOCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./netId",
+     "category": "ONLINE_ID",
+     "anonymizationRule": "UNIQUE_TOKEN",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./photo",
+     "category": "IMAGE",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./identityDocuments",
+     "category": "ID_DOCUMENT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/PersonIdentifier",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./identifierValue",
+     "category": "ID_DOCUMENT",
+     "anonymizationRule": "UNIQUE_TOKEN",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./documentImage",
+     "category": "ID_DOCUMENT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/PersonAddress",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./line1",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./line2",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./city",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./postalCode",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./stateProvince",
+     "category": "LOCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./country",
+     "category": "LOCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/PersonContactPoint",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./contactValue",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/SourceRecord",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./firstName",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./lastName",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./dateOfBirth",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./email",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./phone",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./postalCode",
+     "category": "CONTACT",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/ReconciliationCase",
+   "pathToSubject": "./candidatePerson",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./evidence",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./resolutionNote",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./attachments",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/ProcessingEvent",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./detail",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/LifecycleEvent",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./description",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/Affiliation",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./title",
+     "category": "PROFESSIONAL",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/AcademicRecord",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./studentId",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./cumulativeGpa",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./creditsEarned",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./academicStanding",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./transcripts",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./admissionDocuments",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/Degree",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./degreeName",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./conferredDate",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./honors",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./diploma",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./certificates",
+     "category": "EDUCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/Credential",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./credentialNumber",
+     "category": "ID_DOCUMENT",
+     "anonymizationRule": "UNIQUE_TOKEN",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./files",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./notes",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./aiCheck",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/Consent",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./note",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./signedForm",
+     "category": "IDENTITY",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/Employment",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./hrEmplId",
+     "category": "PROFESSIONAL",
+     "anonymizationRule": "UNIQUE_TOKEN",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./jobTitle",
+     "category": "PROFESSIONAL",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./annualSalary",
+     "category": "FINANCIAL",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./employmentDocuments",
+     "category": "PROFESSIONAL",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/Application",
+   "pathToSubject": "./applicant",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./gpa",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./priorDegree",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./priorInstitution",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./publications",
+     "category": "PROFESSIONAL",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./orcid",
+     "category": "ONLINE_ID",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./knownAs",
+     "category": "IDENTITY",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./countryOfResidence",
+     "category": "LOCATION",
+     "anonymizationRule": "KEEP",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./aiBrief",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./aiChecks",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./aiScoreExplanation",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./aiLetterDraft",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    },
+    {
+     "fieldPath": "./decisionRationale",
+     "category": "EDUCATION",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/ComplianceAssignment",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./notes",
+     "category": "PROFESSIONAL",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  },
+  {
+   "tablePath": "/root/ComplianceTraining",
+   "pathToSubject": "./person",
+   "onErasure": "ANONYMIZE",
+   "fields": [
+    {
+     "fieldPath": "./evidence",
+     "category": "PROFESSIONAL",
+     "anonymizationRule": "EMPTY",
+     "identifierRole": null
+    }
+   ]
+  }
+ ]
+}

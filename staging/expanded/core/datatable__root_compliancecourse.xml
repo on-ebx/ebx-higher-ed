@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <ComplianceCourse>
+            
+    <code>CSA_TRAINING</code>
+            
+    <name>Campus security authority training</name>
+            
+    <provider>Institution</provider>
+            
+    <validityMonths>12</validityMonths>
+            
+    <sourceUrl>https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-D/section-668.46</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>ICS-300</code>
+            
+    <name>Intermediate Incident Command System for Expanding Incidents (instructor-led)</name>
+            
+    <provider>State emergency management agency</provider>
+            
+    <sourceUrl>https://training.fema.gov/nims/</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>ICS-400</code>
+            
+    <name>Advanced Incident Command System for Command and General Staff (instructor-led)</name>
+            
+    <provider>State emergency management agency</provider>
+            
+    <sourceUrl>https://training.fema.gov/nims/</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>IS-100.c</code>
+            
+    <name>Introduction to the Incident Command System, ICS-100</name>
+            
+    <provider>FEMA Emergency Management Institute</provider>
+            
+    <sourceUrl>https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>IS-200.c</code>
+            
+    <name>Basic Incident Command System for Initial Response, ICS-200</name>
+            
+    <provider>FEMA Emergency Management Institute</provider>
+            
+    <sourceUrl>https://training.fema.gov/is/courseoverview.aspx?code=IS-200.c</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>IS-363</code>
+            
+    <name>Introduction to Emergency Management for Higher Education</name>
+            
+    <provider>FEMA Emergency Management Institute</provider>
+            
+    <sourceUrl>https://training.fema.gov/is/courseoverview.aspx?code=IS-363</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>IS-700.b</code>
+            
+    <name>An Introduction to the National Incident Management System</name>
+            
+    <provider>FEMA Emergency Management Institute</provider>
+            
+    <sourceUrl>https://training.fema.gov/is/courseoverview.aspx?code=IS-700.b</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>IS-800.d</code>
+            
+    <name>National Response Framework, An Introduction</name>
+            
+    <provider>FEMA Emergency Management Institute</provider>
+            
+    <sourceUrl>https://training.fema.gov/is/courseoverview.aspx?code=IS-800.d</sourceUrl>
+        
+  </ComplianceCourse>
+      
+  <ComplianceCourse>
+            
+    <code>TITLE_IX_TRAINING</code>
+            
+    <name>Title IX training for Coordinators, investigators, decision-makers and facilitators</name>
+            
+    <provider>Institution</provider>
+            
+    <validityMonths>12</validityMonths>
+            
+    <sourceUrl>https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-106</sourceUrl>
+        
+  </ComplianceCourse>
+  
+</root>

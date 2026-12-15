@@ -291,223 +291,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Employment/salaryCurrency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/SourceRecord/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
         "used dataset from the table reference defined on node /root/Credential/documentLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Person/citizenshipCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -555,31 +339,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:Higher Ed People 360",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/Person/citizenshipCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -604,6 +364,102 @@
       "type":"StagingElement",
       "paths":[
         "used dataset from the table reference defined on node /root/Person/languagesSpoken in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -675,6 +531,102 @@
       },
       "type":"StagingElement",
       "paths":[
+        "used dataset from the table reference defined on node /root/SourceRecord/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
         "used dataset from the table reference defined on node /root/Campus/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
@@ -699,7 +651,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -723,7 +675,31 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/Employment/salaryCurrency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -771,7 +747,31 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:Higher Ed People 360",
+      "isWeak":true,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -854,7 +854,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/PersonAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -878,7 +878,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -926,103 +926,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/PersonAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -1070,151 +974,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Credential/documentLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Person/languagesSpoken in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
         "used dataset from the table reference defined on node /root/Person/homeAddress/state in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-      "isWeak":false,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdPeople360"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/Person/homeAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -1262,7 +1022,79 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Person/languagesSpoken in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -1310,6 +1142,126 @@
       },
       "type":"StagingElement",
       "paths":[
+        "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Person/homeAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
         "used dataset from the table reference defined on node /root/Campus/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
@@ -1334,7 +1286,55 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Credential/documentLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BReferenceData"
+        },
+        "id":"ReferenceDataHub"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+      "isWeak":false,
+      "targetLabel":"Dataset:Reference Data Hub",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdPeople360"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -1562,7 +1562,7 @@
         "id":"HigherEdLanding"
       },
       "name":"HigherEdLandingDatamodelPublication1",
-      "hash":"bfa580cdbbe5053f9b1dc67bf5f60933abedc50576db005e4023bcea2fc39f69",
+      "hash":"691588c7a54deae9421b701a248d00b2ac7ef3ed09f53993a214a2c29d1b45e5",
       "dependencies":[
       ]
     },
@@ -3373,7 +3373,7 @@
         "id":"HigherEdPeople360"
       },
       "name":"HigherEdPeople360Datamodel",
-      "hash":"d789507401a347e097a9cdb642b435144f4377f286e0bcfcf68656d8eadc3a8e",
+      "hash":"cae7e151ca44352086d8a1b35f10757d8521348ac68406e5947427b4f870f471",
       "dependencies":[
         {
           "addon":"ebx-addon-mame",
@@ -3474,223 +3474,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Employment/salaryCurrency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/SourceRecord/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
             "used dataset from the table reference defined on node /root/Credential/documentLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Person/citizenshipCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -3738,31 +3522,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:Higher Ed People 360",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/Person/citizenshipCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -3787,6 +3547,102 @@
           "type":"StagingElement",
           "paths":[
             "used dataset from the table reference defined on node /root/Person/languagesSpoken in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -3858,6 +3714,102 @@
           },
           "type":"StagingElement",
           "paths":[
+            "used dataset from the table reference defined on node /root/SourceRecord/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
             "used dataset from the table reference defined on node /root/Campus/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
@@ -3882,7 +3834,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -3906,7 +3858,31 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/Employment/salaryCurrency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -3954,7 +3930,31 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:Higher Ed People 360",
+          "isWeak":true,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -3976,7 +3976,7 @@
         "id":"HigherEdPeople360"
       },
       "name":"HigherEdPeople360DatamodelPublication",
-      "hash":"856ce65abef0666a5082f76490e1b0034af83b662feb7165478e767cba0fe497",
+      "hash":"ae00c9708088c919b00a96042fbd8259ae68cdc67f008add2f2a4c326bc2b392",
       "dependencies":[
         {
           "addon":"ebx-addon-mame",
@@ -4050,7 +4050,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/PersonAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -4074,7 +4074,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -4122,103 +4122,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/PersonAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -4266,151 +4170,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Credential/documentLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Person/languagesSpoken in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
             "used dataset from the table reference defined on node /root/Person/homeAddress/state in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
-          "isWeak":false,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdPeople360"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/Person/homeAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -4458,7 +4218,79 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Opportunity/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/Application/countryOfResidence in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Person/languagesSpoken in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Campus/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Person/countryOfBirth in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -4506,6 +4338,126 @@
           },
           "type":"StagingElement",
           "paths":[
+            "used dataset from the table reference defined on node /root/Credential/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Person/homeAddress/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Opportunity/currency in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Campus/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/PersonAddress/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
             "used dataset from the table reference defined on node /root/Campus/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
@@ -4530,7 +4482,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/Employment/workCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/PersonIdentifier/issuingCountry in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -4540,6 +4492,444 @@
             "id":"ReferenceDataHub"
           },
           "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Credential/documentLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdPeople360",
+          "isWeak":false,
+          "targetLabel":"Dataset:Reference Data Hub",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdPeople360"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/Campus/instructionLanguage in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BReferenceData"
+            },
+            "id":"ReferenceDataHub"
+          },
+          "canBreakCycles":true
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/CampusRegulation"
+      },
+      "name":"datatable__root_campusregulation",
+      "hash":"0c7d9cb7d778f7cf8b5b6fff772921aaa6e1d2531da5472f7cb778d14367d3e0",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Campus regulations",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/CampusRegulation"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/CleryGeography"
+      },
+      "name":"datatable__root_clerygeography",
+      "hash":"aca0f64ea3dcb3ca44882a51c956e61e3ae17809e17c2ef6cf2b7b571db2ece4",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Clery geography",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/CleryGeography"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/CleryOffense"
+      },
+      "name":"datatable__root_cleryoffense",
+      "hash":"29c8ecbddb63ec5d51dde0cef570670700c15bf3bcb3c24fd2bd530d2d121ae1",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Clery offenses",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/CleryOffense"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/ComplianceAssignment"
+      },
+      "name":"datatable__root_complianceassignment",
+      "hash":"86f56d431fad3e0053852b05fc1cc306ff4234c3d45edcc7151a54535d6ab327",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Compliance assignments",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/ComplianceAssignment"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/ComplianceCourse"
+      },
+      "name":"datatable__root_compliancecourse",
+      "hash":"5f5cd63f4ee15745995ce23f5de55f574105bb10689184c097eabec874883fbc",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Compliance courses",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/ComplianceCourse"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/ComplianceRegulation"
+      },
+      "name":"datatable__root_complianceregulation",
+      "hash":"610c59a6807edde35684fe4ee876702cee05a82b485709269f40e8f38fa0fda6",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Regulations",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/ComplianceRegulation"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/ComplianceRoleType"
+      },
+      "name":"datatable__root_complianceroletype",
+      "hash":"327e562b306b3596fea38bc7dd51bcd4cae0a0cabcdff28bea2e8b436a4e1c97",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Compliance roles",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/ComplianceRoleType"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/ComplianceTraining"
+      },
+      "name":"datatable__root_compliancetraining",
+      "hash":"a03a71bb5645338df921b5d8b3371c0e9459349ae346d8b5da0a17965a3ea816",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Compliance trainings",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/ComplianceTraining"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/HateCrimeBiasCategory"
+      },
+      "name":"datatable__root_hatecrimebiascategory",
+      "hash":"1233492b8ad1bb277c1cdfb141bf6e1137e64e634944ca9b1ab134b6440d5884",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Hate crime bias categories",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/HateCrimeBiasCategory"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
+        }
+      ]
+    },
+    {
+      "elementId":{
+        "typeName":"DataTable",
+        "context":{
+          "Dataspace":"BHigherEdMastering",
+          "Dataset":"HigherEdPeople360"
+        },
+        "id":"/root/IncidentCommandPosition"
+      },
+      "name":"datatable__root_incidentcommandposition",
+      "hash":"32ae83a3b5395152803ab431575c85e036af3da796a852314ec890e3086f4375",
+      "dependencies":[
+        {
+          "sourceLabel":"DataTable:Incident command positions",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DataTable",
+            "context":{
+              "Dataspace":"BHigherEdMastering",
+              "Dataset":"HigherEdPeople360"
+            },
+            "id":"/root/IncidentCommandPosition"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "dataset"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":false
         }
       ]
     }
@@ -4625,5 +5015,5 @@
     ],
     "hashAlgorithm":"SHA-256 plus s&p"
   },
-  "hash":"2f13e27ee82b886314f9d39fd1269e07f81d361291fe6817a2f80e40f6ce98f2"
+  "hash":"0821aebb31120fbf80190d1ac41523d0d2365424ff702b9c32e65cf5aafbfd84"
 }

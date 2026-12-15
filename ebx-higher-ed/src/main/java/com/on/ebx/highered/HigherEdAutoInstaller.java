@@ -46,7 +46,10 @@ import jakarta.servlet.annotation.WebListener;
  * <li>the Layout Designer forms, explorers and home pages, the toolbox workflow launchers and the org chart (DMDV)
  * configuration (upsert by key);</li>
  * <li>menu icons, and the DAM files of the two drives, copied from {@code WEB-INF/assets} into {@code HIGHERED_ASSETS_DIR}
- * (the folder that holds the drive folders); skipped when it is not set.</li>
+ * (the folder that holds the drive folders); skipped when it is not set;</li>
+ * <li>when ebx-privacy is on the server with the US higher education regulations: the domain HIGHER_ED_PEOPLE, its personal
+ * fields, the FERPA directory information purpose and the opt-outs already recorded on Person (see
+ * {@link PrivacyRegistration}); skipped otherwise.</li>
  * </ol>
  * <p>The AI Assistant functions are not installed: each server names its own language models. They are packaged in
  * {@code WEB-INF/staging/config/ai_functions.json} and described in docs/INSTALL.md.</p>
@@ -187,6 +190,7 @@ public class HigherEdAutoInstaller implements ServletContextListener
 				this.rows("dmdv_linkConfiguration.json", DMDV + "linkConfiguration");
 				this.icons();
 				this.assets();
+				this.privacy();
 				if (this.failures.isEmpty())
 				{
 					LOG.info("ebx-higher-ed: installed. Open the perspective \"Higher Ed People 360\".");
@@ -491,6 +495,32 @@ public class HigherEdAutoInstaller implements ServletContextListener
 				}
 			}
 			LOG.info("ebx-higher-ed: DAM files: " + copied + " copied to " + target + " (" + paths.size() + " packaged; existing files kept).");
+		}
+
+		/** ebx-privacy registration (optional module): see PrivacyRegistration. */
+		private void privacy()
+		{
+			try
+			{
+				final byte[] spec = this.read("/WEB-INF/staging/config/privacy_domain.json");
+				final PrivacyRegistration registration = new PrivacyRegistration((method, path, json) -> this.call(method, path,
+					"application/json", json == null ? null : json.getBytes(StandardCharsets.UTF_8), "application/json"));
+				final String missing = spec == null ? "privacy_domain.json is not packaged" : registration.missing();
+				if (missing != null)
+				{
+					LOG.info("ebx-higher-ed: privacy registration skipped: " + missing + ".");
+					return;
+				}
+				registration.register(spec);
+				for (final String line : registration.log())
+				{
+					LOG.info("ebx-higher-ed: privacy: " + line + ".");
+				}
+			}
+			catch (final IOException e)
+			{
+				this.failures.add("privacy registration: " + e.getMessage());
+			}
 		}
 
 		private void report(final String what, final Answer a)

@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.1.0 (2026-12-14)
+
+Campus compliance, and Higher Ed as a domain of the ebx-privacy module (docs/compliance.md).
+
+- **Campus compliance tables** in `HigherEdPeople360`, under "Campus compliance" in the three perspectives:
+  `ComplianceRegulation`, `CampusRegulation`, `CleryGeography`, `CleryOffense`, `HateCrimeBiasCategory`,
+  `ComplianceRoleType`, `IncidentCommandPosition`, `ComplianceCourse`, `ComplianceAssignment`, `ComplianceTraining`, with
+  their reference rows (8 regulations, 22 Clery offenses including hazing, 8 bias categories, 6 role types, 8 incident
+  command positions, 9 courses), the campus links (every campus gets the federal regulations, a state law the campuses of
+  its state) and fictional sample role holders and trainings. Additive: no existing field changes. Sources checked
+  2026-12-14 (Title IX: the 2026-09-29 rule restoring the 2020 regulations; Clery: the Stop Campus Hazing Act).
+- **ebx-privacy registration.** When ebx-privacy is on the server with the US higher education regulations, the
+  installer registers the domain `HIGHER_ED_PEOPLE` (17 tables, 81 personal fields, FERPA and the GLBA Safeguards Rule for
+  every person, education records kept on erasure), the FERPA directory information purpose, and records the directory
+  opt-outs already set on Person as refusals. Without ebx-privacy the step says why and does nothing.
+  `tools/privacy_domain.py` describes the domain (`--spec` writes the packaged `staging/config/privacy_domain.json`);
+  `tools/privacy_sync.py` registers every person with the residence of their home address and keeps directory opt-outs in
+  step.
+- **Tools.** `tools/compliance/model.py` (the model patch and table settings as data), `tools/compliance/load.py` (the
+  reference rows, for an instance installed from 1.0.0). `tools/test.sh` checks the names, the reference rows against
+  their enumerations, the sample rows, and that the packaged privacy description matches the tool.
+- **Archives refreshed** from the test server: core 63 components (the ten compliance tables added, their value labels), app 40 (the
+  "Campus compliance" menus of the three perspectives, 11 new menu icons in the module).
+- **Not in 1.1.0, on purpose.** State campus-safety and emergency-management acts (they differ by state: an institution
+  adds its own). Review comments stay with the application's admission record (ebx-privacy registers a table through a
+  single link to the person).
+
 ## 1.0.0 (2026-12-14)
 
 First release. Deploying `ebx-higher-ed.war` installs the whole accelerator (see docs/INSTALL.md).

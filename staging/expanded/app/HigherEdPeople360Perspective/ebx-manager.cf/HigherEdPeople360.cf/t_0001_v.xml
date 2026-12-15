@@ -4194,4 +4194,630 @@
     </action>
     <selectionOnClose xsi:nil="true"/>
   </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d251f" x:creator="Uadmin" x:lastTime="1a2771d251e" x:lastUser="Uadmin" x:state="C" x:uuid="F5FB4AF0-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9449</id>
+    <name xsi:nil="true"/>
+    <type>section</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Campus compliance</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent xsi:nil="true"/>
+    <order>6500</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon xsi:nil="true"/>
+    <action xsi:nil="true"/>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254b" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F60201B0-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9450</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Compliance roles</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>1000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/compliance-assignment.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceAssignment[not(starts-with(./campus,'CSU'))]</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254c" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F60228C0-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9451</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Title IX team</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>2000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/compliance-role.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceAssignment[not(starts-with(./campus,'CSU')) and starts-with(./roleType,'TITLE_IX')]</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254c" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F60228C1-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9452</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Campus security authorities</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>3000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/compliance-role.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceAssignment[not(starts-with(./campus,'CSU')) and ./roleType='CAMPUS_SECURITY_AUTHORITY']</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254c" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F60228C2-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9453</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Incident command roster</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>4000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/incident-command.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceAssignment[not(starts-with(./campus,'CSU')) and ./roleType='INCIDENT_COMMAND']</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254c" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F60228C3-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9454</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Compliance trainings</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>5000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/compliance-training.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceTraining</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254c" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F60228C4-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9455</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Clery geography</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>6000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/clery-geography.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/CleryGeography[not(starts-with(./campus,'CSU'))]</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254c" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F60228C5-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9456</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Regulations by campus</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>7000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/campus-regulation.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/CampusRegulation[not(starts-with(./campus,'CSU'))]</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d254d" x:creator="Uadmin" x:lastTime="1a2771d254a" x:lastUser="Uadmin" x:state="C" x:uuid="F6024FD0-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9457</id>
+    <name xsi:nil="true"/>
+    <type>group</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Compliance reference</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9449</parent>
+    <order>8000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/regulation.svg</reference>
+    </icon>
+    <action xsi:nil="true"/>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d2572" x:creator="Uadmin" x:lastTime="1a2771d2571" x:lastUser="Uadmin" x:state="C" x:uuid="F607F520-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9458</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Regulations</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9457</parent>
+    <order>1000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/regulation.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceRegulation</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d2573" x:creator="Uadmin" x:lastTime="1a2771d2571" x:lastUser="Uadmin" x:state="C" x:uuid="F6081C30-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9459</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Compliance role types</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9457</parent>
+    <order>2000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/compliance-role.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceRoleType</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d2573" x:creator="Uadmin" x:lastTime="1a2771d2571" x:lastUser="Uadmin" x:state="C" x:uuid="F6081C31-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9460</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Compliance courses</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9457</parent>
+    <order>3000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/compliance-course.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/ComplianceCourse</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d2573" x:creator="Uadmin" x:lastTime="1a2771d2571" x:lastUser="Uadmin" x:state="C" x:uuid="F6081C32-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9461</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Clery offenses</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9457</parent>
+    <order>4000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/clery-offense.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/CleryOffense</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d2573" x:creator="Uadmin" x:lastTime="1a2771d2571" x:lastUser="Uadmin" x:state="C" x:uuid="F6081C33-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9462</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Hate crime bias categories</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9457</parent>
+    <order>5000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/bias-category.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/HateCrimeBiasCategory</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
+  <menuItem x:card="16" x:creationTime="1a2771d2573" x:creator="Uadmin" x:lastTime="1a2771d2571" x:lastUser="Uadmin" x:state="C" x:uuid="F6081C34-F81E-11F1-9F20-00D8990089E3" x:version="2.0">
+    <id>9463</id>
+    <name xsi:nil="true"/>
+    <type>action</type>
+    <label>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Incident command positions</label>
+        <description xsi:nil="true"/>
+      </localizedDocumentations>
+    </label>
+    <parent>9457</parent>
+    <order>6000</order>
+    <allowedDevices x:emptyList="true"/>
+    <hasTopSeparator>false</hasTopSeparator>
+    <icon>
+      <type>url</type>
+      <reference>/ebx-higher-ed/www/people360/icons/incident-command.svg</reference>
+    </icon>
+    <action>
+      <type>S</type>
+      <serviceKey>ebx-root-1.0@default</serviceKey>
+      <modulePath xsi:nil="true"/>
+      <componentPath xsi:nil="true"/>
+      <serviceParameters>
+        <name>service</name>
+        <value>@default</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>branch</name>
+        <value>HigherEdMastering</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>instance</name>
+        <value>HigherEdPeople360</value>
+      </serviceParameters>
+      <serviceParameters>
+        <name>xpath</name>
+        <value>/root/IncidentCommandPosition</value>
+      </serviceParameters>
+      <componentParameters x:emptyList="true"/>
+      <componentPermissions x:emptyList="true"/>
+    </action>
+    <selectionOnClose xsi:nil="true"/>
+  </menuItem>
 </x:table>

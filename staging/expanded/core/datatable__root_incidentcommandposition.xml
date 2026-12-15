@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <IncidentCommandPosition>
+            
+    <code>FINANCE_ADMINISTRATION_SECTION_CHIEF</code>
+            
+    <name>Finance/Administration Section Chief</name>
+            
+    <staffGroup>GENERAL_STAFF</staffGroup>
+        
+  </IncidentCommandPosition>
+      
+  <IncidentCommandPosition>
+            
+    <code>INCIDENT_COMMANDER</code>
+            
+    <name>Incident Commander</name>
+            
+    <staffGroup>COMMAND</staffGroup>
+        
+  </IncidentCommandPosition>
+      
+  <IncidentCommandPosition>
+            
+    <code>LIAISON_OFFICER</code>
+            
+    <name>Liaison Officer</name>
+            
+    <staffGroup>COMMAND_STAFF</staffGroup>
+        
+  </IncidentCommandPosition>
+      
+  <IncidentCommandPosition>
+            
+    <code>LOGISTICS_SECTION_CHIEF</code>
+            
+    <name>Logistics Section Chief</name>
+            
+    <staffGroup>GENERAL_STAFF</staffGroup>
+        
+  </IncidentCommandPosition>
+      
+  <IncidentCommandPosition>
+            
+    <code>OPERATIONS_SECTION_CHIEF</code>
+            
+    <name>Operations Section Chief</name>
+            
+    <staffGroup>GENERAL_STAFF</staffGroup>
+        
+  </IncidentCommandPosition>
+      
+  <IncidentCommandPosition>
+            
+    <code>PLANNING_SECTION_CHIEF</code>
+            
+    <name>Planning Section Chief</name>
+            
+    <staffGroup>GENERAL_STAFF</staffGroup>
+        
+  </IncidentCommandPosition>
+      
+  <IncidentCommandPosition>
+            
+    <code>PUBLIC_INFORMATION_OFFICER</code>
+            
+    <name>Public Information Officer</name>
+            
+    <staffGroup>COMMAND_STAFF</staffGroup>
+        
+  </IncidentCommandPosition>
+      
+  <IncidentCommandPosition>
+            
+    <code>SAFETY_OFFICER</code>
+            
+    <name>Safety Officer</name>
+            
+    <staffGroup>COMMAND_STAFF</staffGroup>
+        
+  </IncidentCommandPosition>
+  
+</root>

@@ -61,6 +61,37 @@ for p in ["HigherEdPeople360Perspective", "HigherEdPeople360CSUPerspective1", "H
             used |= set(re.findall(r"people360/icons/([A-Za-z0-9_.-]+\.svg)", z.read(n).decode("utf-8", "ignore")))
 have = {os.path.basename(i) for i in icons}
 check(used <= have, f"every menu icon the perspectives use is in the module ({len(used)} used, {len(have)} shipped)" + ("" if used <= have else f": missing {sorted(used - have)[:5]}"))
+# campus compliance (1.1.0)
+import importlib.util, subprocess
+def load(name, path):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(root, path)); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+model = load("compliance_model", "tools/compliance/model.py")
+tables = [t[0] for t in model.TABLES]
+check(all(re.fullmatch(r"[A-Z][A-Za-z]+", t) and "Ics" not in t and "Umass" not in t for t in tables), "compliance tables have spelled-out names (" + ", ".join(tables) + ")")
+for t in tables:
+    check(any(n.lower() in (t.lower() + "datatable1.xml", "datatable__root_" + t.lower() + ".xml") for n in names), "archive holds the table " + t)
+ref = json.load(open(os.path.join(root, "staging/compliance/reference.json")))
+codes = [r["code"] for k in ref if k not in ("_about", "ComplianceCourse") for r in ref[k]]   # course codes are FEMA's own (IS-100.c)
+check(all(re.fullmatch(r"[A-Z0-9_.-]+", c) for c in codes) and not any(a in codes for a in ("NEG_MANSLAUGHTER", "AGG_ASSAULT", "MV_THEFT", "IC", "PIO", "OSC")),
+      "reference codes are upper case and spelled out")
+check("HAZING" in {o["code"] for o in ref["CleryOffense"]} and len(ref["CleryOffense"]) == 22, "Clery offenses include hazing (Stop Campus Hazing Act), 22 in all")
+regs = {r["code"] for r in ref["ComplianceRegulation"]}
+check(all(r["regulation"] in regs for r in ref["ComplianceRoleType"]), "every compliance role names a loaded regulation")
+enum_of = {f[0]: f[1][2] for t in model.TABLES for f in t[3] if f[1][0] == "enum"}
+check(all(r["level"] in enum_of["level"] and r["area"] in enum_of["area"] for r in ref["ComplianceRegulation"]), "regulation levels and areas are in their enumerations")
+check(all(o["offenseGroup"] in enum_of["offenseGroup"] for o in ref["CleryOffense"]), "offense groups are in their enumeration")
+check(all(v in model.ENUM_LABELS for vals in enum_of.values() for v in vals), "every enumeration value of the compliance tables has a label")
+model_xml = " ".join(z.read(n).decode("utf-8", "ignore") for n in z.namelist() if n.startswith("HigherEdPeople360Datamodel/"))
+check(all(l in model_xml for l in model.ENUM_LABELS.values()), "the enumeration labels travel in the core archive")
+sample = json.load(open(os.path.join(root, "staging/compliance/sample.json")))
+roles = {r["code"] for r in ref["ComplianceRoleType"]}; courses = {c["code"] for c in ref["ComplianceCourse"]}
+check(all(a["roleType"] in roles for a in sample["ComplianceAssignment"]) and all(t["course"] in courses for t in sample["ComplianceTraining"]), "sample rows name loaded roles and courses")
+check(all((a["roleType"] == "CAMPUS_SECURITY_AUTHORITY") == bool(a["csaCategory"]) for a in sample["ComplianceAssignment"]), "every campus security authority has its category, and only they do")
+spec_now = subprocess.run([sys.executable, os.path.join(root, "tools/privacy_domain.py"), "--spec-stdout"], capture_output=True, text=True)
+check(spec_now.returncode == 0 and json.loads(spec_now.stdout) == json.load(open(os.path.join(root, "staging/config/privacy_domain.json"))),
+      "staging/config/privacy_domain.json is what tools/privacy_domain.py describes (--spec)")
+spec = json.load(open(os.path.join(root, "staging/config/privacy_domain.json")))
+check(spec["domain"]["dataModel"] == "urn:ebx:publication:HigherEdPeople360" and spec["domain"]["labelEn"], "privacy domain: the renamed model, an English label")
 sys.exit(1 if bad else 0)
 PY
 echo "All checks passed"

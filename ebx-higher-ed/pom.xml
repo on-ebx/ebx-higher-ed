@@ -9,7 +9,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>com.on.ebx</groupId>
 	<artifactId>ebx-higher-ed</artifactId>
-	<version>1.0.0</version>
+	<version>1.1.0</version>
 	<packaging>war</packaging>
 	<name>EBX Higher Ed</name>
 	<description>Person 360 master data accelerator for colleges and universities: one governed identity for every student, applicant, employee, faculty member and alum across SIS, HR, admissions and advancement.</description>

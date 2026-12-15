@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <CampusRegulation>
+            
+    <id>1</id>
+            
+    <campus>AMH</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>2</id>
+            
+    <campus>AMH</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>3</id>
+            
+    <campus>AMH</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>4</id>
+            
+    <campus>AMH</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>5</id>
+            
+    <campus>AMH</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>6</id>
+            
+    <campus>AMH</campus>
+            
+    <regulation>US_MA_93H</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>7</id>
+            
+    <campus>BOS</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>8</id>
+            
+    <campus>BOS</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>9</id>
+            
+    <campus>BOS</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>10</id>
+            
+    <campus>BOS</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>11</id>
+            
+    <campus>BOS</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>12</id>
+            
+    <campus>BOS</campus>
+            
+    <regulation>US_MA_93H</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>13</id>
+            
+    <campus>CHAN</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>14</id>
+            
+    <campus>CHAN</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>15</id>
+            
+    <campus>CHAN</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>16</id>
+            
+    <campus>CHAN</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>17</id>
+            
+    <campus>CHAN</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>18</id>
+            
+    <campus>CHAN</campus>
+            
+    <regulation>US_MA_93H</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>19</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>20</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>21</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>22</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>23</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>24</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <regulation>US_CO_BREACH</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>25</id>
+            
+    <campus>CSU-GLB</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>26</id>
+            
+    <campus>CSU-GLB</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>27</id>
+            
+    <campus>CSU-GLB</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>28</id>
+            
+    <campus>CSU-GLB</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>29</id>
+            
+    <campus>CSU-GLB</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>30</id>
+            
+    <campus>CSU-GLB</campus>
+            
+    <regulation>US_CO_BREACH</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>31</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>32</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>33</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>34</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>35</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>36</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <regulation>US_CO_BREACH</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>37</id>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>38</id>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>39</id>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>40</id>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>41</id>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>42</id>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <regulation>US_CO_BREACH</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>43</id>
+            
+    <campus>CSUS-SO</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>44</id>
+            
+    <campus>CSUS-SO</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>45</id>
+            
+    <campus>CSUS-SO</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>46</id>
+            
+    <campus>CSUS-SO</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>47</id>
+            
+    <campus>CSUS-SO</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>48</id>
+            
+    <campus>CSUS-SO</campus>
+            
+    <regulation>US_CO_BREACH</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>49</id>
+            
+    <campus>DAR</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>50</id>
+            
+    <campus>DAR</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>51</id>
+            
+    <campus>DAR</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>52</id>
+            
+    <campus>DAR</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>53</id>
+            
+    <campus>DAR</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>54</id>
+            
+    <campus>DAR</campus>
+            
+    <regulation>US_MA_93H</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>55</id>
+            
+    <campus>LAW</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>56</id>
+            
+    <campus>LAW</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>57</id>
+            
+    <campus>LAW</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>58</id>
+            
+    <campus>LAW</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>59</id>
+            
+    <campus>LAW</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>60</id>
+            
+    <campus>LAW</campus>
+            
+    <regulation>US_MA_93H</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>61</id>
+            
+    <campus>LOW</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>62</id>
+            
+    <campus>LOW</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>63</id>
+            
+    <campus>LOW</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>64</id>
+            
+    <campus>LOW</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>65</id>
+            
+    <campus>LOW</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>66</id>
+            
+    <campus>LOW</campus>
+            
+    <regulation>US_MA_93H</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>67</id>
+            
+    <campus>UMP</campus>
+            
+    <regulation>CLERY</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>68</id>
+            
+    <campus>UMP</campus>
+            
+    <regulation>TITLE_IX</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>69</id>
+            
+    <campus>UMP</campus>
+            
+    <regulation>FEMA_NIMS</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>70</id>
+            
+    <campus>UMP</campus>
+            
+    <regulation>FERPA</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>71</id>
+            
+    <campus>UMP</campus>
+            
+    <regulation>GLBA_SR</regulation>
+        
+  </CampusRegulation>
+      
+  <CampusRegulation>
+            
+    <id>72</id>
+            
+    <campus>UMP</campus>
+            
+    <regulation>US_MA_93H</regulation>
+        
+  </CampusRegulation>
+  
+</root>

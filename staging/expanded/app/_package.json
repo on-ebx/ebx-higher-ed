@@ -13,30 +13,6 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/citizenship in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BReferenceData"
-        },
-        "id":"ReferenceDataHub"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"Datamodel:HigherEdStaging",
-      "isWeak":true,
-      "targetLabel":"Dataset:Reference Data Hub",
-      "source":{
-        "typeName":"Datamodel",
-        "context":{
-
-        },
-        "id":"HigherEdStaging"
-      },
-      "type":"StagingElement",
-      "paths":[
         "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
@@ -75,7 +51,7 @@
     {
       "sourceLabel":"Datamodel:HigherEdStaging",
       "isWeak":true,
-      "targetLabel":"Dataset:Higher Ed People 360",
+      "targetLabel":"Dataset:Reference Data Hub",
       "source":{
         "typeName":"Datamodel",
         "context":{
@@ -85,14 +61,14 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/orgUnit in PublicationName: HigherEdPeople360"
+        "used dataset from the table reference defined on node /root/StagedPerson/citizenship in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
         "context":{
-          "Dataspace":"BHigherEdMastering"
+          "Dataspace":"BReferenceData"
         },
-        "id":"HigherEdPeople360"
+        "id":"ReferenceDataHub"
       },
       "canBreakCycles":true
     },
@@ -109,7 +85,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/sourceSystem in PublicationName: HigherEdPeople360"
+        "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -181,7 +157,31 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
+        "used dataset from the table reference defined on node /root/StagedPerson/sourceSystem in PublicationName: HigherEdPeople360"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BHigherEdMastering"
+        },
+        "id":"HigherEdPeople360"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"Datamodel:HigherEdStaging",
+      "isWeak":true,
+      "targetLabel":"Dataset:Higher Ed People 360",
+      "source":{
+        "typeName":"Datamodel",
+        "context":{
+
+        },
+        "id":"HigherEdStaging"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/StagedPerson/orgUnit in PublicationName: HigherEdPeople360"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -205,7 +205,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/StagedPerson/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -253,7 +253,7 @@
       },
       "type":"StagingElement",
       "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+        "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -278,30 +278,6 @@
       "type":"StagingElement",
       "paths":[
         "used dataset from the table reference defined on node /root/StagedPerson/affiliationHint in PublicationName: HigherEdPeople360"
-      ],
-      "stagingElementId":{
-        "typeName":"Dataset",
-        "context":{
-          "Dataspace":"BHigherEdMastering"
-        },
-        "id":"HigherEdPeople360"
-      },
-      "canBreakCycles":true
-    },
-    {
-      "sourceLabel":"DatamodelPublication:HigherEdStaging",
-      "isWeak":false,
-      "targetLabel":"Dataset:Higher Ed People 360",
-      "source":{
-        "typeName":"DatamodelPublication",
-        "context":{
-
-        },
-        "id":"HigherEdStaging"
-      },
-      "type":"StagingElement",
-      "paths":[
-        "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -374,6 +350,30 @@
       "type":"StagingElement",
       "paths":[
         "used dataset from the table reference defined on node /root/StagedPerson/program in PublicationName: HigherEdPeople360"
+      ],
+      "stagingElementId":{
+        "typeName":"Dataset",
+        "context":{
+          "Dataspace":"BHigherEdMastering"
+        },
+        "id":"HigherEdPeople360"
+      },
+      "canBreakCycles":true
+    },
+    {
+      "sourceLabel":"DatamodelPublication:HigherEdStaging",
+      "isWeak":false,
+      "targetLabel":"Dataset:Higher Ed People 360",
+      "source":{
+        "typeName":"DatamodelPublication",
+        "context":{
+
+        },
+        "id":"HigherEdStaging"
+      },
+      "type":"StagingElement",
+      "paths":[
+        "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
       ],
       "stagingElementId":{
         "typeName":"Dataset",
@@ -7093,7 +7093,7 @@
     {
       "sourceLabel":"WorkflowPublication:[Higher Ed People 360] Change a person's affiliation or status",
       "isWeak":true,
-      "targetLabel":"Profile:admin admin (admin)",
+      "targetLabel":"Profile:System user",
       "source":{
         "typeName":"WorkflowPublication",
         "context":{
@@ -7110,7 +7110,7 @@
         "context":{
 
         },
-        "id":"Uadmin"
+        "id":"Uebx-systemUser"
       },
       "canBreakCycles":false
     },
@@ -7693,7 +7693,7 @@
     {
       "sourceLabel":"WorkflowPublication:[Higher Ed People 360] Onboard a new person",
       "isWeak":true,
-      "targetLabel":"Profile:admin admin (admin)",
+      "targetLabel":"Profile:System user",
       "source":{
         "typeName":"WorkflowPublication",
         "context":{
@@ -7710,7 +7710,7 @@
         "context":{
 
         },
-        "id":"Uadmin"
+        "id":"Uebx-systemUser"
       },
       "canBreakCycles":false
     },
@@ -8245,7 +8245,7 @@
     {
       "sourceLabel":"WorkflowPublication:[Higher Ed People 360] Resolve a reconciliation case",
       "isWeak":true,
-      "targetLabel":"Profile:admin admin (admin)",
+      "targetLabel":"Profile:System user",
       "source":{
         "typeName":"WorkflowPublication",
         "context":{
@@ -8262,7 +8262,7 @@
         "context":{
 
         },
-        "id":"Uadmin"
+        "id":"Uebx-systemUser"
       },
       "canBreakCycles":false
     },
@@ -10486,30 +10486,6 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/citizenship in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BReferenceData"
-            },
-            "id":"ReferenceDataHub"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"Datamodel:HigherEdStaging",
-          "isWeak":true,
-          "targetLabel":"Dataset:Reference Data Hub",
-          "source":{
-            "typeName":"Datamodel",
-            "context":{
-
-            },
-            "id":"HigherEdStaging"
-          },
-          "type":"StagingElement",
-          "paths":[
             "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
@@ -10548,7 +10524,7 @@
         {
           "sourceLabel":"Datamodel:HigherEdStaging",
           "isWeak":true,
-          "targetLabel":"Dataset:Higher Ed People 360",
+          "targetLabel":"Dataset:Reference Data Hub",
           "source":{
             "typeName":"Datamodel",
             "context":{
@@ -10558,14 +10534,14 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/orgUnit in PublicationName: HigherEdPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/citizenship in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
             "context":{
-              "Dataspace":"BHigherEdMastering"
+              "Dataspace":"BReferenceData"
             },
-            "id":"HigherEdPeople360"
+            "id":"ReferenceDataHub"
           },
           "canBreakCycles":true
         },
@@ -10582,7 +10558,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/sourceSystem in PublicationName: HigherEdPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10654,7 +10630,31 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
+            "used dataset from the table reference defined on node /root/StagedPerson/sourceSystem in PublicationName: HigherEdPeople360"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"Datamodel:HigherEdStaging",
+          "isWeak":true,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"Datamodel",
+            "context":{
+
+            },
+            "id":"HigherEdStaging"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/StagedPerson/orgUnit in PublicationName: HigherEdPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10676,7 +10676,7 @@
         "id":"HigherEdStaging"
       },
       "name":"HigherEdStagingDatamodelPublication1",
-      "hash":"add75a1c8a50858c1b2ec87b97f0820db5f078fc3c78a7016b3e21eeb317b22e",
+      "hash":"05ac9a846367802b10f0cf68106b8619ebd871fd4200abc923ff39a049ddbadc",
       "dependencies":[
         {
           "sourceLabel":"DatamodelPublication:HigherEdStaging",
@@ -10691,7 +10691,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/StagedPerson/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10739,7 +10739,7 @@
           },
           "type":"StagingElement",
           "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/country in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
+            "used dataset from the table reference defined on node /root/StagedPerson/stateProvince in module: ebx-reference-data, path: /WEB-INF/ebx/schemas/ReferenceDataHub.xsd"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10764,30 +10764,6 @@
           "type":"StagingElement",
           "paths":[
             "used dataset from the table reference defined on node /root/StagedPerson/affiliationHint in PublicationName: HigherEdPeople360"
-          ],
-          "stagingElementId":{
-            "typeName":"Dataset",
-            "context":{
-              "Dataspace":"BHigherEdMastering"
-            },
-            "id":"HigherEdPeople360"
-          },
-          "canBreakCycles":true
-        },
-        {
-          "sourceLabel":"DatamodelPublication:HigherEdStaging",
-          "isWeak":false,
-          "targetLabel":"Dataset:Higher Ed People 360",
-          "source":{
-            "typeName":"DatamodelPublication",
-            "context":{
-
-            },
-            "id":"HigherEdStaging"
-          },
-          "type":"StagingElement",
-          "paths":[
-            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
           ],
           "stagingElementId":{
             "typeName":"Dataset",
@@ -10869,6 +10845,30 @@
             "id":"HigherEdPeople360"
           },
           "canBreakCycles":true
+        },
+        {
+          "sourceLabel":"DatamodelPublication:HigherEdStaging",
+          "isWeak":false,
+          "targetLabel":"Dataset:Higher Ed People 360",
+          "source":{
+            "typeName":"DatamodelPublication",
+            "context":{
+
+            },
+            "id":"HigherEdStaging"
+          },
+          "type":"StagingElement",
+          "paths":[
+            "used dataset from the table reference defined on node /root/StagedPerson/campus in PublicationName: HigherEdPeople360"
+          ],
+          "stagingElementId":{
+            "typeName":"Dataset",
+            "context":{
+              "Dataspace":"BHigherEdMastering"
+            },
+            "id":"HigherEdPeople360"
+          },
+          "canBreakCycles":true
         }
       ]
     },
@@ -10881,7 +10881,7 @@
         "id":"HigherEdReviewApplication"
       },
       "name":"HigherEdReviewApplicationWorkflowPublication1",
-      "hash":"cfe2faf7970e01f50b7777da31cd6e46e026cfdfafd6360528742df3719121ab",
+      "hash":"b95c3e0ce383b0f01d6299389fe9ec6c50da5f67c817be55d4e1d3a01c52b4cf",
       "dependencies":[
         {
           "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Review an application",
@@ -11446,7 +11446,7 @@
         "id":"HigherEdDecideApplication"
       },
       "name":"HigherEdDecideApplicationWorkflowPublication1",
-      "hash":"9abca3511232d614767078b4967bc7060d53463a924a645096ec97e13e4b5d43",
+      "hash":"78ed075f8fa4b0cf8eb4edda7512d4b21a14daf8d35e5254240a64c9fda570ba",
       "dependencies":[
         {
           "sourceLabel":"WorkflowPublication:[Higher Ed Selection Studio] Record a committee decision",
@@ -12011,7 +12011,7 @@
         "id":"HigherEdPeople360CSU"
       },
       "name":"HigherEdPeople360CSUPerspective1",
-      "hash":"29941fdb0bd6c78d1dd743c5117e1da173bf033bedef81aa60ea3025afc9ce1f",
+      "hash":"d8d16cedc33c8c2e3a73b535baae7abedd18df63c5b967667bd0e6ec56a4d4f7",
       "dependencies":[
         {
           "sourceLabel":"Perspective:Higher Ed People 360 · Colorado State",
@@ -12048,7 +12048,7 @@
         "id":"HigherEdPeople360All"
       },
       "name":"HigherEdPeople360AllPerspective1",
-      "hash":"616040dd1e19a0feeff0ff37c25c42660b2ad2ee2d95f80ebfe1e1907a7d0d2a",
+      "hash":"0182ff0a3f1d7b6ac69ed0fd946e43e3bc26d628387ccdaa437e958c5763bd9e",
       "dependencies":[
         {
           "sourceLabel":"Perspective:Higher Ed People 360 · All universities",
@@ -17069,7 +17069,7 @@
         "id":"HigherEdDecideApplication"
       },
       "name":"HigherEdDecideApplicationWorkflowModel1",
-      "hash":"0103d96b4135424a9d9a2cc6b0abf6384f12d6b71ad7510b88af7de2ae1581c5",
+      "hash":"7f8cb01cacdb22194a140f64a2b16f28d5818b4a25466b3dbfd9e92d2bf31661",
       "dependencies":[
         {
           "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Record a committee decision",
@@ -17610,7 +17610,7 @@
         "id":"HigherEdReviewApplication"
       },
       "name":"HigherEdReviewApplicationWorkflowModel1",
-      "hash":"a3b2c9fb6105e3a344ab97f16caf261063893294ab31ed91d0c882ce8a56a3d2",
+      "hash":"2afcbca4368f692fd25c9df4ecfa772312dcfae5a7473547de9a9a220ca73221",
       "dependencies":[
         {
           "sourceLabel":"WorkflowModel:[Higher Ed Selection Studio] Review an application",
@@ -18151,12 +18151,12 @@
         "id":"HigherEd360AffiliationChange"
       },
       "name":"HigherEd360AffiliationChangeWorkflowPublication",
-      "hash":"9d31f2ee739fcd734e8b4744818422c1b043729aeb907d49926638dd9d7592b4",
+      "hash":"699d9c94dc5296498b209718461603275ca20b99535e25c5c3c65618b1148800",
       "dependencies":[
         {
           "sourceLabel":"WorkflowPublication:[Higher Ed People 360] Change a person's affiliation or status",
           "isWeak":true,
-          "targetLabel":"Profile:admin admin (admin)",
+          "targetLabel":"Profile:System user",
           "source":{
             "typeName":"WorkflowPublication",
             "context":{
@@ -18173,7 +18173,7 @@
             "context":{
 
             },
-            "id":"Uadmin"
+            "id":"Uebx-systemUser"
           },
           "canBreakCycles":false
         },
@@ -18764,12 +18764,12 @@
         "id":"HigherEd360NewPerson"
       },
       "name":"HigherEd360NewPersonWorkflowPublication",
-      "hash":"9b2824ef0a0513c91044ae2a4706fe3d701a357f69bf4c055d74a2d3b32c3eb4",
+      "hash":"ac9f453fa078645420d99154a7bf91e0b1fc958023be51a0ab3a590234748b89",
       "dependencies":[
         {
           "sourceLabel":"WorkflowPublication:[Higher Ed People 360] Onboard a new person",
           "isWeak":true,
-          "targetLabel":"Profile:admin admin (admin)",
+          "targetLabel":"Profile:System user",
           "source":{
             "typeName":"WorkflowPublication",
             "context":{
@@ -18786,7 +18786,7 @@
             "context":{
 
             },
-            "id":"Uadmin"
+            "id":"Uebx-systemUser"
           },
           "canBreakCycles":false
         },
@@ -19329,12 +19329,12 @@
         "id":"HigherEd360ResolveCase"
       },
       "name":"HigherEd360ResolveCaseWorkflowPublication",
-      "hash":"56e5863d0174abe1885e7bc1fa7a606da35b7fd49dbb2247866645fb78753b09",
+      "hash":"365c8d82f7e5a2900536932b8ad3813d076fe03ee3859a60b61ef5496ad88f13",
       "dependencies":[
         {
           "sourceLabel":"WorkflowPublication:[Higher Ed People 360] Resolve a reconciliation case",
           "isWeak":true,
-          "targetLabel":"Profile:admin admin (admin)",
+          "targetLabel":"Profile:System user",
           "source":{
             "typeName":"WorkflowPublication",
             "context":{
@@ -19351,7 +19351,7 @@
             "context":{
 
             },
-            "id":"Uadmin"
+            "id":"Uebx-systemUser"
           },
           "canBreakCycles":false
         },
@@ -21565,7 +21565,7 @@
         "id":"HigherEdPeople360"
       },
       "name":"HigherEdPeople360Perspective",
-      "hash":"1acf578fc08c7121dc2fef7b65af96e042e32dca1d30c20d5e72c2e688988a50",
+      "hash":"bcd9f8ef1a937e04646ca022a79ef10323d0a786587a21d793505d433832fced",
       "dependencies":[
         {
           "sourceLabel":"Perspective:Higher Ed People 360 · UMass",
@@ -21712,5 +21712,5 @@
     ],
     "hashAlgorithm":"SHA-256 plus s&p"
   },
-  "hash":"92dda58a5b3f5f627ae57830d03649fc732741bf4336a4c6cf3d32fde2a9f3c8"
+  "hash":"33d72b692a9d7382c5114e4f3fe8772e9e16e235ff4d76c824b2c4c2c1440724"
 }

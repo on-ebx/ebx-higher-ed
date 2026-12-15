@@ -1,0 +1,404 @@
+{
+ "_about": "Reference rows of the campus compliance tables (docs/compliance.md), loaded by tools/compliance/load.py. Sources checked 2026-12-14: eCFR (34 CFR 668.46, 668.24, Part 106), the Federal Register (Title IX recodification of 2026-09-29), Public Law 118-173 (Stop Campus Hazing Act), FEMA EMI course list, state sites (MA, NH, CO). Not legal advice: an institution reviews them with its counsel. State campus-safety and emergency-management acts are not loaded: each institution adds those that apply to it.",
+ "ComplianceRegulation": [
+  {
+   "code": "CLERY",
+   "name": "Jeanne Clery Campus Safety Act (20 U.S.C. 1092(f)), 34 CFR 668.46",
+   "level": "FEDERAL",
+   "area": "CAMPUS_SAFETY",
+   "jurisdiction": "US",
+   "privacyRegulation": null,
+   "sourceUrl": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-D/section-668.46",
+   "notes": "Annual Security Report, daily crime log, timely warnings. Renamed from the Jeanne Clery Disclosure of Campus Security Policy and Campus Crime Statistics Act by the Stop Campus Hazing Act (Public Law 118-173, 2024), which added hazing statistics: collected from 2025-01-01, first reported in the Annual Security Report of 2026-10-01. Timely warnings withhold the names and identifying information of victims (668.46(e)(1)). Supporting records are kept for three years after the report they support (34 CFR 668.24(e)), so up to seven years after the incident: a RECORDKEEPING hold in ebx-privacy."
+  },
+  {
+   "code": "TITLE_IX",
+   "name": "Title IX of the Education Amendments of 1972 (20 U.S.C. 1681), 34 CFR Part 106",
+   "level": "FEDERAL",
+   "area": "CIVIL_RIGHTS",
+   "jurisdiction": "US",
+   "privacyRegulation": null,
+   "sourceUrl": "https://www.federalregister.gov/documents/2026/09/29/2026-19929/recodification-of-title-ix-rules",
+   "notes": "The 2024 rule was vacated (Tennessee v. Cardona, 2025-01-09) and the Department enforced the 2020 rule; the final rule of 2026-09-29 removed the 2024 text and restored the 2020 regulations, with limited revisions. Coordinator, investigators, decision-makers and informal-resolution facilitators are trained and free of conflicts of interest (106.45(b)(1)(iii)). Case records, appeals, informal resolutions and training materials are kept 7 years (106.45(b)(10)): a RECORDKEEPING hold in ebx-privacy."
+  },
+  {
+   "code": "FEMA_NIMS",
+   "name": "National Incident Management System (FEMA)",
+   "level": "FEDERAL",
+   "area": "EMERGENCY_MANAGEMENT",
+   "jurisdiction": "US",
+   "privacyRegulation": null,
+   "sourceUrl": "https://www.fema.gov/emergency-managers/nims",
+   "notes": "NIMS adoption is a condition of federal preparedness grants. EBX keeps who can take which incident command position on each campus and the training behind it; running an incident stays in the emergency management tool."
+  },
+  {
+   "code": "FERPA",
+   "name": "Family Educational Rights and Privacy Act (20 U.S.C. 1232g), 34 CFR Part 99",
+   "level": "FEDERAL",
+   "area": "PRIVACY",
+   "jurisdiction": "US",
+   "privacyRegulation": "FERPA",
+   "sourceUrl": "https://studentprivacy.ed.gov/ferpa",
+   "notes": "Governed in ebx-privacy (domain HIGHER_ED_PEOPLE): access within 45 days, amendment, directory information opt-out."
+  },
+  {
+   "code": "GLBA_SR",
+   "name": "Gramm-Leach-Bliley Act, Safeguards Rule (16 CFR Part 314)",
+   "level": "FEDERAL",
+   "area": "PRIVACY",
+   "jurisdiction": "US",
+   "privacyRegulation": "GLBA_SR",
+   "sourceUrl": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314",
+   "notes": "Governed in ebx-privacy: breach notice to the FTC within 30 days when 500 consumers or more are affected."
+  },
+  {
+   "code": "US_MA_93H",
+   "name": "Massachusetts General Laws ch. 93H (Security Breaches)",
+   "level": "STATE",
+   "area": "PRIVACY",
+   "jurisdiction": "US-MA",
+   "privacyRegulation": "US_MA_93H",
+   "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93H/Section3",
+   "notes": "Governed in ebx-privacy, for persons residing in Massachusetts."
+  },
+  {
+   "code": "US_NH_359C",
+   "name": "New Hampshire RSA 359-C:19 to 359-C:21 (Notice of Security Breach)",
+   "level": "STATE",
+   "area": "PRIVACY",
+   "jurisdiction": "US-NH",
+   "privacyRegulation": "US_NH_359C",
+   "sourceUrl": "https://gc.nh.gov/rsa/html/XXXI/359-C/359-C-20.htm",
+   "notes": "Governed in ebx-privacy, for persons residing in New Hampshire."
+  },
+  {
+   "code": "US_CO_BREACH",
+   "name": "Colorado Revised Statutes 6-1-716 and 24-73-103 (Notification of Security Breach)",
+   "level": "STATE",
+   "area": "PRIVACY",
+   "jurisdiction": "US-CO",
+   "privacyRegulation": "US_CO_BREACH",
+   "sourceUrl": "https://coag.gov/resources/data-protection/",
+   "notes": "Governed in ebx-privacy, for persons residing in Colorado. 24-73-103 covers public entities, state universities among them."
+  }
+ ],
+ "CleryOffense": [
+  {
+   "code": "MURDER",
+   "name": "Murder and nonnegligent manslaughter",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "NEGLIGENT_MANSLAUGHTER",
+   "name": "Negligent manslaughter",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "RAPE",
+   "name": "Rape",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "FONDLING",
+   "name": "Fondling",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "INCEST",
+   "name": "Incest",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "STATUTORY_RAPE",
+   "name": "Statutory rape",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "ROBBERY",
+   "name": "Robbery",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "AGGRAVATED_ASSAULT",
+   "name": "Aggravated assault",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "BURGLARY",
+   "name": "Burglary",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "MOTOR_VEHICLE_THEFT",
+   "name": "Motor vehicle theft",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "ARSON",
+   "name": "Arson",
+   "offenseGroup": "CRIMINAL_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(i)"
+  },
+  {
+   "code": "LARCENY_THEFT",
+   "name": "Larceny-theft",
+   "offenseGroup": "HATE_CRIME_ONLY",
+   "citation": "34 CFR 668.46(c)(1)(iii)"
+  },
+  {
+   "code": "SIMPLE_ASSAULT",
+   "name": "Simple assault",
+   "offenseGroup": "HATE_CRIME_ONLY",
+   "citation": "34 CFR 668.46(c)(1)(iii)"
+  },
+  {
+   "code": "INTIMIDATION",
+   "name": "Intimidation",
+   "offenseGroup": "HATE_CRIME_ONLY",
+   "citation": "34 CFR 668.46(c)(1)(iii)"
+  },
+  {
+   "code": "DESTRUCTION_DAMAGE_VANDALISM",
+   "name": "Destruction, damage or vandalism of property",
+   "offenseGroup": "HATE_CRIME_ONLY",
+   "citation": "34 CFR 668.46(c)(1)(iii)"
+  },
+  {
+   "code": "DATING_VIOLENCE",
+   "name": "Dating violence",
+   "offenseGroup": "VAWA_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(iv)"
+  },
+  {
+   "code": "DOMESTIC_VIOLENCE",
+   "name": "Domestic violence",
+   "offenseGroup": "VAWA_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(iv)"
+  },
+  {
+   "code": "STALKING",
+   "name": "Stalking",
+   "offenseGroup": "VAWA_OFFENSE",
+   "citation": "34 CFR 668.46(c)(1)(iv)"
+  },
+  {
+   "code": "LIQUOR_LAW_VIOLATION",
+   "name": "Liquor law violations",
+   "offenseGroup": "ARREST_OR_REFERRAL",
+   "citation": "34 CFR 668.46(c)(1)(ii)"
+  },
+  {
+   "code": "DRUG_LAW_VIOLATION",
+   "name": "Drug law violations",
+   "offenseGroup": "ARREST_OR_REFERRAL",
+   "citation": "34 CFR 668.46(c)(1)(ii)"
+  },
+  {
+   "code": "WEAPONS_LAW_VIOLATION",
+   "name": "Illegal weapons possession",
+   "offenseGroup": "ARREST_OR_REFERRAL",
+   "citation": "34 CFR 668.46(c)(1)(ii)"
+  },
+  {
+   "code": "HAZING",
+   "name": "Hazing",
+   "offenseGroup": "HAZING",
+   "citation": "20 U.S.C. 1092(f)(1)(F) (Stop Campus Hazing Act)"
+  }
+ ],
+ "HateCrimeBiasCategory": [
+  {
+   "code": "RACE",
+   "name": "Race"
+  },
+  {
+   "code": "RELIGION",
+   "name": "Religion"
+  },
+  {
+   "code": "GENDER",
+   "name": "Gender"
+  },
+  {
+   "code": "GENDER_IDENTITY",
+   "name": "Gender identity"
+  },
+  {
+   "code": "SEXUAL_ORIENTATION",
+   "name": "Sexual orientation"
+  },
+  {
+   "code": "ETHNICITY",
+   "name": "Ethnicity"
+  },
+  {
+   "code": "NATIONAL_ORIGIN",
+   "name": "National origin"
+  },
+  {
+   "code": "DISABILITY",
+   "name": "Disability"
+  }
+ ],
+ "ComplianceRoleType": [
+  {
+   "code": "CAMPUS_SECURITY_AUTHORITY",
+   "name": "Campus security authority",
+   "regulation": "CLERY",
+   "trainingRequired": true,
+   "description": "Receives reports of Clery crimes and passes them on for the statistics and timely warnings. Its category (one of the four of 34 CFR 668.46(a)) is recorded on the assignment."
+  },
+  {
+   "code": "TITLE_IX_COORDINATOR",
+   "name": "Title IX Coordinator",
+   "regulation": "TITLE_IX",
+   "trainingRequired": true,
+   "description": "Coordinates the institution's Title IX compliance (34 CFR 106.8(a))."
+  },
+  {
+   "code": "TITLE_IX_INVESTIGATOR",
+   "name": "Title IX investigator",
+   "regulation": "TITLE_IX",
+   "trainingRequired": true,
+   "description": "Investigates formal complaints (34 CFR 106.45(b)(5))."
+  },
+  {
+   "code": "TITLE_IX_DECISION_MAKER",
+   "name": "Title IX decision-maker",
+   "regulation": "TITLE_IX",
+   "trainingRequired": true,
+   "description": "Decides responsibility after a live hearing; not the Coordinator or the investigator (34 CFR 106.45(b)(7))."
+  },
+  {
+   "code": "TITLE_IX_INFORMAL_RESOLUTION_FACILITATOR",
+   "name": "Title IX informal resolution facilitator",
+   "regulation": "TITLE_IX",
+   "trainingRequired": true,
+   "description": "Facilitates an informal resolution process (34 CFR 106.45(b)(9))."
+  },
+  {
+   "code": "INCIDENT_COMMAND",
+   "name": "Incident command position holder",
+   "regulation": "FEMA_NIMS",
+   "trainingRequired": true,
+   "description": "Can take an Incident Command System position on the campus; the position is recorded on the assignment."
+  }
+ ],
+ "IncidentCommandPosition": [
+  {
+   "code": "INCIDENT_COMMANDER",
+   "name": "Incident Commander",
+   "staffGroup": "COMMAND"
+  },
+  {
+   "code": "PUBLIC_INFORMATION_OFFICER",
+   "name": "Public Information Officer",
+   "staffGroup": "COMMAND_STAFF"
+  },
+  {
+   "code": "SAFETY_OFFICER",
+   "name": "Safety Officer",
+   "staffGroup": "COMMAND_STAFF"
+  },
+  {
+   "code": "LIAISON_OFFICER",
+   "name": "Liaison Officer",
+   "staffGroup": "COMMAND_STAFF"
+  },
+  {
+   "code": "OPERATIONS_SECTION_CHIEF",
+   "name": "Operations Section Chief",
+   "staffGroup": "GENERAL_STAFF"
+  },
+  {
+   "code": "PLANNING_SECTION_CHIEF",
+   "name": "Planning Section Chief",
+   "staffGroup": "GENERAL_STAFF"
+  },
+  {
+   "code": "LOGISTICS_SECTION_CHIEF",
+   "name": "Logistics Section Chief",
+   "staffGroup": "GENERAL_STAFF"
+  },
+  {
+   "code": "FINANCE_ADMINISTRATION_SECTION_CHIEF",
+   "name": "Finance/Administration Section Chief",
+   "staffGroup": "GENERAL_STAFF"
+  }
+ ],
+ "ComplianceCourse": [
+  {
+   "code": "IS-100.c",
+   "name": "Introduction to the Incident Command System, ICS-100",
+   "provider": "FEMA Emergency Management Institute",
+   "validityMonths": null,
+   "sourceUrl": "https://training.fema.gov/is/courseoverview.aspx?code=IS-100.c"
+  },
+  {
+   "code": "IS-200.c",
+   "name": "Basic Incident Command System for Initial Response, ICS-200",
+   "provider": "FEMA Emergency Management Institute",
+   "validityMonths": null,
+   "sourceUrl": "https://training.fema.gov/is/courseoverview.aspx?code=IS-200.c"
+  },
+  {
+   "code": "IS-700.b",
+   "name": "An Introduction to the National Incident Management System",
+   "provider": "FEMA Emergency Management Institute",
+   "validityMonths": null,
+   "sourceUrl": "https://training.fema.gov/is/courseoverview.aspx?code=IS-700.b"
+  },
+  {
+   "code": "IS-800.d",
+   "name": "National Response Framework, An Introduction",
+   "provider": "FEMA Emergency Management Institute",
+   "validityMonths": null,
+   "sourceUrl": "https://training.fema.gov/is/courseoverview.aspx?code=IS-800.d"
+  },
+  {
+   "code": "IS-363",
+   "name": "Introduction to Emergency Management for Higher Education",
+   "provider": "FEMA Emergency Management Institute",
+   "validityMonths": null,
+   "sourceUrl": "https://training.fema.gov/is/courseoverview.aspx?code=IS-363"
+  },
+  {
+   "code": "ICS-300",
+   "name": "Intermediate Incident Command System for Expanding Incidents (instructor-led)",
+   "provider": "State emergency management agency",
+   "validityMonths": null,
+   "sourceUrl": "https://training.fema.gov/nims/"
+  },
+  {
+   "code": "ICS-400",
+   "name": "Advanced Incident Command System for Command and General Staff (instructor-led)",
+   "provider": "State emergency management agency",
+   "validityMonths": null,
+   "sourceUrl": "https://training.fema.gov/nims/"
+  },
+  {
+   "code": "TITLE_IX_TRAINING",
+   "name": "Title IX training for Coordinators, investigators, decision-makers and facilitators",
+   "provider": "Institution",
+   "validityMonths": 12,
+   "sourceUrl": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-106"
+  },
+  {
+   "code": "CSA_TRAINING",
+   "name": "Campus security authority training",
+   "provider": "Institution",
+   "validityMonths": 12,
+   "sourceUrl": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-D/section-668.46"
+  }
+ ]
+}

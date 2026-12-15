@@ -1,0 +1,825 @@
+{
+ "_about": "Fictional sample rows for the demo (people of the sample data set): roles, trainings (two lapsed on purpose), Clery geography. Not loaded by a customer installation unless asked (tools/compliance/load.py --sample).",
+ "ComplianceAssignment": [
+  {
+   "person": "UM10000211",
+   "roleType": "TITLE_IX_COORDINATOR",
+   "campus": "AMH",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2024-07-01"
+  },
+  {
+   "person": "UM10000729",
+   "roleType": "TITLE_IX_INVESTIGATOR",
+   "campus": "AMH",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2024-09-01"
+  },
+  {
+   "person": "UM10001099",
+   "roleType": "TITLE_IX_DECISION_MAKER",
+   "campus": "AMH",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2024-09-01"
+  },
+  {
+   "person": "UM10000248",
+   "roleType": "CAMPUS_SECURITY_AUTHORITY",
+   "campus": "AMH",
+   "csaCategory": "SIGNIFICANT_RESPONSIBILITY",
+   "incidentCommandPosition": null,
+   "validFrom": "2023-08-15"
+  },
+  {
+   "person": "UM10001469",
+   "roleType": "CAMPUS_SECURITY_AUTHORITY",
+   "campus": "AMH",
+   "csaCategory": "SIGNIFICANT_RESPONSIBILITY",
+   "incidentCommandPosition": null,
+   "validFrom": "2025-01-10"
+  },
+  {
+   "person": "UM10001839",
+   "roleType": "INCIDENT_COMMAND",
+   "campus": "AMH",
+   "csaCategory": null,
+   "incidentCommandPosition": "PLANNING_SECTION_CHIEF",
+   "validFrom": "2024-03-01"
+  },
+  {
+   "person": "UM10000692",
+   "roleType": "TITLE_IX_COORDINATOR",
+   "campus": "LOW",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2023-07-01"
+  },
+  {
+   "person": "UM10001950",
+   "roleType": "TITLE_IX_INFORMAL_RESOLUTION_FACILITATOR",
+   "campus": "LOW",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2025-02-01"
+  },
+  {
+   "person": "UM10000840",
+   "roleType": "CAMPUS_SECURITY_AUTHORITY",
+   "campus": "LOW",
+   "csaCategory": "CAMPUS_POLICE_OR_SECURITY",
+   "incidentCommandPosition": null,
+   "validFrom": "2022-06-01"
+  },
+  {
+   "person": "UM10001802",
+   "roleType": "CAMPUS_SECURITY_AUTHORITY",
+   "campus": "LOW",
+   "csaCategory": "DESIGNATED_REPORTING_OFFICIAL",
+   "incidentCommandPosition": null,
+   "validFrom": "2024-01-08"
+  },
+  {
+   "person": "UM10001062",
+   "roleType": "INCIDENT_COMMAND",
+   "campus": "LOW",
+   "csaCategory": null,
+   "incidentCommandPosition": "INCIDENT_COMMANDER",
+   "validFrom": "2023-05-01"
+  },
+  {
+   "person": "UM10001210",
+   "roleType": "INCIDENT_COMMAND",
+   "campus": "LOW",
+   "csaCategory": null,
+   "incidentCommandPosition": "PUBLIC_INFORMATION_OFFICER",
+   "validFrom": "2023-05-01"
+  },
+  {
+   "person": "UM10001432",
+   "roleType": "INCIDENT_COMMAND",
+   "campus": "LOW",
+   "csaCategory": null,
+   "incidentCommandPosition": "SAFETY_OFFICER",
+   "validFrom": "2024-05-01"
+  },
+  {
+   "person": "UM10001580",
+   "roleType": "INCIDENT_COMMAND",
+   "campus": "LOW",
+   "csaCategory": null,
+   "incidentCommandPosition": "LOGISTICS_SECTION_CHIEF",
+   "validFrom": "2024-05-01"
+  },
+  {
+   "person": "UM10000137",
+   "roleType": "CAMPUS_SECURITY_AUTHORITY",
+   "campus": "BOS",
+   "csaCategory": "SIGNIFICANT_RESPONSIBILITY",
+   "incidentCommandPosition": null,
+   "validFrom": "2024-09-01"
+  },
+  {
+   "person": "UM10000396",
+   "roleType": "TITLE_IX_COORDINATOR",
+   "campus": "UMP",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2025-03-01"
+  },
+  {
+   "person": "CSU20000703",
+   "roleType": "TITLE_IX_COORDINATOR",
+   "campus": "CSU-FC",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2023-08-01"
+  },
+  {
+   "person": "CSU20000555",
+   "roleType": "TITLE_IX_INVESTIGATOR",
+   "campus": "CSU-FC",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2024-01-15"
+  },
+  {
+   "person": "CSU20000518",
+   "roleType": "TITLE_IX_DECISION_MAKER",
+   "campus": "CSU-FC",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2024-01-15"
+  },
+  {
+   "person": "CSU20000481",
+   "roleType": "CAMPUS_SECURITY_AUTHORITY",
+   "campus": "CSU-FC",
+   "csaCategory": "SIGNIFICANT_RESPONSIBILITY",
+   "incidentCommandPosition": null,
+   "validFrom": "2022-08-20"
+  },
+  {
+   "person": "CSU20000740",
+   "roleType": "INCIDENT_COMMAND",
+   "campus": "CSU-FC",
+   "csaCategory": null,
+   "incidentCommandPosition": "INCIDENT_COMMANDER",
+   "validFrom": "2023-02-01"
+  },
+  {
+   "person": "CSU20000851",
+   "roleType": "CAMPUS_SECURITY_AUTHORITY",
+   "campus": "CSU-PUE",
+   "csaCategory": "CAMPUS_POLICE_OR_SECURITY",
+   "incidentCommandPosition": null,
+   "validFrom": "2021-07-01"
+  },
+  {
+   "person": "CSU20000629",
+   "roleType": "TITLE_IX_COORDINATOR",
+   "campus": "CSU-PUE",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2024-08-01"
+  },
+  {
+   "person": "CSU20000777",
+   "roleType": "INCIDENT_COMMAND",
+   "campus": "CSU-SPUR",
+   "csaCategory": null,
+   "incidentCommandPosition": "INCIDENT_COMMANDER",
+   "validFrom": "2025-04-01"
+  },
+  {
+   "person": "CSU20000814",
+   "roleType": "TITLE_IX_COORDINATOR",
+   "campus": "CSUS-SO",
+   "csaCategory": null,
+   "incidentCommandPosition": null,
+   "validFrom": "2025-06-01"
+  }
+ ],
+ "ComplianceTraining": [
+  {
+   "person": "UM10000211",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-09-01",
+   "expiresOn": "2026-09-01",
+   "evidence": "Certificate TITLE_IX_TRAINING-0211"
+  },
+  {
+   "person": "UM10000729",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-09-08",
+   "expiresOn": "2026-09-08",
+   "evidence": "Certificate TITLE_IX_TRAINING-0729"
+  },
+  {
+   "person": "UM10001099",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-09-15",
+   "expiresOn": "2026-09-15",
+   "evidence": "Certificate TITLE_IX_TRAINING-1099"
+  },
+  {
+   "person": "UM10000248",
+   "course": "CSA_TRAINING",
+   "completedOn": "2025-09-22",
+   "expiresOn": "2026-09-22",
+   "evidence": "Certificate CSA_TRAINING-0248"
+  },
+  {
+   "person": "UM10001469",
+   "course": "CSA_TRAINING",
+   "completedOn": "2025-09-29",
+   "expiresOn": "2026-09-29",
+   "evidence": "Certificate CSA_TRAINING-1469"
+  },
+  {
+   "person": "UM10001839",
+   "course": "IS-100.c",
+   "completedOn": "2025-10-06",
+   "expiresOn": null,
+   "evidence": "Certificate IS-100.c-1839"
+  },
+  {
+   "person": "UM10001839",
+   "course": "IS-200.c",
+   "completedOn": "2025-10-09",
+   "expiresOn": null,
+   "evidence": "Certificate IS-200.c-1839"
+  },
+  {
+   "person": "UM10001839",
+   "course": "IS-700.b",
+   "completedOn": "2025-10-12",
+   "expiresOn": null,
+   "evidence": "Certificate IS-700.b-1839"
+  },
+  {
+   "person": "UM10001839",
+   "course": "IS-800.d",
+   "completedOn": "2025-10-15",
+   "expiresOn": null,
+   "evidence": "Certificate IS-800.d-1839"
+  },
+  {
+   "person": "UM10001839",
+   "course": "IS-363",
+   "completedOn": "2025-10-18",
+   "expiresOn": null,
+   "evidence": "Certificate IS-363-1839"
+  },
+  {
+   "person": "UM10000692",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-10-13",
+   "expiresOn": "2026-10-13",
+   "evidence": "Certificate TITLE_IX_TRAINING-0692"
+  },
+  {
+   "person": "UM10001950",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-10-20",
+   "expiresOn": "2026-10-20",
+   "evidence": "Certificate TITLE_IX_TRAINING-1950"
+  },
+  {
+   "person": "UM10000840",
+   "course": "CSA_TRAINING",
+   "completedOn": "2024-10-15",
+   "expiresOn": "2025-10-15",
+   "evidence": "Certificate CSA_TRAINING-0840"
+  },
+  {
+   "person": "UM10001802",
+   "course": "CSA_TRAINING",
+   "completedOn": "2025-09-04",
+   "expiresOn": "2026-09-04",
+   "evidence": "Certificate CSA_TRAINING-1802"
+  },
+  {
+   "person": "UM10001062",
+   "course": "IS-100.c",
+   "completedOn": "2025-09-11",
+   "expiresOn": null,
+   "evidence": "Certificate IS-100.c-1062"
+  },
+  {
+   "person": "UM10001062",
+   "course": "IS-200.c",
+   "completedOn": "2025-09-14",
+   "expiresOn": null,
+   "evidence": "Certificate IS-200.c-1062"
+  },
+  {
+   "person": "UM10001062",
+   "course": "IS-700.b",
+   "completedOn": "2025-09-17",
+   "expiresOn": null,
+   "evidence": "Certificate IS-700.b-1062"
+  },
+  {
+   "person": "UM10001062",
+   "course": "IS-800.d",
+   "completedOn": "2025-09-20",
+   "expiresOn": null,
+   "evidence": "Certificate IS-800.d-1062"
+  },
+  {
+   "person": "UM10001062",
+   "course": "IS-363",
+   "completedOn": "2025-09-23",
+   "expiresOn": null,
+   "evidence": "Certificate IS-363-1062"
+  },
+  {
+   "person": "UM10001062",
+   "course": "ICS-300",
+   "completedOn": "2025-09-26",
+   "expiresOn": null,
+   "evidence": "Certificate ICS-300-1062"
+  },
+  {
+   "person": "UM10001062",
+   "course": "ICS-400",
+   "completedOn": "2025-09-29",
+   "expiresOn": null,
+   "evidence": "Certificate ICS-400-1062"
+  },
+  {
+   "person": "UM10001210",
+   "course": "IS-100.c",
+   "completedOn": "2025-09-18",
+   "expiresOn": null,
+   "evidence": "Certificate IS-100.c-1210"
+  },
+  {
+   "person": "UM10001210",
+   "course": "IS-200.c",
+   "completedOn": "2025-09-21",
+   "expiresOn": null,
+   "evidence": "Certificate IS-200.c-1210"
+  },
+  {
+   "person": "UM10001210",
+   "course": "IS-700.b",
+   "completedOn": "2025-09-24",
+   "expiresOn": null,
+   "evidence": "Certificate IS-700.b-1210"
+  },
+  {
+   "person": "UM10001210",
+   "course": "IS-800.d",
+   "completedOn": "2025-09-27",
+   "expiresOn": null,
+   "evidence": "Certificate IS-800.d-1210"
+  },
+  {
+   "person": "UM10001210",
+   "course": "IS-363",
+   "completedOn": "2025-09-30",
+   "expiresOn": null,
+   "evidence": "Certificate IS-363-1210"
+  },
+  {
+   "person": "UM10001432",
+   "course": "IS-100.c",
+   "completedOn": "2025-09-25",
+   "expiresOn": null,
+   "evidence": "Certificate IS-100.c-1432"
+  },
+  {
+   "person": "UM10001432",
+   "course": "IS-200.c",
+   "completedOn": "2025-09-28",
+   "expiresOn": null,
+   "evidence": "Certificate IS-200.c-1432"
+  },
+  {
+   "person": "UM10001432",
+   "course": "IS-700.b",
+   "completedOn": "2025-10-01",
+   "expiresOn": null,
+   "evidence": "Certificate IS-700.b-1432"
+  },
+  {
+   "person": "UM10001432",
+   "course": "IS-800.d",
+   "completedOn": "2025-10-04",
+   "expiresOn": null,
+   "evidence": "Certificate IS-800.d-1432"
+  },
+  {
+   "person": "UM10001432",
+   "course": "IS-363",
+   "completedOn": "2025-10-07",
+   "expiresOn": null,
+   "evidence": "Certificate IS-363-1432"
+  },
+  {
+   "person": "UM10001580",
+   "course": "IS-100.c",
+   "completedOn": "2025-10-02",
+   "expiresOn": null,
+   "evidence": "Certificate IS-100.c-1580"
+  },
+  {
+   "person": "UM10001580",
+   "course": "IS-200.c",
+   "completedOn": "2025-10-05",
+   "expiresOn": null,
+   "evidence": "Certificate IS-200.c-1580"
+  },
+  {
+   "person": "UM10001580",
+   "course": "IS-700.b",
+   "completedOn": "2025-10-08",
+   "expiresOn": null,
+   "evidence": "Certificate IS-700.b-1580"
+  },
+  {
+   "person": "UM10001580",
+   "course": "IS-800.d",
+   "completedOn": "2025-10-11",
+   "expiresOn": null,
+   "evidence": "Certificate IS-800.d-1580"
+  },
+  {
+   "person": "UM10001580",
+   "course": "IS-363",
+   "completedOn": "2025-10-14",
+   "expiresOn": null,
+   "evidence": "Certificate IS-363-1580"
+  },
+  {
+   "person": "UM10000137",
+   "course": "CSA_TRAINING",
+   "completedOn": "2025-10-09",
+   "expiresOn": "2026-10-09",
+   "evidence": "Certificate CSA_TRAINING-0137"
+  },
+  {
+   "person": "UM10000396",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-10-16",
+   "expiresOn": "2026-10-16",
+   "evidence": "Certificate TITLE_IX_TRAINING-0396"
+  },
+  {
+   "person": "CSU20000703",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-10-23",
+   "expiresOn": "2026-10-23",
+   "evidence": "Certificate TITLE_IX_TRAINING-0703"
+  },
+  {
+   "person": "CSU20000555",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2024-10-15",
+   "expiresOn": "2025-10-15",
+   "evidence": "Certificate TITLE_IX_TRAINING-0555"
+  },
+  {
+   "person": "CSU20000518",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-09-07",
+   "expiresOn": "2026-09-07",
+   "evidence": "Certificate TITLE_IX_TRAINING-0518"
+  },
+  {
+   "person": "CSU20000481",
+   "course": "CSA_TRAINING",
+   "completedOn": "2025-09-14",
+   "expiresOn": "2026-09-14",
+   "evidence": "Certificate CSA_TRAINING-0481"
+  },
+  {
+   "person": "CSU20000740",
+   "course": "IS-100.c",
+   "completedOn": "2025-09-21",
+   "expiresOn": null,
+   "evidence": "Certificate IS-100.c-0740"
+  },
+  {
+   "person": "CSU20000740",
+   "course": "IS-200.c",
+   "completedOn": "2025-09-24",
+   "expiresOn": null,
+   "evidence": "Certificate IS-200.c-0740"
+  },
+  {
+   "person": "CSU20000740",
+   "course": "IS-700.b",
+   "completedOn": "2025-09-27",
+   "expiresOn": null,
+   "evidence": "Certificate IS-700.b-0740"
+  },
+  {
+   "person": "CSU20000740",
+   "course": "IS-800.d",
+   "completedOn": "2025-09-30",
+   "expiresOn": null,
+   "evidence": "Certificate IS-800.d-0740"
+  },
+  {
+   "person": "CSU20000740",
+   "course": "IS-363",
+   "completedOn": "2025-10-03",
+   "expiresOn": null,
+   "evidence": "Certificate IS-363-0740"
+  },
+  {
+   "person": "CSU20000740",
+   "course": "ICS-300",
+   "completedOn": "2025-10-06",
+   "expiresOn": null,
+   "evidence": "Certificate ICS-300-0740"
+  },
+  {
+   "person": "CSU20000740",
+   "course": "ICS-400",
+   "completedOn": "2025-10-09",
+   "expiresOn": null,
+   "evidence": "Certificate ICS-400-0740"
+  },
+  {
+   "person": "CSU20000851",
+   "course": "CSA_TRAINING",
+   "completedOn": "2025-09-28",
+   "expiresOn": "2026-09-28",
+   "evidence": "Certificate CSA_TRAINING-0851"
+  },
+  {
+   "person": "CSU20000629",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-10-05",
+   "expiresOn": "2026-10-05",
+   "evidence": "Certificate TITLE_IX_TRAINING-0629"
+  },
+  {
+   "person": "CSU20000777",
+   "course": "IS-100.c",
+   "completedOn": "2025-10-12",
+   "expiresOn": null,
+   "evidence": "Certificate IS-100.c-0777"
+  },
+  {
+   "person": "CSU20000777",
+   "course": "IS-200.c",
+   "completedOn": "2025-10-15",
+   "expiresOn": null,
+   "evidence": "Certificate IS-200.c-0777"
+  },
+  {
+   "person": "CSU20000777",
+   "course": "IS-700.b",
+   "completedOn": "2025-10-18",
+   "expiresOn": null,
+   "evidence": "Certificate IS-700.b-0777"
+  },
+  {
+   "person": "CSU20000777",
+   "course": "IS-800.d",
+   "completedOn": "2025-10-21",
+   "expiresOn": null,
+   "evidence": "Certificate IS-800.d-0777"
+  },
+  {
+   "person": "CSU20000777",
+   "course": "IS-363",
+   "completedOn": "2025-10-24",
+   "expiresOn": null,
+   "evidence": "Certificate IS-363-0777"
+  },
+  {
+   "person": "CSU20000777",
+   "course": "ICS-300",
+   "completedOn": "2025-10-27",
+   "expiresOn": null,
+   "evidence": "Certificate ICS-300-0777"
+  },
+  {
+   "person": "CSU20000777",
+   "course": "ICS-400",
+   "completedOn": "2025-10-30",
+   "expiresOn": null,
+   "evidence": "Certificate ICS-400-0777"
+  },
+  {
+   "person": "CSU20000814",
+   "course": "TITLE_IX_TRAINING",
+   "completedOn": "2025-10-19",
+   "expiresOn": "2026-10-19",
+   "evidence": "Certificate TITLE_IX_TRAINING-0814"
+  }
+ ],
+ "CleryGeography": [
+  {
+   "campus": "AMH",
+   "name": "Main campus",
+   "geographyType": "CAMPUS",
+   "city": "Amherst",
+   "stateProvince": "US-MA",
+   "latitude": 42.3868,
+   "longitude": -72.5301,
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "AMH",
+   "name": "Public property within and adjacent to campus",
+   "geographyType": "PUBLIC_PROPERTY",
+   "city": "Amherst",
+   "stateProvince": "US-MA",
+   "controlledBy": null,
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "BOS",
+   "name": "Main campus",
+   "geographyType": "CAMPUS",
+   "city": "Boston",
+   "stateProvince": "US-MA",
+   "latitude": 42.3134,
+   "longitude": -71.0384,
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "BOS",
+   "name": "Public property within and adjacent to campus",
+   "geographyType": "PUBLIC_PROPERTY",
+   "city": "Boston",
+   "stateProvince": "US-MA",
+   "controlledBy": null,
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "LOW",
+   "name": "Main campus",
+   "geographyType": "CAMPUS",
+   "city": "Lowell",
+   "stateProvince": "US-MA",
+   "latitude": 42.6555,
+   "longitude": -71.3247,
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "LOW",
+   "name": "Public property within and adjacent to campus",
+   "geographyType": "PUBLIC_PROPERTY",
+   "city": "Lowell",
+   "stateProvince": "US-MA",
+   "controlledBy": null,
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "DAR",
+   "name": "Main campus",
+   "geographyType": "CAMPUS",
+   "city": "Dartmouth",
+   "stateProvince": "US-MA",
+   "latitude": 41.629,
+   "longitude": -71.006,
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "DAR",
+   "name": "Public property within and adjacent to campus",
+   "geographyType": "PUBLIC_PROPERTY",
+   "city": "Dartmouth",
+   "stateProvince": "US-MA",
+   "controlledBy": null,
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CHAN",
+   "name": "Main campus",
+   "geographyType": "CAMPUS",
+   "city": "Worcester",
+   "stateProvince": "US-MA",
+   "latitude": 42.2783,
+   "longitude": -71.762,
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CHAN",
+   "name": "Public property within and adjacent to campus",
+   "geographyType": "PUBLIC_PROPERTY",
+   "city": "Worcester",
+   "stateProvince": "US-MA",
+   "controlledBy": null,
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CSU-FC",
+   "name": "Main campus",
+   "geographyType": "CAMPUS",
+   "city": "Fort Collins",
+   "stateProvince": "US-CO",
+   "latitude": 40.574805,
+   "longitude": -105.080732,
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CSU-FC",
+   "name": "Public property within and adjacent to campus",
+   "geographyType": "PUBLIC_PROPERTY",
+   "city": "Fort Collins",
+   "stateProvince": "US-CO",
+   "controlledBy": null,
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CSU-PUE",
+   "name": "Main campus",
+   "geographyType": "CAMPUS",
+   "city": "Pueblo",
+   "stateProvince": "US-CO",
+   "latitude": 38.3071,
+   "longitude": -104.5782,
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CSU-PUE",
+   "name": "Public property within and adjacent to campus",
+   "geographyType": "PUBLIC_PROPERTY",
+   "city": "Pueblo",
+   "stateProvince": "US-CO",
+   "controlledBy": null,
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "AMH",
+   "name": "Residence halls",
+   "geographyType": "ON_CAMPUS_STUDENT_HOUSING",
+   "city": "Amherst",
+   "stateProvince": "US-MA",
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "LOW",
+   "name": "Residence halls",
+   "geographyType": "ON_CAMPUS_STUDENT_HOUSING",
+   "city": "Lowell",
+   "stateProvince": "US-MA",
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "DAR",
+   "name": "Residence halls",
+   "geographyType": "ON_CAMPUS_STUDENT_HOUSING",
+   "city": "Dartmouth",
+   "stateProvince": "US-MA",
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CSU-FC",
+   "name": "Residence halls",
+   "geographyType": "ON_CAMPUS_STUDENT_HOUSING",
+   "city": "Fort Collins",
+   "stateProvince": "US-CO",
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "CSU-PUE",
+   "name": "Residence halls",
+   "geographyType": "ON_CAMPUS_STUDENT_HOUSING",
+   "city": "Pueblo",
+   "stateProvince": "US-CO",
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2020-01-01"
+  },
+  {
+   "campus": "AMH",
+   "name": "Recognized student organization house (sample)",
+   "geographyType": "NONCAMPUS",
+   "city": "Amherst",
+   "stateProvince": "US-MA",
+   "controlledBy": "RECOGNIZED_STUDENT_ORGANIZATION",
+   "validFrom": "2023-09-01"
+  },
+  {
+   "campus": "CSU-FC",
+   "name": "Agricultural research station (sample)",
+   "geographyType": "NONCAMPUS",
+   "city": "Fort Collins",
+   "stateProvince": "US-CO",
+   "controlledBy": "INSTITUTION",
+   "validFrom": "2021-01-01"
+  }
+ ]
+}

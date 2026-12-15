@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <ComplianceRoleType>
+            
+    <code>CAMPUS_SECURITY_AUTHORITY</code>
+            
+    <name>Campus security authority</name>
+            
+    <regulation>CLERY</regulation>
+            
+    <trainingRequired>true</trainingRequired>
+            
+    <description>Receives reports of Clery crimes and passes them on for the statistics and timely warnings. Its category (one of the four of 34 CFR 668.46(a)) is recorded on the assignment.</description>
+        
+  </ComplianceRoleType>
+      
+  <ComplianceRoleType>
+            
+    <code>INCIDENT_COMMAND</code>
+            
+    <name>Incident command position holder</name>
+            
+    <regulation>FEMA_NIMS</regulation>
+            
+    <trainingRequired>true</trainingRequired>
+            
+    <description>Can take an Incident Command System position on the campus; the position is recorded on the assignment.</description>
+        
+  </ComplianceRoleType>
+      
+  <ComplianceRoleType>
+            
+    <code>TITLE_IX_COORDINATOR</code>
+            
+    <name>Title IX Coordinator</name>
+            
+    <regulation>TITLE_IX</regulation>
+            
+    <trainingRequired>true</trainingRequired>
+            
+    <description>Coordinates the institution's Title IX compliance (34 CFR 106.8(a)).</description>
+        
+  </ComplianceRoleType>
+      
+  <ComplianceRoleType>
+            
+    <code>TITLE_IX_DECISION_MAKER</code>
+            
+    <name>Title IX decision-maker</name>
+            
+    <regulation>TITLE_IX</regulation>
+            
+    <trainingRequired>true</trainingRequired>
+            
+    <description>Decides responsibility after a live hearing; not the Coordinator or the investigator (34 CFR 106.45(b)(7)).</description>
+        
+  </ComplianceRoleType>
+      
+  <ComplianceRoleType>
+            
+    <code>TITLE_IX_INFORMAL_RESOLUTION_FACILITATOR</code>
+            
+    <name>Title IX informal resolution facilitator</name>
+            
+    <regulation>TITLE_IX</regulation>
+            
+    <trainingRequired>true</trainingRequired>
+            
+    <description>Facilitates an informal resolution process (34 CFR 106.45(b)(9)).</description>
+        
+  </ComplianceRoleType>
+      
+  <ComplianceRoleType>
+            
+    <code>TITLE_IX_INVESTIGATOR</code>
+            
+    <name>Title IX investigator</name>
+            
+    <regulation>TITLE_IX</regulation>
+            
+    <trainingRequired>true</trainingRequired>
+            
+    <description>Investigates formal complaints (34 CFR 106.45(b)(5)).</description>
+        
+  </ComplianceRoleType>
+  
+</root>

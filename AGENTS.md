@@ -17,6 +17,9 @@ data**, built on a reference server and exported; the Java code only installs it
 | Layout Designer forms and explorers, toolbox launchers | reference server | `tools/export_config.py` → `staging/config/*.json` |
 | Home pages `HE-*` | `tools/gen_home_pages.py` (generated, then saved to the server) | → `staging/config/homepages.json` |
 | REST rows packaged in the WAR | `tools/build_rest_rows.py` | → `staging/config/rest/` |
+| Campus compliance tables (model) | `tools/compliance/model.py` (applied to the reference server, then exported in `core`) | `staging/archives/ebx.higher.ed.core.zip` |
+| Campus compliance reference and sample rows | `staging/compliance/reference.json`, `sample.json` | `tools/compliance/load.py` on the reference server, then exported in `core` |
+| ebx-privacy domain description | `tools/privacy_domain.py` | `--spec` → `staging/config/privacy_domain.json` (read by the installer) |
 | Web pages, icons, photos | `ebx-higher-ed/src/main/webapp/www/people360` | edited here |
 | Installer | `ebx-higher-ed/src/main/java/.../HigherEdAutoInstaller.java` | edited here |
 
@@ -50,6 +53,9 @@ The installer (`HigherEdAutoInstaller`) runs these steps, in this order, because
    The data-model tools refuse them once matching is on (the DMA compile cannot see the `_MDS` datasets); the installer
    therefore writes them before activating matching, or reports them as a manual step.
 7. Layout Designer forms, explorers, home pages; toolbox launchers; DMDV org chart; menu icons; DAM files.
+8. ebx-privacy registration (`PrivacyRegistration`), only when ebx-privacy is there with `RegisteredDomain.regulations`
+   and FERPA: domain, tables and personal fields (added when missing, never rewritten), the FERPA directory purpose, the
+   directory opt-outs already set. It needs the persons (step 2) and is optional: without ebx-privacy it logs why it skips.
 
 The staging REST import ignores `dryRun=true` (it imports for real): never rely on it. Log the import report's failed
 items when a step fails.
@@ -59,6 +65,11 @@ items when a step fails.
 - **Table views** (`ebx-views`): REST cannot insert a view and cannot change a view's `schemaKey`. Views are created in
   the EBX UI, then completed over REST (PUT), or shipped in the app archive.
 - **AI functions** on a model that already has matching: add them in the DMA UI.
+- **Enumeration labels**: the data-model tools cannot write them. Enter them in the DMA screen (field › Simple controls ›
+  Enumeration); `tools/compliance/model.py` (`ENUM_LABELS`) keeps the compliance ones, and `tools/test.sh` checks they
+  are in the core archive.
+- **Publishing a model imported from another server** can be refused by `publish_data_model`
+  (`PUBLICATION_OWNED_BY_ANOTHER_MODEL`, seen on ebx-privacy upgraded over an old install); the DMA Publish screen works.
 
 ## Build, test, package
 
@@ -74,8 +85,10 @@ No Maven needed (`ebx-higher-ed/pom.xml` builds the same WAR for those who use M
 
 1. A new element (table, workflow, perspective, DAM component) is first added to the server's staging domain
    `ebx.higher.ed.core` or `ebx.higher.ed.app` (and to `staging/domain.json`); `tools/staging_define_domain.sh`
-   recreates the domains from that file. Before exporting `core`, take the trigger scripts and AI functions off the
-   mastering model and republish; put them back after the export.
+   recreates the domains from that file. Before exporting `core`, take the trigger declarations (10) and AI functions
+   off the mastering model and publish it, then declare the triggers again and restore their bodies **without
+   publishing**: the archive then carries a publication without triggers and a model with them (the installer
+   publishes it after matching). Publish after the export so the reference server runs its triggers again.
 2. `tools/staging_export.sh` (needs `EBX_URL`, `EBX_USER`, `EBX_PASSWORD`), then `python3 tools/gen_home_pages.py` and
    `python3 tools/build_rest_rows.py`.
 3. `tools/test.sh`, review the diff of `staging/expanded/`, commit.
@@ -91,6 +104,11 @@ No Maven needed (`ebx-higher-ed/pom.xml` builds the same WAR for those who use M
   (Layout Designer PR #6 / 1.38.0). An older Layout Designer has no `HomePage` table and the home-page step fails with
   HTTP 404. Say so in the CHANGELOG when a form needs a newer Layout Designer.
 - Depends on Reference Data Hub 1.5 or later (country, state and language fields).
+- ebx-privacy is optional. The privacy step needs the release with the US higher education regulations
+  (PhilippeAssuncao/ebx-privacy PR #3: `RegisteredDomain.regulations`, FERPA, GLBA_SR, the MA, NH and CO breach laws).
+  Keep `staging/config/privacy_domain.json` in step with `tools/privacy_domain.py` (`--spec`; `tools/test.sh` checks).
+- Compliance reference rows cite their source; re-check them when a rule changes (Title IX, Clery) and say so in the
+  CHANGELOG. They are not legal advice.
 
 ## Conventions
 

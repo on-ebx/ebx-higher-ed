@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <trigger x:card="11" x:creationTime="1a276db9e4a" x:creator="Uadmin" x:lastTime="1a276db9e58" x:lastUser="Uadmin" x:state="C" x:uuid="F6586AA0-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e03c2" x:creator="Uadmin" x:lastTime="1a2772e03d4" x:lastUser="Uadmin" x:state="C" x:uuid="88F40A21-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/Application</tablePath>
     <name>resolveIdentityOnCreate</name>
-    <revisionDate>2026-12-14T18:20:34.138</revisionDate>
+    <revisionDate>2026-12-14T19:50:34.070</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.complex as cp;
@@ -72,10 +72,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276db9ff8" x:creator="Uadmin" x:lastTime="1a276dba00b" x:lastUser="Uadmin" x:state="C" x:uuid="F69A0781-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e05d7" x:creator="Uadmin" x:lastTime="1a2772e05f0" x:lastUser="Uadmin" x:state="C" x:uuid="89455E71-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/Application</tablePath>
     <name>resolveIdentityOnModify</name>
-    <revisionDate>2026-12-14T18:20:34.573</revisionDate>
+    <revisionDate>2026-12-14T19:50:34.609</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.complex as cp;
@@ -155,10 +155,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dba199" x:creator="Uadmin" x:lastTime="1a276dba1a9" x:lastUser="Uadmin" x:state="C" x:uuid="F6D9A891-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e07fc" x:creator="Uadmin" x:lastTime="1a2772e0808" x:lastUser="Uadmin" x:state="C" x:uuid="899923C0-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/Credential</tablePath>
     <name>expireOnCreate</name>
-    <revisionDate>2026-12-14T18:20:34.986</revisionDate>
+    <revisionDate>2026-12-14T19:50:35.146</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.date as date;
@@ -194,10 +194,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dba349" x:creator="Uadmin" x:lastTime="1a276dba358" x:lastUser="Uadmin" x:state="C" x:uuid="F71B9390-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e09f7" x:creator="Uadmin" x:lastTime="1a2772e0a07" x:lastUser="Uadmin" x:state="C" x:uuid="89E68071-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/Credential</tablePath>
     <name>expireOnModify</name>
-    <revisionDate>2026-12-14T18:20:35.417</revisionDate>
+    <revisionDate>2026-12-14T19:50:35.656</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.date as date;
@@ -236,10 +236,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dba4e8" x:creator="Uadmin" x:lastTime="1a276dba4f9" x:lastUser="Uadmin" x:state="C" x:uuid="F75AE680-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e0bf0" x:creator="Uadmin" x:lastTime="1a2772e0c00" x:lastUser="Uadmin" x:state="C" x:uuid="8A338F00-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/Review</tablePath>
     <name>recalcApplicationOnCreate</name>
-    <revisionDate>2026-12-14T18:20:35.835</revisionDate>
+    <revisionDate>2026-12-14T19:50:36.161</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.math as math;
@@ -373,10 +373,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dba6d8" x:creator="Uadmin" x:lastTime="1a276dba6e7" x:lastUser="Uadmin" x:state="C" x:uuid="F7A69580-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e0e3d" x:creator="Uadmin" x:lastTime="1a2772e0e58" x:lastUser="Uadmin" x:state="C" x:uuid="8A8D6ED1-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/Review</tablePath>
     <name>recalcApplicationOnDelete</name>
-    <revisionDate>2026-12-14T18:20:36.329</revisionDate>
+    <revisionDate>2026-12-14T19:50:36.761</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.math as math;
@@ -510,10 +510,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dba8a9" x:creator="Uadmin" x:lastTime="1a276dba8bc" x:lastUser="Uadmin" x:state="C" x:uuid="F7ED8990-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e1035" x:creator="Uadmin" x:lastTime="1a2772e1049" x:lastUser="Uadmin" x:state="C" x:uuid="8ADA5651-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/Review</tablePath>
     <name>recalcApplicationOnModify</name>
-    <revisionDate>2026-12-14T18:20:36.797</revisionDate>
+    <revisionDate>2026-12-14T19:50:37.259</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.math as math;
@@ -651,10 +651,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dbaa50" x:creator="Uadmin" x:lastTime="1a276dbaa61" x:lastUser="Uadmin" x:state="C" x:uuid="F82E1500-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e129b" x:creator="Uadmin" x:lastTime="1a2772e12a9" x:lastUser="Uadmin" x:state="C" x:uuid="8B3806B1-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/ReviewScore</tablePath>
     <name>recalcReviewOnCreate</name>
-    <revisionDate>2026-12-14T18:20:37.219</revisionDate>
+    <revisionDate>2026-12-14T19:50:37.867</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.math as math;
@@ -695,10 +695,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dbabea" x:creator="Uadmin" x:lastTime="1a276dbabfc" x:lastUser="Uadmin" x:state="C" x:uuid="F86CA4A1-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e1461" x:creator="Uadmin" x:lastTime="1a2772e1470" x:lastUser="Uadmin" x:state="C" x:uuid="8B7D4D11-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/ReviewScore</tablePath>
     <name>recalcReviewOnDelete</name>
-    <revisionDate>2026-12-14T18:20:37.629</revisionDate>
+    <revisionDate>2026-12-14T19:50:38.321</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.math as math;
@@ -737,10 +737,10 @@ begin
 end
 </script>
   </trigger>
-  <trigger x:card="11" x:creationTime="1a276dbad8d" x:creator="Uadmin" x:lastTime="1a276dbad9c" x:lastUser="Uadmin" x:state="C" x:uuid="F8AC93D1-F814-11F1-9F20-00D8990089E3" x:version="2.0">
+  <trigger x:card="11" x:creationTime="1a2772e1622" x:creator="Uadmin" x:lastTime="1a2772e1631" x:lastUser="Uadmin" x:state="C" x:uuid="8BC1D021-F821-11F1-9F20-00D8990089E3" x:version="2.0">
     <tablePath>/root/ReviewScore</tablePath>
     <name>recalcReviewOnModify</name>
-    <revisionDate>2026-12-14T18:20:38.046</revisionDate>
+    <revisionDate>2026-12-14T19:50:38.770</revisionDate>
     <revisionUser>admin</revisionUser>
     <script>uses core.data as db;
 uses core.math as math;
