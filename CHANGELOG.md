@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 (unreleased)
+## 1.1.0 (2026-12-14)
 
 Campus compliance, and Higher Ed as a domain of the ebx-privacy module (docs/compliance.md).
 
