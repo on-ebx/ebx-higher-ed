@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <referenceData>
+            
+    <digitalAssetType>
+                  
+      <businessCode>Document</businessCode>
+                  
+      <code>document</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>Document file type</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>Document file type</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>Document file type</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <builtIn>true</builtIn>
+              
+    </digitalAssetType>
+        
+  </referenceData>
+  
+</root>

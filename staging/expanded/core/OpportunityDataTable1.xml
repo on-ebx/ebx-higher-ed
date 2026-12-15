@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <Opportunity>
+            
+    <opportunityCode>FAC-AMH-CICS-27</opportunityCode>
+            
+    <title>Assistant Professor · Machine Learning (tenure track)</title>
+            
+    <track>Faculty position</track>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <cycle>2026-27 search</cycle>
+            
+    <seats>1</seats>
+            
+    <opensOn>2026-08-15</opensOn>
+            
+    <deadline>2026-11-30</deadline>
+            
+    <rubric>RUB-FAC</rubric>
+            
+    <chair>UM10000396</chair>
+            
+    <status>In review</status>
+            
+    <description>Tenure-track search in machine learning, finalist stage.</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <stipendAmount>105000</stipendAmount>
+            
+    <applicationFee>0</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Opportunity>
+      
+  <Opportunity>
+            
+    <opportunityCode>FAC-CSUFC-ATS-27</opportunityCode>
+            
+    <title>Assistant Professor · Climate Dynamics (tenure track)</title>
+            
+    <track>Faculty position</track>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-ATS</orgUnit>
+            
+    <cycle>2026-27 search</cycle>
+            
+    <seats>1</seats>
+            
+    <opensOn>2026-08-15</opensOn>
+            
+    <deadline>2026-11-30</deadline>
+            
+    <rubric>RUB-FAC</rubric>
+            
+    <chair>CSU20000518</chair>
+            
+    <status>In review</status>
+            
+    <description>Tenure-track search in climate dynamics, finalist stage.</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <stipendAmount>98000</stipendAmount>
+            
+    <applicationFee>0</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Opportunity>
+      
+  <Opportunity>
+            
+    <opportunityCode>GR-AMH-DS-F27</opportunityCode>
+            
+    <title>MS Data Science, Fall 2027</title>
+            
+    <track>Graduate admission</track>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-MAST-3070</program>
+            
+    <cycle>Fall 2027</cycle>
+            
+    <seats>3</seats>
+            
+    <opensOn>2026-09-01</opensOn>
+            
+    <deadline>2027-02-01</deadline>
+            
+    <rubric>RUB-GR</rubric>
+            
+    <chair>UM10001839</chair>
+            
+    <status>In review</status>
+            
+    <description>Professional master's in data science, priority round.</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <applicationFee>75</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Opportunity>
+      
+  <Opportunity>
+            
+    <opportunityCode>RD-BOS-CS-F27</opportunityCode>
+            
+    <title>PhD Computer Science, Fall 2027</title>
+            
+    <track>Research degree</track>
+            
+    <campus>BOS</campus>
+            
+    <orgUnit>BOS-CSM</orgUnit>
+            
+    <program>BOS-DOC_RES-1107</program>
+            
+    <cycle>Fall 2027</cycle>
+            
+    <seats>2</seats>
+            
+    <opensOn>2026-09-15</opensOn>
+            
+    <deadline>2026-12-15</deadline>
+            
+    <rubric>RUB-RD</rubric>
+            
+    <chair>UM10000137</chair>
+            
+    <status>In review</status>
+            
+    <description>Funded PhD positions (research assistantships).</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <stipendAmount>42000</stipendAmount>
+            
+    <applicationFee>75</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Opportunity>
+      
+  <Opportunity>
+            
+    <opportunityCode>RD-CSUFC-ATS-F27</opportunityCode>
+            
+    <title>PhD Atmospheric Science, Fall 2027</title>
+            
+    <track>Research degree</track>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-ATS</orgUnit>
+            
+    <program>CSU-FC-DOC_RES-4004</program>
+            
+    <cycle>Fall 2027</cycle>
+            
+    <seats>2</seats>
+            
+    <opensOn>2026-09-01</opensOn>
+            
+    <deadline>2026-12-15</deadline>
+            
+    <rubric>RUB-RD</rubric>
+            
+    <chair>CSU20000555</chair>
+            
+    <status>In review</status>
+            
+    <description>Funded PhD positions (graduate research assistantships) in the Department of Atmospheric Science.</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <stipendAmount>38000</stipendAmount>
+            
+    <applicationFee>70</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Opportunity>
+      
+  <Opportunity>
+            
+    <opportunityCode>RS-AMH-CLIM-27</opportunityCode>
+            
+    <title>Postdoctoral Fellow · Climate and Earth Systems</title>
+            
+    <track>Research scholar</track>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CNS</orgUnit>
+            
+    <cycle>2027</cycle>
+            
+    <seats>1</seats>
+            
+    <opensOn>2026-10-01</opensOn>
+            
+    <deadline>2026-12-01</deadline>
+            
+    <rubric>RUB-RS</rubric>
+            
+    <chair>UM10001099</chair>
+            
+    <status>In review</status>
+            
+    <description>Two-year fellowship hosted in the College of Natural Sciences.</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <stipendAmount>62000</stipendAmount>
+            
+    <applicationFee>0</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Opportunity>
+      
+  <Opportunity>
+            
+    <opportunityCode>UG-AMH-CICS-F27</opportunityCode>
+            
+    <title>First-year admission · Computer and Information Sciences, Fall 2027</title>
+            
+    <track>Undergraduate admission</track>
+            
+    <campus>AMH</campus>
+            
+    <orgUnit>AMH-CICS</orgUnit>
+            
+    <program>AMH-BACH-1101</program>
+            
+    <cycle>Fall 2027</cycle>
+            
+    <seats>4</seats>
+            
+    <opensOn>2026-08-01</opensOn>
+            
+    <deadline>2027-01-15</deadline>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <chair>UM10001469</chair>
+            
+    <status>In review</status>
+            
+    <description>Early-review pool for the BS in Computer and Information Sciences.</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <applicationFee>80</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>University of Massachusetts System</universitySystem>
+        
+  </Opportunity>
+      
+  <Opportunity>
+            
+    <opportunityCode>UG-CSUFC-DS-F27</opportunityCode>
+            
+    <title>First-year admission · Data Science, Fall 2027</title>
+            
+    <track>Undergraduate admission</track>
+            
+    <campus>CSU-FC</campus>
+            
+    <orgUnit>CSU-FC-LA</orgUnit>
+            
+    <program>CSU-FC-BACH-3070</program>
+            
+    <cycle>Fall 2027</cycle>
+            
+    <seats>4</seats>
+            
+    <opensOn>2026-08-01</opensOn>
+            
+    <deadline>2027-02-01</deadline>
+            
+    <rubric>RUB-UG</rubric>
+            
+    <chair>CSU20000481</chair>
+            
+    <status>In review</status>
+            
+    <description>Early-action pool for the BS in Data Science at Fort Collins.</description>
+            
+    <aiDisclosure>AI tools help prepare this review: they summarise application materials, flag missing items and check reviewer forms for gaps. They do not score, rank, select or reject anyone. Every score and decision is made by faculty reviewers using the published rubric, and AI outputs are kept in the application file.</aiDisclosure>
+            
+    <applicationFee>50</applicationFee>
+            
+    <currency>USD</currency>
+            
+    <instructionLanguage>en</instructionLanguage>
+            
+    <universitySystem>Colorado State University System</universitySystem>
+        
+  </Opportunity>
+  
+</root>

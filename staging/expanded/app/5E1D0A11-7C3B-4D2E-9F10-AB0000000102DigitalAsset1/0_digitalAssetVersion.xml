@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <digitalAssetGroup>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>0A27B662-F32E-4A1C-BAE6-1B187A53994C</uuidVersion>
+                  
+      <logicalName>CRED-0055-aws-saa.png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:16.806</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>476bc384a3856609dbb52bd6fad4a74c</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>E05AC5E5-4B70-4ECE-B66D-C56AC6287D00</FKDigitalAsset>
+                  
+      <fileSize>92480</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>254D2338-D780-4F58-837D-7ECA0F7B201B</uuidVersion>
+                  
+      <logicalName>CRED-0042-diploma-phd.pdf</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.130</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>405382087d0750b2def37490b90035e5</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>0512CEE3-451A-4826-B5EC-F7E1C3A19634</FKDigitalAsset>
+                  
+      <fileSize>3445</fileSize>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>3842F401-4BA6-4EFB-81B0-6DD767A9DD96</uuidVersion>
+                  
+      <logicalName>CRED-0002-transcript-amherst.pdf</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.045</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>787911656b4d0737bf95a8f33f334096</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>DB5B9C1B-1D84-47F0-8781-5377813ECD8A</FKDigitalAsset>
+                  
+      <fileSize>3829</fileSize>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>401A5B6A-88B6-4026-AF2D-F735A25A5B4D</uuidVersion>
+                  
+      <logicalName>CRED-0054-pmp.pdf</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.166</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>d61d9174733e9e466160c3c250beb851</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>BBC3397C-0B55-443B-8E10-18A6519374B9</FKDigitalAsset>
+                  
+      <fileSize>3192</fileSize>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>5541F1C6-30E6-43B8-8FE4-EC303307344A</uuidVersion>
+                  
+      <logicalName>CRED-0055-aws-saa (1).pdf</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.215</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>0330469a158b34d65c824636c946225f</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>C1F7D78A-2D7A-4747-90E6-764550796B59</FKDigitalAsset>
+                  
+      <fileSize>3207</fileSize>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>7BB84CD8-D88B-48E0-97BE-03880EA2E150</uuidVersion>
+                  
+      <logicalName>CRED-0055-aws-saa.pdf</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:21.800</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>0330469a158b34d65c824636c946225f</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>69C08D05-7FDB-4E59-AEF3-BCB4A315AB3E</FKDigitalAsset>
+                  
+      <fileSize>3207</fileSize>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>7E6D3F3D-8CC4-4569-AB09-E1C80E83FCF8</uuidVersion>
+                  
+      <logicalName>CRED-0056-data-literacy-badge.png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.239</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>389a44eb0a6303b2a9aa64c08e9a07ba</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>2151FD75-92BF-4B89-B2A7-04FD8CFD4A3E</FKDigitalAsset>
+                  
+      <fileSize>45677</fileSize>
+                  
+      <imageWidth>900</imageWidth>
+                  
+      <imageHeight>900</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>8621339C-CAE9-4C06-A695-9A62691B7315</uuidVersion>
+                  
+      <logicalName>CRED-0042-diploma-phd.png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.112</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>870a62a6f9c59442439552c167869285</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>102CD638-4A39-4021-BDAB-A248B015D1F2</FKDigitalAsset>
+                  
+      <fileSize>95982</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>88A41EAA-431F-4CC9-8CB0-38B2FCEA087A</uuidVersion>
+                  
+      <logicalName>CRED-0001-transcript-lowell.pdf</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:36.974</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>cda02de50c6a4807e46bed39da60af34</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>6531D4F9-27E7-4EEB-9346-84BED80A0183</FKDigitalAsset>
+                  
+      <fileSize>3948</fileSize>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>908E7537-78F7-4E86-AC6C-EDC7B75A5A1D</uuidVersion>
+                  
+      <logicalName>CRED-0054-pmp.png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.152</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>0e4c11bbe31074f13b692e2c83179f7a</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>D391ABFC-DD01-4CFC-BFBB-68B4AE61D643</FKDigitalAsset>
+                  
+      <fileSize>90469</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>9A0D5E8D-C13B-4BA4-805B-2964FFC9A5A9</uuidVersion>
+                  
+      <logicalName>CRED-0041-diploma-bs.png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.070</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>fec01f14fd13509021dc6abec0ebf10d</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>2FDDF7D5-3459-4FD8-9E96-9B93B92D95E1</FKDigitalAsset>
+                  
+      <fileSize>95084</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>C00B3CCB-9BC9-4D84-82F9-656753A76209</uuidVersion>
+                  
+      <logicalName>CRED-0002-transcript-amherst.png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.010</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>24573c9e11f87206e83dab53126b29db</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>83CEB086-69EE-4198-9BFE-4E0416DA80E7</FKDigitalAsset>
+                  
+      <fileSize>135319</fileSize>
+                  
+      <imageWidth>935</imageWidth>
+                  
+      <imageHeight>1210</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>E9B1FD78-D3F8-4971-90A5-2229CE9C7339</uuidVersion>
+                  
+      <logicalName>CRED-0041-diploma-bs.pdf</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.086</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>b8e974c09d1468206f3f7303e11cd3d2</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>2A76BE77-3C44-4A0E-A0C8-D7A270F437D4</FKDigitalAsset>
+                  
+      <fileSize>3442</fileSize>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>F0706566-6FD3-479D-84F0-A9EBC1BF5CA4</uuidVersion>
+                  
+      <logicalName>CRED-0001-transcript-lowell.png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:36.937</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>041d0d61f8026ae7a82b9e1a1cd84027</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>A1A08DD5-251F-4E5D-991E-8DA367DCCF96</FKDigitalAsset>
+                  
+      <fileSize>147232</fileSize>
+                  
+      <imageWidth>935</imageWidth>
+                  
+      <imageHeight>1210</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+            
+    <digitalAssetVersion>
+                  
+      <uuidVersion>F8804E3E-D4B5-4F37-804E-CCB51C8B43D8</uuidVersion>
+                  
+      <logicalName>CRED-0055-aws-saa (1).png</logicalName>
+                  
+      <storageDate>2026-12-11T17:28:37.197</storageDate>
+                  
+      <userProfileAuthor>Uadmin</userProfileAuthor>
+                  
+      <md5Checksum>476bc384a3856609dbb52bd6fad4a74c</md5Checksum>
+                  
+      <isCurrentVersion>true</isCurrentVersion>
+                  
+      <FKDigitalAsset>896FB57B-5E92-457B-81E1-E9D0E6907092</FKDigitalAsset>
+                  
+      <fileSize>92480</fileSize>
+                  
+      <imageWidth>1210</imageWidth>
+                  
+      <imageHeight>935</imageHeight>
+                  
+      <folderNumber>0</folderNumber>
+              
+    </digitalAssetVersion>
+        
+  </digitalAssetGroup>
+  
+</root>

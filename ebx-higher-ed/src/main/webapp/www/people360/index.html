@@ -40,15 +40,32 @@ html.embed .top{padding-top:16px}html.embed .tabs{display:none}html.embed .top .
 .tabs{display:flex;gap:4px;flex-wrap:wrap}
 .tabs a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:600;min-height:44px;display:flex;align-items:center}
 .tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
-.camps{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;align-items:center}.camps .lbl{font-size:13px;opacity:.85;margin-right:4px}
+.camps{display:flex;flex-direction:column;gap:10px;margin-top:16px}.camps .lbl{font-size:13px;opacity:.85;margin-right:4px}.camps .ctop{display:flex;align-items:center;gap:8px}.camps .track{align-self:stretch;width:100%;box-sizing:border-box;display:grid;grid-template-columns:230px 1fr;gap:12px;align-items:start;padding:12px 14px;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(255,255,255,.05)}.camps .track[data-on=true]{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.1)}.camps .sysname{font-weight:800;font-size:15px;line-height:1.25}.camps .sysname small{display:block;font-weight:500;font-size:12px;opacity:.75;margin-top:2px}.camps .chips{display:flex;gap:8px;flex-wrap:wrap}.camps .chips button.sys{border-style:dashed}@media(max-width:760px){.camps .track{grid-template-columns:1fr}}
 .camps button{border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:600}
 .camps button[aria-pressed=true]{background:#fff;color:var(--mar)}
 .sample{font-size:13px;opacity:.85;margin-top:12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ttl{display:flex;align-items:center;gap:10px}
+.about{width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-weight:700;cursor:pointer;flex:none}
+.about[aria-expanded=true]{background:#fff;color:var(--mar)}
+/* compact header inside EBX: one title line, status on the right, campuses on one row, the explanation on demand */
+html.embed .top{position:relative;padding:12px 0 10px}
+html.embed .top h1{font-size:20px;line-height:1.2}
+html.embed #sub{display:none;font-size:14px;margin-top:6px}
+html.embed .top.about-open #sub{display:block}
+html.embed .sample{position:absolute;top:14px;right:24px;margin:0;font-size:12px;opacity:.75}
+html.embed .top>div[style*="height:14px"]{display:none}
+html.embed .camps{margin-top:10px;gap:6px}
+html.embed .camps .track{grid-template-columns:auto 1fr;align-items:center;gap:10px;padding:0;border:0;background:none}
+html.embed .camps .sysname{font-size:13px;font-weight:700;opacity:.9;white-space:nowrap}
+html.embed .camps .sysname small{display:none}
+html.embed .camps button{min-height:32px;padding:4px 12px;font-size:13px}
+html.embed .camps .ctop .lbl{display:none}
+@media(max-width:900px){html.embed .sample{position:static;margin-top:6px}}
 </style>
 <header class="top band" style="padding-bottom:0">
  <div class="wrap">
   <div>
-   <h1 id="headline">Campus identity operations</h1>
+   <div class="ttl"><h1 id="headline">Campus identity operations</h1><button type="button" class="about" id="aboutbtn" aria-expanded="false" aria-controls="sub" title="What is this page?">?</button></div>
    <p id="sub">Loading…</p>
   </div>
   <nav class="tabs" aria-label="Views">
@@ -152,12 +169,24 @@ tr.click{cursor:pointer}tr.click:hover td{background:var(--mar2)}
 .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .search{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:16px}
 .plist{display:grid;gap:6px;max-height:70vh;overflow:auto;margin-top:10px}
+.pfilter{margin-top:10px;padding:10px 12px;border:1px solid var(--line,#e3e3ea);border-radius:12px;display:grid;gap:8px;font-size:13px}
+.pfilter .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pfilter .lbl{font-weight:700;margin-right:4px}
+.pfilter label.chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid var(--line,#d8d8e0);border-radius:999px;cursor:pointer;user-select:none}
+.pfilter label.chip:has(input:checked){background:var(--mar,#1d1a4f);border-color:var(--mar,#1d1a4f);color:#fff}
+.pfilter label.chip input{margin:0;accent-color:#fff}
+.pfilter .chip .n{opacity:.7;font-size:11px}
+.pfilter .seg{display:inline-flex;border:1px solid var(--line,#d8d8e0);border-radius:8px;overflow:hidden}
+.pfilter .seg button{border:0;background:none;padding:3px 10px;cursor:pointer;font:inherit}
+.pfilter .seg button[aria-pressed=true]{background:var(--mar,#1d1a4f);color:#fff}
+.pfilter .clear{margin-left:auto;background:none;border:0;color:var(--mar,#1d1a4f);text-decoration:underline;cursor:pointer;font:inherit}
+.pbtn .roles{display:block;margin-top:2px;font-size:11px;opacity:.75}
 .pbtn{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 12px;cursor:pointer}
 .pbtn[aria-current=true]{border-color:var(--mar);box-shadow:inset 4px 0 0 var(--mar)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px 18px;margin-top:14px;font-size:14px}.facts b{display:block;font-size:12.5px;color:var(--mute);font-weight:600}
 </style>
 <main id="v-person" class="band" hidden><div class="wrap wb">
- <div><input class="search" id="psearch" placeholder="Search by name, GUID, NetID or source ID" aria-label="Search people"><div class="plist" id="plist"></div></div>
+ <div><input class="search" id="psearch" placeholder="Search by name, GUID, NetID or source ID" aria-label="Search people"><div class="pfilter" id="pfilter" role="group" aria-label="Filter people by role"></div><div class="plist" id="plist"></div></div>
  <div style="display:grid;gap:16px">
   <div class="card" id="phead"></div>
   <div class="card"><h2>Roles over time</h2><p class="mute small">Each bar is one role (student, employee, alumnus…) from its start date to its end; the colour is the campus, faded bars have ended. Hover a bar for details.</p><div class="fig" id="gantt" style="min-height:200px"></div></div>
@@ -220,10 +249,20 @@ const UI=(location.protocol.startsWith('http')&&/localhost|ebx/i.test(location.h
 const EBX=UI+'/ebx-ui/ui-node/data/B'+DSP+'/'+DSET+'/root/';
 const ebx=(t,k,v)=>EBX+t+'?predicate='+encodeURIComponent(`./${k}='${v}'`);
 const PERSP=UI+'/ebx-ui/ui/custom/HigherEdPeople360/action/';
-const persRec=(item,k,v)=>PERSP+item+'?workspaceDisplay='+encodeURIComponent('record:./'+k+"='"+v+"'");
+const persRec=(item,k,v)=>PU(String(item))+'?workspaceDisplay='+encodeURIComponent('record:./'+k+"='"+v+"'");
 let NOW=new Date(),WEEK=new Date(NOW-7*864e5);
 const fmt=s=>s?new Date(s).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'';
 const fdate=s=>s?new Date(String(s).slice(0,10)+'T12:00:00').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}):'';
+/* ?sys=UMass or ?sys=CSU: the perspective of one university system shows only that system's campuses and records */
+const FIX=(new URLSearchParams(location.search).get('sys')||'').toLowerCase();const FIXRX=FIX==='csu'?/Colorado State/i:FIX==='umass'?/Massachusetts/i:null;
+/* links into the perspective this page sits in: the Colorado State perspective has its own item ids */
+/* the perspective this page sits in (?sys=UMass, ?sys=CSU, none: all universities) and its menu items; the old Operations,
+   Case queue and Data pipeline pages became the Layout Designer pages Leadership overview, Steward desk and Integration health */
+const PKEY=FIX==='csu'?'HigherEdPeople360CSU':FIX==='umass'?'HigherEdPeople360':'HigherEdPeople360All';
+const PIDS={HigherEdPeople360:{"1832": "2496", "1835": "2464", "1848": "2478", "1863": "2543", "1875": "2515", "operations": "2459", "cases": "2460", "pipeline": "2461", "person": "2463", "track": "2478"},
+ HigherEdPeople360CSU:{"1832": "2582", "1835": "2552", "1848": "2566", "1863": "2628", "1875": "2600", "operations": "2547", "cases": "2548", "pipeline": "2549", "person": "2551", "track": "2566"},
+ HigherEdPeople360All:{"1832": "2674", "1835": "2637", "1848": "2651", "1863": "2721", "1875": "2693", "operations": "2632", "cases": "2633", "pipeline": "2634", "person": "2636", "track": "2651"}};
+const PU=id=>UI+'/ebx-ui/ui/custom/'+PKEY+'/action/'+((PIDS[PKEY]||{})[id]||id);
 let S,campus='ALL',sel={case:null,person:null},MODE='loading',ERR='',LOADED=null;
 const OPEN=c=>c.status!=='Resolved'&&c.status!=='Closed';
 const STAGES=['Received','Validated','Matched','Exception raised','Resolved','Mastered','Published','Acknowledged'];
@@ -251,13 +290,13 @@ async function act(btn,fn,ok){btn&&(btn.disabled=true);try{await fn();toast(ok);
 async function loadLive(){
  const T=['Campus','SourceSystem','DownstreamSystem','AffiliationType','ReasonCode','OrgUnit','AcademicProgram','Person','Affiliation','LifecycleEvent','SourceRecord','ReconciliationCase','ProcessingEvent','Publication','PersonIdentifier','PersonAddress','PersonContactPoint'];
  const R=Object.fromEntries(await Promise.all(T.map(async t=>[t,await rest(t)])));
- let WFL=[];try{WFL=(await fetch('/ebx-dataservices/rest/workflow/v1/publications/UMass360ResolveCase/workflows?pageSize=1000',{credentials:'same-origin',headers:H}).then(r=>r.ok?r.json():{rows:[]})).rows||[]}catch(e){console.warn(e)}
+ let WFL=[];try{WFL=(await fetch('/ebx-dataservices/rest/workflow/v1/publications/HigherEd360ResolveCase/workflows?pageSize=1000',{credentials:'same-origin',headers:H}).then(r=>r.ok?r.json():{rows:[]})).rows||[]}catch(e){console.warn(e)}
  const Z={};await Promise.all([['SisPersonEvent',LAND,LAND],['AdmissionsLead',LAND,LAND],['HrWorker',LAND,LAND],['AdvancementConstituent',LAND,LAND],['StagedPerson',STAGE,STAGE]].map(async([t,d,s])=>{try{Z[t]=await rest(t,d,s)}catch(e){Z[t]=[];console.warn(e)}}));
  const cases=R.ReconciliationCase.map(c=>({id:c.caseId,src:c.sourceRecord,cand:c.candidatePerson,type:c.caseType,reason:c.reasonCode,prio:c.priority,campus:c.owningCampus,tier:c.tier,status:c.status,who:c.assignedTo,opened:c.openedAt,due:c.dueAt,resolvedAt:c.resolvedAt,score:str(c.matchScore),evidence:c.evidence,resolution:c.resolution,resolvedPerson:c.resolvedPerson,note:c.resolutionNote}));
  const caseBySrc={};for(const c of cases)caseBySrc[c.src]??=c.id;
  const wf={};for(const w of WFL){const id=(w.dataContext?.entries||[]).find(e=>e.name==='caseId')?.value;if(id&&(!wf[id]||!w.isCompleted))wf[id]={key:w.key,done:w.isCompleted,err:w.isInError,created:w.creationDate,items:w.workItems?.details}}
  return{asOf:iso(),zones:Z,wf,
-  campus:R.Campus.map(c=>({code:c.code,name:c.name,short:c.shortName,city:c.city,type:c.campusType,sis:c.studentSystem,lat:c.latitude,lon:c.longitude,color:c.colorHex||'#7F17FF'})),
+  campus:R.Campus.map(c=>({code:c.code,name:c.name,sys:c.universitySystem||'Other campuses',short:c.shortName,city:c.city,type:c.campusType,sis:c.studentSystem,lat:c.latitude,lon:c.longitude,color:c.colorHex||'#7F17FF'})),
   sourceSystems:R.SourceSystem.map(x=>({code:x.code,name:x.name,type:x.systemType,campus:x.campus,trust:x.trustScore})),
   downstream:R.DownstreamSystem.map(x=>({code:x.code,name:x.name,type:x.systemType})),
   affiliationTypes:R.AffiliationType.map(x=>({code:x.code,name:x.name,cat:x.category,prec:x.precedence})),
@@ -275,7 +314,7 @@ async function loadLive(){
   addrs:R.PersonAddress.map(x=>({id:x.addressId,guid:x.person,type:x.addressType,line1:x.line1,line2:x.line2,city:x.city,state:x.stateProvince,zip:x.postalCode,country:x.country,sys:x.sourceSystem,primary:x.isPrimary===true})),
   cps:R.PersonContactPoint.map(x=>({id:x.contactPointId,guid:x.person,ch:x.channel,use:x.usage,value:x.contactValue,sys:x.sourceSystem,primary:x.isPrimary===true,opted:x.optedOut===true}))}}
 function stamp(){const el=$('.sample');if(!el)return;
- el.innerHTML=MODE==='live'?`<span class="dot" style="background:#5CF8B2"></span> <span title="Dataset ${esc(DSET)} in dataspace ${esc(DSP)}">Live data from EBX</span> · updated ${esc(LOADED.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}))} · updates every minute · <button class="linkbtn" id="reload">Update now</button>`
+ el.innerHTML=MODE==='live'?`<span class="dot" style="background:#5CF8B2"></span> <span title="Dataset ${esc(DSET)} in dataspace ${esc(DSP)}">Live from EBX</span> · ${esc(LOADED.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}))} · <button class="linkbtn" id="reload">Update now</button>`
   :MODE==='snapshot'?`<span class="dot" style="background:#f0a73a"></span> Showing a saved snapshot because EBX could not be reached (${esc(ERR)}). <button class="linkbtn" id="reload">Try again</button>`:'Loading from EBX…';
  const b=$('#reload');if(b)b.onclick=()=>boot(true)}
 let booted=false,busy=false;
@@ -291,7 +330,7 @@ setInterval(()=>{if(document.visibilityState==='visible'&&MODE==='live'&&$('#dra
 
 
 function reindex(){
- S.cmap=Object.fromEntries(S.campus.map(c=>[c.code,c]));S.pmap=Object.fromEntries(S.persons.map(p=>[p.guid,p]));
+ S.cmap=Object.fromEntries(S.campus.map(c=>[c.code,c]));if(FIXRX)S.campus=S.campus.filter(c=>FIXRX.test(c.sys||''));S.pmap=Object.fromEntries(S.persons.map(p=>[p.guid,p]));
  S.srmap=Object.fromEntries(S.sourceRecords.map(r=>[r.id,r]));S.rmap=Object.fromEntries(S.reasons.map(r=>[r.code,r]));S.smap=Object.fromEntries(S.sourceSystems.map(s=>[s.code,s]));
  S.evBySrc={};for(const e of S.events)(S.evBySrc[e.src]??=[]).push(e);
 }
@@ -305,12 +344,12 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href*="/ebx-ui
  const t=a.textContent.trim();const ctx=a.closest('[id]');const u=decodeURIComponent(a.href),tb=(/root\/(\w+)/.exec(u)||[])[1]||'',k=(/='([^']+)'/.exec(u)||[])[1]||'';openDrawer(a.href,a.dataset.title||(({ReconciliationCase:'Case',Person:'Person',SourceRecord:'Incoming record'}[tb]||tb)+' '+k+' in EBX'))},true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
 
-/* ---- governed review: every case runs the EBX workflow UMass360ResolveCase; the inbox is where people act ---- */
+/* ---- governed review: every case runs the EBX workflow HigherEd360ResolveCase; the inbox is where people act ---- */
 const WFAPI='/ebx-dataservices/rest/workflow/v1';
 const STEPS=[['Decide','Campus steward decides in the inbox'],['Quality check','EBX validates the change'],['Approve','Enterprise steward compares and approves'],['Published','Change reaches the golden record and IAM']];
 async function launchWF(c){const sr=S.srmap[c.src]||{};const who=((sr.first||'')+' '+(sr.last||'')).trim();const cp=S.cmap[c.campus]?.short||c.campus;const rs=S.rmap[c.reason]?.name||c.type;
  const body={documentation:[{locale:'en-US',label:`Case ${c.id} · ${who}`,description:`${cp} · ${rs}`}],dataContext:{entries:[{name:'caseId',value:c.id},{name:'caseSummary',value:`${who} · ${cp} · ${rs}`}]}};
- const r=await fetch(WFAPI+'/publications/UMass360ResolveCase/workflows',{method:'POST',credentials:'same-origin',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error('HTTP '+r.status)}
+ const r=await fetch(WFAPI+'/publications/HigherEd360ResolveCase/workflows',{method:'POST',credentials:'same-origin',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error('HTTP '+r.status)}
 async function fillWorkflow(c){const box=$('#wfstate');if(!box)return;const w=S.wf?.[c.id];
  if(!w||w.done){box.innerHTML=`<p style="margin:6px 0">No review workflow is running for this case yet.</p><button class="btn" id="wfgo">Start the review workflow</button>`;
   $('#wfgo').onclick=e=>act(e.target,()=>launchWF(c),`Review workflow started for ${c.id}. It is now in the stewards' inbox.`);return}
@@ -322,21 +361,35 @@ async function fillWorkflow(c){const box=$('#wfstate');if(!box)return;const w=S.
  if($('#who'))$('#who').textContent=/Approve/i.test(lab)?'Enterprise steward (approval)':holder[0].toUpperCase()+holder.slice(1);
  box.innerHTML=`<div class="step" style="grid-template-columns:repeat(4,minmax(0,1fr));margin:10px 0">${STEPS.map(([t,d],i)=>`<div class="${i<at?'done':i===at?'now':''}"><b>${t}</b><span class="mute">${d}</span></div>`).join('')}</div>
   <p style="margin:4px 0;color:var(--ink)"><b>Now:</b> ${esc(lab.replace('[People 360] ','')||'Starting')} · ${esc(holder)}${cur?.startDate?' · since '+esc(fmt(/[Z+]/.test(cur.startDate.slice(19))?cur.startDate:cur.startDate+'Z')):''}${/Correct/i.test(lab)?' · <span class="wait">sent back by the approver</span>':''}</p>
-  <div class="row"><a class="btn" href="${esc(PERSP+'1863')}" target="_top">Open my work items</a><span class="small mute">In the inbox the task is listed under “Case ${esc(c.id)}”. Take it to open this case with Submit decision.</span></div>`}
-const VIEW_ID={operations:1867,cases:1868,person:1869,track:1870,pipeline:1872};const EMBED=window.top!==window;
-function go(v){const cur=(location.hash||'#operations').slice(1);if(EMBED&&v!==cur&&VIEW_ID[v]){try{sessionStorage.setItem('p360nav',JSON.stringify({sel,tq:$('#tq').value,cf:$('#cfilter').value,campus}))}catch(e){}top.location.href=PERSP+VIEW_ID[v];return}location.hash='#'+v}
+  <div class="row"><a class="btn" href="${esc(PU('1863'))}" target="_top">Open my work items</a><span class="small mute">In the inbox the task is listed under “Case ${esc(c.id)}”. Take it to open this case with Submit decision.</span></div>`}
+const VIEW_ID={operations:'operations',cases:'cases',person:'person',track:'track',pipeline:'pipeline'};const EMBED=window.top!==window;
+function go(v){const cur=(location.hash||'#operations').slice(1);if(EMBED&&v!==cur&&VIEW_ID[v]){try{sessionStorage.setItem('p360nav',JSON.stringify({sel,tq:$('#tq').value,cf:$('#cfilter').value,campus}))}catch(e){}top.location.href=PU(VIEW_ID[v]);return}location.hash='#'+v}
 function restoreNav(){try{const n=JSON.parse(sessionStorage.getItem('p360nav')||'null');sessionStorage.removeItem('p360nav');if(!n)return;Object.assign(sel,n.sel||{});if(n.tq)$('#tq').value=n.tq;if(n.cf)$('#cfilter').value=n.cf;if(n.campus)campus=n.campus}catch(e){}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented)return;const v=a.getAttribute('href').slice(1);if(!VIEW_ID[v])return;e.preventDefault();if(a.dataset.f!==undefined)$('#cfilter').value=a.dataset.f==='late'?'late':'open';go(v)});
-function setCampus(c){campus=c;for(const x of $('#camps').querySelectorAll('button'))x.setAttribute('aria-pressed',x.dataset.c===c);render()}
+/* the campus picker: one track per university system (University of Massachusetts, Colorado State...), each with "all of this system" first */
+const SYSKEY='SYS:';const isSys=c=>typeof c==='string'&&c.startsWith(SYSKEY);
+const cShort=c=>c.name.replace(/^UMass /,'').replace(/^Colorado State University \((.*)\)$/,'$1').replace(/^Colorado State University /,'');
+function systems(){const m=new Map();for(const c of S.campus){if(!m.has(c.sys))m.set(c.sys,[]);m.get(c.sys).push(c)}
+ const off=c=>/office/i.test(c.type||'')||/office/i.test(c.name)?1:0;
+ return [...m.entries()].map(([n,cs])=>[n,cs.sort((a,b)=>off(a)-off(b)||cShort(a).localeCompare(cShort(b)))]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]))}
+function cName(){return campus==='ALL'?(FIXRX&&S.campus.length?'all '+S.campus[0].sys+' campuses':'all campuses'):isSys(campus)?campus.slice(SYSKEY.length):S.cmap[campus].name}
+function drawCamps(){const b=(k,n,cls)=>`<button data-c="${esc(k)}" class="${cls||''}" aria-pressed="${k===campus}">${esc(n)}</button>`;
+ if(FIXRX){const t=systems()[0];$('#camps').innerHTML=t?`<div class="track" data-on="true"><div class="sysname">${esc(t[0])}<small>${t[1].length} campus${t[1].length>1?'es':''} · ${esc([...new Set(t[1].map(c=>c.city).filter(Boolean))].slice(0,3).join(', '))}</small></div><div class="chips">${b('ALL','All campuses','sys')}${t[1].map(c=>b(c.code,cShort(c))).join('')}</div></div>`:'';return}
+ $('#camps').innerHTML=`<div class="ctop"><span class="lbl">Show:</span>${b('ALL','All campuses')}</div>`+systems().map(([n,cs])=>{const on=campus!=='ALL'&&cs.some(c=>inC(c.code));
+  return `<div class="track" data-on="${on}"><div class="sysname">${esc(n)}<small>${cs.length} campus${cs.length>1?'es':''} · ${esc([...new Set(cs.map(c=>c.city).filter(Boolean))].slice(0,3).join(', '))}</small></div><div class="chips">${b(SYSKEY+n,'All '+(n.match(/Massachusetts/)?'UMass':n.match(/Colorado State/)?'CSU':n),'sys')}${cs.map(c=>b(c.code,cShort(c))).join('')}</div></div>`}).join('')}
+function setCampus(c){campus=c;drawCamps();render()}
 function init(){reindex();restoreNav();
- $('#camps').innerHTML='<span class="lbl">Show:</span>'+[['ALL','All campuses'],...S.campus.map(c=>[c.code,c.name.replace('UMass ','')])].map(([k,n])=>`<button data-c="${esc(k)}" aria-pressed="${k===campus}">${esc(n)}</button>`).join('');
+ drawCamps();
  $('#camps').onclick=e=>{const b=e.target.closest('button');if(!b)return;campus=b.dataset.c;setCampus(b.dataset.c)};
- $('#tlist').innerHTML=S.sourceRecords.map(r=>`<option value="${esc(r.id)}">${esc(r.first+' '+r.last)}</option>`).join('');
+ if(FIXRX&&campus!=='ALL'&&!S.campus.some(c=>c.code===campus||SYSKEY+c.sys===campus))campus='ALL';
+ for(const a of document.querySelectorAll('a[href*="/HigherEdPeople360/action/"]')){const m=/action\/(\d+)/.exec(a.getAttribute('href'));if(m)a.setAttribute('href',PU(m[1]))}
+ $('#aboutbtn').onclick=()=>{const o=$('.top').classList.toggle('about-open');$('#aboutbtn').setAttribute('aria-expanded',o)};
+ $('#tlist').innerHTML=S.sourceRecords.filter(r=>!FIXRX||FIXRX.test(S.cmap[r.campus]?.sys||"")).map(r=>`<option value="${esc(r.id)}">${esc(r.first+' '+r.last)}</option>`).join('');
  $('#cfilter').onchange=()=>renderCases();$('#psearch').oninput=()=>renderPeople();$('#tq').oninput=()=>renderTrack();
  addEventListener('hashchange',route);route();
 }
 
-/* The EBX service that hosts this page labels its breadcrumb "My Spotfire dashboard". Same origin, so rename it to the view the steward is on. */
+/* The EBX service that hosts this page labels its breadcrumb with a generic service name ("Page"). Same origin, so rename it to the view the steward is on. */
 const VIEW_NAMES={operations:'Operations',cases:'Case queue',person:'Person 360',track:'Track a record',pipeline:'Data pipeline'};
 const VIEWS={
  operations:['Campus identity operations','Every campus system sends EBX its person records. EBX matches each one to a single enterprise identity, and opens a case for a steward when it cannot decide. Here you see what arrived this week, where it is now, and what is waiting for a person.'],
@@ -345,11 +398,11 @@ const VIEWS={
  track:['Track a record','Follow one record a campus sent, like a parcel: when it arrived, how it was cleaned up, how EBX matched it, who has to act, and where the result was sent.'],
  pipeline:['Data pipeline','How person records travel from campus systems into EBX and back out. See how many records sit in each zone and run any step by hand.']};
 function retitle(){try{const v=(location.hash||'#operations').slice(1);const t='Higher Ed People 360 · '+(VIEW_NAMES[v]||'Operations');
- for(const el of top.document.querySelectorAll('._ebx_lastBreadcrumbItem'))if(el.textContent!==t&&(/Spotfire/.test(el.textContent)||el.dataset.p360))el.textContent=t,el.dataset.p360='1',el.title=t;
- if(!window._p360obs){const b=top.document.querySelector('._ebx_breadcrumb');if(b){window._p360obs=new MutationObserver(()=>{const e=b.querySelector('._ebx_lastBreadcrumbItem');if(e&&/Spotfire/.test(e.textContent))retitle()});window._p360obs.observe(b,{childList:true,subtree:true,characterData:true})}}}catch(e){}}
+ for(const el of top.document.querySelectorAll('._ebx_lastBreadcrumbItem'))if(el.textContent!==t&&(/Spotfire|^Page$/.test(el.textContent.trim())||el.dataset.p360))el.textContent=t,el.dataset.p360='1',el.title=t;
+ if(!window._p360obs){const b=top.document.querySelector('._ebx_breadcrumb');if(b){window._p360obs=new MutationObserver(()=>{const e=b.querySelector('._ebx_lastBreadcrumbItem');if(e&&/Spotfire|^Page$/.test(e.textContent.trim()))retitle()});window._p360obs.observe(b,{childList:true,subtree:true,characterData:true})}}}catch(e){}}
 function route(){retitle();const v=(location.hash||'#operations').slice(1);const views=['operations','cases','person','track','pipeline'];const cur=views.includes(v)?v:'operations';$('#headline').textContent=VIEWS[cur][0];$('#sub').textContent=VIEWS[cur][1];
  for(const x of views)$('#v-'+x).hidden=x!==cur;for(const a of document.querySelectorAll('.tabs a'))a.toggleAttribute('aria-current',a.dataset.v===cur),a.dataset.v===cur&&a.setAttribute('aria-current','page');render()}
-const inC=x=>campus==='ALL'||x===campus;
+const inC=x=>campus==='ALL'?(!FIXRX||FIXRX.test(S.cmap[x]?.sys||'')):x===campus||(isSys(campus)&&S.cmap[x]?.sys===campus.slice(SYSKEY.length));
 function render(){if(!S)return;const v=(location.hash||'#operations').slice(1);
  if(v==='cases')renderCases();else if(v==='person')renderPeople();else if(v==='track')renderTrack();else if(v==='pipeline')renderPipeline();else renderOps()}
 
@@ -358,10 +411,10 @@ function renderOps(){
  const recs=S.sourceRecords.filter(r=>inC(r.campus)&&new Date(r.received)>=WEEK);
  const auto=recs.filter(r=>r.outcome==='Auto-matched'||r.outcome==='New identity').length;
  const open=S.cases.filter(c=>OPEN(c)&&inC(c.campus));const fails=S.publications.filter(p=>p.status==='Failed'&&inC(S.pmap[p.guid]?.campus));
- const over=open.filter(c=>c.due&&new Date(c.due)<NOW).length;const cname=campus==='ALL'?'all campuses':S.cmap[campus].name;
+ const over=open.filter(c=>c.due&&new Date(c.due)<NOW).length;const cname=cName();
  const attn=$('#attn');attn.className='attn'+(open.length?'':' calm');
- attn.innerHTML=open.length?`<span><b>${open.length} record${open.length>1?'s are':' is'} waiting for a steward</b> at ${esc(cname)}${over?` · <span class="bad"><b>${over}</b> past the deadline</span>`:''}.</span><span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="${esc(PERSP+'1863')}" target="_top">Open my work items</a><a class="btn ghost" href="#cases">See the case queue</a></span>`:`<span><b>Nothing is waiting for a steward</b> at ${esc(cname)}. EBX resolved every record it received.</span>`;
- const KP=[[recs.length,'records received','sent by campus systems in the last 7 days','',PERSP+'1848'],[recs.length?Math.round(100*auto/recs.length)+'%':'–','handled automatically','matched or created by EBX with no steward','',PERSP+'1848'],[open.length,'open cases','waiting for a steward to decide','','#cases'],[over,'past the deadline','older than the time allowed for their reason',over?'bad':'','#cases:late'],[fails.length,'failed deliveries','updates a downstream system rejected',fails.length?'bad':'',PERSP+'1832']];
+ attn.innerHTML=open.length?`<span><b>${open.length} record${open.length>1?'s are':' is'} waiting for a steward</b> at ${esc(cname)}${over?` · <span class="bad"><b>${over}</b> past the deadline</span>`:''}.</span><span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="${esc(PU('1863'))}" target="_top">Open my work items</a><a class="btn ghost" href="#cases">See the case queue</a></span>`:`<span><b>Nothing is waiting for a steward</b> at ${esc(cname)}. EBX resolved every record it received.</span>`;
+ const KP=[[recs.length,'records received','sent by campus systems in the last 7 days','',PU('1848')],[recs.length?Math.round(100*auto/recs.length)+'%':'–','handled automatically','matched or created by EBX with no steward','',PU('1848')],[open.length,'open cases','waiting for a steward to decide','','#cases'],[over,'past the deadline','older than the time allowed for their reason',over?'bad':'','#cases:late'],[fails.length,'failed deliveries','updates a downstream system rejected',fails.length?'bad':'',PU('1832')]];
  $('#kpis').innerHTML=KP.map(([n,l,hl,c,h])=>`<a class="card kpi click" href="${esc(h.startsWith('#')?h.split(':')[0]:h)}" ${h.startsWith('#')?`data-f="${esc(h.split(':')[1]||'')}"`:'target="_top"'} style="text-decoration:none" title="Open the list"><b class="num ${c||''}">${esc(n)}</b><span>${esc(l)} →</span><small>${esc(hl)}</small></a>`).join('');
  $('#kpis').onclick=e=>{const a=e.target.closest('a[data-f]');if(a){$('#cfilter').value=a.dataset.f==='late'?'late':'open'}};
  const stage={};for(const r of recs){const e=latestStage(r);const k=e?(e.stage==='Failed'?'Failed':e.stage):'Received';stage[k]=(stage[k]||0)+1}
@@ -375,7 +428,7 @@ function renderOps(){
  $('#drill').onclick=e=>{const r=e.target.closest('tr[data-src]');if(r){$('#tq').value=r.dataset.src;go('track')}};
  const ev=S.events.filter(e=>inC(e.campus)).sort((a,b)=>b.at.localeCompare(a.at)).slice(0,9);
  $('#feed').innerHTML=ev.map(e=>`<li><span class="dot" style="margin-top:6px;background:${e.outcome==='Failure'?'var(--bad)':e.outcome==='Warning'?'var(--wait)':'var(--ok)'}"></span><span><b>${esc(e.stage)}</b> · ${esc(e.detail)}<br><span class="mute small">${esc(fmt(e.at))} · ${esc(e.actor)} · ${esc(S.cmap[e.campus]?.short||'')}</span></span></li>`).join('');
- $('#qh').textContent=`Open cases${campus==='ALL'?'':' · '+S.cmap[campus].name}`;
+ $('#qh').textContent=`Open cases${campus==='ALL'?'':' · '+cName()}`;
  $('#queue tbody').innerHTML=open.sort((a,b)=>a.due.localeCompare(b.due)).map(c=>{const sr=S.srmap[c.src];const late=new Date(c.due)<NOW;return `<tr class="click" data-case="${esc(c.id)}" tabindex="0"><td class="num"><b>${esc(c.id)}</b></td><td>${esc(sr?sr.first+' '+sr.last:'')}</td><td>${esc(S.rmap[c.reason]?.name||c.type)}</td><td>${esc(S.cmap[c.campus]?.short)}</td><td>${esc(c.tier)}</td><td><span class="pill">${esc(c.status)}</span></td><td class="num ${late?'bad':''}">${esc(fmt(c.due))}${late?' · late':''}</td></tr>`}).join('')||'<tr><td colspan="7" class="mute">No open cases.</td></tr>';
  $('#queue').onclick=e=>{const r=e.target.closest('tr[data-case]');if(r){sel.case=r.dataset.case;go('cases')}};
  $('#queue').onkeydown=e=>{if(e.key==='Enter')$('#queue').onclick(e)};
@@ -394,15 +447,15 @@ function drawMap(recs){const el=$('#lmap');const recsAll=S.sourceRecords.filter(
  $('#mapreset').onclick=()=>{setCampus('ALL')};
  if(!window.L){el.innerHTML='<p class="mute" style="padding:16px">The map needs internet access to load its background tiles; the table below has the same figures.</p>';return}
  if(!LM){LM=L.map(el,{scrollWheelZoom:true,zoomSnap:.5});tiles(LM);LMG=L.layerGroup().addTo(LM);LM.on('dragstart',()=>LMauto=false);el.addEventListener('wheel',()=>LMauto=false,{passive:true});el.addEventListener('click',e=>{if(e.target.closest('.leaflet-control-zoom'))LMauto=false});new ResizeObserver(()=>{LM.invalidateSize();if(LMauto&&LMdo)LMdo()}).observe(el)}
- LMG.clearLayers();const mx=Math.max(1,...Object.values(st).map(x=>x.n));const pts=[];
- for(const c of S.campus){if(c.lat==null||c.lon==null||c.lat==='')continue;const x=st[c.code];const size=Math.round(34+22*x.n/mx);const sel=campus===c.code;const dim=campus!=='ALL'&&!sel;
+ LMG.clearLayers();const mx=Math.max(1,...Object.values(st).map(x=>x.n));const pts=[],fpts=[];
+ for(const c of S.campus){if(c.lat==null||c.lon==null||c.lat==='')continue;const x=st[c.code];const size=Math.round(34+22*x.n/mx);const sel=campus!=='ALL'&&inC(c.code);const dim=campus!=='ALL'&&!sel;
   const off=c.code==='LAW'?[size/2-34,size/2-22]:c.code==='UMP'?[size/2+26,size/2-10]:[size/2,size/2];
   const m=L.marker([+c.lat,+c.lon],{icon:L.divIcon({className:'cpin',html:ring(x.n,x.f,x.open,c.color,sel,size),iconSize:[size,size],iconAnchor:off}),opacity:dim?.45:1,riseOnHover:true,keyboard:true,title:c.name});
   m.bindTooltip(`<b>${esc(c.name)}</b><br>${x.n} records this week · ${x.n?Math.round(100*x.f)+'% automatic':'none received'}${x.open?` · ${x.open} open case${x.open>1?'s':''}`:''}`,{direction:'top',offset:[0,-size/2]});
   m.bindPopup(`<b style="font-size:15px">${esc(c.name)}</b><br><span style="color:#6a6062">${esc(c.type)} · ${esc(c.city)}${c.sis?' · student system '+esc(c.sis):''}</span><table style="margin-top:8px;font-size:13px"><tr><td>Records this week</td><td style="padding-left:12px"><b>${x.n}</b></td></tr><tr><td>Handled automatically</td><td style="padding-left:12px"><b>${x.ok}</b></td></tr><tr><td>Open cases</td><td style="padding-left:12px"><b>${x.open}</b></td></tr></table><button data-cf="${esc(c.code)}" style="margin-top:8px;border:0;border-radius:8px;background:#16154f;color:#fff;padding:6px 10px;cursor:pointer">${sel?'Show all campuses':'Show only this campus'}</button>`,{autoPanPaddingTopLeft:[60,20],maxWidth:280});
   m.on('popupopen',ev=>{const b=ev.popup.getElement().querySelector('[data-cf]');if(b)b.onclick=()=>{LM.closePopup();setCampus(sel?'ALL':c.code)}});
-  m.addTo(LMG);pts.push([+c.lat,+c.lon])}
- LMdo=()=>{const sc=S.cmap[campus];if(sc&&sc.lat)LM.setView([+sc.lat,+sc.lon],11);else if(pts.length)LM.fitBounds(pts,{padding:[40,40],maxZoom:9})};const key=campus+'|'+pts.length;if(LMfit!==key){LMfit=key;LMauto=true;LM.invalidateSize();LMdo();setTimeout(()=>{LM.invalidateSize();if(LMauto)LMdo()},300)}}
+  m.addTo(LMG);pts.push([+c.lat,+c.lon]);if(sel)fpts.push([+c.lat,+c.lon])}
+ LMdo=()=>{const sc=S.cmap[campus];if(sc&&sc.lat)LM.setView([+sc.lat,+sc.lon],11);else if(fpts.length>1)LM.fitBounds(fpts,{padding:[40,40],maxZoom:9});else if(pts.length)LM.fitBounds(pts,{padding:[40,40],maxZoom:9})};const key=campus+'|'+pts.length;if(LMfit!==key){LMfit=key;LMauto=true;LM.invalidateSize();LMdo();setTimeout(()=>{LM.invalidateSize();if(LMauto)LMdo()},300)}}
 
 function renderCases(){const f=$('#cfilter').value;const ME=me();const list=S.cases.filter(c=>inC(c.campus)&&(f==='all'||(f==='open'?OPEN(c):f==='late'?OPEN(c)&&c.due&&new Date(c.due)<NOW:f==='mine'?OPEN(c)&&c.who===ME:!OPEN(c)))).sort((a,b)=>String(b.opened).localeCompare(String(a.opened)));
  if(!sel.case||!list.find(c=>c.id===sel.case))sel.case=list[0]?.id;
@@ -431,10 +484,32 @@ function renderCases(){const f=$('#cfilter').value;const ME=me();const list=S.ca
  };
 }
 
+// Role filter of the Person 360 list: tick roles, match any or all of them, or ask for people with several active roles.
+const PF={roles:new Set(),mode:'any',multi:false,ended:false};
+function personRoles(guid,withEnded){const set=new Set();for(const a of S.affiliations)if(a.guid===guid&&a.type&&(withEnded||a.status==='Active'))set.add(a.type);return set}
+function roleName(code){return (S.affiliationTypes||[]).find(t=>t.code===code)?.name||code}
+function renderRoleFilter(base){const el=$('#pfilter');if(!el)return;
+ const counts={};for(const p of base)for(const r of personRoles(p.guid,PF.ended))counts[r]=(counts[r]||0)+1;
+ const order=(S.affiliationTypes||[]).map(t=>t.code);const codes=Object.keys(counts).sort((a,b)=>(order.indexOf(a)-order.indexOf(b))||a.localeCompare(b));
+ const multiN=base.filter(p=>personRoles(p.guid,false).size>1).length;
+ el.innerHTML=`<div class="row"><span class="lbl">Roles</span>${codes.map(c=>`<label class="chip" title="${esc(roleName(c))}"><input type="checkbox" data-role="${esc(c)}"${PF.roles.has(c)?' checked':''}>${esc(roleName(c))} <span class="n">${counts[c]}</span></label>`).join('')||'<span class="mute">No roles for this campus</span>'}</div>
+ <div class="row"><span class="lbl">Match</span><span class="seg" role="radiogroup" aria-label="Match any or all ticked roles"><button type="button" data-mode="any" aria-pressed="${PF.mode==='any'}" title="People with at least one of the ticked roles">any ticked role</button><button type="button" data-mode="all" aria-pressed="${PF.mode==='all'}" title="People holding every ticked role at once">all ticked roles</button></span>
+ <label class="chip"><input type="checkbox" data-multi${PF.multi?' checked':''}>More than one active role <span class="n">${multiN}</span></label>
+ <label class="chip" title="Count roles that have ended, e.g. a former student who is now staff"><input type="checkbox" data-ended${PF.ended?' checked':''}>Include ended roles</label>
+ ${(PF.roles.size||PF.multi||PF.ended)?'<button type="button" class="clear" data-clear>Clear filters</button>':''}</div>`;
+ el.onclick=e=>{const m=e.target.closest('[data-mode]');if(m){PF.mode=m.dataset.mode;renderPeople();return}if(e.target.closest('[data-clear]')){PF.roles.clear();PF.multi=false;PF.ended=false;PF.mode='any';renderPeople()}};
+ el.onchange=e=>{const t=e.target;if(t.dataset.role!==undefined){t.checked?PF.roles.add(t.dataset.role):PF.roles.delete(t.dataset.role)}else if('multi' in t.dataset){PF.multi=t.checked}else if('ended' in t.dataset){PF.ended=t.checked}renderPeople()};
+}
+function roleMatch(p){const held=personRoles(p.guid,PF.ended);
+ if(PF.multi&&personRoles(p.guid,false).size<2)return false;
+ if(!PF.roles.size)return true;const want=[...PF.roles];return PF.mode==='all'?want.every(r=>held.has(r)):want.some(r=>held.has(r))}
 function renderPeople(){const q=$('#psearch').value.trim().toLowerCase();
- const list=S.persons.filter(p=>inC(p.campus)||S.affiliations.some(a=>a.guid===p.guid&&inC(a.campus))).filter(p=>!q||[p.first,p.last,p.guid,p.netid,p.uemail].join(' ').toLowerCase().includes(q)||S.sourceRecords.some(r=>r.guid===p.guid&&r.id.toLowerCase().includes(q)));
+ const base=S.persons.filter(p=>inC(p.campus)||S.affiliations.some(a=>a.guid===p.guid&&inC(a.campus))).filter(p=>!q||[p.first,p.last,p.guid,p.netid,p.uemail].join(' ').toLowerCase().includes(q)||S.sourceRecords.some(r=>r.guid===p.guid&&r.id.toLowerCase().includes(q)));
+ renderRoleFilter(base);
+ const list=base.filter(roleMatch);
  if(!sel.person||!list.find(p=>p.guid===sel.person))sel.person=(list.find(p=>p.guid==='UM10000137')||list[0])?.guid;
- $('#plist').innerHTML=list.map(p=>`<button class="pbtn" data-g="${esc(p.guid)}" aria-current="${p.guid===sel.person}"><b>${esc(p.first+' '+p.last)}</b> <span class="small mute">${esc(p.stage)} · ${esc(S.cmap[p.campus]?.short)}</span></button>`).join('')||'<p class="mute">Nobody matches.</p>';
+ $('#plist').innerHTML=list.map(p=>`<button class="pbtn" data-g="${esc(p.guid)}" aria-current="${p.guid===sel.person}"><b>${esc(p.first+' '+p.last)}</b> <span class="small mute">${esc(p.stage)} · ${esc(S.cmap[p.campus]?.short)}</span>${(()=>{const rs=[...personRoles(p.guid,PF.ended)].map(roleName);return rs.length?`<span class="roles">${esc(rs.join(' · '))}</span>`:''})()}</button>`).join('')||'<p class="mute">Nobody matches these filters.</p>';
+ $('#pfilter')?.insertAdjacentHTML('beforeend',`<div class="row small mute" aria-live="polite">${list.length} of ${base.length} people</div>`);
  $('#plist').onclick=e=>{const b=e.target.closest('.pbtn');if(b){sel.person=b.dataset.g;renderPeople()}};
  const p=S.pmap[sel.person];if(!p)return;const aff=S.affiliations.filter(a=>a.guid===p.guid);const srs=S.sourceRecords.filter(r=>r.guid===p.guid);const cs=S.cases.filter(c=>c.cand===p.guid);
  $('#phead').innerHTML=`<div class="ph"><div style="display:flex;gap:14px;align-items:center"><div class="avatar">${esc((p.first||'?')[0]+(p.last||'?')[0])}</div><div><h2>${esc(p.first+(p.pref?' ('+p.pref+')':'')+' '+p.last)}</h2><div class="mute small">${esc(p.guid)} · NetID ${esc(p.netid)}${p.pronouns?' · '+esc(p.pronouns):''}</div></div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="${esc(persRec(1875,'enterpriseGuid',p.guid))}" target="_top" data-nodrawer="1">Open in EBX</a><a class="btn ghost" href="${esc(persRec(1875,'enterpriseGuid',p.guid))}" target="_top" data-nodrawer="1" title="Opens the person in EBX; use Request a status change in the toolbar">Request a status change</a></div></div>
@@ -522,7 +597,7 @@ async function renderPipeline(){const Z=S.zones||{};const cnt=(a,f,v)=>a.filter(
  const st=Z.StagedPerson||[];
  $('#zones').innerHTML=`<div class="card zone"><h3>Landing <a class="small" href="${UI}/ebx-ui/ui/advanced/data/B${LAND}/${LAND}" target="_top">open</a></h3><ul>${land.map(([n,t])=>`<li><span>${esc(n)}</span><b class="num">${(Z[t]||[]).length}</b></li>`).join('')}</ul></div>
  <div class="card zone"><h3>Staging <a class="small" href="${UI}/ebx-ui/ui/advanced/data/B${STAGE}/${STAGE}/root/StagedPerson" target="_top">open</a></h3><ul><li><span>Standardized people</span><b class="num">${st.length}</b></li>${['SIS','SALESFORCE','HR_DIRECT','ADVANCE'].map(k=>`<li><span class="mute">${k==='SIS'?'Campus SIS':k}</span><b class="num">${st.filter(x=>String(x.stagingId).startsWith(k+'|')).length}</b></li>`).join('')}</ul></div>
- <div class="card zone"><h3>Mastering <a class="small" href="${esc(PERSP+'1835')}" target="_top">open</a></h3><ul><li><span>Person records</span><b class="num">${S.persons.length}</b></li><li><span>Source records</span><b class="num">${S.sourceRecords.length}</b></li><li><span>Waiting for match and merge</span><b class="num wait">${S.sourceRecords.filter(x=>x.stage==='Matching').length}</b></li><li><span>Open cases</span><b class="num">${S.cases.filter(OPEN).length}</b></li></ul></div>`;
+ <div class="card zone"><h3>Mastering <a class="small" href="${esc(PU('1835'))}" target="_top">open</a></h3><ul><li><span>Person records</span><b class="num">${S.persons.length}</b></li><li><span>Source records</span><b class="num">${S.sourceRecords.length}</b></li><li><span>Waiting for match and merge</span><b class="num wait">${S.sourceRecords.filter(x=>x.stage==='Matching').length}</b></li><li><span>Open cases</span><b class="num">${S.cases.filter(OPEN).length}</b></li></ul></div>`;
  if(!MAPS){$('#maps tbody').innerHTML='<tr><td colspan="5" class="mute">Loading connector mappings…</td></tr>';try{await loadMaps()}catch(e){$('#maps tbody').innerHTML=`<tr><td colspan="5" class="bad">Connector accelerator not reachable: ${esc(e.message)}</td></tr>`;return}}
  $('#maps tbody').innerHTML=MAPS.map(m=>`<tr data-id="${esc(m.id)}"><td><b>${esc(m.label.replace(/^HigherEd:\s*/,''))}</b><br><span class="small mute">#${esc(m.id)} · ${esc(m.operation)}</span></td><td>${esc(m.connector)}</td><td class="small">${esc(m.dataspace)} · ${esc(String(m.tablePath).replace('/root/',''))}</td><td class="small" data-r>${esc(LAST[m.id]||'–')}</td><td><button class="btn ghost" data-run="${esc(m.id)}">Run</button></td></tr>`).join('');
  $('#maps').onclick=async e=>{const b=e.target.closest('[data-run]');if(!b)return;const m=MAPS.find(x=>String(x.id)===b.dataset.run);const cell=b.closest('tr').querySelector('[data-r]');b.disabled=true;cell.textContent='running…';

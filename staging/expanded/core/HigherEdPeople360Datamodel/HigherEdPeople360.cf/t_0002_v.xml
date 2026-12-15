@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <addons x:card="7" x:creationTime="1a23ddadd9d" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="48F204D0-EF62-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>66</id>
+    <name>ebx-addon-mame</name>
+  </addons>
+</x:table>

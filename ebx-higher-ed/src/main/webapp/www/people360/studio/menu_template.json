@@ -1,0 +1,87 @@
+{"iconBase":"/ebx-connectors/www/common/people360/icons/",
+ "explorers":{"person360":[52,53,54],"people":[33,42,46],"students":[36,43,47],"track":[35,50,51],"cases":[59,60,34],
+   "opps":[39,57,49],"pool":[38,56,55],"calib":[61,65,69],"stu":[62,66,70],"res":[63,67,71],"fac":[64,68,72],
+   "rubrics":[58,58,58],"creds":[40,null,40],"campuses":[32,41,45],"programs":[37,44,48]},
+ "tree":[
+ {"s":"Home","icon":"home","c":[
+   {"from":2074,"l":"Leadership overview","icon":"leadership"},
+   {"from":2075,"l":"Steward desk","icon":"steward-desk"},
+   {"from":2076,"l":"Integration health","icon":"integration"}]},
+ {"s":"People 360","icon":"people","c":[
+   {"ex":"person360","from":1869,"l":"Person 360 (timeline)","icon":"person-360"},
+   {"ex":"people","from":1835,"l":"People","icon":"people"},
+   {"ex":"students","from":1836,"l":"Students","icon":"students"},
+   {"from":1837,"l":"Active faculty appointments","icon":"faculty"},
+   {"from":1838,"l":"Active staff and student jobs","icon":"staff-jobs"},
+   {"from":1839,"l":"Alumni","icon":"alumni"},
+   {"from":1840,"l":"People with more than one active role","icon":"multi-role"},
+   {"from":1841,"l":"FERPA-restricted people","icon":"ferpa"},
+   {"g":"Roles, records and consents","icon":"academic-record","c":[
+     {"from":1842,"l":"Affiliations (roles)","icon":"affiliation"},
+     {"from":1843,"l":"Lifecycle events","icon":"lifecycle"},
+     {"from":1844,"l":"Academic records","icon":"academic-record"},
+     {"from":1845,"l":"Degrees conferred","icon":"degree"},
+     {"from":1846,"l":"Consents and privacy","icon":"consent"}]}]},
+ {"s":"Identity resolution","icon":"identity","c":[
+   {"ex":"track","from":1870,"l":"Track a record","icon":"track-record"},
+   {"ex":"cases","from":1849,"l":"Reconciliation cases","icon":"cases"},
+   {"from":1820,"l":"Open reconciliation cases","icon":"open-cases"},
+   {"g":"Open cases by campus","icon":"campus","campusFrom":1821},
+   {"from":1829,"l":"Escalated to enterprise stewards","icon":"escalated"},
+   {"from":1830,"l":"Critical and high priority","icon":"priority"},
+   {"from":1831,"l":"Records waiting (not yet mastered)","icon":"waiting"},
+   {"from":1850,"l":"Search before creating a person","icon":"search-person"},
+   {"g":"Processing and publication","icon":"outbox","c":[
+     {"from":1833,"l":"Processing events","icon":"events"},
+     {"from":1851,"l":"Publications to downstream systems","icon":"publications"},
+     {"from":1832,"l":"Publication failures","icon":"publication-failures"}]}]},
+ {"s":"Selection Studio","icon":"selection","c":[
+   {"ex":"opps","from":1896,"l":"Opportunities","icon":"opportunities"},
+   {"ex":"pool","from":1894,"l":"Applicant pool","icon":"applicant-pool"},
+   {"ex":"calib","from":1895,"l":"Needs calibration","icon":"calibration"},
+   {"g":"By track","icon":"track-students","c":[
+     {"ex":"stu","from":1898,"l":"Student admissions","icon":"track-students"},
+     {"ex":"res","from":1899,"l":"Research degrees and scholars","icon":"track-research"},
+     {"ex":"fac","from":1900,"l":"Faculty searches","icon":"track-faculty"}]},
+   {"ex":"rubrics","from":1896,"xpath":"/root/Rubric","l":"Rubrics (scoring matrix)","icon":"rubrics"},
+   {"ex":"creds","from":1908,"l":"Transcripts and certifications","icon":"credentials"},
+   {"g":"Data","icon":"data","c":[
+     {"from":1902,"l":"Applications","icon":"applications"},
+     {"from":1903,"l":"Reviews","icon":"reviews"},
+     {"from":1904,"l":"Review scores","icon":"review-scores"},
+     {"from":1907,"l":"Rubrics (table)","icon":"table"},
+     {"from":1906,"l":"Rubric criteria","icon":"criteria"}]}]},
+ {"s":"Consolidation","icon":"consolidation","c":[
+   {"g":"Master (all records, any match state)","icon":"master","c":[
+     {"from":1875,"l":"All person records","icon":"golden-person"},
+     {"from":1876,"l":"Merged duplicates","icon":"people"},
+     {"from":1877,"l":"Identifiers","icon":"identifiers"},
+     {"from":1878,"l":"Addresses","icon":"addresses"},
+     {"from":1879,"l":"Contact points","icon":"contact-points"}]},
+   {"g":"Staging (cleansed and standardized)","icon":"staging","c":[
+     {"from":1881,"l":"Staged people","icon":"staged-person"},
+     {"from":1882,"l":"Cleansing rules","icon":"cleansing-rule"},
+     {"from":1883,"l":"Value mappings","icon":"value-mapping"}]},
+   {"g":"Landing (as sent by source systems)","icon":"landing","c":[
+     {"from":1885,"l":"Student system events","icon":"sis-event"},
+     {"from":1886,"l":"Admissions leads","icon":"admissions-lead"},
+     {"from":1887,"l":"HR workers","icon":"hr-worker"},
+     {"from":1888,"l":"Advancement constituents","icon":"advancement"},
+     {"from":1889,"l":"Load batches","icon":"load-batch"},
+     {"from":1890,"l":"Student system outbox","icon":"outbox"}]}]},
+ {"s":"Organization and reference","icon":"reference","c":[
+   {"ex":"campuses","from":1853,"l":"Campuses","icon":"campus"},
+   {"from":1854,"l":"Organization tree","icon":"org-tree"},
+   {"from":1892,"l":"Programs by degree level","icon":"programs-by-level"},
+   {"ex":"programs","from":1855,"l":"Academic programs","icon":"programs"},
+   {"from":1856,"l":"Academic terms","icon":"terms"},
+   {"from":1857,"l":"Source systems","icon":"source-systems"},
+   {"from":1858,"l":"Downstream systems","icon":"downstream"},
+   {"from":1859,"l":"Affiliation types","icon":"affiliation-types"},
+   {"from":1860,"l":"Reason codes","icon":"reason-codes"}]},
+ {"s":"Governance","icon":"governance","c":[
+   {"from":1862,"l":"Start a request","icon":"start-request"},
+   {"from":1863,"l":"My work items","icon":"work-items"},
+   {"from":1864,"l":"Requests in progress","icon":"in-progress"},
+   {"from":1865,"l":"Completed requests","icon":"completed"}]}
+]}

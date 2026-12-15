@@ -9,14 +9,14 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>com.on.ebx</groupId>
 	<artifactId>ebx-higher-ed</artifactId>
-	<version>0.1.0-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<packaging>war</packaging>
 	<name>EBX Higher Ed</name>
 	<description>Person 360 master data accelerator for colleges and universities: one governed identity for every student, applicant, employee, faculty member and alum across SIS, HR, admissions and advancement.</description>
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<maven.compiler.release>8</maven.compiler.release>
+		<maven.compiler.release>11</maven.compiler.release>
 		<ebx.version>6.3.0</ebx.version>
 	</properties>
 
@@ -44,6 +44,25 @@
 				<version>3.4.0</version>
 				<configuration>
 					<failOnMissingWebXml>false</failOnMissingWebXml>
+					<webResources>
+						<resource>
+							<directory>../staging/archives</directory>
+							<targetPath>WEB-INF/staging</targetPath>
+						</resource>
+						<resource>
+							<directory>../staging/config/rest</directory>
+							<targetPath>WEB-INF/staging/config/rest</targetPath>
+						</resource>
+						<resource>
+							<directory>../staging/matching</directory>
+							<targetPath>WEB-INF/staging/matching</targetPath>
+						</resource>
+						<resource>
+							<directory>../assets</directory>
+							<targetPath>WEB-INF/assets</targetPath>
+							<excludes><exclude>source/**</exclude></excludes>
+						</resource>
+					</webResources>
 				</configuration>
 			</plugin>
 		</plugins>

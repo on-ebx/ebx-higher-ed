@@ -1,7 +1,7 @@
 {
  "businessObject": {
   "afterModifyMergedRecords": null,
-  "dataModel": "urn:ebx:publication:UMassPeople360",
+  "dataModel": "urn:ebx:publication:HigherEdPeople360",
   "hideMergedRecords": false,
   "id": "43",
   "mainTable": "/root/Person",

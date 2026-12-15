@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <referenceData>
+            
+    <mimeType>
+                  
+      <businessCode>PDF</businessCode>
+                  
+      <code>pdf</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>.PDF extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>.PDF extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>.PDF extension</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <builtIn>true</builtIn>
+              
+    </mimeType>
+            
+    <mimeType>
+                  
+      <businessCode>PNG</businessCode>
+                  
+      <code>png</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>.PNG extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>.PNG extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                              
+          <label>.PNG extension</label>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <FKDigitalAssetType>image</FKDigitalAssetType>
+                  
+      <builtIn>true</builtIn>
+              
+    </mimeType>
+        
+  </referenceData>
+  
+</root>

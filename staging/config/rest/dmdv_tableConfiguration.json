@@ -1,0 +1,160 @@
+{
+ "rows": [
+  {
+   "content": {
+    "uuid": {
+     "content": "7a1c2e10-4b6d-4f3a-9e21-0d5f8c3b7a02"
+    },
+    "fkConfiguration": {
+     "content": "7a1c2e10-4b6d-4f3a-9e21-0d5f8c3b7a01"
+    },
+    "dataModel": {
+     "content": "urn:ebx:publication:HigherEdPeople360"
+    },
+    "table": {
+     "content": "/root/Person"
+    },
+    "order": {
+     "content": {
+      "field": {
+       "content": null
+      },
+      "orderCriteria": {
+       "content": null
+      }
+     }
+    },
+    "isStartingPoint": {
+     "content": true
+    },
+    "style": {
+     "content": {
+      "border": {
+       "content": "#FFFFFF"
+      },
+      "background": {
+       "content": "#FAFAFA"
+      },
+      "text": {
+       "content": "#000000"
+      },
+      "borderWidth": {
+       "content": 2
+      },
+      "borderStyle": {
+       "content": 0
+      },
+      "shapeType": {
+       "content": "ROUNDED_RECTANGLE"
+      },
+      "subText": {
+       "content": "#A0A0A0"
+      }
+     }
+    },
+    "Icon": {
+     "content": {
+      "type": {
+       "content": "STANDARD"
+      },
+      "image": {
+       "content": null
+      },
+      "url": {
+       "content": null
+      },
+      "damaImage": {
+       "content": {
+        "attachment": {
+         "content": null
+        }
+       }
+      },
+      "imageDisplayBehavior": {
+       "content": "1"
+      }
+     }
+    },
+    "defaultLabel": {
+     "content": {
+      "label": {
+       "content": "${/legalFirstName} ${/legalLastName}"
+      }
+     }
+    },
+    "localizedLabel": {
+     "content": [
+      {
+       "content": {
+        "locale": {
+         "content": "en-US"
+        },
+        "label": {
+         "content": null
+        }
+       }
+      },
+      {
+       "content": {
+        "locale": {
+         "content": "fr-FR"
+        },
+        "label": {
+         "content": null
+        }
+       }
+      }
+     ]
+    },
+    "programmaticLabel": {
+     "content": null
+    },
+    "nodeStyle": {
+     "content": {
+      "backgroundColor": {
+       "content": []
+      },
+      "borderStyle": {
+       "content": []
+      },
+      "borderWidth": {
+       "content": []
+      },
+      "borderColor": {
+       "content": []
+      },
+      "labelColor": {
+       "content": []
+      },
+      "orgChartStyle": {
+       "content": {
+        "avatarMediaTypeField": {
+         "content": "/photo"
+        },
+        "additionalText": {
+         "content": []
+        }
+       }
+      },
+      "nodeTemplate": {
+       "content": null
+      },
+      "NodeSize": {
+       "content": {
+        "type": {
+         "content": "Large"
+        },
+        "width": {
+         "content": 226
+        },
+        "height": {
+         "content": 66
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ ]
+}

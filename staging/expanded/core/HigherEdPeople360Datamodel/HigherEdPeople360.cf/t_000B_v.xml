@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <toolbarNode x:card="16" x:creationTime="1a2435203e9" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="C739FD90-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>737</id>
+    <parent xsi:nil="true"/>
+    <type>TOOLBAR</type>
+    <ordering xsi:nil="true"/>
+    <toolbar>
+      <name>HigherEdTableToolbar</name>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Higher Ed table toolbar</label>
+          <description>Governed create (workflow) and the standard actions menu.</description>
+        </localizedDocumentations>
+      </documentation>
+      <location>TABLE_VIEW_TOP</location>
+    </toolbar>
+    <actionButton xsi:nil="true"/>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a2435246a3" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D1687F30-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>738</id>
+    <parent>737</parent>
+    <type>ACTION_BUTTON</type>
+    <ordering>1</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton>
+      <service>
+        <serviceKey>ebx-ps-toolbox@CreationWorkflowLauncher</serviceKey>
+        <launcherDefinition xsi:nil="true"/>
+        <target>c</target>
+        <modalSize>l</modalSize>
+        <modalWidth xsi:nil="true"/>
+        <modalHeight xsi:nil="true"/>
+        <resizable>false</resizable>
+        <serviceParameters x:emptyList="true"/>
+      </service>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Create</label>
+          <description>Starts the governed creation workflow and opens the new record for editing.</description>
+        </localizedDocumentations>
+      </documentation>
+      <display>
+        <layout>TEXT_AND_ICON_LEFT</layout>
+        <icon>
+          <type>css</type>
+          <reference>fa-plus</reference>
+        </icon>
+        <highlightedButton>true</highlightedButton>
+      </display>
+    </actionButton>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243524765" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D1861950-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>739</id>
+    <parent>737</parent>
+    <type>MENU_BUTTON</type>
+    <ordering>2</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton xsi:nil="true"/>
+    <menuButton>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Actions</label>
+          <description xsi:nil="true"/>
+        </localizedDocumentations>
+      </documentation>
+      <display>
+        <layout>TEXT_ONLY</layout>
+        <icon xsi:nil="true"/>
+        <highlightedButton>false</highlightedButton>
+      </display>
+    </menuButton>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243524825" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D1A36551-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>740</id>
+    <parent xsi:nil="true"/>
+    <type>TOOLBAR</type>
+    <ordering xsi:nil="true"/>
+    <toolbar>
+      <name>HigherEdRecordToolbar</name>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Higher Ed record toolbar</label>
+          <description>Governed edit, duplicate and delete (workflows) and the standard actions menu.</description>
+        </localizedDocumentations>
+      </documentation>
+      <location>RECORD_VIEW_TOP</location>
+    </toolbar>
+    <actionButton xsi:nil="true"/>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243526b5d" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D70320D0-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>741</id>
+    <parent>739</parent>
+    <type>GROUP_MENU_ITEM</type>
+    <ordering>1</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton xsi:nil="true"/>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup>
+      <documentation xsi:nil="true"/>
+      <type>MENU_BUILDER</type>
+      <serviceGroup xsi:nil="true"/>
+      <menuBuilder>
+        <menuBuilderKey>@actions_menu_with_separator</menuBuilderKey>
+        <excludedServiceGroups x:emptyList="true"/>
+        <excludedServices x:emptyList="true"/>
+        <filteringPolicy>DEFAULT_FILTERING</filteringPolicy>
+      </menuBuilder>
+    </menuGroup>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243526c9b" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D733A6B1-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>742</id>
+    <parent>740</parent>
+    <type>ACTION_BUTTON</type>
+    <ordering>1</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton>
+      <service>
+        <serviceKey>ebx-ps-toolbox@UpdateWorkflowLauncher</serviceKey>
+        <launcherDefinition xsi:nil="true"/>
+        <target>c</target>
+        <modalSize>l</modalSize>
+        <modalWidth xsi:nil="true"/>
+        <modalHeight xsi:nil="true"/>
+        <resizable>false</resizable>
+        <serviceParameters x:emptyList="true"/>
+      </service>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Edit</label>
+          <description>Starts the governed update workflow on this record and opens it for editing.</description>
+        </localizedDocumentations>
+      </documentation>
+      <display>
+        <layout>TEXT_AND_ICON_LEFT</layout>
+        <icon>
+          <type>css</type>
+          <reference>fa-pencil</reference>
+        </icon>
+        <highlightedButton>true</highlightedButton>
+      </display>
+    </actionButton>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243526dfd" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D769AAD0-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>743</id>
+    <parent>740</parent>
+    <type>ACTION_BUTTON</type>
+    <ordering>2</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton>
+      <service>
+        <serviceKey>ebx-ps-toolbox@DuplicationWorkflowLauncher</serviceKey>
+        <launcherDefinition xsi:nil="true"/>
+        <target>c</target>
+        <modalSize>l</modalSize>
+        <modalWidth xsi:nil="true"/>
+        <modalHeight xsi:nil="true"/>
+        <resizable>false</resizable>
+        <serviceParameters x:emptyList="true"/>
+      </service>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Duplicate</label>
+          <description>Starts the governed duplication workflow from this record.</description>
+        </localizedDocumentations>
+      </documentation>
+      <display>
+        <layout>TEXT_AND_ICON_LEFT</layout>
+        <icon>
+          <type>css</type>
+          <reference>fa-clone</reference>
+        </icon>
+        <highlightedButton>false</highlightedButton>
+      </display>
+    </actionButton>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243526eda" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D78B63A0-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>744</id>
+    <parent>740</parent>
+    <type>ACTION_BUTTON</type>
+    <ordering>3</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton>
+      <service>
+        <serviceKey>ebx-ps-toolbox@DeletionWorkflowLauncher</serviceKey>
+        <launcherDefinition xsi:nil="true"/>
+        <target>c</target>
+        <modalSize>l</modalSize>
+        <modalWidth xsi:nil="true"/>
+        <modalHeight xsi:nil="true"/>
+        <resizable>false</resizable>
+        <serviceParameters x:emptyList="true"/>
+      </service>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Delete</label>
+          <description>Starts the governed deletion workflow for this record (approval before it is removed).</description>
+        </localizedDocumentations>
+      </documentation>
+      <display>
+        <layout>TEXT_AND_ICON_LEFT</layout>
+        <icon>
+          <type>css</type>
+          <reference>fa-trash-o</reference>
+        </icon>
+        <highlightedButton>false</highlightedButton>
+      </display>
+    </actionButton>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243526f97" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D7A83A71-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>745</id>
+    <parent>740</parent>
+    <type>MENU_BUTTON</type>
+    <ordering>5</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton xsi:nil="true"/>
+    <menuButton>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Actions</label>
+          <description xsi:nil="true"/>
+        </localizedDocumentations>
+      </documentation>
+      <display>
+        <layout>TEXT_ONLY</layout>
+        <icon xsi:nil="true"/>
+        <highlightedButton>false</highlightedButton>
+      </display>
+    </menuButton>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a243527a42" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="D948F221-F037-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>746</id>
+    <parent>745</parent>
+    <type>GROUP_MENU_ITEM</type>
+    <ordering>1</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton xsi:nil="true"/>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup>
+      <documentation xsi:nil="true"/>
+      <type>MENU_BUILDER</type>
+      <serviceGroup xsi:nil="true"/>
+      <menuBuilder>
+        <menuBuilderKey>@actions_menu_with_separator</menuBuilderKey>
+        <excludedServiceGroups x:emptyList="true"/>
+        <excludedServices x:emptyList="true"/>
+        <filteringPolicy>DEFAULT_FILTERING</filteringPolicy>
+      </menuBuilder>
+    </menuGroup>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+  <toolbarNode x:card="16" x:creationTime="1a24354c975" x:creator="Uebx-systemUser" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="337EAA51-F038-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>747</id>
+    <parent>740</parent>
+    <type>ACTION_BUTTON</type>
+    <ordering>4</ordering>
+    <toolbar xsi:nil="true"/>
+    <actionButton>
+      <service>
+        <serviceKey>ebx-ps-toolbox@OtherOnRecordWorkflowLauncher</serviceKey>
+        <launcherDefinition xsi:nil="true"/>
+        <target>c</target>
+        <modalSize>l</modalSize>
+        <modalWidth xsi:nil="true"/>
+        <modalHeight xsi:nil="true"/>
+        <resizable>false</resizable>
+        <serviceParameters x:emptyList="true"/>
+      </service>
+      <documentation>
+        <osdId xsi:nil="true"/>
+        <localizedDocumentations>
+          <locale>en_US</locale>
+          <label>Request a status change</label>
+          <description>Starts the governed status-change workflow on this record and opens it for editing.</description>
+        </localizedDocumentations>
+      </documentation>
+      <display>
+        <layout>TEXT_AND_ICON_LEFT</layout>
+        <icon>
+          <type>css</type>
+          <reference>fa-exchange</reference>
+        </icon>
+        <highlightedButton>false</highlightedButton>
+      </display>
+    </actionButton>
+    <menuButton xsi:nil="true"/>
+    <separator xsi:nil="true"/>
+    <menuGroup xsi:nil="true"/>
+    <actionMenuItem xsi:nil="true"/>
+    <subMenuItem xsi:nil="true"/>
+  </toolbarNode>
+</x:table>

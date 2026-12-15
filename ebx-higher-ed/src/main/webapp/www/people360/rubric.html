@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Review rubrics</title>
+<style>
+:root{--navy:#14123a;--violet:#6b4ce6;--mint:#3fd1a8;--ink:#1f2333;--mute:#6b7085;--line:#e3e5ee;--bg:#f6f7fb}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 Lato,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--navy);color:#fff;padding:18px 28px}
+header h1{margin:0;font-size:20px;font-weight:600}header p{margin:4px 0 0;color:#c8c6f0;font-size:13px}
+.tabs{display:flex;gap:4px;padding:0 28px;background:var(--navy);overflow-x:auto}
+.tab{border:0;background:transparent;color:#c8c6f0;padding:10px 16px;font:inherit;cursor:pointer;border-radius:8px 8px 0 0;white-space:nowrap}
+.tab[aria-selected=true]{background:var(--bg);color:var(--navy);font-weight:700}
+main{padding:22px 28px 40px}
+.meta{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;margin-bottom:16px}
+.meta .desc{flex:1 1 480px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--mute)}
+.chip b{color:var(--ink)}
+.chip.lock{border-color:var(--mint);color:#137a5f}
+.toolbar{display:flex;gap:8px;margin:0 0 12px}
+.toolbar button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+.toolbar button[aria-pressed=true]{background:var(--violet);color:#fff;border-color:var(--violet)}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:12px 12px;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+tr:last-child td{border-bottom:0}
+thead th{background:#fbfbfe;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+thead th.lv{text-align:center}
+th.lv .n{display:block;font-size:20px;color:var(--ink);letter-spacing:0}
+.crit{width:24%}.crit .cat{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--violet);font-weight:700}
+.crit .nm{font-weight:700;margin:2px 0 8px}
+.wbar{height:6px;background:#eceaf9;border-radius:4px;overflow:hidden;width:100%}.wbar i{display:block;height:100%;background:var(--violet)}
+.wtxt{font-size:12px;color:var(--mute);margin-top:4px}
+.must{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;color:#a3261b;background:#fde8e6;border-radius:4px;padding:2px 6px}
+td.a{width:15%;font-size:13px}
+td.a4{background:#effaf5}td.a3{background:#f6fbf3}td.a2{background:#fffaf0}td.a1{background:#fdf2f1}
+td.ev{width:16%;font-size:12px;color:var(--mute)}
+.ev b{display:block;color:var(--ink);font-size:11px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+.hide-ev .ev{display:none}
+.disc{margin-top:16px;font-size:12px;color:var(--mute);background:#fff;border:1px dashed var(--line);border-radius:10px;padding:12px 14px}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+@media print{header,.tabs,.toolbar{display:none}body{background:#fff}}
+</style></head><body>
+<header><h1>Review rubrics</h1><p>Criteria and scoring anchors agreed before review starts. Reviewers score each criterion 4 to 1 against its anchor; the weighted total drives the composite score.</p></header>
+<nav class="tabs" id="tabs" role="tablist"></nav>
+<main id="main"><div class="empty">Loading rubrics…</div></main>
+<script>
+const B='/ebx-dataservices/rest/data/v1/BHigherEdMastering/HigherEdPeople360/root/';
+const H={Accept:'application/json','X-Requested-With':'XMLHttpRequest'};
+const v=(r,k)=>{const x=r[k];return x==null?'':(typeof x==='object'&&'content' in x?(x.content??''):x)};
+const fk=x=>typeof x==='object'&&x?(x.content??''):x;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function get(t){const r=await fetch(B+t+'?pageSize=1000',{credentials:'same-origin',headers:H});if(!r.ok)throw new Error(t+' '+r.status);return (await r.json()).rows.map(x=>x.content)}
+let rubrics=[],crit=[],cur=null,showEv=true;
+function render(){
+ const r=rubrics.find(x=>v(x,'code')===cur);if(!r)return;
+ const cs=crit.filter(c=>fk(c.rubric?.content??c.rubric)===cur||v(c,'rubric')===cur).sort((a,b)=>(+v(a,'sortOrder'))-(+v(b,'sortOrder')));
+ const tw=cs.reduce((s,c)=>s+(+v(c,'weight')||0),0)||1;
+ const evk=['evidenceStudent','evidenceScholar','evidenceFaculty'];
+ const rows=cs.map(c=>{const w=+v(c,'weight')||0;const ev=evk.map(k=>v(c,k)).find(Boolean)||'';
+  return `<tr><td class="crit"><div class="cat">${esc(v(c,'category'))}</div><div class="nm">${esc(v(c,'name'))}</div>
+  <div class="wbar"><i style="width:${Math.round(w*100/tw)}%"></i></div><div class="wtxt">Weight ${w}% of total</div>
+  ${String(v(c,'mustHave'))==='true'?'<span class="must">Must have</span>':''}</td>
+  ${[4,3,2,1].map(n=>`<td class="a a${n}">${esc(v(c,'anchor'+n))||'<span style="color:#aaa">—</span>'}</td>`).join('')}
+  <td class="ev"><b>Evidence to read</b>${esc(ev)||'—'}</td></tr>`}).join('');
+ document.getElementById('main').innerHTML=`
+ <div class="meta"><div class="desc"><b>${esc(v(r,'name'))}</b><br>${esc(v(r,'description'))}</div>
+ <div class="chips"><span class="chip">Track <b>${esc(v(r,'track'))}</b></span><span class="chip">Version <b>${esc(v(r,'version'))}</b></span>
+ <span class="chip">Criteria <b>${cs.length}</b></span><span class="chip">Total weight <b>${tw}%</b></span>
+ ${String(v(r,'locked'))==='true'?'<span class="chip lock">🔒 Locked for this cycle</span>':''}</div></div>
+ <div class="toolbar"><button id="evb" aria-pressed="${showEv}">Evidence column</button><button onclick="print()">Print rubric</button></div>
+ <table class="${showEv?'':'hide-ev'}"><thead><tr><th>Criterion</th>
+ <th class="lv"><span class="n">4</span>Exceptional</th><th class="lv"><span class="n">3</span>Strong</th><th class="lv"><span class="n">2</span>Meets</th><th class="lv"><span class="n">1</span>Limited</th><th class="ev">Evidence</th></tr></thead>
+ <tbody>${rows||'<tr><td colspan="6" class="empty">No criteria yet.</td></tr>'}</tbody></table>
+ <div class="disc">${esc(v(r,'aiDisclosure'))}</div>`;
+ document.getElementById('evb').onclick=()=>{showEv=!showEv;render()};
+}
+function tabs(){document.getElementById('tabs').innerHTML=rubrics.map(r=>`<button class="tab" role="tab" aria-selected="${v(r,'code')===cur}" data-c="${esc(v(r,'code'))}">${esc(v(r,'name'))}</button>`).join('');
+ document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{cur=b.dataset.c;history.replaceState(null,'','#'+cur);tabs();render()})}
+(async()=>{try{[rubrics,crit]=await Promise.all([get('Rubric'),get('RubricCriterion')]);
+ const ord=['RUB-UG','RUB-GR','RUB-RD','RUB-RS','RUB-FAC'];const ix=c=>{const i=ord.indexOf(c);return i<0?99:i};rubrics.sort((a,b)=>ix(v(a,'code'))-ix(v(b,'code')));
+ cur=(location.hash.slice(1)&&rubrics.some(r=>v(r,'code')===location.hash.slice(1)))?location.hash.slice(1):v(rubrics[0]||{},'code');tabs();render()}
+ catch(e){document.getElementById('main').innerHTML='<div class="empty">Could not load rubrics ('+esc(e.message)+'). Sign in to EBX and reload.</div>'}})();
+/* The hosting EBX service has a generic header label; show this page's own title instead. */
+function retitle(){try{const t='Review rubrics';for(const el of top.document.querySelectorAll('._ebx_lastBreadcrumbItem'))if(el.textContent!==t&&(/Spotfire|^Page$/.test(el.textContent.trim())||el.dataset.rub))el.textContent=t,el.dataset.rub='1',el.title=t;
+ if(!window._rubobs){const b=top.document.querySelector('._ebx_breadcrumb');if(b){window._rubobs=new MutationObserver(()=>{const e=b.querySelector('._ebx_lastBreadcrumbItem');if(e&&/Spotfire|^Page$/.test(e.textContent.trim()))retitle()});window._rubobs.observe(b,{childList:true,subtree:true,characterData:true})}}}catch(e){}}
+retitle();setTimeout(retitle,500);setTimeout(retitle,2000);
+</script></body></html>

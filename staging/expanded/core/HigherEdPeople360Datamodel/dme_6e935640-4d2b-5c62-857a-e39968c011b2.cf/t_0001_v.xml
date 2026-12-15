@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="urn:ebx-schemas:cfx_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <BusinessObjectModels x:card="9" x:creationTime="1a23f77b799" x:creator="Uadmin" x:lastTime="1a275f26d6a" x:lastUser="Uebx-systemUser" x:state="C" x:uuid="47F50891-EFA1-11F1-8B49-00D8990089E3" x:version="2.0">
+    <id>46</id>
+    <name>PersonBO</name>
+    <documentation>
+      <localizedDocumentations>
+        <locale>en_US</locale>
+        <label>Person (business object)</label>
+        <description>One human across campuses and roles: the Person record with its identifiers, addresses and contact points, matched and merged as one unit.</description>
+      </localizedDocumentations>
+    </documentation>
+    <mainTable>/root/Person</mainTable>
+  </BusinessObjectModels>
+</x:table>

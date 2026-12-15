@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <referenceData>
+            
+    <mimeType>
+                  
+      <businessCode>CSV</businessCode>
+                  
+      <code>csv</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>.CSV extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>.CSV extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <icon>
+                        
+        <attachment>CF408E28-7429-4B31-97E3-2F8E0B4F6B96</attachment>
+                    
+      </icon>
+                  
+      <builtIn>false</builtIn>
+              
+    </mimeType>
+            
+    <mimeType>
+                  
+      <businessCode>JSON</businessCode>
+                  
+      <code>json</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>.JSON extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>.JSON extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <builtIn>false</builtIn>
+              
+    </mimeType>
+            
+    <mimeType>
+                  
+      <businessCode>TXT</businessCode>
+                  
+      <code>txt</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>.TXT extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>.TXT extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <icon>
+                        
+        <attachment>61300550-9316-4A21-A44E-28ABC52034BE</attachment>
+                    
+      </icon>
+                  
+      <builtIn>false</builtIn>
+              
+    </mimeType>
+            
+    <mimeType>
+                  
+      <businessCode>XML</businessCode>
+                  
+      <code>xml</code>
+                  
+      <name>
+                        
+        <localizedDocumentations>
+                              
+          <locale>en_US</locale>
+                              
+          <label>.XML extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>fr_FR</locale>
+                              
+          <label>.XML extension</label>
+                          
+        </localizedDocumentations>
+                        
+        <localizedDocumentations>
+                              
+          <locale>it_IT</locale>
+                          
+        </localizedDocumentations>
+                    
+      </name>
+                  
+      <FKDigitalAssetType>document</FKDigitalAssetType>
+                  
+      <icon>
+                        
+        <attachment>866D1D0E-1235-42C6-9EF3-9D6236049B00</attachment>
+                    
+      </icon>
+                  
+      <builtIn>false</builtIn>
+              
+    </mimeType>
+        
+  </referenceData>
+  
+</root>
