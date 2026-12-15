@@ -17,6 +17,7 @@ launchers, the org chart and the DAM files. The AI Assistant functions are the o
 | ON EBX Layout Designer **with home pages, the explorer timeline, match panel, scale and trail blocks** (PR #6 of the Layout Designer, release 1.38.0 or later) | Person 360 timeline, search before create, rubric scoring, record trail, home pages. An older Layout Designer has no `HomePage` table: the home-page step then fails with HTTP 404 and the rest installs. On 1.37.x the newer blocks show a "not set up" note and the timeline view falls back to cards |
 | FastTrack toolbox (TechnicalConfiguration dataset) | the generic create / edit / delete workflow launchers |
 | An administrator account | the installer runs as this user |
+| Optional: **ON EBX Privacy** (`ebx-privacy`) with the US higher education regulations | Higher Ed registers as a privacy domain (FERPA, GLBA Safeguards Rule, state breach laws, erasure, directory opt-out). Without it the privacy step is skipped and everything else installs |
 
 ## Steps
 
@@ -52,6 +53,11 @@ launchers, the org chart and the DAM files. The AI Assistant functions are the o
 | Layout Designer forms (24), explorers (44), home pages (9), toolbox launchers (123), org chart configuration (3 rows) | upsert by key | updated to the packaged version |
 | Menu icons of the three perspectives | pointed at `/ebx-higher-ed/www/people360/icons` | nothing to do |
 | DAM files of the drives `HigherEdImages`, `HigherEdDocuments` | copied into `HIGHERED_ASSETS_DIR` | existing files kept; skipped when the setting is missing |
+| ebx-privacy: domain `HIGHER_ED_PEOPLE` (17 tables, 81 personal fields), the FERPA directory information purpose, the directory opt-outs already set on Person | Data Services on dataset `Privacy`, then the ebx-privacy contract | tables and fields added when missing, never rewritten; skipped, with the reason logged, without ebx-privacy or its US regulations |
+
+After the install, register every person with ebx-privacy (residence, category, later directory opt-outs) with
+`EBX_URL=… EBX_USER=… python3 tools/privacy_sync.py`, and run it again when persons change (a scheduled job). Campus
+compliance is described in docs/compliance.md.
 
 The DAM drives are created by the archive with the root paths `../ebx-ps-fasttrack-data/assets/HigherEdImages` and
 `…/HigherEdDocuments` (relative to the EBX home). Point `HIGHERED_ASSETS_DIR` at the folder holding those two, or change

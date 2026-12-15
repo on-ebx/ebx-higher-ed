@@ -338,6 +338,86 @@
      }
     },
     {
+     "typeName": "DataTable",
+     "id": "/root/CampusRegulation",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/CleryGeography",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/CleryOffense",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ComplianceAssignment",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ComplianceCourse",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ComplianceRegulation",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ComplianceRoleType",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/ComplianceTraining",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/HateCrimeBiasCategory",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
+     "typeName": "DataTable",
+     "id": "/root/IncidentCommandPosition",
+     "context": {
+      "Dataspace": "BHigherEdMastering",
+      "Dataset": "HigherEdPeople360"
+     }
+    },
+    {
      "typeName": "Dataset",
      "id": "HigherEdLanding",
      "context": {

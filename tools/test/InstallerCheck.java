@@ -40,12 +40,55 @@ public final class InstallerCheck
 		check(settings != null && settings.startsWith("{") && settings.endsWith("}") && settings.contains("defaultMatchingPolicy"), "Person.json: table settings read as one object");
 		check(HigherEdAutoInstaller.objectItem(person, "trustedSources") != null, "Person.json: trusted sources read");
 		check(HigherEdAutoInstaller.arrayItems("{\"a\":[{\"s\":\"x]}\"},[1]]}", "a").size() == 2, "brackets inside strings are ignored");
+		privacy();
 		if (failed > 0)
 		{
 			System.out.println(failed + " installer check(s) failed");
 			System.exit(1);
 		}
 		System.out.println("Installer checks passed");
+	}
+
+	/** The ebx-privacy step against a fake server: what it skips, and the calls of a first registration. */
+	private static void privacy() throws java.io.IOException
+	{
+		check(new PrivacyRegistration((m, p, j) -> new HigherEdAutoInstaller.Answer(404, "")).missing().contains("not installed"),
+			"privacy: no Privacy dataset, the step is skipped");
+		check(new PrivacyRegistration((m, p, j) -> new HigherEdAutoInstaller.Answer(200, "{\"meta\":{\"fields\":[{\"name\":\"code\"}]},\"rows\":[]}"))
+			.missing().contains("regulations"), "privacy: an ebx-privacy without RegisteredDomain.regulations is named");
+		final com.fasterxml.jackson.databind.JsonNode plain = new com.fasterxml.jackson.databind.ObjectMapper().readTree("{\"a\":1,\"b\":[\"x\",\"y\"],\"c\":null}");
+		check(PrivacyRegistration.content(plain).toString().equals("{\"a\":{\"content\":1},\"b\":{\"content\":[{\"content\":\"x\"},{\"content\":\"y\"}]}}"),
+			"privacy: plain values become Data Services content, nulls dropped");
+		// a first registration: nothing exists, each created row is found by its next lookup
+		final java.util.List<String> calls = new java.util.ArrayList<String>();
+		final java.util.Set<String> created = new java.util.HashSet<String>();
+		final PrivacyRegistration.Http fake = (m, p, j) -> {
+			calls.add(m + " " + p.replaceAll("\\?.*", ""));
+			final String table = p.replaceAll(".*/root/", "").replaceAll("\\?.*", "");
+			if ("POST".equals(m))
+			{
+				if (p.endsWith("/contract"))
+				{
+					return new HigherEdAutoInstaller.Answer(200, j.contains("consent.check") ? "{\"result\":{\"results\":[{\"reason\":\"NO_CONSENT_REQUIRED\"}]}}" : "{\"result\":{}}");
+				}
+				created.add(table);
+				return new HigherEdAutoInstaller.Answer(201, "");
+			}
+			if (table.equals("Person"))
+			{
+				return new HigherEdAutoInstaller.Answer(200, "{\"rows\":[{\"content\":{\"enterpriseGuid\":{\"content\":\"P1\"}}}]}");
+			}
+			final boolean exists = created.contains(table) && !table.equals("PersonalDataField");
+			return new HigherEdAutoInstaller.Answer(200, exists ? "{\"rows\":[{\"content\":{\"id\":{\"content\":7}}}]}" : "{\"rows\":[]}");
+		};
+		final byte[] spec = java.nio.file.Files.readAllBytes(java.nio.file.Paths.get(System.getProperty("highered.root", "."), "staging/config/privacy_domain.json"));
+		final PrivacyRegistration first = new PrivacyRegistration(fake);
+		first.register(spec);
+		check(calls.get(0).equals("POST " + PrivacyRegistration.PRIVACY + "RegisteredDomain"), "privacy: the domain is written first (upsert)");
+		check(calls.stream().filter(c -> c.equals("POST " + PrivacyRegistration.PRIVACY + "PersonalDataField")).count() == 17,
+			"privacy: one insert of personal fields per registered table (17)");
+		check(calls.contains("POST " + PrivacyRegistration.CONTRACT) && String.join(" ", first.log()).contains("1 decisions recorded"),
+			"privacy: a person with a directory block is registered and gets a refusal");
 	}
 
 	private static void check(final boolean ok, final String what)

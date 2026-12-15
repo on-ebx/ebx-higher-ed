@@ -39,8 +39,9 @@ bash tools/install.sh /path/to/tomcat/webapps dist/ebx-higher-ed-<version>.war
 | Piece | Where it comes from |
 |---|---|
 | People 360 pages, Selection Studio pages, menu icons, sample photos | `ebx-higher-ed/src/main/webapp/www/people360` (served at `/ebx-higher-ed/www/people360`) |
-| Installer | `HigherEdAutoInstaller` (runs on start when configured) |
-| Staging archive: dataspaces, models, datasets and data, workflows, roles, perspectives, views, DAM components | `staging/archives/ebx.higher.ed.zip` (readable copy in `staging/expanded/`) |
+| Installer | `HigherEdAutoInstaller` (runs on start when configured), `PrivacyRegistration` (its ebx-privacy step) |
+| Staging archives: dataspaces, models, datasets and data (campus compliance included), workflows, roles, perspectives, DAM components | `staging/archives/ebx.higher.ed.core.zip` and `ebx.higher.ed.app.zip` (readable copies in `staging/expanded/`) |
+| Campus compliance (Clery, Title IX, FEMA NIMS) and the ebx-privacy domain | `docs/compliance.md`, `staging/compliance/`, `staging/config/privacy_domain.json`, `tools/compliance/`, `tools/privacy_*.py` |
 | Match and Merge configuration | `staging/matching/` |
 | Layout Designer forms, explorers, home pages; toolbox launchers | `staging/config/` (REST rows in `staging/config/rest/`) |
 | DAM files | `assets/HigherEdImages`, `assets/HigherEdDocuments` |

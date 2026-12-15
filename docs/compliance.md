@@ -1,53 +1,91 @@
-# Campus compliance and privacy: Higher Ed uses ebx-privacy
+# Campus compliance and privacy
 
-Status: design and reference data, 2026-12-07. Not applied on an instance yet.
+Higher Ed People 360 1.1.0 keeps the master data that campus safety, civil rights and emergency management depend on, and
+hands its privacy obligations to the ebx-privacy module. Reference rows were checked on 2026-12-14 against the sources
+named in `staging/compliance/reference.json`. They are a starting point for an institution's compliance office and its
+counsel, not legal advice.
 
-## The split
+## Who owns what
 
 | Regulation | Owner | Why |
 |---|---|---|
-| FERPA, GLBA Safeguards Rule, state breach laws (MA c. 93H, NH RSA 359-C) | **ebx-privacy** | Privacy laws: rights and deadlines, regulators, breach notices. Higher Ed registers as a domain of ebx-privacy and inherits them. |
-| Clery Act, Title IX | **Higher Ed**, with the privacy side in ebx-privacy | The roles, places and categories are campus master data. Their confidentiality and 7-year retention go through ebx-privacy (RECORDKEEPING holds). |
-| FEMA ICS/NIMS, state campus safety and emergency acts | **Higher Ed** | No privacy dimension: positions, training and which law applies to which campus. |
+| FERPA, GLBA Safeguards Rule, state breach laws (MA c. 93H, NH RSA 359-C, CO 6-1-716 and 24-73-103) | **ebx-privacy** | Privacy laws: rights and deadlines, regulators, breach notices. Higher Ed registers as a domain of ebx-privacy and inherits them. |
+| Clery Act, Title IX | **Higher Ed**, with the privacy side in ebx-privacy | The roles, places and categories are campus master data. Retention of the records behind them goes through ebx-privacy (`RECORDKEEPING` holds). |
+| FEMA NIMS | **Higher Ed** | No privacy dimension: who can take which incident command position, and their training. |
 
-EBX governs the master data these obligations depend on: who holds which role, which locations count, which law applies where. Logging incidents, running an emergency operations centre and writing reports stay in the incident management tool. EBX can feed that tool through ebx-connectors.
+EBX governs the master data these obligations rest on: who holds which role, which places count, which law applies
+where. Logging incidents, running cases and an emergency operations centre, and writing the Annual Security Report stay
+in the institution's incident and case tools, which EBX can feed through ebx-connectors.
 
-## 1. Higher Ed as a domain of ebx-privacy
+## The compliance tables
 
-`tools/privacy_domain.py` registers `HIGHER_ED_PEOPLE`: 8 tables, 47 personal fields, each with a category, an anonymization rule and its role in identifying a requester.
-- **Regulations of the domain:** FERPA and GLBA_SR apply to every person of the domain, whatever the residence. This needs `RegisteredDomain.regulations`, added in PhilippeAssuncao/ebx-privacy PR #3.
-- **Residence:** `Person.privacyResidence` (new computed field) gives `US-MA`, `US-NH` or `US-CA` for a US home address in those states, otherwise the ISO country. The state breach laws then follow the residence.
-- **Education records are kept on erasure:** academic records, degrees and transcripts use `KEEP`. Admission documents and application files are emptied.
-- **FERPA directory opt-out:** `Person.ferpaDirectoryBlock` becomes a consent in ebx-privacy (`consent.record`, status REFUSED, purpose `FERPA_DIRECTORY`), so every system asks one place. The flag stays on Person for the existing REST lookup until callers move to `consent.check`.
+All in `HigherEdPeople360`, historized like the rest of the model, under **Campus compliance** in the three perspectives.
 
-## 2. Clery Act
+| Table | Holds |
+|---|---|
+| `ComplianceRegulation` | One register of the laws and standards: level (federal, state), area (campus safety, civil rights, emergency management, privacy), jurisdiction, source. A privacy law names the ebx-privacy regulation that governs it (`privacyRegulation`). |
+| `CampusRegulation` | Which regulation applies to which campus: every campus gets the federal ones, a state law goes to the campuses of its state. |
+| `CleryGeography` | Places counted in the Annual Security Report, per campus: campus, on-campus student housing, noncampus, public property (34 CFR 668.46(a)). |
+| `CleryOffense` | The 22 offenses counted: criminal offenses, the four counted only as hate crimes, the three VAWA offenses, arrests and referrals, and hazing (Stop Campus Hazing Act, collected from 2025-01-01). |
+| `HateCrimeBiasCategory` | The eight bias categories recorded for a hate crime. |
+| `ComplianceRoleType` | Roles a regulation asks the institution to staff: campus security authority; Title IX Coordinator, investigator, decision-maker, informal resolution facilitator; incident command position holder. |
+| `IncidentCommandPosition` | The eight Incident Command System positions: Incident Commander, the Command Staff, the General Staff section chiefs. |
+| `ComplianceCourse` | Training courses: FEMA IS-100.c, IS-200.c, IS-700.b, IS-800.d, IS-363, ICS-300, ICS-400, and the institution's own Title IX and campus security authority trainings (yearly). |
+| `ComplianceAssignment` | Who holds which role, on which campus, from when to when. A campus security authority carries its category (one of the four of 668.46(a), named rather than numbered); an incident command holder carries the position. |
+| `ComplianceTraining` | Courses a person completed, with the date it expires. |
 
-New tables in `UMassPeople360`:
-- **CleryGeography:** campus, name, type (`CAMPUS`, `ON_CAMPUS_STUDENT_HOUSING`, `NONCAMPUS`, `PUBLIC_PROPERTY`), address, coordinates, owned/controlled by, valid from/to. The types follow the definitions in 34 CFR 668.46(a).
-- **CleryOffense** (21 rows): the criminal offenses of 668.46(c)(1)(i), the four offenses counted only as hate crimes, the three VAWA offenses, and the three arrest/referral categories.
-- **CleryBiasCategory** (8 rows): race, religion, gender, gender identity, sexual orientation, ethnicity, national origin, disability.
-- **ComplianceRole** with role `CAMPUS_SECURITY_AUTHORITY` and its CSA category (1 to 4 as in 668.46(a)), per person and campus, with training dates.
+Each person's roles and trainings show on Person (`complianceAssignments`, `complianceTrainings`); each campus shows its
+Clery geography and regulations. The sample data names fictional role holders on eight campuses and leaves two yearly
+trainings lapsed, so the gaps can be shown.
 
-Privacy side: timely warnings must not identify victims (668.46(e)(1)). Persons involved in a Clery record get a `RECORDKEEPING` hold for 84 months (7 years), so an erasure request cannot remove what the Annual Security Report rests on.
+`tools/compliance/model.py` is the model as data (the patch and the table settings); `tools/compliance/load.py` loads the
+reference rows and the campus links into an instance installed from 1.0.0 (the 1.1.0 archive already carries them).
 
-## 3. Title IX (2020 rule)
+## Higher Ed as a domain of ebx-privacy
 
-The 2024 rule was vacated on 2025-01-09 (Tennessee v. Cardona), and the Department enforces the 2020 rule.
-- **ComplianceRole:** `TITLE_IX_COORDINATOR`, `TITLE_IX_INVESTIGATOR`, `TITLE_IX_DECISION_MAKER`, `TITLE_IX_INFORMAL_RESOLUTION`. All four must be trained and free of conflicts of interest (106.45(b)(1)(iii)), so the role carries a training date and a due date.
-- **Retention:** case records, appeals, informal resolutions and training materials are kept 7 years (106.45(b)(10)). Persons involved get a `RECORDKEEPING` hold, opened by the case system through the ebx-privacy contract (`legalHold.put`, appliesTo `ORIGIN_DOMAIN`).
+`tools/privacy_domain.py` describes the domain `HIGHER_ED_PEOPLE`; the installer applies the same description
+(`staging/config/privacy_domain.json`) when ebx-privacy is on the server with the US higher education regulations, and
+says why it skips otherwise.
 
-## 4. FEMA ICS / NIMS
+- **Regulations of the domain:** FERPA and the GLBA Safeguards Rule apply to every person of the domain, whatever the
+  residence (`RegisteredDomain.regulations`).
+- **17 tables, 81 personal fields**, each with a category, an anonymization rule and, for the fields that identify a
+  requester, an identifier role. The source copies (`SourceRecord`), case evidence, processing and lifecycle event texts,
+  salaries and the compliance tables' notes are included.
+- **Education records are kept on erasure:** academic records, degrees, diplomas and transcripts use `KEEP`; admission
+  documents, application texts and AI drafts are emptied.
+- **Residence:** `tools/privacy_sync.py` registers each golden person with ebx-privacy, with the residence of their primary
+  home address: the state for US-CA, US-CO, US-MA and US-NH (the states ebx-privacy has a breach law for), otherwise the
+  country. ebx-privacy then applies the state breach law of that residence.
+- **FERPA directory opt-out:** the processing activity "Student directory information (FERPA)" and its purpose "Disclosure
+  of directory information" are registered. `Person.ferpaDirectoryBlock` becomes a `REFUSED` decision on that purpose
+  (the installer records the blocks already set; `privacy_sync.py` keeps later changes in step), so every system can ask
+  ebx-privacy (`consent.check`). The flag stays on Person for the existing REST lookup.
+- **Review comments** (`Review.comments`) are linked to the application, not to a person, and ebx-privacy registers a
+  table through a single link to the person: they are kept with the application's admission record, which is anonymized.
 
-- **IcsPosition** (8 rows): Incident Commander; Command Staff (Public Information Officer, Safety Officer, Liaison Officer); General Staff (the Operations, Planning, Logistics and Finance/Administration Section Chiefs).
-- **ComplianceRole** with role `ICS_POSITION`, an FK to IcsPosition, campus, and the training completed (IS-100, IS-200, IS-700, IS-800, ICS-300, ICS-400) with dates. This answers "who can stand up incident command on this campus tonight".
+## Record retention for Clery and Title IX
 
-## 5. Regulations by campus
+Clery supporting records are kept for three years after the Annual Security Report they support (34 CFR 668.24(e)), so up
+to seven years after an incident. Title IX case records, appeals, informal resolutions and training materials are kept
+seven years (34 CFR 106.45(b)(10)). The case tool that holds those records opens a hold in ebx-privacy for each person
+involved, so an erasure request cannot remove what they rest on:
 
-- **ComplianceRegulation:** one register in Higher Ed, with level (federal/state), area (campus safety, civil rights, emergency management, privacy), jurisdiction and source. A privacy entry points at the ebx-privacy regulation that governs it (`privacyRegulation`).
-- **CampusRegulation:** which regulation applies to which campus. The state campus-safety and emergency-management acts for MA and NH still need research before they are loaded.
+```json
+{"jsonrpc": "2.0", "id": 1, "method": "legalHold.put",
+ "params": {"domain": "HIGHER_ED_PEOPLE", "recordKey": "<Person.enterpriseGuid>", "reason": "RECORDKEEPING",
+            "legalReference": "34 CFR 106.45(b)(10)", "durationMonths": 84, "appliesTo": "ORIGIN_DOMAIN"}}
+```
 
-## Files
+posted to `/ebx-privacy/rest/v1/contract` by an account with the PrivacyIntake or PrivacyOffice role.
 
-- `staging/compliance/reference.json`: reference rows (regulations, Clery offenses and bias categories, ICS positions), with sources.
-- `tools/privacy_domain.py`: registers the domain in ebx-privacy.
-- To do once 8100 is up: model patch for the new tables and `Person.privacyResidence`, a loader for `reference.json`, `ferpaDirectoryBlock` → consent sync, forms and a "Compliance" perspective section, then a staging export.
+## Title IX rule in force
+
+The 2024 rule was vacated nationwide (Tennessee v. Cardona, 2025-01-09) and the Department enforced the 2020 rule; its
+final rule of 2026-09-29 removed the 2024 text and restored the 2020 regulations. The roles and the seven-year retention
+above follow the 2020 regulations.
+
+## What an institution adds
+
+State campus-safety and emergency-management acts differ by state and are not loaded: an institution adds those that apply
+to it in `ComplianceRegulation` and links them to its campuses. The same goes for its own courses and role types.
