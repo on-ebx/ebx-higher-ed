@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--XML schema generated from EBX(R) DMA instance [reference=HigherEdPeople360] on Mon Dec 14 18:20:24 EST 2026 by user [admin].--><xs:schema xmlns:ebxbnd="urn:ebx-schemas:binding_1.0" xmlns:ebxs="urn:ebx-schemas:session_1.0" xmlns:fmt="urn:ebx-schemas:format_1.0" xmlns:osd="urn:ebx-schemas:common_1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+<!--XML schema generated from EBX(R) DMA instance [reference=HigherEdPeople360] on Mon Dec 14 19:45:12 EST 2026 by user [admin].--><xs:schema xmlns:ebxbnd="urn:ebx-schemas:binding_1.0" xmlns:ebxs="urn:ebx-schemas:session_1.0" xmlns:fmt="urn:ebx-schemas:format_1.0" xmlns:osd="urn:ebx-schemas:common_1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
       
   <xs:import namespace="urn:ebx-schemas:common_1.0" schemaLocation="http://schema.orchestranetworks.com/common_1.0.xsd"/>
       
@@ -686,6 +686,62 @@
                   </xs:restriction>
                                                   
                 </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="cleryGeography" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Clery geography</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/CleryGeography/campus</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="complianceRegulations" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Regulations</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/CampusRegulation/campus</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
                                             
               </xs:element>
                                       
@@ -4534,6 +4590,62 @@
                   <xs:appinfo>
                                                             
                     <osd:function linkedField="/primaryCampus/universitySystem"/>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="complianceAssignments" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Compliance roles</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/ComplianceAssignment/person</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="complianceTrainings" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Compliance trainings</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/ComplianceTraining/person</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
                                                         
                   </xs:appinfo>
                                                   
@@ -14562,6 +14674,2048 @@
                   </xs:appinfo>
                                                   
                 </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="ComplianceRegulation">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Regulations</osd:label>
+                                          
+              <osd:description>The laws and standards the campuses answer to, one register</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/code </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./name}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="code">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Code</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="name" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="200"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="level" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Level</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="20"/>
+                                                            
+                    <xs:enumeration value="FEDERAL"/>
+                                                            
+                    <xs:enumeration value="STATE"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="area" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Area</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                            
+                    <xs:enumeration value="CAMPUS_SAFETY"/>
+                                                            
+                    <xs:enumeration value="CIVIL_RIGHTS"/>
+                                                            
+                    <xs:enumeration value="EMERGENCY_MANAGEMENT"/>
+                                                            
+                    <xs:enumeration value="PRIVACY"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="jurisdiction">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Jurisdiction</osd:label>
+                                                            
+                    <osd:description>United States, or the state (ISO 3166-2, e.g. US-MA).</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="60"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="privacyRegulation">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Regulation in ebx-privacy</osd:label>
+                                                            
+                    <osd:description>For a privacy law: the code of the regulation in ebx-privacy that governs it (requests, deadlines, breaches).</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="sourceUrl">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Source</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:anyURI">
+                                                            
+                    <xs:maxLength value="500"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="notes">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Notes</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="osd:text">
+                                                            
+                    <xs:maxLength value="2000"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element maxOccurs="0" minOccurs="0" name="campuses" type="xs:string">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Campuses</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:association>
+                                                                  
+                      <tableRefInverse>
+                                                                        
+                        <fieldToSource>/root/CampusRegulation/regulation</fieldToSource>
+                                                                    
+                      </tableRefInverse>
+                                                              
+                    </osd:association>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="CampusRegulation">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Campus regulations</osd:label>
+                                          
+              <osd:description>Which regulation applies to which campus</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/id </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./campus} · ${./regulation}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="id" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Id</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:autoIncrement/>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="campus" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Campus</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Campus</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="20"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="regulation" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Regulation</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/ComplianceRegulation</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="appliesFrom" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Applies from</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="notes">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Notes</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="500"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="CleryGeography">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Clery geography</osd:label>
+                                          
+              <osd:description>Places counted in the Annual Security Report (34 CFR 668.46(a))</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/id </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./name} (${./campus})</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="id" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Id</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:autoIncrement/>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="campus" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Campus</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Campus</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="20"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="name" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="200"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="geographyType" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Clery geography type</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                            
+                    <xs:enumeration value="CAMPUS"/>
+                                                            
+                    <xs:enumeration value="ON_CAMPUS_STUDENT_HOUSING"/>
+                                                            
+                    <xs:enumeration value="NONCAMPUS"/>
+                                                            
+                    <xs:enumeration value="PUBLIC_PROPERTY"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="line1">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Address</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="200"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="city">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>City</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="100"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="stateProvince">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>State (ISO 3166-2)</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="10"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="postalCode">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Postal code</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="20"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="latitude" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Latitude</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="longitude" type="xs:decimal">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Longitude</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="controlledBy">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Owned or controlled by</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="40"/>
+                                                            
+                    <xs:enumeration value="INSTITUTION"/>
+                                                            
+                    <xs:enumeration value="RECOGNIZED_STUDENT_ORGANIZATION"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="validFrom" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Counted from</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="validTo" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Counted until</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="CleryOffense">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Clery offenses</osd:label>
+                                          
+              <osd:description>Offenses counted in the Annual Security Report (34 CFR 668.46(c))</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/code </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./name}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="code">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Code</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="40"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="name" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="200"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="offenseGroup" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Group</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                            
+                    <xs:enumeration value="CRIMINAL_OFFENSE"/>
+                                                            
+                    <xs:enumeration value="HATE_CRIME_ONLY"/>
+                                                            
+                    <xs:enumeration value="VAWA_OFFENSE"/>
+                                                            
+                    <xs:enumeration value="ARREST_OR_REFERRAL"/>
+                                                            
+                    <xs:enumeration value="HAZING"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="citation">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Citation</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="100"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="HateCrimeBiasCategory">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Hate crime bias categories</osd:label>
+                                          
+              <osd:description>Categories of bias recorded for a hate crime (34 CFR 668.46(c)(4))</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/code </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./name}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="code">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Code</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="name" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="100"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="ComplianceRoleType">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Compliance roles</osd:label>
+                                          
+              <osd:description>Roles a regulation asks the institution to staff</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/code </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./name}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="code">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Code</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="40"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="name" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="200"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="regulation" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Regulation</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/ComplianceRegulation</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="trainingRequired" type="xs:boolean">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Training required</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="description">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Description</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="osd:text">
+                                                            
+                    <xs:maxLength value="2000"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="IncidentCommandPosition">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Incident command positions</osd:label>
+                                          
+              <osd:description>Positions of the Incident Command System (FEMA NIMS)</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/code </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./name}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="code">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Code</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="40"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="name" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="100"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="staffGroup" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Staff group</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="20"/>
+                                                            
+                    <xs:enumeration value="COMMAND"/>
+                                                            
+                    <xs:enumeration value="COMMAND_STAFF"/>
+                                                            
+                    <xs:enumeration value="GENERAL_STAFF"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="ComplianceCourse">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Compliance courses</osd:label>
+                                          
+              <osd:description>Training courses a role can require</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/code </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./code} ${./name}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="code">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Code</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="name" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Name</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="200"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="provider">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Provider</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="100"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="validityMonths" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Valid for (months)</osd:label>
+                                                            
+                    <osd:description>Empty when the course does not expire.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="sourceUrl">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Source</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:anyURI">
+                                                            
+                    <xs:maxLength value="500"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="ComplianceAssignment">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Compliance assignments</osd:label>
+                                          
+              <osd:description>Who holds which compliance role, on which campus, and when</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/id </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./person} · ${./roleType}</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="id" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Id</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:autoIncrement/>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="person" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Person</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Person</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="64"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="roleType" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Role</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/ComplianceRoleType</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="40"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="campus">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Campus</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Campus</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="20"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="csaCategory">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Campus security authority category</osd:label>
+                                                            
+                    <osd:description>For the role CAMPUS_SECURITY_AUTHORITY: which of the four kinds of 34 CFR 668.46(a).</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="40"/>
+                                                            
+                    <xs:enumeration value="CAMPUS_POLICE_OR_SECURITY"/>
+                                                            
+                    <xs:enumeration value="SECURITY_RESPONSIBILITY"/>
+                                                            
+                    <xs:enumeration value="DESIGNATED_REPORTING_OFFICIAL"/>
+                                                            
+                    <xs:enumeration value="SIGNIFICANT_RESPONSIBILITY"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="incidentCommandPosition">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Incident command position</osd:label>
+                                                            
+                    <osd:description>For the role INCIDENT_COMMAND: the position the person can take.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/IncidentCommandPosition</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="40"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="validFrom" type="xs:date" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>From</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="validTo" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Until</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="notes">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Notes</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="500"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                      
+            </xs:sequence>
+                                
+          </xs:complexType>
+                          
+        </xs:element>
+                        
+        <xs:element maxOccurs="unbounded" minOccurs="0" name="ComplianceTraining">
+                              
+          <xs:annotation>
+                                    
+            <xs:documentation xml:lang="en-US">
+                                          
+              <osd:label>Compliance trainings</osd:label>
+                                          
+              <osd:description>Courses completed by a person</osd:description>
+                                      
+            </xs:documentation>
+                                    
+            <xs:appinfo>
+                                          
+              <osd:table>
+                                                
+                <primaryKeys>/id </primaryKeys>
+                                                
+                <historyProfile>ebx-allBranches</historyProfile>
+                                                
+                <defaultLabel>${./person} · ${./course} (${./completedOn})</defaultLabel>
+                                                
+                <defaultView>
+                                                      
+                  <toolbars>
+                                                            
+                    <tabularViewTop>HigherEdTableToolbar</tabularViewTop>
+                                                            
+                    <recordTop>HigherEdRecordToolbar</recordTop>
+                                                        
+                  </toolbars>
+                                                  
+                </defaultView>
+                                            
+              </osd:table>
+                                      
+            </xs:appinfo>
+                                
+          </xs:annotation>
+                              
+          <xs:complexType>
+                                    
+            <xs:sequence>
+                                          
+              <xs:element maxOccurs="1" minOccurs="1" name="id" type="xs:int">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Id</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:autoIncrement/>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="person" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Person</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/Person</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="64"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="course" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Course</osd:label>
+                                                        
+                  </xs:documentation>
+                                                      
+                  <xs:appinfo>
+                                                            
+                    <osd:otherFacets>
+                                                                  
+                      <osd:tableRef>
+                                                                        
+                        <tablePath>/root/ComplianceCourse</tablePath>
+                                                                    
+                      </osd:tableRef>
+                                                              
+                    </osd:otherFacets>
+                                                        
+                  </xs:appinfo>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="30"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="1" name="completedOn" type="xs:date" osd:checkNullInput="true">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Completed on</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="expiresOn" type="xs:date">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Expires on</osd:label>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                            
+              </xs:element>
+                                          
+              <xs:element minOccurs="0" name="evidence">
+                                                
+                <xs:annotation>
+                                                      
+                  <xs:documentation xml:lang="en-US">
+                                                            
+                    <osd:label>Evidence</osd:label>
+                                                            
+                    <osd:description>Certificate number or link.</osd:description>
+                                                        
+                  </xs:documentation>
+                                                  
+                </xs:annotation>
+                                                
+                <xs:simpleType>
+                                                      
+                  <xs:restriction base="xs:string">
+                                                            
+                    <xs:maxLength value="300"/>
+                                                        
+                  </xs:restriction>
+                                                  
+                </xs:simpleType>
                                             
               </xs:element>
                                       

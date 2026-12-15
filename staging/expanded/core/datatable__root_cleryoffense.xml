@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <CleryOffense>
+            
+    <code>AGGRAVATED_ASSAULT</code>
+            
+    <name>Aggravated assault</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>ARSON</code>
+            
+    <name>Arson</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>BURGLARY</code>
+            
+    <name>Burglary</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>DATING_VIOLENCE</code>
+            
+    <name>Dating violence</name>
+            
+    <offenseGroup>VAWA_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(iv)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>DESTRUCTION_DAMAGE_VANDALISM</code>
+            
+    <name>Destruction, damage or vandalism of property</name>
+            
+    <offenseGroup>HATE_CRIME_ONLY</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(iii)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>DOMESTIC_VIOLENCE</code>
+            
+    <name>Domestic violence</name>
+            
+    <offenseGroup>VAWA_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(iv)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>DRUG_LAW_VIOLATION</code>
+            
+    <name>Drug law violations</name>
+            
+    <offenseGroup>ARREST_OR_REFERRAL</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(ii)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>FONDLING</code>
+            
+    <name>Fondling</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>HAZING</code>
+            
+    <name>Hazing</name>
+            
+    <offenseGroup>HAZING</offenseGroup>
+            
+    <citation>20 U.S.C. 1092(f)(1)(F) (Stop Campus Hazing Act)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>INCEST</code>
+            
+    <name>Incest</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>INTIMIDATION</code>
+            
+    <name>Intimidation</name>
+            
+    <offenseGroup>HATE_CRIME_ONLY</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(iii)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>LARCENY_THEFT</code>
+            
+    <name>Larceny-theft</name>
+            
+    <offenseGroup>HATE_CRIME_ONLY</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(iii)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>LIQUOR_LAW_VIOLATION</code>
+            
+    <name>Liquor law violations</name>
+            
+    <offenseGroup>ARREST_OR_REFERRAL</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(ii)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>MOTOR_VEHICLE_THEFT</code>
+            
+    <name>Motor vehicle theft</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>MURDER</code>
+            
+    <name>Murder and nonnegligent manslaughter</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>NEGLIGENT_MANSLAUGHTER</code>
+            
+    <name>Negligent manslaughter</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>RAPE</code>
+            
+    <name>Rape</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>ROBBERY</code>
+            
+    <name>Robbery</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>SIMPLE_ASSAULT</code>
+            
+    <name>Simple assault</name>
+            
+    <offenseGroup>HATE_CRIME_ONLY</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(iii)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>STALKING</code>
+            
+    <name>Stalking</name>
+            
+    <offenseGroup>VAWA_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(iv)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>STATUTORY_RAPE</code>
+            
+    <name>Statutory rape</name>
+            
+    <offenseGroup>CRIMINAL_OFFENSE</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(i)</citation>
+        
+  </CleryOffense>
+      
+  <CleryOffense>
+            
+    <code>WEAPONS_LAW_VIOLATION</code>
+            
+    <name>Illegal weapons possession</name>
+            
+    <offenseGroup>ARREST_OR_REFERRAL</offenseGroup>
+            
+    <citation>34 CFR 668.46(c)(1)(ii)</citation>
+        
+  </CleryOffense>
+  
+</root>

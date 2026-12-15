@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <ComplianceRegulation>
+            
+    <code>CLERY</code>
+            
+    <name>Jeanne Clery Campus Safety Act (20 U.S.C. 1092(f)), 34 CFR 668.46</name>
+            
+    <level>FEDERAL</level>
+            
+    <area>CAMPUS_SAFETY</area>
+            
+    <jurisdiction>US</jurisdiction>
+            
+    <sourceUrl>https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-D/section-668.46</sourceUrl>
+            
+    <notes>Annual Security Report, daily crime log, timely warnings. Renamed from the Jeanne Clery Disclosure of Campus Security Policy and Campus Crime Statistics Act by the Stop Campus Hazing Act (Public Law 118-173, 2024), which added hazing statistics: collected from 2025-01-01, first reported in the Annual Security Report of 2026-10-01. Timely warnings withhold the names and identifying information of victims (668.46(e)(1)). Supporting records are kept for three years after the report they support (34 CFR 668.24(e)), so up to seven years after the incident: a RECORDKEEPING hold in ebx-privacy.</notes>
+        
+  </ComplianceRegulation>
+      
+  <ComplianceRegulation>
+            
+    <code>FEMA_NIMS</code>
+            
+    <name>National Incident Management System (FEMA)</name>
+            
+    <level>FEDERAL</level>
+            
+    <area>EMERGENCY_MANAGEMENT</area>
+            
+    <jurisdiction>US</jurisdiction>
+            
+    <sourceUrl>https://www.fema.gov/emergency-managers/nims</sourceUrl>
+            
+    <notes>NIMS adoption is a condition of federal preparedness grants. EBX keeps who can take which incident command position on each campus and the training behind it; running an incident stays in the emergency management tool.</notes>
+        
+  </ComplianceRegulation>
+      
+  <ComplianceRegulation>
+            
+    <code>FERPA</code>
+            
+    <name>Family Educational Rights and Privacy Act (20 U.S.C. 1232g), 34 CFR Part 99</name>
+            
+    <level>FEDERAL</level>
+            
+    <area>PRIVACY</area>
+            
+    <jurisdiction>US</jurisdiction>
+            
+    <privacyRegulation>FERPA</privacyRegulation>
+            
+    <sourceUrl>https://studentprivacy.ed.gov/ferpa</sourceUrl>
+            
+    <notes>Governed in ebx-privacy (domain HIGHER_ED_PEOPLE): access within 45 days, amendment, directory information opt-out.</notes>
+        
+  </ComplianceRegulation>
+      
+  <ComplianceRegulation>
+            
+    <code>GLBA_SR</code>
+            
+    <name>Gramm-Leach-Bliley Act, Safeguards Rule (16 CFR Part 314)</name>
+            
+    <level>FEDERAL</level>
+            
+    <area>PRIVACY</area>
+            
+    <jurisdiction>US</jurisdiction>
+            
+    <privacyRegulation>GLBA_SR</privacyRegulation>
+            
+    <sourceUrl>https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314</sourceUrl>
+            
+    <notes>Governed in ebx-privacy: breach notice to the FTC within 30 days when 500 consumers or more are affected.</notes>
+        
+  </ComplianceRegulation>
+      
+  <ComplianceRegulation>
+            
+    <code>TITLE_IX</code>
+            
+    <name>Title IX of the Education Amendments of 1972 (20 U.S.C. 1681), 34 CFR Part 106</name>
+            
+    <level>FEDERAL</level>
+            
+    <area>CIVIL_RIGHTS</area>
+            
+    <jurisdiction>US</jurisdiction>
+            
+    <sourceUrl>https://www.federalregister.gov/documents/2026/09/29/2026-19929/recodification-of-title-ix-rules</sourceUrl>
+            
+    <notes>The 2024 rule was vacated (Tennessee v. Cardona, 2025-01-09) and the Department enforced the 2020 rule; the final rule of 2026-09-29 removed the 2024 text and restored the 2020 regulations, with limited revisions. Coordinator, investigators, decision-makers and informal-resolution facilitators are trained and free of conflicts of interest (106.45(b)(1)(iii)). Case records, appeals, informal resolutions and training materials are kept 7 years (106.45(b)(10)): a RECORDKEEPING hold in ebx-privacy.</notes>
+        
+  </ComplianceRegulation>
+      
+  <ComplianceRegulation>
+            
+    <code>US_CO_BREACH</code>
+            
+    <name>Colorado Revised Statutes 6-1-716 and 24-73-103 (Notification of Security Breach)</name>
+            
+    <level>STATE</level>
+            
+    <area>PRIVACY</area>
+            
+    <jurisdiction>US-CO</jurisdiction>
+            
+    <privacyRegulation>US_CO_BREACH</privacyRegulation>
+            
+    <sourceUrl>https://coag.gov/resources/data-protection/</sourceUrl>
+            
+    <notes>Governed in ebx-privacy, for persons residing in Colorado. 24-73-103 covers public entities, state universities among them.</notes>
+        
+  </ComplianceRegulation>
+      
+  <ComplianceRegulation>
+            
+    <code>US_MA_93H</code>
+            
+    <name>Massachusetts General Laws ch. 93H (Security Breaches)</name>
+            
+    <level>STATE</level>
+            
+    <area>PRIVACY</area>
+            
+    <jurisdiction>US-MA</jurisdiction>
+            
+    <privacyRegulation>US_MA_93H</privacyRegulation>
+            
+    <sourceUrl>https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93H/Section3</sourceUrl>
+            
+    <notes>Governed in ebx-privacy, for persons residing in Massachusetts.</notes>
+        
+  </ComplianceRegulation>
+      
+  <ComplianceRegulation>
+            
+    <code>US_NH_359C</code>
+            
+    <name>New Hampshire RSA 359-C:19 to 359-C:21 (Notice of Security Breach)</name>
+            
+    <level>STATE</level>
+            
+    <area>PRIVACY</area>
+            
+    <jurisdiction>US-NH</jurisdiction>
+            
+    <privacyRegulation>US_NH_359C</privacyRegulation>
+            
+    <sourceUrl>https://gc.nh.gov/rsa/html/XXXI/359-C/359-C-20.htm</sourceUrl>
+            
+    <notes>Governed in ebx-privacy, for persons residing in New Hampshire.</notes>
+        
+  </ComplianceRegulation>
+  
+</root>

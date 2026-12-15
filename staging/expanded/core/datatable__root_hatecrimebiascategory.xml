@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>DISABILITY</code>
+            
+    <name>Disability</name>
+        
+  </HateCrimeBiasCategory>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>ETHNICITY</code>
+            
+    <name>Ethnicity</name>
+        
+  </HateCrimeBiasCategory>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>GENDER</code>
+            
+    <name>Gender</name>
+        
+  </HateCrimeBiasCategory>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>GENDER_IDENTITY</code>
+            
+    <name>Gender identity</name>
+        
+  </HateCrimeBiasCategory>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>NATIONAL_ORIGIN</code>
+            
+    <name>National origin</name>
+        
+  </HateCrimeBiasCategory>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>RACE</code>
+            
+    <name>Race</name>
+        
+  </HateCrimeBiasCategory>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>RELIGION</code>
+            
+    <name>Religion</name>
+        
+  </HateCrimeBiasCategory>
+      
+  <HateCrimeBiasCategory>
+            
+    <code>SEXUAL_ORIENTATION</code>
+            
+    <name>Sexual orientation</name>
+        
+  </HateCrimeBiasCategory>
+  
+</root>

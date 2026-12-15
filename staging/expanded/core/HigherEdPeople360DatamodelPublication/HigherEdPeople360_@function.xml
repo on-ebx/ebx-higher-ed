@@ -5,8 +5,6 @@
             
     <fieldPath>/root/Application/identityStatus</fieldPath>
             
-    <revisionId>1840425384512512</revisionId>
-            
     <revisionDate>2026-12-14T18:20:14.563</revisionDate>
             
     <revisionUser>admin</revisionUser>
@@ -50,8 +48,6 @@ end
   <function>
             
     <fieldPath>/root/Application/knownAs</fieldPath>
-            
-    <revisionId>1840425385287680</revisionId>
             
     <revisionDate>2026-12-14T18:20:15.320</revisionDate>
             

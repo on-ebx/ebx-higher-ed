@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <ComplianceAssignment>
+            
+    <id>1</id>
+            
+    <person>UM10000211</person>
+            
+    <roleType>TITLE_IX_COORDINATOR</roleType>
+            
+    <campus>AMH</campus>
+            
+    <validFrom>2024-07-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>2</id>
+            
+    <person>UM10000729</person>
+            
+    <roleType>TITLE_IX_INVESTIGATOR</roleType>
+            
+    <campus>AMH</campus>
+            
+    <validFrom>2024-09-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>3</id>
+            
+    <person>UM10001099</person>
+            
+    <roleType>TITLE_IX_DECISION_MAKER</roleType>
+            
+    <campus>AMH</campus>
+            
+    <validFrom>2024-09-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>4</id>
+            
+    <person>UM10000248</person>
+            
+    <roleType>CAMPUS_SECURITY_AUTHORITY</roleType>
+            
+    <campus>AMH</campus>
+            
+    <csaCategory>SIGNIFICANT_RESPONSIBILITY</csaCategory>
+            
+    <validFrom>2023-08-15</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>5</id>
+            
+    <person>UM10001469</person>
+            
+    <roleType>CAMPUS_SECURITY_AUTHORITY</roleType>
+            
+    <campus>AMH</campus>
+            
+    <csaCategory>SIGNIFICANT_RESPONSIBILITY</csaCategory>
+            
+    <validFrom>2025-01-10</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>6</id>
+            
+    <person>UM10001839</person>
+            
+    <roleType>INCIDENT_COMMAND</roleType>
+            
+    <campus>AMH</campus>
+            
+    <incidentCommandPosition>PLANNING_SECTION_CHIEF</incidentCommandPosition>
+            
+    <validFrom>2024-03-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>7</id>
+            
+    <person>UM10000692</person>
+            
+    <roleType>TITLE_IX_COORDINATOR</roleType>
+            
+    <campus>LOW</campus>
+            
+    <validFrom>2023-07-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>8</id>
+            
+    <person>UM10001950</person>
+            
+    <roleType>TITLE_IX_INFORMAL_RESOLUTION_FACILITATOR</roleType>
+            
+    <campus>LOW</campus>
+            
+    <validFrom>2025-02-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>9</id>
+            
+    <person>UM10000840</person>
+            
+    <roleType>CAMPUS_SECURITY_AUTHORITY</roleType>
+            
+    <campus>LOW</campus>
+            
+    <csaCategory>CAMPUS_POLICE_OR_SECURITY</csaCategory>
+            
+    <validFrom>2022-06-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>10</id>
+            
+    <person>UM10001802</person>
+            
+    <roleType>CAMPUS_SECURITY_AUTHORITY</roleType>
+            
+    <campus>LOW</campus>
+            
+    <csaCategory>DESIGNATED_REPORTING_OFFICIAL</csaCategory>
+            
+    <validFrom>2024-01-08</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>11</id>
+            
+    <person>UM10001062</person>
+            
+    <roleType>INCIDENT_COMMAND</roleType>
+            
+    <campus>LOW</campus>
+            
+    <incidentCommandPosition>INCIDENT_COMMANDER</incidentCommandPosition>
+            
+    <validFrom>2023-05-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>12</id>
+            
+    <person>UM10001210</person>
+            
+    <roleType>INCIDENT_COMMAND</roleType>
+            
+    <campus>LOW</campus>
+            
+    <incidentCommandPosition>PUBLIC_INFORMATION_OFFICER</incidentCommandPosition>
+            
+    <validFrom>2023-05-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>13</id>
+            
+    <person>UM10001432</person>
+            
+    <roleType>INCIDENT_COMMAND</roleType>
+            
+    <campus>LOW</campus>
+            
+    <incidentCommandPosition>SAFETY_OFFICER</incidentCommandPosition>
+            
+    <validFrom>2024-05-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>14</id>
+            
+    <person>UM10001580</person>
+            
+    <roleType>INCIDENT_COMMAND</roleType>
+            
+    <campus>LOW</campus>
+            
+    <incidentCommandPosition>LOGISTICS_SECTION_CHIEF</incidentCommandPosition>
+            
+    <validFrom>2024-05-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>15</id>
+            
+    <person>UM10000137</person>
+            
+    <roleType>CAMPUS_SECURITY_AUTHORITY</roleType>
+            
+    <campus>BOS</campus>
+            
+    <csaCategory>SIGNIFICANT_RESPONSIBILITY</csaCategory>
+            
+    <validFrom>2024-09-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>16</id>
+            
+    <person>UM10000396</person>
+            
+    <roleType>TITLE_IX_COORDINATOR</roleType>
+            
+    <campus>UMP</campus>
+            
+    <validFrom>2025-03-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>17</id>
+            
+    <person>CSU20000703</person>
+            
+    <roleType>TITLE_IX_COORDINATOR</roleType>
+            
+    <campus>CSU-FC</campus>
+            
+    <validFrom>2023-08-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>18</id>
+            
+    <person>CSU20000555</person>
+            
+    <roleType>TITLE_IX_INVESTIGATOR</roleType>
+            
+    <campus>CSU-FC</campus>
+            
+    <validFrom>2024-01-15</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>19</id>
+            
+    <person>CSU20000518</person>
+            
+    <roleType>TITLE_IX_DECISION_MAKER</roleType>
+            
+    <campus>CSU-FC</campus>
+            
+    <validFrom>2024-01-15</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>20</id>
+            
+    <person>CSU20000481</person>
+            
+    <roleType>CAMPUS_SECURITY_AUTHORITY</roleType>
+            
+    <campus>CSU-FC</campus>
+            
+    <csaCategory>SIGNIFICANT_RESPONSIBILITY</csaCategory>
+            
+    <validFrom>2022-08-20</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>21</id>
+            
+    <person>CSU20000740</person>
+            
+    <roleType>INCIDENT_COMMAND</roleType>
+            
+    <campus>CSU-FC</campus>
+            
+    <incidentCommandPosition>INCIDENT_COMMANDER</incidentCommandPosition>
+            
+    <validFrom>2023-02-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>22</id>
+            
+    <person>CSU20000851</person>
+            
+    <roleType>CAMPUS_SECURITY_AUTHORITY</roleType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <csaCategory>CAMPUS_POLICE_OR_SECURITY</csaCategory>
+            
+    <validFrom>2021-07-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>23</id>
+            
+    <person>CSU20000629</person>
+            
+    <roleType>TITLE_IX_COORDINATOR</roleType>
+            
+    <campus>CSU-PUE</campus>
+            
+    <validFrom>2024-08-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>24</id>
+            
+    <person>CSU20000777</person>
+            
+    <roleType>INCIDENT_COMMAND</roleType>
+            
+    <campus>CSU-SPUR</campus>
+            
+    <incidentCommandPosition>INCIDENT_COMMANDER</incidentCommandPosition>
+            
+    <validFrom>2025-04-01</validFrom>
+        
+  </ComplianceAssignment>
+      
+  <ComplianceAssignment>
+            
+    <id>25</id>
+            
+    <person>CSU20000814</person>
+            
+    <roleType>TITLE_IX_COORDINATOR</roleType>
+            
+    <campus>CSUS-SO</campus>
+            
+    <validFrom>2025-06-01</validFrom>
+        
+  </ComplianceAssignment>
+  
+</root>

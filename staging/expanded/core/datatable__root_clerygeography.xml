@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+      
+  <CleryGeography>
+            
+    <id>1</id>
+            
+    <campus>AMH</campus>
+            
+    <name>Main campus</name>
+            
+    <geographyType>CAMPUS</geographyType>
+            
+    <city>Amherst</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <latitude>42.3868</latitude>
+            
+    <longitude>-72.5301</longitude>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>2</id>
+            
+    <campus>AMH</campus>
+            
+    <name>Public property within and adjacent to campus</name>
+            
+    <geographyType>PUBLIC_PROPERTY</geographyType>
+            
+    <city>Amherst</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>3</id>
+            
+    <campus>BOS</campus>
+            
+    <name>Main campus</name>
+            
+    <geographyType>CAMPUS</geographyType>
+            
+    <city>Boston</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <latitude>42.3134</latitude>
+            
+    <longitude>-71.0384</longitude>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>4</id>
+            
+    <campus>BOS</campus>
+            
+    <name>Public property within and adjacent to campus</name>
+            
+    <geographyType>PUBLIC_PROPERTY</geographyType>
+            
+    <city>Boston</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>5</id>
+            
+    <campus>LOW</campus>
+            
+    <name>Main campus</name>
+            
+    <geographyType>CAMPUS</geographyType>
+            
+    <city>Lowell</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <latitude>42.6555</latitude>
+            
+    <longitude>-71.3247</longitude>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>6</id>
+            
+    <campus>LOW</campus>
+            
+    <name>Public property within and adjacent to campus</name>
+            
+    <geographyType>PUBLIC_PROPERTY</geographyType>
+            
+    <city>Lowell</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>7</id>
+            
+    <campus>DAR</campus>
+            
+    <name>Main campus</name>
+            
+    <geographyType>CAMPUS</geographyType>
+            
+    <city>Dartmouth</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <latitude>41.629</latitude>
+            
+    <longitude>-71.006</longitude>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>8</id>
+            
+    <campus>DAR</campus>
+            
+    <name>Public property within and adjacent to campus</name>
+            
+    <geographyType>PUBLIC_PROPERTY</geographyType>
+            
+    <city>Dartmouth</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>9</id>
+            
+    <campus>CHAN</campus>
+            
+    <name>Main campus</name>
+            
+    <geographyType>CAMPUS</geographyType>
+            
+    <city>Worcester</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <latitude>42.2783</latitude>
+            
+    <longitude>-71.762</longitude>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>10</id>
+            
+    <campus>CHAN</campus>
+            
+    <name>Public property within and adjacent to campus</name>
+            
+    <geographyType>PUBLIC_PROPERTY</geographyType>
+            
+    <city>Worcester</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>11</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <name>Main campus</name>
+            
+    <geographyType>CAMPUS</geographyType>
+            
+    <city>Fort Collins</city>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <latitude>40.574805</latitude>
+            
+    <longitude>-105.080732</longitude>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>12</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <name>Public property within and adjacent to campus</name>
+            
+    <geographyType>PUBLIC_PROPERTY</geographyType>
+            
+    <city>Fort Collins</city>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>13</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <name>Main campus</name>
+            
+    <geographyType>CAMPUS</geographyType>
+            
+    <city>Pueblo</city>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <latitude>38.3071</latitude>
+            
+    <longitude>-104.5782</longitude>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>14</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <name>Public property within and adjacent to campus</name>
+            
+    <geographyType>PUBLIC_PROPERTY</geographyType>
+            
+    <city>Pueblo</city>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>15</id>
+            
+    <campus>AMH</campus>
+            
+    <name>Residence halls</name>
+            
+    <geographyType>ON_CAMPUS_STUDENT_HOUSING</geographyType>
+            
+    <city>Amherst</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>16</id>
+            
+    <campus>LOW</campus>
+            
+    <name>Residence halls</name>
+            
+    <geographyType>ON_CAMPUS_STUDENT_HOUSING</geographyType>
+            
+    <city>Lowell</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>17</id>
+            
+    <campus>DAR</campus>
+            
+    <name>Residence halls</name>
+            
+    <geographyType>ON_CAMPUS_STUDENT_HOUSING</geographyType>
+            
+    <city>Dartmouth</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>18</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <name>Residence halls</name>
+            
+    <geographyType>ON_CAMPUS_STUDENT_HOUSING</geographyType>
+            
+    <city>Fort Collins</city>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>19</id>
+            
+    <campus>CSU-PUE</campus>
+            
+    <name>Residence halls</name>
+            
+    <geographyType>ON_CAMPUS_STUDENT_HOUSING</geographyType>
+            
+    <city>Pueblo</city>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2020-01-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>20</id>
+            
+    <campus>AMH</campus>
+            
+    <name>Recognized student organization house (sample)</name>
+            
+    <geographyType>NONCAMPUS</geographyType>
+            
+    <city>Amherst</city>
+            
+    <stateProvince>US-MA</stateProvince>
+            
+    <controlledBy>RECOGNIZED_STUDENT_ORGANIZATION</controlledBy>
+            
+    <validFrom>2023-09-01</validFrom>
+        
+  </CleryGeography>
+      
+  <CleryGeography>
+            
+    <id>21</id>
+            
+    <campus>CSU-FC</campus>
+            
+    <name>Agricultural research station (sample)</name>
+            
+    <geographyType>NONCAMPUS</geographyType>
+            
+    <city>Fort Collins</city>
+            
+    <stateProvince>US-CO</stateProvince>
+            
+    <controlledBy>INSTITUTION</controlledBy>
+            
+    <validFrom>2021-01-01</validFrom>
+        
+  </CleryGeography>
+  
+</root>

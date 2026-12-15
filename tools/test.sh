@@ -69,7 +69,7 @@ model = load("compliance_model", "tools/compliance/model.py")
 tables = [t[0] for t in model.TABLES]
 check(all(re.fullmatch(r"[A-Z][A-Za-z]+", t) and "Ics" not in t and "Umass" not in t for t in tables), "compliance tables have spelled-out names (" + ", ".join(tables) + ")")
 for t in tables:
-    check(t.lower() + "datatable1.xml" in low or any(n.startswith(t + "DataTable") for n in names), "archive holds the table " + t)
+    check(any(n.lower() in (t.lower() + "datatable1.xml", "datatable__root_" + t.lower() + ".xml") for n in names), "archive holds the table " + t)
 ref = json.load(open(os.path.join(root, "staging/compliance/reference.json")))
 codes = [r["code"] for k in ref if k not in ("_about", "ComplianceCourse") for r in ref[k]]   # course codes are FEMA's own (IS-100.c)
 check(all(re.fullmatch(r"[A-Z0-9_.-]+", c) for c in codes) and not any(a in codes for a in ("NEG_MANSLAUGHTER", "AGG_ASSAULT", "MV_THEFT", "IC", "PIO", "OSC")),
