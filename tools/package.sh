@@ -47,7 +47,11 @@ jar cfm "$stage/ebx-higher-ed.war" "$work/MANIFEST.MF" -C "$war" .
 echo "== release zip"
 cp "$root/README.md" "$root/CHANGELOG.md" "$root/LICENSE" "$root/NOTICE" "$stage/"
 cp -R "$root/docs/." "$stage/docs/"
-cp "$root/tools/install.sh" "$root/tools/smoke.sh" "$root/tools/apply_config.py" "$root/tools/staging_import.sh" "$root/tools/_ebx.sh" "$stage/tools/"
+cp "$root/tools/install.sh" "$root/tools/smoke.sh" "$root/tools/apply_config.py" "$root/tools/staging_import.sh" "$root/tools/_ebx.sh" \
+  "$root/tools/privacy_domain.py" "$root/tools/privacy_sync.py" "$stage/tools/"
+mkdir -p "$stage/tools/compliance" "$stage/staging/compliance"   # load.py reads ../../staging/compliance
+cp "$root/tools/compliance/load.py" "$stage/tools/compliance/"
+cp "$root/staging/compliance/"*.json "$stage/staging/compliance/"
 (cd "$stage" && find . -type f ! -name SHA256SUMS | sort | xargs "${SHA[@]}" > SHA256SUMS)
 cp "$stage/ebx-higher-ed.war" "$root/dist/$name.war"
 (cd "$work" && rm -f "$root/dist/$name.zip" && zip -qr "$root/dist/$name.zip" "$name")
